@@ -13,7 +13,7 @@ localStorage / AsyncStorage, and nothing in `apps/` talks to Supabase yet.
   and `pantry_answers` (Round 3.5) and `recipes.image_path`.
 - **`recipes.visibility`** (`private` | `household` | `public`, default `household`):
   - Built-ins: `household_id` null, `created_by` null, always `public`.
-  - **Read:** public by everyone, *including anon*. Household recipes by members, private ones only by the author.
+  - **Read:** public by everyone, _including anon_. Household recipes by members, private ones only by the author.
   - **Edit/delete:** household recipes by any member. Private and public ones only by the author, who must
     still be a member of the recipe's household.
   - `created_by` / `household_id` cannot change after insert (`recipes_guard` trigger).
@@ -30,7 +30,7 @@ localStorage / AsyncStorage, and nothing in `apps/` talks to Supabase yet.
 ## 1. Client setup (both apps)
 
 ```ts
-createClient(url, anonKey, { db: { schema: "aksama" }, auth: { persistSession: true, storage } })
+createClient(url, anonKey, { db: { schema: "aksama" }, auth: { persistSession: true, storage } });
 ```
 
 - Web: `@supabase/ssr` (`createBrowserClient` / `createServerClient` with Next 16 cookies).
@@ -55,6 +55,7 @@ Implement `Repos` (`packages/core/src/data/repos.ts`) one repo at a time, in thi
 7. `activity`, `importLog`, `cooking`
 
 Rules:
+
 - Keep the snake ↔ camel mapping in one place and run the zod schemas from `models.ts` on every row.
 - Map Postgres error codes to `StorageError` / `AppError`:
   - `23505` → conflict
@@ -82,6 +83,7 @@ Rules:
 
 People who used the app before sign-up have households in localStorage. After the first sign-in, offer
 "Bu cihazdaki verileri hesabına taşı":
+
 - Create the household, then insert rows in FK order: recipes → plan → shopping → …
 - Remap local user ids to `auth.uid()`.
 - Built-in recipe ids (slugs) stay as they are.
@@ -90,6 +92,7 @@ People who used the app before sign-up have households in localStorage. After th
 ## 5. Seed
 
 `packages/core/scripts/seed-supabase.ts` (service role) inserts `builtinRecipes`:
+
 - `household_id null`, `created_by null`, `visibility 'public'`, `leftover_policy 'none'`, `lang 'tr'`
 - `recipe_translations` rows for `en` (`origin 'seed'`)
 
