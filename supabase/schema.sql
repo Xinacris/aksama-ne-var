@@ -1,3 +1,5 @@
+-- SUPERSEDED: the applied schema is supabase/migrations/ (schema `aksama`). Kept for history; see docs/SUPABASE_ADAPTER_PLAN.md.
+
 -- Akşama Ne Var? — DRAFT Postgres schema for a future SupabaseAdapter.
 -- Not wired to the app. Mirrors src/data/models.ts (camelCase there, snake_case here).
 -- Every household-scoped table carries household_id and is protected by RLS

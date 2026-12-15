@@ -332,3 +332,24 @@ Notes for the owner:
 - Next.js 16.4.0 prints a "known security vulnerability" notice and stops `next build` / `next dev` once per run in this environment (a retry continues). Upgrading Next was out of this round's scope; worth doing separately (`next upgrade`).
 - Phone notifications for reminders were tested against the expo-notifications mock only (no device here). On a device: allow notifications at the end of the pantry onboarding step, plan a dish using something at home for tomorrow, and check the 20:00 / 08:30 notifications.
 - `expo-sharing` 57.0.24 offers a config plugin; `expo install --fix` added it to app.json, which I reverted (with no options it does nothing, and expo-doctor is 21/21 without it).
+
+## Self-host round — own Supabase on Oracle/Coolify (2026-12-15, branch `deploy/self-host`)
+
+Spec: `docs/prompts/PROMPT-v3.6-selfhost.md` (local only). Vercel is untouched and still serves production.
+
+- [x] 0. Recon. **The app is still localStorage-only** (no `@supabase` dependency, no Supabase env vars; it reads only `AI_PROVIDER`, `ANTHROPIC_API_KEY`, `GEMINI_API_KEY`, `GEMINI_MODEL`, `YOUTUBE_API_KEY`, `NEXT_PUBLIC_AUTH_PROVIDERS_UI`). No auth provider is live (the buttons are "Yakında"). Schema: `supabase/migrations/20261114000100_aksama_schema.sql` (+ `supabase/tests/rls_scenarios.sql`). The `aksama` schema on the shared "selfhost" instance holds no data (every table 0 rows, 0 auth users, 0 images), so there was nothing to migrate. Server: Ubuntu 24.04 aarch64, 2 vCPU, 12 GB RAM (8.4 GB available before), 4 GB swap. Coolify 4.7.10.
+- [x] 1. Server check. 80/443 answer from outside (80 → 301, 443 → Traefik); host iptables INPUT accepts 80/443, persisted in `/etc/iptables/rules.v4`. Nothing changed. `aksama-ne-var` and `aksama-ne-var-db` `.mustafalieren.tr` resolve to 158.180.42.168 (wildcard).
+- [x] 2. New Supabase. Coolify project `aksama-ne-var` (uuid `6t0agrtr2pkudeulygtcpezh`), service `aksama-ne-var` (uuid `ecusxrszko6g08fert1sgfdo`), created through the API. Current Coolify template: Envoy gateway (not Kong), Postgres 17.11; all 14 images have linux/arm64 manifests. API at https://aksama-ne-var-db.mustafalieren.tr (Let's Encrypt, valid until 2027-03-15). Studio sits behind Envoy basic auth on the same host (401 without credentials). `GOTRUE_SITE_URL=https://aksama-ne-var.mustafalieren.tr`, `ADDITIONAL_REDIRECT_URLS=https://aksama-ne-var.mustafalieren.tr/**,aksamanevar://**`, `PGRST_DB_SCHEMAS=public,graphql_public,aksama`. Backup: `/etc/cron.d/aksama-ne-var-backup` runs `/usr/local/bin/aksama-ne-var-backup.sh` at 04:15 UTC → `pg_dump -Fc` to `/var/backups/aksama-ne-var/`, keeps 7 days, logs to `/var/log/aksama-ne-var-backup.log` (first run OK, 524 KB).
+- [x] 3. Database. Migration applied in one transaction (`psql -1`). RLS is on for all 19 `aksama` tables (each has policies); `rls_scenarios.sql` 18/18 PASS on the new instance. Anon reads `recipes` (empty), gets 401 on `households`. **Seed not loaded** and **phase 3 STOP**: the app has no Supabase data layer yet (see "Next round").
+- [ ] 4. App deploy on Coolify: waits for the adapter round.
+- [ ] 5. Verify (signup, household join across two sessions, import): waits for the adapter round.
+
+RAM: used 3.5 → 5.1 GB, available 8.4 → 6.8 GB, the new stack ≈ 1.7 GB; swap 293 → 406 MB. Disk: 61 % → 83 % (8.3 GB free): the new images are ~11 GB. The "selfhost" Supabase stays 13/13 healthy; adisyon 200.
+
+Secrets: Coolify env of the service, plus local `.secrets/self-host.env` (gitignored, mode 600): URL, anon / service-role keys, JWT secret, Postgres password, Studio user/password. `.env.deploy` (gitignored) holds `COOLIFY_URL` (SSH tunnel `ssh -f -N -L 18000:127.0.0.1:8000 ubuntu@158.180.42.168`) and `COOLIFY_TOKEN`.
+
+### Next round (Supabase data layer), what it needs
+- `docs/SUPABASE_ADAPTER_PLAN.md` §1–§7, pointed at this instance: `NEXT_PUBLIC_SUPABASE_URL=https://aksama-ne-var-db.mustafalieren.tr` + the anon key. Auth here is the instance's own `auth.users` (not shared with adisyon any more), so a `profiles` trigger on `auth.users` is safe.
+- `packages/core/scripts/seed-supabase.ts`: map `builtinRecipes` into `aksama.recipes` / `recipe_translations` (the existing `export-supabase-seed.ts` writes a different, flat layout into `public`, so it can't be loaded as is). The row shape belongs to the adapter's snake↔camel mapper, so write both together.
+- SMTP (`SMTP_*` on the service) before e-mail sign-up; until then `ENABLE_EMAIL_AUTOCONFIRM` stays false. `ENABLE_PHONE_SIGNUP` is the template default (on) with no SMS provider; turn it off when auth ships.
+- Then phase 4: Coolify app from GitHub, `apps/web`, domain `aksama-ne-var.mustafalieren.tr`, GitHub webhook for auto-deploy; and phase 5.

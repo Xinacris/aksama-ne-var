@@ -437,3 +437,12 @@ Data-model plan (each change ships with a versioned migration in `src/data/migra
 - **Deck ranking:** favorites, then pantry coverage in quarters, then rotation. The coarse buckets keep "not made lately" meaningful. The demo seeds its pantry before the pre-swiped deck, so both partners' decks still match.
 - **Sign-in buttons are focusable and announced as unavailable** (`aria-disabled`, "(yakında)" in the name) instead of `disabled`, so screen-reader users learn they exist. No brand logos: a person and an envelope icon.
 - **Tarifler pages 48 at a time on the web** (the phone already virtualizes).
+
+## Self-host round — own Supabase instance (2026-12-15)
+
+- **Its own Supabase, not a schema on "selfhost".** The owner's call: the shared instance (adisyon) stays untouched. Its `aksama` schema is empty and is left in place; drop it later only with the owner's OK.
+- **Hostnames spell the name out:** `aksama-ne-var.mustafalieren.tr` (app) and `aksama-ne-var-db.mustafalieren.tr` (API). The owner changed this mid-run from `aksam` / `aksam-db`. `db.aksama-ne-var…` would need its own DNS record, because the wildcard covers one level.
+- **Coolify's current Supabase template** (Envoy gateway, Postgres 17) instead of copying the older Kong/PG 15 stack of "selfhost": it's what the API creates, and every image ships arm64. The migration and RLS tests pass unchanged on PG 17.
+- **Studio: basic auth on the API host** (the template's Envoy dashboard route, `DASHBOARD_USERNAME/PASSWORD`), not a separate domain.
+- **Backups via host cron, not a Coolify scheduled backup.** Coolify 4.7.10's API returns "Database not found" for a database inside a service, and the owner wants Coolify changes made through the API (no tinker). `pg_dump -Fc` as `supabase_admin` covers auth, storage and `aksama`; 7 days kept locally. The owner can add a panel backup later (Service → supabase-db → Backups) and remove the cron file.
+- **Phase 3 stops here; the seed waits.** The app is localStorage-only, and the seed's row shape is defined by the adapter's mapper (plan §2, §5), so loading it now would be a guess.
