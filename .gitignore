@@ -81,3 +81,6 @@ Thumbs.db
 # Round prompts are local only (never committed)
 docs/prompts/
 /PROMPT*.md
+
+# self-host secrets (never commit)
+.secrets/

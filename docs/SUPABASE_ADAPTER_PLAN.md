@@ -1,6 +1,6 @@
 # Plan: SupabaseAdapter + Supabase Auth (separate round)
 
-Status: **not started.** The database side is done. The schema `aksama` lives on the
+Status: **not started.** The database side is done. Since 2026-12-15 the schema `aksama` lives on its **own** instance (Coolify service `aksama-ne-var`, API https://aksama-ne-var-db.mustafalieren.tr; see PROGRESS › "Self-host round"). Before that it lived on the
 self-hosted Supabase (Coolify, Oracle Cloud), applied from
 `supabase/migrations/20261114000100_aksama_schema.sql`. The app still runs entirely on
 localStorage / AsyncStorage, and nothing in `apps/` talks to Supabase yet.
