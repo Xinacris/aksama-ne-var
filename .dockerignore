@@ -1,0 +1,15 @@
+**/node_modules
+**/.next
+**/.env*
+!**/.env.example
+.secrets
+.git
+graphify-out
+apps/mobile
+!apps/mobile/package.json
+apps/web/test-results
+apps/web/screenshots
+apps/web/e2e
+**/*.tsbuildinfo
+docs/prompts
+packages/core/data/recipes/agent
