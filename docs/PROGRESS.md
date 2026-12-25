@@ -117,7 +117,8 @@ Spec: PROMPT-v3.8.md (local only). How it works: `docs/VIDEO-IMPORT.md`. Everyth
 **Plan**
 
 - [x] Phase 2 `video-import`: order, cache, credits, limits, budget, cost, switches, callbacks, panel.
-- [ ] Phase 3 `video-import-screens`: phone flow and web note, behind the switches.
+  Merged `449b4a7`, live, `/api/import/options` answers all false. Migration applied after the backup `pre-video-20261226.dump`; `video_import_scenarios.sql` 32/32 on the live database. Two requests at once checked on a real Postgres 17.12: 20 at once with one credit give one.
+- [x] Phase 3 `video-import-screens`: phone flow and web note, behind the switches. Looked at on the Android emulator with temporary stand-ins (never committed). Two tests that had nothing to do with this fell once and not again: the board's keyboard test (now waits for each announcement) and `cooking.test.tsx` › Başlamadan önce (once in 9 full runs, cause not found).
 - [ ] Phase 4 `monetization/native`: AdMob and purchases. Pushed, **not merged**.
 - [ ] Phase 5 quality test: needs a paid Gemini key.
 

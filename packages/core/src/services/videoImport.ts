@@ -18,6 +18,8 @@ interface State {
   requests: { url: string; id: string }[];
   /** Paid for or started, not finished: offered again after the app was closed. */
   open: string | null;
+  /** This phone had a subscription once: the way to cancel stays in Ayarlar whatever is switched off. */
+  subscribed?: boolean;
 }
 
 export type ClientAnswer = VideoAnswer | { state: "offline" };
@@ -31,6 +33,29 @@ export interface VideoImportClient {
   waitFor(ok: (r: ImportRights) => boolean): Promise<ImportRights | null>;
   open(): string | null;
   setOpen(url: string | null): void;
+  wasSubscribed(): boolean;
+}
+
+async function within<T>(ms: number, run: (signal: AbortSignal) => Promise<T>): Promise<T> {
+  const gaveUp = new AbortController();
+  const timer = setTimeout(() => gaveUp.abort(), ms);
+  try {
+    return await run(gaveUp.signal);
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+/** The server's three switches. No answer in time, an error, nonsense: off. */
+export async function readVideoSwitches(fetch: FetchLike, baseUrl = ""): Promise<VideoSwitches> {
+  try {
+    return await within(OPTIONS_TIMEOUT_MS, async (signal) => {
+      const r = await fetch(`${baseUrl}/api/import/options`, { method: "GET", headers: { accept: "application/json" }, signal });
+      return r.ok ? effectiveSwitches(await r.json()) : ALL_OFF;
+    });
+  } catch {
+    return ALL_OFF;
+  }
 }
 
 export function createVideoImportClient(opts: {
@@ -72,21 +97,14 @@ export function createVideoImportClient(opts: {
     return id;
   };
 
-  async function within<T>(ms: number, run: (signal: AbortSignal) => Promise<T>): Promise<T> {
-    const gaveUp = new AbortController();
-    const timer = setTimeout(() => gaveUp.abort(), ms);
-    try {
-      return await run(gaveUp.signal);
-    } finally {
-      clearTimeout(timer);
-    }
-  }
   async function send(body: Omit<VideoRequest, "install">): Promise<ClientAnswer> {
     try {
       return await within(VIDEO_TIMEOUT_MS, async (signal) => {
         const r = await opts.fetch(`${base}/api/import/video`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ ...body, install: install() }), signal });
         const a = (await r.json()) as VideoAnswer;
-        return a && typeof a.state === "string" ? a : { state: "offline" as const };
+        if (!a || typeof a.state !== "string") return { state: "offline" as const };
+        if (a.rights?.subscribed && !read().subscribed) write({ subscribed: true });
+        return a;
       });
     } catch {
       return { state: "offline" };
@@ -94,16 +112,7 @@ export function createVideoImportClient(opts: {
   }
 
   const client: VideoImportClient = {
-    async options() {
-      try {
-        return await within(OPTIONS_TIMEOUT_MS, async (signal) => {
-          const r = await opts.fetch(`${base}/api/import/options`, { method: "GET", headers: { accept: "application/json" }, signal });
-          return r.ok ? effectiveSwitches(await r.json()) : ALL_OFF;
-        });
-      } catch {
-        return ALL_OFF;
-      }
-    },
+    options: () => readVideoSwitches(opts.fetch, base),
     async status() {
       const a = await send({ op: "status" });
       return "rights" in a && a.rights ? a.rights : null;
@@ -132,6 +141,7 @@ export function createVideoImportClient(opts: {
     },
     open: () => read().open,
     setOpen: (url) => write({ open: url }),
+    wasSubscribed: () => read().subscribed === true,
   };
   return client;
 }

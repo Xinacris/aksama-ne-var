@@ -14,6 +14,8 @@ export type AdOutcome =
 export interface AdProvider {
   /** Shows one rewarded ad. `account` travels in the ad network's message to the server. */
   showRewarded(account: string): Promise<AdOutcome>;
+  /** The consent form again, for Ayarlar. Null where the law asks for none. */
+  privacyOptions(): Promise<(() => Promise<void>) | null>;
 }
 
 /** Exactly what the store says; no price is written in our code. */

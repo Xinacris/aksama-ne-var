@@ -8,6 +8,7 @@ import { AiConsentDialog, useAiConsent } from "@/components/AiConsent";
 import { Loading } from "@/components/Guard";
 import { ImportSourceCard } from "@/components/ImportSourceCard";
 import { RecipeForm } from "@/components/RecipeForm";
+import { VideoAppHint } from "@/components/VideoAppHint";
 import { IconChevronLeft, IconLink } from "@/components/icons";
 import { Button } from "@/components/ui/Button";
 import { TextArea, TextField } from "@/components/ui/Field";
@@ -193,6 +194,7 @@ function Ice() {
             {result.message}
           </p>
         )}
+        {result?.needsPaste && result.source?.platform === "youtube" && <VideoAppHint className={s.message} />}
 
         <div className={s.paste}>
           <button type="button" className={s.toggle} aria-expanded={pasteOpen} aria-controls="aciklama" onClick={() => setPasteOpen((v) => !v)}>
