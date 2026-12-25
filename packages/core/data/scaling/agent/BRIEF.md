@@ -55,7 +55,7 @@ The step text repeats an ingredient amount. Point at it:
 - Water (or another liquid) that is not in the list but grows with the dish: use the `i` of the main `linear` ingredient (e.g. the lentils in a soup).
 - Never point at times, temperatures, sizes (2 cm), numbers of pieces to cut or shape ("8 parçaya böl"), or how often.
 Use `"keep"` instead when nothing can be pointed at:
-- `"per-piece"`: the amount is per piece or per batch, so it is right for any number of people ("her yaprağa bir kaşık iç koy", "put a spoonful on each").
+- `"per-piece"`: the amount is per piece or per batch, so it is right for any number of people ("her yaprağa bir kaşık iç koy", "put a spoonful on each"). NOT when a count in the step grows with the people ("make four wells and crack an egg into each", "divide the dough into 10 pieces and fill each", "juice of one lemon"): mark that number with `amounts` if it is an ingredient, otherwise use `"one-language"`, which shows the cook a note.
 - `"one-language"`: only one of the two texts states the amount, or it is not an amount of a listed ingredient.
 
 ## 5. minServings: only when a smaller one makes no sense

@@ -1,154 +1,395 @@
 {
  "bafra-pidesi": {
   "steps": {
-   "0": { "time": "fixed" },
-   "1": { "time": "fixed" },
-   "5": { "time": "fixed" }
+   "0": {
+    "time": "fixed"
+   },
+   "1": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   }
   }
  },
  "kayseri-mantisi": {
   "steps": {
-   "0": { "time": "fixed" },
-   "1": { "time": "fixed" },
-   "4": { "time": "fixed", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } },
-   "5": { "time": "fixed" }
+   "0": {
+    "time": "fixed"
+   },
+   "1": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed",
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   },
+   "5": {
+    "time": "fixed"
+   }
   }
  },
  "tatar-boregi": {
   "steps": {
-   "0": { "time": "fixed" },
-   "1": { "time": "fixed" },
-   "3": { "keep": "per-piece" },
-   "4": { "time": "fixed", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } },
-   "6": { "time": "fixed" }
+   "0": {
+    "time": "fixed"
+   },
+   "1": {
+    "time": "fixed"
+   },
+   "3": {
+    "keep": "per-piece"
+   },
+   "4": {
+    "time": "fixed",
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   },
+   "6": {
+    "time": "fixed"
+   }
   }
  },
  "hingel": {
   "steps": {
-   "1": { "time": "fixed" },
-   "2": { "time": "fixed" },
-   "4": { "keep": "per-piece" },
-   "5": { "time": "fixed", "cue": { "tr": "yüzeye çıkıp içi pişince", "en": "risen to the surface and cooked through" } }
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "4": {
+    "keep": "one-language"
+   },
+   "5": {
+    "time": "fixed",
+    "cue": {
+     "tr": "yüzeye çıkıp içi pişince",
+     "en": "risen to the surface and cooked through"
+    }
+   }
   }
  },
  "firin-manti": {
   "ingredients": {},
   "steps": {
-   "0": { "amounts": [ { "i": 4, "amount": 2, "unit": "l", "tr": "2 litre", "en": "2 litres" } ] },
-   "1": { "time": "fixed" },
-   "3": { "time": "fixed" },
-   "6": { "time": "mass", "cue": { "tr": "üstü kızarıp kenarları kabarınca", "en": "top golden and edges bubbling" } }
+   "0": {
+    "amounts": [
+     {
+      "i": 4,
+      "amount": 2,
+      "unit": "l",
+      "tr": "2 litre",
+      "en": "2 litres"
+     }
+    ]
+   },
+   "1": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "mass",
+    "cue": {
+     "tr": "üstü kızarıp kenarları kabarınca",
+     "en": "top golden and edges bubbling"
+    }
+   }
   },
   "minServings": 4
  },
  "kiymali-gozleme": {
-  "ingredients": { "3": "linear" },
+  "ingredients": {
+   "3": "linear"
+  },
   "steps": {
-   "0": { "amounts": [ { "i": 3, "amount": 1, "unit": "yemek kaşığı", "tr": "1 yemek kaşığı", "en": "1 tablespoon" } ] },
-   "1": { "time": "fixed" },
-   "2": { "time": "fixed", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } },
-   "5": { "keep": "per-piece" }
+   "0": {
+    "amounts": [
+     {
+      "i": 3,
+      "amount": 1,
+      "unit": "yemek kaşığı",
+      "tr": "1 yemek kaşığı",
+      "en": "1 tablespoon"
+     }
+    ]
+   },
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed",
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   },
+   "5": {
+    "keep": "per-piece"
+   }
   }
  },
  "patatesli-gozleme": {
-  "ingredients": { "3": "linear" },
+  "ingredients": {
+   "3": "linear"
+  },
   "steps": {
-   "1": { "time": "fixed" },
-   "2": { "time": "fixed" },
-   "3": { "keep": "one-language" }
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "keep": "one-language"
+   }
   }
  },
  "arnavut-boregi": {
   "steps": {
-   "6": { "time": "mass", "cue": { "tr": "yüzeyi altın renk alıp ortası sabitleşince", "en": "golden on top and set in the middle" } }
+   "6": {
+    "time": "mass",
+    "cue": {
+     "tr": "yüzeyi altın renk alıp ortası sabitleşince",
+     "en": "golden on top and set in the middle"
+    }
+   }
   },
   "minServings": 4
  },
  "talas-boregi": {
   "steps": {
-   "1": { "time": "fixed" },
-   "2": { "time": "fixed", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } },
-   "6": { "time": "mass", "cue": { "tr": "üstü altın renk alıp kabarınca", "en": "golden and puffed on top" } }
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed",
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   },
+   "6": {
+    "time": "mass",
+    "cue": {
+     "tr": "üstü altın renk alıp kabarınca",
+     "en": "golden and puffed on top"
+    }
+   }
   },
   "minServings": 4
  },
  "sac-boregi": {
-  "ingredients": { "3": "linear" },
+  "ingredients": {
+   "3": "linear"
+  },
   "steps": {
-   "1": { "time": "fixed" },
-   "5": { "time": "batch", "servingsPerBatch": 1, "cue": { "tr": "iki yüzü altın renk alınca", "en": "golden on both sides" } }
+   "1": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "batch",
+    "servingsPerBatch": 1,
+    "cue": {
+     "tr": "iki yüzü altın renk alınca",
+     "en": "golden on both sides"
+    }
+   }
   }
  },
  "tepsi-kebabi": {
   "steps": {
-   "1": { "time": "fixed" },
-   "2": { "time": "fixed" },
-   "3": { "time": "fixed" },
-   "4": { "amounts": [ { "i": 6, "amount": 200, "unit": "ml", "tr": "200 ml", "en": "200 ml" } ] },
-   "5": { "time": "mass", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } },
-   "6": { "time": "fixed" }
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "amounts": [
+     {
+      "i": 6,
+      "amount": 200,
+      "unit": "ml",
+      "tr": "200 ml",
+      "en": "200 ml"
+     }
+    ]
+   },
+   "5": {
+    "time": "mass",
+    "cue": {
+     "tr": "et çatalla kolayca dağılınca",
+     "en": "meat falls apart with a fork"
+    }
+   },
+   "6": {
+    "time": "fixed"
+   }
   }
  },
  "kiremitte-kofte": {
   "steps": {
-   "0": { "time": "fixed" },
-   "2": { "time": "fixed" },
-   "5": { "time": "fixed", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } }
+   "0": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed",
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   }
   }
  },
  "kiremitte-tavuk": {
   "steps": {
-   "4": { "time": "mass", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } },
-   "5": { "time": "fixed" },
-   "6": { "time": "fixed" }
+   "4": {
+    "time": "mass",
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   },
+   "5": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "fixed"
+   }
   }
  },
  "kiremitte-balik": {
   "steps": {
-   "4": { "time": "mass", "cue": { "tr": "çatalla kolayca ayrılınca", "en": "flakes easily with a fork" } }
+   "4": {
+    "time": "mass",
+    "cue": {
+     "tr": "çatalla kolayca ayrılınca",
+     "en": "flakes easily with a fork"
+    }
+   }
   }
  },
  "hamsili-pilav": {
-  "ingredients": { "6": "pan" },
+  "ingredients": {
+   "6": "pan"
+  },
   "steps": {
-   "0": { "time": "fixed" },
-   "3": { "time": "fixed" },
-   "4": { "time": "fixed" },
-   "5": { "time": "fixed" },
-   "6": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "çatalla kolayca ayrılınca", "en": "flakes easily with a fork" } }
+   "0": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "çatalla kolayca ayrılınca",
+     "en": "flakes easily with a fork"
+    }
+   }
   }
  },
  "hamsi-bugulama": {
   "steps": {
-   "3": { "keep": "one-language" },
-   "4": { "time": "fixed", "cue": { "tr": "çatalla kolayca ayrılınca", "en": "flakes easily with a fork" } },
-   "5": { "time": "fixed" }
+   "3": {
+    "keep": "one-language"
+   },
+   "4": {
+    "time": "fixed",
+    "cue": {
+     "tr": "çatalla kolayca ayrılınca",
+     "en": "flakes easily with a fork"
+    }
+   },
+   "5": {
+    "time": "fixed"
+   }
   }
  },
  "hamsi-kusu": {
   "steps": {
-   "2": { "keep": "per-piece" },
-   "4": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "altın renk alıp çatalla kolayca ayrılınca", "en": "golden and flaking easily with a fork" } }
+   "2": {
+    "keep": "per-piece"
+   },
+   "4": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "altın renk alıp çatalla kolayca ayrılınca",
+     "en": "golden and flaking easily with a fork"
+    }
+   }
   }
  },
  "palamut-bugulama": {
   "steps": {
-   "2": { "time": "fixed" },
-   "3": { "keep": "one-language" },
-   "4": { "time": "fixed" },
-   "5": { "time": "fixed", "cue": { "tr": "çatalla kolayca ayrılınca", "en": "flakes easily with a fork" } }
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "keep": "one-language"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed",
+    "cue": {
+     "tr": "çatalla kolayca ayrılınca",
+     "en": "flakes easily with a fork"
+    }
+   }
   }
  },
  "palamut-izgara": {
   "steps": {
-   "2": { "time": "fixed" },
-   "3": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "çatalla kolayca ayrılınca", "en": "flakes easily with a fork" } },
-   "4": { "time": "fixed" }
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "çatalla kolayca ayrılınca",
+     "en": "flakes easily with a fork"
+    }
+   },
+   "4": {
+    "time": "fixed"
+   }
   }
  },
  "lufer-izgara": {
   "steps": {
-   "3": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "çatalla kolayca ayrılınca", "en": "flakes easily with a fork" } }
+   "3": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "çatalla kolayca ayrılınca",
+     "en": "flakes easily with a fork"
+    }
+   }
   }
  }
 }
