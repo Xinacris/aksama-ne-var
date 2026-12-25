@@ -98,6 +98,11 @@ function build(c: CatalogRecipe, raw: unknown): { labels: RecipeScaling | null; 
     }
     const { amounts, keep, ...rest } = s;
     const step: StepScaling = { ...rest };
+    // A time type on a step without a time does nothing; its cue is still useful.
+    if (!timed(c, Number(i)).length) {
+      delete step.time;
+      delete step.servingsPerBatch;
+    }
     if (amounts) {
       for (const a of amounts) {
         const ing = c.ingredients[a.i];
@@ -114,7 +119,7 @@ function build(c: CatalogRecipe, raw: unknown): { labels: RecipeScaling | null; 
       };
     }
     if (keep) step.keep = keep === "per-piece";
-    steps[i] = step;
+    if (Object.keys(step).length) steps[i] = step;
   }
   const labels: RecipeScaling = { ...(Object.keys(ingredients).length ? { ingredients } : {}), ...(Object.keys(steps).length ? { steps } : {}), ...(p.data.minServings && p.data.minServings > 1 ? { minServings: p.data.minServings } : {}) };
   if (!problems.length) problems.push(...scalingProblems(c, labels, { complete: true }));
