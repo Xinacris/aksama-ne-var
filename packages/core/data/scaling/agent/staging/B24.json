@@ -1,0 +1,167 @@
+{
+ "arpa-sehriyeli-tavuk-corbasi": {
+  "steps": {
+   "1": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "6": { "time": "fixed" }
+  }
+ },
+ "pancarli-lahana-corbasi": {
+  "steps": {
+   "1": { "time": "fixed", "amounts": [ { "i": 4, "amount": 1, "unit": "yemek kaşığı", "tr": "1 yemek kaşığı", "en": "1 tablespoon" } ] },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "6": { "time": "fixed" }
+  }
+ },
+ "havuclu-kereviz-corbasi": {
+  "steps": {
+   "1": { "time": "fixed", "amounts": [ { "i": 5, "amount": 1, "unit": "yemek kaşığı", "tr": "1 yemek kaşığı", "en": "1 tablespoon" } ] },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "5": { "time": "fixed" }
+  }
+ },
+ "kirmizi-mercimekli-sebze-corbasi": {
+  "steps": {
+   "1": { "time": "fixed", "amounts": [ { "i": 5, "amount": 2, "unit": "yemek kaşığı", "tr": "2 yemek kaşığı", "en": "2 tablespoons" } ] },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "6": { "time": "fixed", "keep": "one-language" }
+  }
+ },
+ "mantarli-arpa-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed" }
+  }
+ },
+ "alabalik-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed", "cue": { "tr": "çatalla kolayca ayrılınca", "en": "flakes easily with a fork" } },
+   "5": { "time": "fixed", "amounts": [ { "i": 8, "amount": 0.5, "unit": "demet", "tr": "Yarım demet", "en": "half the dill" } ] }
+  }
+ },
+ "mezgit-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed", "cue": { "tr": "çatalla kolayca ayrılınca", "en": "flakes easily with a fork" } },
+   "5": { "time": "fixed" }
+  }
+ },
+ "eksili-yumurtali-sogan-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "5": { "time": "fixed", "cue": { "tr": "yumurta kıvam alıp ipliklenince", "en": "egg thickens and forms threads" } },
+   "7": { "time": "fixed" }
+  }
+ },
+ "tavuklu-nohut-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } }
+  }
+ },
+ "kiymali-patates-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "bezelyeli-tavuk-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } },
+   "5": { "time": "fixed" }
+  }
+ },
+ "pancarli-yogurt-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "yesil-mercimekli-bulgur-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed" }
+  }
+ },
+ "tavuklu-bulgur-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } }
+  }
+ },
+ "mercimekli-kabak-corbasi": {
+  "steps": {
+   "1": { "time": "fixed", "amounts": [ { "i": 5, "amount": 2, "unit": "yemek kaşığı", "tr": "2 yemek kaşığı", "en": "2 tablespoons" } ] },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "6": { "time": "fixed", "keep": "one-language" }
+  }
+ },
+ "kiymali-kabak-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "kuzu-etli-mercimek-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } },
+   "5": { "time": "fixed" }
+  }
+ },
+ "kabakli-nohut-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "6": { "time": "fixed" }
+  }
+ },
+ "bezelyeli-havuc-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "kirmizi-biberli-bulgur-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed" }
+  }
+ }
+}
