@@ -1,0 +1,142 @@
+{
+ "patatas-a-la-riojana": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "pollo-al-chilindr-n": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } }
+  }
+ },
+ "fabada": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed" }
+  }
+ },
+ "escalivada-ile-tavuk": {
+  "steps": {
+   "0": { "amounts": [ { "i": 5, "amount": 4, "unit": "yemek kaşığı", "tr": "4 yemek kaşığı", "en": "4 tbsp" } ] },
+   "1": { "time": "fixed" },
+   "3": { "time": "fixed", "amounts": [ { "i": 5, "amount": 2, "unit": "yemek kaşığı", "tr": "2 yemek kaşığı", "en": "2 tbsp" } ] },
+   "4": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } }
+  }
+ },
+ "garbanzos-con-espinacas": {
+  "ingredients": { "4": "pan" },
+  "steps": {
+   "1": { "time": "fixed", "amounts": [ { "i": 4, "amount": 2, "unit": "yemek kaşığı", "tr": "2 yemek kaşığı", "en": "2 tbsp" } ] },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" }
+  }
+ },
+ "gazpacho": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "salmorejo": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "sarısı tamamen katılaşınca", "en": "yolk firm all the way through" } }
+  }
+ },
+ "sopa-de-ajo": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "yumurta tamamen katılaşınca", "en": "egg fully set in the soup" } },
+   "5": { "time": "fixed" }
+  }
+ },
+ "ajo-blanco": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "ensalada-mixta": {
+  "steps": {
+   "0": { "time": "fixed", "keep": "per-piece", "cue": { "tr": "sarısı tamamen katılaşınca", "en": "yolk firm all the way through" } }
+  }
+ },
+ "pipirrana": {
+  "steps": {
+   "4": { "time": "fixed" }
+  }
+ },
+ "ensaladilla-rusa": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed", "cue": { "tr": "sarısı tamamen katılaşınca", "en": "yolk firm all the way through" } },
+   "6": { "time": "fixed" }
+  }
+ },
+ "patatas-bravas": {
+  "steps": {
+   "2": { "time": "fixed" }
+  }
+ },
+ "gambas-al-ajillo": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed", "cue": { "tr": "karidesler kıvrılıp opaklaşınca", "en": "prawns curl up and turn opaque" } }
+  }
+ },
+ "pimientos-de-padr-n": {
+  "ingredients": { "1": "pan" },
+  "steps": {
+   "2": { "time": "fixed" }
+  }
+ },
+ "croquetas-de-pollo": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "time": "fixed", "cue": { "tr": "tavuk tamamen beyazlayınca", "en": "chicken white all the way through" } },
+   "2": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "7": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "altın renk alıp çıtırlaşınca", "en": "golden and crisp all over" } }
+  }
+ },
+ "croquetas-de-bacalao": {
+  "steps": {
+   "0": { "time": "fixed", "cue": { "tr": "çatalla kolayca ayrılınca", "en": "flakes easily with a fork" } },
+   "1": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed" },
+   "7": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "altın renk alıp çıtırlaşınca", "en": "golden and crisp all over" } }
+  }
+ },
+ "pan-con-tomate": {
+  "steps": {
+   "0": { "time": "fixed" }
+  }
+ },
+ "champinones-al-ajillo": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" }
+  }
+ },
+ "berenjenas-con-miel": {
+  "steps": {
+   "0": { "keep": "per-piece" },
+   "1": { "time": "fixed" },
+   "4": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "iki yüzü de altın renk alınca", "en": "golden on both sides" } }
+  }
+ }
+}
