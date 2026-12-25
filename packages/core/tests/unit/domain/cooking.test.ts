@@ -179,6 +179,16 @@ describe("missing before cooking", () => {
     expect(out.count).toBe(out.ingredients.length + 1);
   });
 
+  it("what takes days is said before the first step even when the dish wasn't planned, and once", () => {
+    const hamsi = { ...R("Menemen"), prepItems: [{ label: "Buzluğa koy", offset: "-11520min" as const }, { label: "Buzluktan al", offset: "night-before" as const }] };
+    const go = (tasks: PrepTask[]) => missingForCooking({ recipes: [hamsi], rows: [], pantry: [], tasks, target: { kind: "recipe", recipeId: hamsi.id }, today: MON });
+    const out = go([]);
+    expect(out.ahead).toEqual([{ recipeId: hamsi.id, label: "Buzluğa koy", offset: "-11520min" }]);
+    expect(out.count).toBe(out.ingredients.length + 1);
+    const planned = { ...task("done"), recipeId: hamsi.id, date: MON, offset: "-11520min" };
+    expect(go([planned]).ahead).toEqual([]);
+  });
+
   it("all bought (ticked in Liste) and no prep tasks: nothing missing", () => {
     const checks = list().map((r) => check(r.key, "ali"));
     expect(run({ checks })).toMatchObject({ prep: [], ingredients: [], count: 0 });

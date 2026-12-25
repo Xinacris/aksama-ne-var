@@ -89,3 +89,12 @@ describe("Ayarlar", () => {
     setLocale("tr");
   });
 });
+
+it("cooking: what takes days is said before the first step, even when the dish wasn't planned", async () => {
+  await freshStore({ demo: true });
+  routerMock().__params.current = { id: "hamsi-salatasi" };
+  await render(<Cooking />);
+  expect(await screen.findByText("Başlamadan önce")).toBeOnTheScreen();
+  expect(screen.getByText("Hamsileri temizleyip en az 7 gün donması için buzluğa (-20°C) koy")).toBeOnTheScreen();
+  expect(screen.getByText("8 gün önceden")).toBeOnTheScreen();
+});

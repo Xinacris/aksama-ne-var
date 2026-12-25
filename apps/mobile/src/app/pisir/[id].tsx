@@ -171,9 +171,15 @@ function PrepScreen({ session, target }: { session: CookingSession; target: Cook
             ))}
           </Card>
         )}
-        {missing.prep.length > 0 && (
+        {missing.prep.length + missing.ahead.length > 0 && (
           <Card>
             <Text variant="h3">{t("cook.prepAhead")}</Text>
+            {missing.ahead.map((p) => (
+              <View key={`${p.recipeId}|${p.offset}`}>
+                <Text weight="semibold">{p.label}</Text>
+                <Text variant="meta">{offsetLabel(p.offset)}</Text>
+              </View>
+            ))}
             {missing.prep.map((task) => (
               <Row key={task.id} style={{ flexWrap: "nowrap", justifyContent: "space-between" }}>
                 <View style={{ flex: 1 }}>

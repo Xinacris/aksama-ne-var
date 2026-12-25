@@ -1,5 +1,5 @@
 import type { Member, PlanItem, PrepOffset, PrepTask, Recipe, User } from "../data/models";
-import { addDays, clockTime, fromIsoDate } from "./dates";
+import { addDays, clockTime, fromIsoDate, toIsoDate } from "./dates";
 import { genitive, lowerFirstTr } from "../lib/text";
 import { getLocale, intlTag, t } from "../i18n";
 
@@ -19,6 +19,13 @@ export function offsetMinutes(offset: PrepOffset): number | null {
   return m ? Number(m[1]) : null;
 }
 
+const DAY_MIN = 24 * 60;
+
+/** Whole days a prep item has to be done ahead ("-11520min" → 8); 0 for anything shorter than a day. */
+export function leadDays(offset: PrepOffset): number {
+  return Math.floor((offsetMinutes(offset) ?? 0) / DAY_MIN);
+}
+
 /** When a prep item is due for a dinner on `dateIso` at `dinnerTime`. */
 export function prepDueAt(dateIso: string, offset: PrepOffset, dinnerTime: string): Date {
   if (offset === "morning") return at(dateIso, MORNING_TIME);
@@ -32,6 +39,7 @@ export function offsetLabel(offset: PrepOffset): string {
   if (offset === "morning") return t("prep.offset.morning");
   if (offset === "night-before") return t("prep.offset.nightBefore");
   const mins = offsetMinutes(offset) ?? 0;
+  if (mins >= DAY_MIN) return t("prep.offset.days", { d: leadDays(offset) });
   // "Pişirmeden": a bare "1 sa önce" reads like "1 hour ago".
   if (mins >= 60 && mins % 60 === 0) return t("prep.offset.hours", { h: mins / 60 });
   if (mins > 60) return t("prep.offset.hoursMins", { h: Math.floor(mins / 60), m: mins % 60 });
@@ -47,7 +55,8 @@ export function dayPartTime(d: Date): string {
 const ORDER: Record<string, number> = { "night-before": 0, morning: 1 };
 function sortKey(offset: PrepOffset): number {
   if (offset in ORDER) return ORDER[offset];
-  return 10_000 - (offsetMinutes(offset) ?? 0);
+  const mins = offsetMinutes(offset) ?? 0;
+  return mins >= DAY_MIN ? -mins : 10_000 - mins;
 }
 
 export function taskKey(t: Pick<PrepTask, "date" | "recipeId" | "label">): string {
@@ -112,6 +121,11 @@ export function generatePrepTasks(args: {
   return out;
 }
 
+/** A task that needed days of lead, not done, and its day has passed: the dish was planned too late for it. */
+export function isLate(task: Pick<PrepTask, "offset" | "dueAt" | "date" | "status">, todayIso: string): boolean {
+  return leadDays(task.offset) > 0 && task.status === "pending" && task.date >= todayIso && toIsoDate(new Date(task.dueAt)) < todayIso;
+}
+
 /** Tasks due on the given local day (night-before tasks show up the evening before). */
 export function tasksDueOn(tasks: PrepTask[], dayIso: string): PrepTask[] {
   return tasks
@@ -126,7 +140,8 @@ export function tasksDueOn(tasks: PrepTask[], dayIso: string): PrepTask[] {
 /**
  * Today's top reminder, in due order: the first task that is still pending,
  * or that was completed recently (so the banner can show "tamamladı" with
- * an undo). If everything is long done, the last completed one is shown.
+ * an undo). Then what should have been started days ago for a coming evening.
+ * If everything is long done, the last completed one is shown.
  */
 export const RECENT_DONE_MS = 2 * 60 * 60 * 1000;
 
@@ -136,6 +151,8 @@ export function topReminder(tasks: PrepTask[], todayIso: string, nowDate: Date =
     (t) => t.status === "pending" || (t.doneAt !== null && nowDate.getTime() - new Date(t.doneAt).getTime() < RECENT_DONE_MS),
   );
   if (current) return current;
+  const late = tasks.filter((t) => isLate(t, todayIso)).sort((a, b) => a.date.localeCompare(b.date))[0];
+  if (late) return late;
   const done = today.filter((t) => t.status === "done").sort((a, b) => (b.doneAt ?? "").localeCompare(a.doneAt ?? ""));
   return done[0] ?? null;
 }
@@ -166,11 +183,14 @@ export function dontForget(label: string): string {
 }
 
 /** "Akşama İzmir köfte var, kıymayı buzluktan çıkarmayı unutma." */
-export function reminderSentence(task: Pick<PrepTask, "label" | "date" | "dueAt">, dish: Recipe | undefined, todayIso: string): string {
+export function reminderSentence(task: Pick<PrepTask, "label" | "date" | "dueAt"> & Partial<Pick<PrepTask, "offset" | "status">>, dish: Recipe | undefined, todayIso: string): string {
   const name = dish ? dishInSentence(dish.shortName ?? dish.name) : t("prep.dinner");
-  const key = task.date === todayIso ? "prep.reminder.tonight" : task.date === addDays(todayIso, 1) ? "prep.reminder.tomorrow" : "prep.reminder.soon";
+  const { offset, status } = task;
+  const late = offset && status && isLate({ ...task, offset, status }, todayIso);
+  const key = late ? "prep.reminder.late" : task.date === todayIso ? "prep.reminder.tonight" : task.date === addDays(todayIso, 1) ? "prep.reminder.tomorrow" : "prep.reminder.soon";
   const label = task.label.trim();
   return t(key, {
+    days: offset ? leadDays(offset) : 0,
     dish: name,
     Dish: name.charAt(0).toLocaleUpperCase(intlTag()) + name.slice(1),
     todoTr: dontForget(label),
@@ -178,9 +198,9 @@ export function reminderSentence(task: Pick<PrepTask, "label" | "date" | "dueAt"
   });
 }
 
-/** "Sabah 09:00 · Ali'nin işi" */
-export function reminderMeta(task: Pick<PrepTask, "dueAt" | "assigneeId">, users: Map<string, User>): string {
-  const due = dayPartTime(new Date(task.dueAt));
+/** "Sabah 09:00 · Ali'nin işi"; `late` replaces the time of a day that has passed. */
+export function reminderMeta(task: Pick<PrepTask, "dueAt" | "assigneeId">, users: Map<string, User>, late?: string): string {
+  const due = late ?? dayPartTime(new Date(task.dueAt));
   const who = task.assigneeId ? users.get(task.assigneeId) : undefined;
   return who ? t("prep.meta", { due, who: who.name, whoGen: genitive(who.name) }) : due;
 }

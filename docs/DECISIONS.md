@@ -514,13 +514,19 @@ Changed:
 - Raw poultry is patted dry, no longer washed (splashes spread bacteria), step 1: `firinda-tavuk-but`, `firinda-butun-tavuk`, `tavuk-haslama`, `cerkez-tavugu`, `kremali-tavuk-corbasi`, `arpa-sehriyeli-tavuk-corbasi`, `kuskuslu-tavuk-corbasi`, `tavuklu-noodle-corbasi`; step 2: `tavuk-ciger-sote`.
 - `ayam-bakar` steps 2, 4, 5: the marinade that touched raw chicken was brushed on until the last 2 minutes → some is set aside first and only that is used; the 1-hour marinade is in the fridge.
 
-Doubtful, not changed, for the owner:
-- Raw egg: `tiramisu`, `cikolatali-mousse` (eggs never heated).
-- Runny egg by design: `cilbir`, `eggs-benedict`, `sahanda-yumurta`, `peynirli-menemen`, `huevos-rotos`, `galette`, `omlet-aux-fines-herbes`, `nasi-goreng`, `full-english`.
-- Raw fish cured for only 2 hours, no mention of freezing first (parasites): `hamsi-salatasi`, `lakerda-salatasi`, `boquerones-en-vinagre`.
-- Short time or no doneness in the step itself: `arnavut-cigeri` (liver 3 minutes, "until the outside is browned"), `dana-ciger-tava` and `kuzu-ciger-tava` (4 minutes), `klasik-hamburger` (1.5 cm patties, 6 minutes; the cue shown when scaled says no pink), `bildircin-kizartmasi` (whole quail, 8 minutes after browning), `nasi-kuning` (chicken fried "until golden").
-- `rajma`: kidney beans are only simmered; 10 minutes at a full boil first is the usual advice.
-- Lamb's liver is rinsed in `ciger-kavurma`, `ciger-sote`, `ciger-corbasi`: same splash question as poultry, but not poultry.
+Second round, the 24 recipes that were left to the owner; all approved and applied (TR and EN, times, timers, scaling labels):
+- Cooked through, with a centre temperature in the step: `nasi-kuning` (boneless chicken thigh: covered, about 15 minutes, 74°C; cooking 45 → 60 minutes), `arnavut-cigeri` (3 → 5 minutes, 71°C), `dana-ciger-tava`, `kuzu-ciger-tava` (4 → 5, 71°C), `klasik-hamburger` (6 → 8, 71°C), `bildircin-kizartmasi` (8 → 10-12, 74°C).
+- `rajma`: 10 minutes at a full boil before the simmer (kidney bean toxin).
+- `hamsi-salatasi`, `boquerones-en-vinagre`: frozen at -20°C for at least 7 days first (vinegar doesn't kill parasites). In step 1, not right before the vinegar: in boquerones the fish would already be salted there. The app says it before starting, see below.
+- `lakerda-salatasi`: ready-made lakerda (new pantry item `lakerda`, 300 g instead of 500 g raw fillet), no home curing, no extra salt.
+- Raw egg (`tiramisu`, `cikolatali-mousse`): pasteurised eggs, and who should not eat it. Runny egg (`cilbir`, `eggs-benedict`, `sahanda-yumurta`, `peynirli-menemen`, `huevos-rotos`, `galette`, `omlet-aux-fines-herbes`, `nasi-goreng`, `full-english`): a note for the same people to cook it until set. Hollandaise: 71°C.
+- Liver is patted dry, not rinsed: `ciger-kavurma`, `ciger-sote`, `ciger-corbasi`.
+
+### Preparation that takes days
+- `prepAhead.when` could already be any number of minutes; whole days now read "8 gün önceden". 8, not 7: seven full days in the freezer and a night to thaw.
+- **Planned too late:** the reminder's day has passed, so it was never shown. Now Today says it every day until it is done or the dish moves ("… Yetişmezse yemeği ileri bir güne al"), after that day's own tasks.
+- **Cooked without planning:** there is no reminder at all, so "Başlamadan önce" says it (web and phone). It is also in the time line of the recipe and in lists ("25 dk · 7 gün önceden dondurulur").
+- These are in-app reminders, like every other preparation reminder; the phone's notifications are for the pantry only.
 
 ### Android package name
 - **`tr.mustafalieren.aksamanevar`, the same as iOS** (owner's request). Valid: three segments, lower-case letters only, no Java or Kotlin keyword. This replaces the earlier "Android package left alone": an older APK stays as a separate app and its data doesn't move.

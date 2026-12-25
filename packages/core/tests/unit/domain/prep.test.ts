@@ -37,6 +37,25 @@ describe("prep scheduling", () => {
     expect(offsetLabel("night-before")).toBe("Akşamdan");
   });
 
+  it("a prep item can need days: label, due day, and it comes first", () => {
+    const hamsi = { ...R("Menemen"), id: "hamsi", prepItems: [{ label: "Sirkeye yatır", offset: "morning" }, { label: "Buzluktan al", offset: "night-before" }, { label: "Hamsileri buzluğa koy", offset: "-11520min" }] };
+    expect(offsetLabel("-11520min")).toBe("8 gün önceden");
+    expect(local(prepDueAt("2026-10-20", "-11520min", "19:30"))).toBe("12 19:30");
+    const items = [{ ...item("2026-10-20", "salata", "Menemen"), recipeId: "hamsi" }];
+    const tasks = generatePrepTasks({ householdId: "h", items, recipesById: new Map([["hamsi", hamsi]]), members, existing: [], dinnerTime: "19:30", createdBy: "ali" }).map((t, i) => ({ ...t, id: `t${i}`, createdAt: "", updatedAt: "" }));
+    expect(tasks.map((t) => t.label)).toEqual(["Hamsileri buzluğa koy", "Buzluktan al", "Sirkeye yatır"]);
+    const top = (today: string, list = tasks) => topReminder(list, today)?.label ?? null;
+    expect(top("2026-10-11")).toBeNull();
+    expect(top("2026-10-12")).toBe("Hamsileri buzluğa koy");
+    expect(reminderSentence(tasks[0], hamsi, "2026-10-12")).toBe("Yakında menemen var, hamsileri buzluğa koymayı unutma.");
+    // Planned too late: said every day until it is done or the dish moves; the day's own tasks come first.
+    expect(top("2026-10-15")).toBe("Hamsileri buzluğa koy");
+    expect(reminderSentence(tasks[0], hamsi, "2026-10-15")).toBe("Menemen için bu iş 8 gün önceden yapılmalı: hamsileri buzluğa koy. Yetişmezse yemeği ileri bir güne al.");
+    expect(top("2026-10-19")).toBe("Buzluktan al");
+    expect(top("2026-10-21")).toBeNull();
+    expect(top("2026-10-15", tasks.map((t) => ({ ...t, status: "done" as const, doneAt: "2026-10-12T10:00:00.000Z" })))).toBeNull();
+  });
+
   it("generates tasks for a menu, alternating members in time order", () => {
     const items = [item("2026-10-12", "ana", "İzmir köfte"), item("2026-10-12", "yaninda", "Tereyağlı pirinç pilavı")];
     const tasks = generatePrepTasks({

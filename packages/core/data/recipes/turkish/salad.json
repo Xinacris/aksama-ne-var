@@ -8625,7 +8625,10 @@
   "prepMinutes": 25,
   "cookMinutes": 0,
   "waitMinutes": 120,
-  "timeNote": null,
+  "timeNote": {
+   "tr": "25 dk · 7 gün önceden dondurulur",
+   "en": "25 min · freeze 7 days ahead"
+  },
   "difficulty": 2,
   "ingredients": [
    {
@@ -8735,8 +8738,8 @@
   "steps": [
    {
     "text": {
-     "tr": "Hamsilerin başını koparıp iç organlarını çıkar, bol soğuk suda yıka ve kağıt havluyla kurula.",
-     "en": "Pull off the heads and remove the guts from the anchovies. Rinse well in cold water and pat dry with kitchen paper."
+     "tr": "Hamsilerin başını koparıp iç organlarını çıkar, bol soğuk suda yıka ve kağıt havluyla kurula. Temizlenmiş hamsiyi -20°C'de en az 7 gün dondur, sonra buzdolabında çöz; sirke paraziti öldürmez.",
+     "en": "Pull off the heads and remove the guts from the anchovies. Rinse well in cold water and pat dry with kitchen paper. Freeze the cleaned anchovies at -20°C for at least 7 days, then thaw them in the fridge; vinegar does not kill parasites."
     },
     "timerSeconds": null
    },
@@ -8779,8 +8782,23 @@
   "prepAhead": [
    {
     "text": {
-     "tr": "Hamsileri sabah temizleyip sirkeye yatırarak buzdolabına koy.",
-     "en": "Clean the anchovies in the morning and set them in the vinegar in the fridge."
+     "tr": "Hamsileri temizleyip en az 7 gün donması için buzluğa (-20°C) koy",
+     "en": "Clean the anchovies and freeze them (-20°C) for at least 7 days"
+    },
+    "when": "-11520min"
+   },
+   {
+    "text": {
+     "tr": "Hamsileri buzluktan buzdolabına al",
+     "en": "Move the anchovies from the freezer to the fridge"
+    },
+    "when": "night-before",
+    "freezer": true
+   },
+   {
+    "text": {
+     "tr": "Çözülen hamsileri sirkeye yatırıp buzdolabına koy",
+     "en": "Set the thawed anchovies in the vinegar in the fridge"
     },
     "when": "morning"
    }
@@ -8820,42 +8838,28 @@
   },
   "shortTitle": null,
   "description": {
-   "tr": "Palamut filetosunun tuzla hafifçe tutularak dilimlendiği, Marmara sofralarının klasik soğuk mezesi. Tuzlu ve yağlı balık, soğan ve limonun ferahlığıyla dengelenir.",
-   "en": "Bonito fillet lightly salt-cured and sliced thin, a classic cold meze from the Marmara tables. The rich, salty fish is balanced by onion and lemon."
+   "tr": "Hazır lakerdanın ince dilimlenip soğan ve maydanozla servis edildiği, Marmara sofralarının klasik soğuk mezesi. Tuzlu ve yağlı balık, soğan ve limonun ferahlığıyla dengelenir.",
+   "en": "Ready-made lakerda (cured bonito) sliced thin, a classic cold meze from the Marmara tables. The rich, salty fish is balanced by onion and lemon."
   },
   "servings": 4,
-  "prepMinutes": 20,
+  "prepMinutes": 15,
   "cookMinutes": 0,
-  "waitMinutes": 135,
+  "waitMinutes": 15,
   "timeNote": null,
-  "difficulty": 2,
+  "difficulty": 1,
   "ingredients": [
    {
     "name": {
-     "tr": "Palamut fileto",
-     "en": "Bonito fillet"
+     "tr": "Lakerda",
+     "en": "Lakerda (cured bonito)"
     },
-    "amount": 500,
+    "amount": 300,
     "unit": "g",
     "note": {
-     "tr": "kılçıksız",
-     "en": "boneless"
+     "tr": "hazır, balıkçıdan ya da marketten",
+     "en": "ready-made, from a fishmonger or shop"
     },
-    "pantryKey": "bonito",
-    "substitute": null
-   },
-   {
-    "name": {
-     "tr": "Tuz",
-     "en": "Salt"
-    },
-    "amount": 2,
-    "unit": "yemek kaşığı",
-    "note": {
-     "tr": "kaba tuz",
-     "en": "coarse salt"
-    },
-    "pantryKey": "salt",
+    "pantryKey": "lakerda",
     "substitute": null
    },
    {
@@ -8929,22 +8933,8 @@
   "steps": [
    {
     "text": {
-     "tr": "Palamut filetolarını ayır, kılçıklarını temizle ve soğuk suda yıkayıp kurula.",
-     "en": "Separate the bonito fillets, remove any bones and rinse in cold water before patting dry."
-    },
-    "timerSeconds": null
-   },
-   {
-    "text": {
-     "tr": "Filetoları bir kaba diz, üzerine tuzu serpip iyice ovala ve 2 saat buzdolabında beklet.",
-     "en": "Lay the fillets in a dish, rub well with the salt and leave in the fridge for 2 hours."
-    },
-    "timerSeconds": 7200
-   },
-   {
-    "text": {
-     "tr": "Tuzlu filetoları suyla hafifçe durulayıp kağıt havluyla kurula, ince dilimler halinde kes.",
-     "en": "Rinse the salted fillets briefly, dry them on kitchen paper and slice them thinly."
+     "tr": "Lakerdayı yağından süzüp kağıt havluyla kurula; dilimli değilse ince dilimler halinde kes.",
+     "en": "Drain the lakerda, pat it dry with kitchen paper and slice it thinly if it isn't sliced already."
     },
     "timerSeconds": null
    },
@@ -8977,23 +8967,12 @@
     "timerSeconds": 900
    }
   ],
-  "prepAhead": [
-   {
-    "text": {
-     "tr": "Filetoları sabah tuzlayıp buzdolabına koy.",
-     "en": "Salt the fillets in the morning and keep them in the fridge."
-    },
-    "when": "morning"
-   }
-  ],
   "freezerItem": null,
   "tags": [
    "Balık",
    "Pişirmeden",
    "Ekşili",
-   "Marine",
    "Meze",
-   "makeAhead",
    "glutenFree",
    "dairyFree"
   ],

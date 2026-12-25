@@ -5,7 +5,7 @@ import { approvalLabel, approvalState, viewActivity, type ApprovalState } from "
 import { addDays, clockTime, formatDuration, longDate } from "./dates";
 import { dayFor, menuFor, menuItems, menuLine, menuTitle } from "./plan";
 import { eveningLeftover, fridgeItems, type EveningLeftover } from "./leftovers";
-import { offsetLabel, reminderMeta, reminderSentence, topReminder } from "./prep";
+import { isLate, leadDays, offsetLabel, reminderMeta, reminderSentence, topReminder } from "./prep";
 import { recipeLabel } from "./shopping";
 import { eveningRecipes } from "./cookingView";
 import { overallProgress } from "./cooking";
@@ -91,7 +91,7 @@ export function buildToday(state: AppState): TodayModel {
       ? {
           task,
           text: reminderSentence(task, byId.get(task.recipeId), today),
-          meta: reminderMeta(task, users),
+          meta: reminderMeta(task, users, isLate(task, today) ? offsetLabel(task.offset) : undefined),
           actionLabel: tr(task.freezer ? "reminder.tookOut" : "reminder.done"),
           doneAt: task.doneAt ? clockTime(new Date(task.doneAt)) : null,
         }
@@ -163,7 +163,7 @@ export function buildToday(state: AppState): TodayModel {
       const main = byId.get((tMenu.ana ?? tItems[0]).recipeId);
       const list = selectList(state);
       const onList = main?.ingredients.find((i) => !i.staple && list.some((r) => r.name === i.name && !r.checkedBy));
-      const prep = main?.prepItems[0];
+      const prep = main?.prepItems.find((p) => !leadDays(p.offset)); // days ahead is too late to mention the day before
       const sub = [
         onList ? tr("today.onList", { name: onList.name }) : null,
         prep ? `${offsetLabel(prep.offset)}: ${prep.label.charAt(0).toLocaleLowerCase(intlTag()) + prep.label.slice(1)}` : null,

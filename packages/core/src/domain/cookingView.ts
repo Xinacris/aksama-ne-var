@@ -116,5 +116,5 @@ export function beforeCooking(missing: MissingForCooking, extra: ExtraNeed[], ro
   const shown = extra.filter((e) => partly(e.name) || !gone.has(e.name));
   const names = new Set(shown.map((e) => e.name));
   const ingredients = missing.ingredients.filter((m) => !names.has(m.name));
-  return { prep: missing.prep, ingredients, extra: shown, count: missing.prep.length + ingredients.length + shown.length };
+  return { prep: missing.prep, ahead: missing.ahead, ingredients, extra: shown, count: missing.prep.length + missing.ahead.length + ingredients.length + shown.length };
 }
