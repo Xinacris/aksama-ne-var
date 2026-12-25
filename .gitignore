@@ -84,3 +84,7 @@ docs/prompts/
 
 # self-host secrets (never commit)
 .secrets/
+
+# guidance written by subagents, before it is checked and merged
+packages/core/data/guidance/agent/work/
+packages/core/data/guidance/agent/staging/

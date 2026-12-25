@@ -555,3 +555,15 @@ Second round, the 24 recipes that were left to the owner; all approved and appli
 - **Screens calculate from the untranslated recipe**, so Turkish and English always agree, and the number of people changes nothing.
 - **No recipe was changed for its values.** Servings that look small for the amounts are listed in `docs/NUTRITION.md` for the owner.
 - Frying oil, yufka weights, coatings and other estimates: `docs/NUTRITION.md`.
+
+### Round 3.9 phase 2: guidance
+
+- **`{{n}}` next to the existing placeholders.** The prompt allows amounts only as "the existing scaling placeholders". Those exist only in steps that repeat an amount. `{{n}}` is resolved by the same scaling and rounding code from the ingredient itself, so nothing is written down twice. The validator accepts both and no written amount.
+- **The file follows from the recipe.** Cuisine, category and a hash of the catalog id give the file name, so the first load carries no list of 1,000 ids.
+- **Label cues win.** Where a scaling label already says how to tell a step is done, that text is shown under "Olduğunu nasıl anlarsın" and guidance has no second one.
+- **Safety notes only with guidance.** "Recipes without guidance look exactly like today", so the notes appear with it and not on their own.
+- **Ticks in "Başlamadan önce" are not stored.** They help for the minutes before cooking; storing them would mean a change to the session model.
+- **`catalog_additions.guidance` and `published_guidance()`** instead of changing `published_catalog()`: strictly additive, and the version before keeps working if we roll back. Backup on the server: `/var/backups/aksama-ne-var/pre-guidance-20261226.dump`. `supabase/tests/guidance_scenarios.sql` 4/4 on the live database, rolled back.
+- **`apps/mobile/babel.config.js`** is the Expo default; only under Jest it turns `import()` into `require`, because Jest's sandbox has no dynamic import.
+- **Temperatures checked through a search** that quoted the USDA FSIS chart (165/160/145°F, 3 minutes' rest); fsis.usda.gov refuses automated reading. The fish and leftovers rows came from archived copies of the chart.
+

@@ -167,3 +167,66 @@ describe("cooking mode", () => {
     expect(screen.getByRole("heading", { name: "Pişirilecek adım yok" })).toBeInTheDocument();
   });
 });
+
+describe("detailed and short instructions", () => {
+  const open = async (recipe: string) => {
+    await freshStore({ demo: true });
+    localStorage.removeItem("anv.guidance");
+    return render(<CookingMode id={recipe} />);
+  };
+  const go = async () => userEvent.click(await screen.findByRole("button", { name: /^(Yine de başla|Başla)$/ }));
+
+  it("detailed: a checklist first, then how, cue and rescue under the untouched step; words are explained", async () => {
+    await open("tavuk-sote");
+    const prep = await screen.findByRole("region", { name: "Ocağı açmadan önce" });
+    const box = within(prep).getAllByRole("checkbox")[1];
+    expect(box).toHaveAccessibleName(/yemeklik doğra/);
+    await userEvent.click(box);
+    expect(box).toBeChecked();
+    expect(await screen.findByRole("region", { name: "Güvenli pişirme" })).toHaveTextContent("74°C");
+    await userEvent.click(within(prep).getByRole("button", { name: /yemeklik/ }));
+    expect(screen.getByRole("dialog")).toHaveTextContent("Nohut büyüklüğünde");
+    await userEvent.click(within(screen.getByRole("dialog")).getByRole("button", { name: "Kapat" }));
+    await go();
+    await userEvent.click(screen.getByRole("button", { name: "Sonraki" }));
+    expect(screen.getByText(R("Tavuk sote").steps[1])).toBeInTheDocument();
+    expect(await screen.findByRole("heading", { name: "Nasıl yapılır" })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: "Ters giderse" })).toBeInTheDocument();
+  });
+
+  it("short looks like before, and is remembered", async () => {
+    const view = await open("tavuk-sote");
+    await userEvent.click(await screen.findByRole("button", { name: "Kısa anlatım" }));
+    expect(screen.queryByRole("region", { name: "Ocağı açmadan önce" })).not.toBeInTheDocument();
+    await go();
+    expect(screen.queryByRole("heading", { name: "Nasıl yapılır" })).not.toBeInTheDocument();
+    view.unmount();
+    expect(localStorage.getItem("anv.guidance")).toBe("short");
+  });
+
+  it("amounts follow guests who arrive before the step, not one already begun", async () => {
+    await open("tavuk-sote");
+    await go();
+    await userEvent.click(screen.getByRole("button", { name: "Sonraki" }));
+    const oil = () => screen.getByText(/yağı ekle/).textContent;
+    await screen.findByText(/yağı ekle/);
+    const begun = oil();
+    await userEvent.click(screen.getByRole("button", { name: "Sonraki" }));
+    await userEvent.click(screen.getByRole("button", { name: "Malzemeler" }));
+    for (let i = 0; i < 4; i++) await userEvent.click(within(screen.getByRole("dialog")).getByRole("button", { name: "Bir kişi artır" }));
+    await userEvent.click(within(screen.getByRole("dialog")).getByRole("button", { name: "Kapat" }));
+    await userEvent.click(screen.getByRole("button", { name: "Önceki" }));
+    expect(oil()).toBe(begun);
+  });
+
+  it("a recipe without guidance shows neither guidance nor a switch", async () => {
+    await freshStore({ demo: true });
+    // The same dish as the household's own: its text is theirs, so nothing written for the catalog's applies.
+    const mine = await useApp.getState().createRecipe({ ...R("Tavuk sote"), name: "Bizim tavuk", catalogId: undefined });
+    render(<CookingMode id={mine.id} />);
+    await screen.findByRole("heading", { level: 1 });
+    await act(() => new Promise((ok) => setTimeout(ok, 200)));
+    expect(screen.queryByRole("button", { name: "Detaylı anlatım" })).not.toBeInTheDocument();
+    expect(screen.queryByText("Gerekenler")).not.toBeInTheDocument();
+  });
+});

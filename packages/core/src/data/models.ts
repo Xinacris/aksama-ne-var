@@ -1,5 +1,6 @@
 import { z } from "zod";
 import { labelRecord, t } from "../i18n";
+import type { Guidance } from "../domain/guidance";
 import type { RecipeScaling } from "../domain/scaling";
 import { slugify } from "../lib/text";
 
@@ -214,6 +215,8 @@ export const recipeSchema = z.object({
   removed: z.boolean().optional(),
   /** How amounts and times follow the servings (domain/scaling); catalog recipes look theirs up instead. */
   scaling: z.custom<RecipeScaling>((v) => v !== null && typeof v === "object" && !Array.isArray(v)).optional().catch(undefined),
+  /** Hand-written guidance of an added recipe (domain/guidance); the catalog's own is loaded from its files instead. */
+  guidance: z.custom<Guidance>((v) => v !== null && typeof v === "object" && !Array.isArray(v)).optional().catch(undefined),
   /** How likely it is to carry over to the next day: the planner's leftover hint. Never a choice made for the household. */
   leftoverLikelihood: z.enum(["low", "medium", "high"]).optional(),
   createdBy: uuid.nullable(),

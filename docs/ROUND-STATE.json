@@ -15,13 +15,14 @@
     },
     "1": {
       "name": "Nutrition",
-      "status": "in progress",
+      "status": "done",
       "branch": "nutrition",
-      "mergeSha": null
+      "mergeSha": "ca772b93c85b79e3e2bc39b9e649dcc237e69b73",
+      "result": "999 of 1,000 with values; live 200; checks: core 573, web 309, mobile 114, e2e 122 passed / 18 skipped, expo-doctor 21/21, iOS + Android exports"
     },
     "2": {
       "name": "Guidance foundation",
-      "status": "waiting",
+      "status": "in progress",
       "branch": "guidance-foundation",
       "mergeSha": null
     },

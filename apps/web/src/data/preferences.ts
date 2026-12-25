@@ -3,12 +3,14 @@ import {
   PANTRY_NOTIFIED_KEY,
   addToIdSet,
   readAiConsent,
+  readDetailed,
   readIdSet,
   readReminderSettings,
   readShowNutrition,
   readTimerSound,
   takeAlarmHint,
   writeAiConsent,
+  writeDetailed,
   writeReminderSettings,
   writeShowNutrition,
   writeTimerSound,
@@ -57,6 +59,13 @@ export const preferences = {
   },
   setShowNutrition(on: boolean): void {
     writeShowNutrition(local(), on);
+  },
+  /** "Detaylı anlatım" while cooking: detailed unless short was chosen. */
+  getDetailed(): boolean {
+    return readDetailed(local());
+  },
+  setDetailed(detailed: boolean): void {
+    writeDetailed(local(), detailed);
   },
   /** Eşleş's cuisine pills (unknown keys dropped; no storage = this page only). */
   getSwipeCuisines(): Cuisine[] {

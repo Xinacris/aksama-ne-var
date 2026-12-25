@@ -19,6 +19,7 @@ import { useReminderSettings } from "@/reminders/prefs";
 import { useMobileData } from "@/boot";
 import { useAiConsent } from "@/import/aiConsent";
 import { PRIVACY_URL, SUPPORT_URL } from "@/links";
+import { GuidanceSwitch } from "@/components/Guidance";
 import { useShowNutrition } from "@/components/Nutrition";
 import { VideoSettings } from "@/components/VideoSettings";
 import { ServingsStepper } from "@/components/Portions";
@@ -233,6 +234,12 @@ export default function Settings() {
             <Text variant="small">{t("ayarlar.timerKindNote")}</Text>
           </>
         )}
+      </Card>
+
+      <Card>
+        <Text variant="h3">{t("guidance.title")}</Text>
+        <GuidanceSwitch />
+        <Text variant="small">{t("guidance.settingNote")}</Text>
       </Card>
 
       <Card>

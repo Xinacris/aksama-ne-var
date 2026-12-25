@@ -5,6 +5,7 @@ import { weekdayName } from "@anv/core/domain/dates";
 import { AiConsentSetting } from "@/components/AiConsent";
 import { SuggestConsentSetting } from "@/components/SuggestConsent";
 import { LanguageSetting } from "@/components/LanguageSetting";
+import { GuidanceSetting } from "@/components/cooking/Guidance";
 import { NutritionSetting } from "@/components/Nutrition";
 import { TimerSoundSetting } from "@/components/TimerSoundSetting";
 import { PantryReminderSetting } from "@/components/PantryReminderSetting";
@@ -349,6 +350,7 @@ export default function AyarlarPage() {
       <LanguageSetting />
 
       <TimerSoundSetting />
+      <GuidanceSetting />
       <NutritionSetting />
 
       <PantryReminderSetting />

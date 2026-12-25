@@ -42,6 +42,7 @@ import { phoneClockAvailable, setOnPhoneClock } from "@/alarm/phoneClock";
 import { useHandoffs, useTakeAlarmHint, useTimerKind } from "@/alarm/prefs";
 import { OtherTimersStrip, StepTimers, type TimerActions } from "@/components/CookTimers";
 import { ServingsStepper, StepNotes } from "@/components/Portions";
+import { GuidancePrep, GuidanceStep, GuidanceSwitch, useDetailed, useGuidance } from "@/components/Guidance";
 import { LeftoverChoices } from "@/components/LeftoverChoices";
 import { recipesMap, selectList, useApp } from "@/store";
 import { useTheme } from "@/theme";
@@ -145,6 +146,9 @@ function PrepScreen({ session, target }: { session: CookingSession; target: Cook
   const missing = beforeCooking(missingForCooking({ recipes, rows, pantry: st.pantry, tasks: st.prepTasks, target, today: st.today }), extra, rows, st.pantry);
   const [headsUp] = useState(missing.count > 0);
   const question = t("portions.ask");
+  const byId = recipesMap(st.rawRecipes);
+  const guidance = useGuidance(recipes.map((r) => byId.get(r.id)));
+  const [detailed] = useDetailed();
   return (
     <View style={{ flex: 1, backgroundColor: colors.bg }}>
       <Screen tab>
@@ -228,6 +232,12 @@ function PrepScreen({ session, target }: { session: CookingSession; target: Cook
           </Card>
         )}
         {missing.count === 0 && <Text color={colors.ink2}>{t("cook.nothingMissing")}</Text>}
+        {guidance.size > 0 && (
+          <>
+            <GuidanceSwitch />
+            {detailed && <GuidancePrep dishes={recipes} raw={byId} guidance={guidance} />}
+          </>
+        )}
       </Screen>
       <BottomBar>
         <Button title={missing.count ? t("cook.startAnyway") : t("cook.start")} size="lg" onPress={() => st.updateCooking(session.id, { phase: "steps" })} />
@@ -250,6 +260,11 @@ function StepsScreen({ session, recipes, target }: { session: CookingSession; re
   const nextDish = recipes.findIndex((r, i) => i !== dishIndex && stepOf(session, r) < r.steps.length - 1);
   const go = (delta: number) => updateCooking(session.id, { positions: moveStep(session.positions, recipe, delta) });
   const rows = useMemo(() => mergedIngredients(recipes), [recipes]);
+  const rawById = recipesMap(st.rawRecipes);
+  const raw = rawById.get(recipe.id);
+  const guide = useGuidance(recipes.map((r) => rawById.get(r.id))).get(recipe.id);
+  const [detailed] = useDetailed();
+  const view = stepViewOf(recipe, step);
   const slots = stepTimerSlots(session.timers, recipe, step);
   const anyActive = session.timers.some((x) => !x.dismissed);
   const tick = useTick(anyActive);
@@ -327,9 +342,15 @@ function StepsScreen({ session, recipes, target }: { session: CookingSession; re
         <Text style={{ fontSize: 22, lineHeight: 31 }} accessibilityLiveRegion="polite">
           {recipe.steps[step]}
         </Text>
-        <StepNotes view={stepViewOf(recipe, step)} base={recipesMap(st.recipes).get(recipe.id)?.servings ?? recipe.servings} />
+        <StepNotes view={view && guide && detailed ? { ...view, cue: null } : view} base={raw?.servings ?? recipe.servings} />
         <StepTimers slots={slots} label={timerStepLabel({ recipeId: recipe.id, step }, recipe, recipes.length > 1)} now={tick} actions={actions} handedOff={handedOff} />
         <OtherTimersStrip timers={others} byId={byId} withDish={recipes.length > 1} now={tick} onOpen={openTimerStep} onClose={dismiss} />
+        {guide && raw && (
+          <>
+            {detailed && <GuidanceStep raw={raw} text={guide} step={step} view={view} />}
+            <GuidanceSwitch />
+          </>
+        )}
       </ScrollView>
       <BottomBar style={{ flexDirection: "row", gap: 10 }}>
         <View style={{ flex: 1 }}>

@@ -1,0 +1,118 @@
+{
+ "mercimek-corbasi": {
+  "tr": {
+   "equipment": ["Kapaklı, derin tencere (yaklaşık 4 litrelik)", "Süzgeç", "Çubuk blender (yoksa normal blender)", "Tahta kaşık", "Kepçe", "Küçük tava"],
+   "prep": [
+    "Mercimeği süzgece koy, küçük taş varsa ayıkla.",
+    "Soğanı soy, iri küpler halinde doğra. Çorba en sonda ezilecek, güzel görünmesi gerekmez.",
+    "Havucu ve patatesi soy, 2 cm'lik parçalar halinde doğra. Daha büyük parça geç yumuşar.",
+    "Tereyağını ikiye böl: yarısı çorbaya, yarısı en son üstüne.",
+    "Limonu dilimle, servise ayır.",
+    "Suyu ketılda ya da başka bir tencerede ısıt."
+   ],
+   "steps": [
+    { "how": ["Süzgeci musluğun altına tut, soğuk suyu aç.", "Mercimeği elinle karıştırarak yıka; başta su bulanık akar.", "Süzgeci salla ve suyunun akması için kenara koy."], "cue": "Alttan akan su artık bulanık değil, berrak." },
+    { "how": ["Tencereyi orta ateşe koy, tereyağının ilk yarısını erit.", "Yalnızca soğanı ekle; havuç ve patates sırasını beklesin.", "Tahta kaşıkla ara sıra karıştır."], "cue": "Soğan yumuşar, kenarları cam gibi parlar; kahverengi olmaz.", "rescue": "Soğan hızla kararıyorsa ateşi kıs ve bir kaşık su ekle." },
+    { "how": ["Unu soğanın üstüne serp.", "Durmadan karıştır; un tencerenin dibine yapışmasın.", "Un kokusu değişince havucu, patatesi ve mercimeği ekle, bir kez karıştır."], "cue": "Çiğ un kokusu gider, kurabiye gibi kokar.", "rescue": "Un topaklandıysa dert etme, çorba sonda blenderdan geçince kaybolur." },
+    { "how": ["Sıcak suyu yavaşça dök, dibini kaşıkla sıyırarak karıştır.", "Ateşi aç, çorba kaynayınca kısık ateşe al.", "Kapağı aralık bırakarak ört ve sayacı başlat; ara sıra dibini karıştır."], "cue": "Mercimek taneleri dağılmış; havuca batırdığın çatal kolayca giriyor.", "rescue": "Çok köpürüp taşacak gibi olursa kapağı aç ve ateşi kıs." },
+    { "how": ["Ocağı kapat.", "Blenderın ucunu çorbaya tam daldır, sonra çalıştır; çıkarmadan önce kapat.", "Çok koyuysa azar azar sıcak su ekle ve karıştır.", "Tuzu azar azar at, her seferinde tadına bak."], "cue": "Pürüzsüz; kepçeden kesilmeden, krema gibi akıyor.", "rescue": "Fazla sulu olduysa kapaksız, kısık ateşte karıştırarak biraz daha pişir." },
+    { "how": ["Küçük tavada, kısık ateşte ayırdığın tereyağını erit.", "Tereyağı köpürünce pul biberi at, bir kez karıştır ve tavayı hemen ocaktan al.", "Çorbayı kaselere koy, biberli yağı kaşıkla üstüne gezdir.", "Üstüne kimyon serp, limonu yanına koy."], "cue": "Yağ kırmızıya döner ve biber kokar.", "rescue": "Pul biber karardıysa yağ acılaşmıştır; onu dökme, çorbayı sade ye." }
+   ]
+  },
+  "en": {
+   "equipment": ["A deep pan with a lid (about 4 litres)", "A sieve", "A stick blender (or a normal blender)", "A wooden spoon", "A ladle", "A small frying pan"],
+   "prep": [
+    "Put the lentils in the sieve and pick out any small stones.",
+    "Peel the onion and cut it into large chunks. The soup gets blended at the end, so it doesn't have to look neat.",
+    "Peel the carrot and potato and cut them into 2 cm pieces. Bigger ones take longer to soften.",
+    "Split the butter in two: half for the soup, half for the top at the end.",
+    "Slice the lemon and keep it for serving.",
+    "Heat the water in a kettle or another pan."
+   ],
+   "steps": [
+    { "how": ["Hold the sieve under the tap and run cold water.", "Move the lentils around with your hand; the water is cloudy at first.", "Shake the sieve and leave it to drip."], "cue": "The water running out is clear, not cloudy." },
+    { "how": ["Put the pan on medium heat and melt the first half of the butter.", "Add only the onion; the carrot and potato go in later.", "Stir now and then with a wooden spoon."], "cue": "The onion is soft and looks glassy at the edges, not brown.", "rescue": "If the onion darkens fast, turn the heat down and add a spoonful of water." },
+    { "how": ["Sprinkle the flour over the onion.", "Keep stirring so it doesn't stick to the bottom.", "When the smell changes, add the carrot, potato and lentils and stir once."], "cue": "The raw flour smell is gone and it smells of biscuits.", "rescue": "Lumps are no problem here: the blender takes care of them later." },
+    { "how": ["Pour in the hot water slowly, scraping the bottom with the spoon.", "Turn the heat up; once the soup boils, turn it down to low heat.", "Put the lid on, slightly open, and start the timer; stir the bottom now and then."], "cue": "The lentils have fallen apart and a fork slides into the carrot.", "rescue": "If it foams up and is about to spill, take the lid off and turn the heat down." },
+    { "how": ["Turn off the heat.", "Put the end of the blender right into the soup, then switch it on; switch it off before you lift it out.", "If it is too thick, stir in hot water a little at a time.", "Add the salt little by little and taste each time."], "cue": "It is smooth and runs off the ladle in one stream, like cream.", "rescue": "If it is too thin, cook it a little longer on low heat without the lid, stirring." },
+    { "how": ["Melt the butter you kept in the small pan over low heat.", "When it foams, add the chilli flakes, stir once and take the pan off the heat straight away.", "Ladle the soup into bowls and spoon the chilli butter over it.", "Sprinkle with cumin and put the lemon on the side."], "cue": "The butter turns red and smells of chilli.", "rescue": "If the chilli flakes turn black, the butter is bitter: leave it out and eat the soup plain." }
+   ]
+  }
+ },
+ "izmir-kofte": {
+  "tr": {
+   "equipment": ["Fırın kabı ya da derin tepsi (yaklaşık 25x35 cm)", "Geniş tava (yaklaşık 28 cm)", "Büyük karıştırma kabı", "Rende", "Soyacak", "Maşa ya da spatula", "Kağıt havlu"],
+   "prep": [
+    "Bayat ekmeğin kabuğunu ayır, içini suya batır, sonra avucunda iyice sık.",
+    "Soğanı soy, rendenin ince tarafıyla rendele. Suyu çok çıktıysa bir kısmını dök, yoksa köfte dağılır.",
+    "Patatesleri soy.",
+    "Domatesleri yıka, kalın dilimler halinde kes.",
+    "Biberleri yıka, sapını kes; büyükse ortadan ikiye böl.",
+    "Salçayı ve baharatları tezgâha çıkar."
+   ],
+   "steps": [
+    { "how": ["Kıymayı büyük kaba koy, soğanı, ekmek içini, kimyonu, karabiberi ve tuzu ekle.", "Elinle sıkıp katlayarak yoğur; her yeri aynı renk olsun.", "Kabın üstünü ört, buzdolabına koy ve sayacı başlat."], "cue": "Karışım ele yapışan, dağılmayan tek bir topak olur.", "rescue": "Çok yumuşak kaldıysa buzdolabında biraz daha beklet; soğuyunca kolay şekil alır." },
+    { "how": ["Patatesleri boyuna ikiye, sonra her yarımı üç dilime kes.", "Kağıt havluyla kurula; ıslak patates yağı sıçratır.", "Geniş tavada, orta ateşte, az yağda çevirerek kızart.", "Kağıt havlunun üstüne al."], "cue": "Dışı hafif sararmış; çatal giriyor ama ortası hâlâ sert.", "rescue": "Tavaya yapışırlarsa zorlama; biraz bekle, kabuk tutunca kendiliğinden ayrılırlar." },
+    { "how": ["Elini ıslat, ceviz büyüklüğünde bir parça al ve parmak gibi uzun şekil ver.", "Tavayı orta-yüksek ateşte ısıt, köfteleri aralıklı diz.", "Altı kızarınca maşayla bir kez çevir, öbür yüzünü de kızart.", "Tavadan al; içi fırında pişecek."], "cue": "İki yüzü de kahverengi, içi daha pişmemiş.", "rescue": "Köfte çevirirken dağılıyorsa altı daha kızarmamıştır; biraz daha bekle." },
+    { "how": ["Fırını şimdi 200°C'ye ayarla, tepsi girene kadar ısınsın.", "Tepsiye sırayla köfte, patates ve domates dilimi diz, sonra baştan al; hafifçe birbirine yaslansınlar.", "Biberleri aralara yerleştir."], "cue": "Tepsi tek kat dolu, üst üste yığılan parça yok." },
+    { "how": ["Salçayı bir kaseye koy, sıcak suyu azar azar ekleyip topak kalmayana kadar karıştır.", "Sosu tepsinin her yerine gezdir.", "Tepsiyi ısınmış fırının orta rafına koy ve sayacı başlat.", "Çıkarırken fırın eldiveni kullan; sos kaynar haldedir."], "rescue": "Üstü erken kararıyorsa tepsinin üstünü folyoyla gevşekçe ört." }
+   ]
+  },
+  "en": {
+   "equipment": ["An oven dish or deep tray (about 25x35 cm)", "A wide frying pan (about 28 cm)", "A large mixing bowl", "A grater", "A peeler", "Tongs or a spatula", "Kitchen paper"],
+   "prep": [
+    "Cut the crust off the stale bread, dip the inside in water, then squeeze it hard in your hand.",
+    "Peel the onion and grate it on the fine side. If it gives a lot of juice, pour some away or the meatballs will fall apart.",
+    "Peel the potatoes.",
+    "Wash the tomatoes and cut them into thick slices.",
+    "Wash the peppers and cut off the stalks; halve them if they are big.",
+    "Get out the tomato paste and the spices."
+   ],
+   "steps": [
+    { "how": ["Put the mince in the large bowl and add the onion, bread, cumin, black pepper and salt.", "Knead it with your hand, squeezing and folding, until it is the same colour all over.", "Cover the bowl, put it in the fridge and start the timer."], "cue": "It holds together in one sticky lump.", "rescue": "If it is too soft, leave it in the fridge a little longer; it is easier to shape when cold." },
+    { "how": ["Halve the potatoes lengthways, then cut each half into three wedges.", "Dry them with kitchen paper; wet potatoes make the oil spit.", "Fry them in a little oil in the wide pan over medium heat, turning them.", "Lift them out onto kitchen paper."], "cue": "Lightly golden outside; a fork goes in but the middle is still firm.", "rescue": "If they stick, don't force them: wait a little and they let go once they have a crust." },
+    { "how": ["Wet your hands, take a piece the size of a walnut and roll it into a finger shape.", "Heat the pan over medium-high heat and lay the meatballs in with gaps between them.", "When the underside is brown, turn each one once with tongs and brown the other side.", "Take them out; the inside cooks in the oven."], "cue": "Brown on both sides, not cooked through yet.", "rescue": "If a meatball breaks when you turn it, the underside isn't brown enough yet: give it a little longer." },
+    { "how": ["Set the oven to 200°C now, so it is hot when the tray goes in.", "Line up meatball, potato, tomato, then start again, so they lean on each other.", "Tuck the peppers into the gaps."], "cue": "The tray is full in one layer, with nothing piled up." },
+    { "how": ["Put the tomato paste in a bowl and stir in the hot water little by little until there are no lumps.", "Pour the sauce all over the tray.", "Put the tray on the middle shelf of the hot oven and start the timer.", "Use oven gloves to take it out; the sauce is boiling hot."], "rescue": "If the top darkens too early, lay foil loosely over the tray." }
+   ]
+  }
+ },
+ "tavuk-sote": {
+  "tr": {
+   "equipment": ["Geniş tava (yaklaşık 28 cm)", "Kapak (tavaya uyan, yoksa büyük bir tabak)", "İki kesme tahtası: biri tavuk, biri sebze için", "Keskin bıçak", "Rende", "Tahta kaşık", "Kağıt havlu"],
+   "prep": [
+    "Önce sebzeleri hazırla, tavuğu en sona bırak; böylece çiğ tavuğun değdiği tahtada sebze kesmezsin.",
+    "Soğanı soy, yemeklik doğra: nohut büyüklüğünde küpler.",
+    "Biberleri yıka, ikiye böl, çekirdeklerini çıkar, 2 cm'lik kareler kes.",
+    "Domatesleri yıka, ikiye kes, kesik yüzünü rendenin iri tarafına sürt; kabuğu elinde kalır, onu at.",
+    "Mantarları nemli kağıt havluyla sil, kalın dilimler halinde kes. Suya bastırma, su çeker."
+   ],
+   "steps": [
+    { "how": ["Tavuğu kağıt havluyla kurula; ıslak tavuk kızarmaz.", "Ayrı tahtada 2-3 cm'lik parçalar kes. Boyları aynı olsun ki hepsi birlikte pişsin."], "cue": "Parçalar yaklaşık aynı boyda, bir lokmada yenecek kadar." },
+    { "how": ["Tavayı yüksek ateşe koy, {{8}} yağı ekle, ısınmasını bekle.", "Tavukları tek kat yay; sığmıyorsa iki seferde yap.", "Altı renk alana kadar dokunma, sonra karıştırarak çevir.", "Tavuk su salarsa ateşi kısma, su uçana kadar devam et."], "rescue": "Tavuk suyun içinde haşlanıyorsa tava kalabalıktır; yarısını tabağa al, suyu uçunca geri koy." },
+    { "how": ["Ateşi ortaya al.", "Soğanı ve biberleri ekle, sayacı başlat.", "Ara sıra karıştır; dibi tutmasın."], "cue": "Soğan yumuşar ve parlar, biberler biraz diri kalır.", "rescue": "Dibi kararmaya başladıysa bir kaşık su ekle ve dibini tahta kaşıkla sıyır." },
+    { "how": ["Mantarları ekle, karıştır, kapağı kapatma.", "Mantar önce çok su salar; bu normal, ateş ortada kalsın.", "Su uçana kadar ara sıra karıştır."], "cue": "Tavada su kalmaz, mantarlar küçülür ve cızırdamaya başlar." },
+    { "how": ["Salçayı ekle, yağda bir kez çevir.", "Rendelediğin domatesi dök, karıştır.", "Ateşi kıs, kapağı ört ve sayacı başlat."], "cue": "Sos koyulaşır, kenarında yağ görünür; en büyük tavuk parçasını kesince içi bembeyazdır.", "rescue": "Sos çok sulu kaldıysa kapağı aç ve ateşi biraz yükselt." },
+    { "how": ["Ocağı kapat, kekiği parmaklarının arasında ufalayarak serp.", "Tuzu azar azar at, karıştır, tadına bak.", "Sıcakken tabaklara al; bulgur pilavı yaptıysan yanına koy."] }
+   ]
+  },
+  "en": {
+   "equipment": ["A wide frying pan (about 28 cm)", "A lid that fits it (or a large plate)", "Two chopping boards: one for chicken, one for vegetables", "A sharp knife", "A grater", "A wooden spoon", "Kitchen paper"],
+   "prep": [
+    "Do the vegetables first and leave the chicken for last, so no vegetable is cut on a board that raw chicken touched.",
+    "Peel the onion and chop it finely: pieces the size of a chickpea.",
+    "Wash the peppers, halve them, take out the seeds and cut them into 2 cm squares.",
+    "Wash the tomatoes, halve them and rub the cut side on the coarse side of the grater; the skin stays in your hand, throw it away.",
+    "Wipe the mushrooms with damp kitchen paper and slice them thickly. Don't soak them, they take up water."
+   ],
+   "steps": [
+    { "how": ["Dry the chicken with kitchen paper; wet chicken doesn't brown.", "On its own board, cut it into 2-3 cm pieces. Keep them the same size so they are done together."], "cue": "The pieces are about the same size, one mouthful each." },
+    { "how": ["Put the pan on high heat, add {{8}} of oil and let it get hot.", "Spread the chicken in one layer; if it doesn't fit, do it in two goes.", "Don't touch it until the underside has colour, then stir and turn the pieces.", "If the chicken lets out juice, keep the heat high until the juice has gone."], "rescue": "If the chicken is boiling in its own juice, the pan is too full: move half to a plate and put it back when the juice has gone." },
+    { "how": ["Turn the heat down to medium.", "Add the onion and peppers and start the timer.", "Stir now and then so nothing sticks to the bottom."], "cue": "The onion is soft and shiny; the peppers still have a little bite.", "rescue": "If the bottom starts to darken, add a spoonful of water and scrape it with the wooden spoon." },
+    { "how": ["Add the mushrooms, stir and leave the lid off.", "Mushrooms let out a lot of water at first; that is normal, stay on medium heat.", "Stir now and then until the water has gone."], "cue": "No water left in the pan; the mushrooms have shrunk and start to sizzle." },
+    { "how": ["Add the tomato paste and stir it once through the oil.", "Pour in the grated tomato and stir.", "Turn the heat down to low, put the lid on and start the timer."], "cue": "The sauce is thicker, with oil at the edges; the biggest piece of chicken is white all through when you cut it.", "rescue": "If the sauce is still watery, take the lid off and turn the heat up a little." },
+    { "how": ["Turn off the heat and crumble the thyme over it between your fingers.", "Add the salt little by little, stir and taste.", "Serve it hot, next to the bulgur pilaf if you made some."] }
+   ]
+  }
+ }
+}

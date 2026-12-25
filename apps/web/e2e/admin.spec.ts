@@ -40,6 +40,7 @@ test.beforeAll(async ({}, info) => {
     if (url.pathname === "/auth/v1/token") return body.password === "right-password" ? send({ access_token: "owner", refresh_token: "r", expires_in: 3600 }) : send({}, 400);
     if (url.pathname === "/auth/v1/logout") return send({});
     if (name === "is_app_owner") return send(token === "owner");
+    if (name === "published_guidance") return send([]);
     if (name === "published_catalog") return send(rows.catalog_additions.filter((r) => r.status !== "draft" && String(r.publish_at) <= today()).map((r) => ({ recipe: r.recipe, scaling: r.scaling })));
     if (name === "submit_suggestion") {
       rows.recipe_suggestions.unshift({ content_hash: body.p_content_hash, recipe: body.p_recipe, source_url: body.p_source_url, status: "new", created_at: today(), token_hash: body.p_token_hash });
@@ -136,12 +137,17 @@ test("the owner signs in, keeps the books, turns a suggestion into a recipe, and
   await expect(page.getByRole("region", { name: "Besin değerleri (1 porsiyon)" })).toContainText(/kcal|Eşleşmeyen malzemeler/);
   await page.getByRole("button", { name: "Bu gün yayımla" }).click();
   await expect(page.getByText("Yayımlanmadı. Düzeltilecekler:")).toBeVisible();
+  // Guidance by hand is optional and saved with the draft.
+  await page.getByText("Detaylı anlatım (isteğe bağlı)").click();
+  await page.getByLabel("Gerekenler (TR)").fill("Tava\nKaşık");
   await page.getByRole("button", { name: "Taslak olarak kaydet" }).click();
   await expect(page.getByText("Taslak kaydedildi.", { exact: false })).toBeVisible();
   await page.screenshot({ path: test.info().outputPath("editor.png"), fullPage: true });
 
   // The rest of the writing, done at once; then schedule it from the editor.
   const row = rows.catalog_additions[0];
+  expect((row.guidance as { tr: { equipment: string[] } }).tr.equipment).toEqual(["Tava", "Kaşık"]);
+  row.guidance = null;
   row.recipe = { ...dish, id: row.id, slug: "e2e-kofte", title: { tr: "Deneme köftesi", en: "Trial meatballs" } };
   await page.getByRole("button", { name: "Listeye dön" }).click();
   await page.getByRole("button", { name: "Kataloğa eklenenler" }).click();
