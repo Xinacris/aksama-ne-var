@@ -57,7 +57,8 @@ function deps(over: Partial<HandlerDeps> & { create?: ReturnType<typeof vi.fn> }
   };
 }
 
-const post = (body: unknown) => new Request("http://localhost/api/import", { method: "POST", body: JSON.stringify(body), headers: { "content-type": "application/json" } });
+/** The person said yes to AI reading (the default here; "no consent" has its own tests). */
+const post = (body: unknown) => new Request("http://localhost/api/import", { method: "POST", body: JSON.stringify({ ai: true, ...(body as object) }), headers: { "content-type": "application/json" } });
 
 describe("POST /api/import", () => {
   it("without any key: rule parser, never calls an LLM", async () => {

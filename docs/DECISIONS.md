@@ -467,3 +467,15 @@ Data-model plan (each change ships with a versioned migration in `src/data/migra
 
 ### Mobile test timeout (placement, pantry)
 - Cause: with a cold Jest cache, React Native's lazily required components were compiled by Babel inside the first test of each file, up to 7.8 s against a 5 s limit. `tests/warm.tsx` loads them in a `beforeAll`; no test's limit was raised.
+
+### Mobile design check and App Store (phase 2)
+- **Using the app without an account** creates a local profile with an address ending in `@misafir.invalid` (reserved, can never be real mail), so nothing else in the app needs a second kind of user. Ayarlar hides "Çıkış yap" for guests: without a password they could not come back.
+- **Deleting an account** removes the person; the household's data goes only when nobody else lives there.
+- **AI consent is per device and enforced by the server** (`ai: true` in the request). It is asked only when the server has an AI service; without it the rules parser makes the draft. Offline there is no question, because nothing can be sent.
+- **Provider buttons default to off.** The old default (shown, disabled, "yakında") is a dead end for a store reviewer.
+- **iOS bundle ID set, Android package left alone:** the iOS one was never installed; changing Android's would orphan the data on phones that have the app.
+- **EAS image `sdk-57`, not `latest`:** Xcode 26.6 meets the store's minimum; `latest` is Xcode 27 and needs scene support.
+- **Icons are generated from the web icon's SVG**, so there is one mark to change.
+- **Hafta on the phone:** past days show the main dish row and what was planned. The web keeps all rows, it has the room.
+- **Tab labels don't grow with the text size**, like the system's own tab bar; everything else does, up to 1.6×.
+- **Import e2e tests mock whether the server has AI**, because the result depended on the keys of the machine that ran them.

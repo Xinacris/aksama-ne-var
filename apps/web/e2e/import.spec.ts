@@ -31,7 +31,17 @@ const DRAFT = {
   llmAvailable: false,
 };
 
+/** Taps "Taslağı çıkar" and answers the AI question, which comes once and before anything is sent. */
+async function makeDraft(page: Page, answer: "İzin ver" | "Yapay zekâ olmadan devam et") {
+  await page.getByRole("button", { name: "Taslağı çıkar" }).click();
+  const ask = page.getByRole("dialog", { name: "Tarifi yapay zekâ okusun mu?" });
+  await expect(ask).toContainText("Google (Gemini)");
+  await ask.getByRole("button", { name: answer }).click();
+}
+
 async function demo(page: Page) {
+  // The server has an AI service, whatever keys this machine has.
+  await page.route("**/api/translate", (route) => route.fulfill({ json: { available: true } }));
   await page.clock.setFixedTime(NOW);
   await page.goto("/giris");
   await page.getByRole("button", { name: /Örnek evle dene/ }).click();
@@ -40,8 +50,9 @@ async function demo(page: Page) {
 
 test("import: TikTok link → draft → save → appears in Tarifler with credit", async ({ page }) => {
   await page.route("**/api/import", async (route) => {
-    const body = route.request().postDataJSON() as { url: string; householdId: string };
+    const body = route.request().postDataJSON() as { url: string; householdId: string; ai: boolean };
     expect(body.url).toBe(TIKTOK);
+    expect(body.ai).toBe(true);
     expect(body.householdId).not.toBe("");
     await route.fulfill({ json: DRAFT });
   });
@@ -50,7 +61,7 @@ test("import: TikTok link → draft → save → appears in Tarifler with credit
   await page.getByRole("link", { name: "Linkten ekle" }).click();
   await expect(page).toHaveURL(/\/tarifler\/ice-aktar/);
   await page.getByLabel("Link").fill(TIKTOK);
-  await page.getByRole("button", { name: "Taslağı çıkar" }).click();
+  await makeDraft(page, "İzin ver");
   await expect(page.getByRole("heading", { level: 1, name: "Taslağı kontrol et" })).toBeVisible();
   await expect(page.getByRole("region", { name: "Kaynak" })).toContainText("@mutfakdefteri");
   await expect(page.getByLabel("Tarifin adı")).toHaveValue("Biberli tava menemen");
@@ -77,7 +88,8 @@ test("import: Instagram goes to the paste path, pasted caption gives a draft", a
   let calls = 0;
   await page.route("**/api/import", async (route) => {
     calls++;
-    const body = route.request().postDataJSON() as { text: string };
+    const body = route.request().postDataJSON() as { text: string; ai: boolean };
+    expect(body.ai).toBe(false);
     if (!body.text) {
       await route.fulfill({
         json: {
@@ -96,7 +108,7 @@ test("import: Instagram goes to the paste path, pasted caption gives a draft", a
   await demo(page);
   await page.goto("/tarifler/ice-aktar");
   await page.getByLabel("Link").fill("https://www.instagram.com/reel/C7xYz12AbCd/?igsh=abc");
-  await page.getByRole("button", { name: "Taslağı çıkar" }).click();
+  await makeDraft(page, "Yapay zekâ olmadan devam et");
   await expect(page.getByText(/Instagram, gönderinin açıklamasını/)).toBeVisible();
   const paste = page.getByLabel("Açıklamayı buraya yapıştır");
   await expect(paste).toBeFocused();
@@ -151,7 +163,7 @@ test("import: a video that links its written recipe → steps from the page, vid
   await demo(page);
   await page.goto("/tarifler/ice-aktar");
   await page.getByLabel("Link").fill(VIDEO);
-  await page.getByRole("button", { name: "Taslağı çıkar" }).click();
+  await makeDraft(page, "Yapay zekâ olmadan devam et");
   await expect(page.getByRole("heading", { level: 1, name: "Taslağı kontrol et" })).toBeVisible();
   await expect(page.getByText("Malzemeleri ve adımları videonun yazılı tarifinden aldık")).toBeVisible();
   await expect(page.getByRole("textbox", { name: "Kaynak" })).toHaveValue("YouTube · Örnek Mutfak");
@@ -196,7 +208,7 @@ test("import: a description with no steps → empty Hazırlanış and a calm hin
   await demo(page);
   await page.goto("/tarifler/ice-aktar");
   await page.getByLabel("Link").fill(VIDEO);
-  await page.getByRole("button", { name: "Taslağı çıkar" }).click();
+  await makeDraft(page, "Yapay zekâ olmadan devam et");
   await expect(page.getByRole("heading", { level: 1, name: "Taslağı kontrol et" })).toBeVisible();
   await expect(page.getByText("Bu açıklamada adımlar yok. Yazılı tarifin linki varsa yapıştır ya da adımları kendin ekle.")).toBeVisible();
   await expect(page.getByLabel("1. adım", { exact: true })).toHaveValue("");

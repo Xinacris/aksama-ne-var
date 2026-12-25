@@ -1,5 +1,5 @@
 import * as Notifications from "expo-notifications";
-import { act, fireEvent, render, screen } from "@testing-library/react-native";
+import { act, fireEvent, render, screen, waitFor } from "@testing-library/react-native";
 import { setNow } from "@anv/core/lib/clock";
 import { appStore } from "@anv/core/store/app";
 import PantryStep from "@/app/onboarding/evde";
@@ -122,14 +122,14 @@ describe("reminders on the phone", () => {
   });
 });
 
-describe("welcome: sign-in providers are 'Yakında' (Round 3.5)", () => {
-  it("shows Google / Apple / e-posta as unavailable; Giriş yapmadan devam et opens the local sign-up", async () => {
+describe("welcome (Round 3.7)", () => {
+  it("shows no Google / Apple button while they are not connected; Hesapsız başla opens the app without an account", async () => {
     await freshStore();
     await render(<SignIn />);
-    for (const p of ["google", "apple", "email"]) expect(screen.getByTestId(`auth-${p}`).props.accessibilityState).toEqual({ disabled: true });
-    expect(screen.getByLabelText("Google ile giriş yap (yakında)")).toBeTruthy();
-    await fireEvent.press(screen.getByTestId("continue-local"));
-    expect(routerMock().router.push).toHaveBeenCalledWith("/kayit");
+    for (const p of ["google", "apple", "email"]) expect(screen.queryByTestId(`auth-${p}`)).toBeNull();
+    await fireEvent.press(screen.getByRole("button", { name: "Hesapsız başla" }));
+    await waitFor(() => expect(appStore.getState().me).toBeTruthy());
+    expect(appStore.getState().me!.email).toMatch(/@misafir\.invalid$/);
   });
 });
 

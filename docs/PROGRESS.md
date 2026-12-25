@@ -91,4 +91,4 @@ Spec: PROMPT-v2.2.md. Continue from the first unchecked M-item.
 
 ## In progress
 
-- Phase 2, branch `round-3.7/phase-2-mobile-design`: emulator pass.
+- Phase 2, branch `round-3.7/phase-2-mobile-design`: screens checked and fixed, issues #11–#23 filed, `docs/APP-STORE.md` written. Next: full checks, merge, close the issues.

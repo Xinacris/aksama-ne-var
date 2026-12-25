@@ -43,7 +43,7 @@ describe("Linkten ekle", () => {
     await userEvent.type(screen.getByLabelText("Link"), TIKTOK);
     await userEvent.click(screen.getByRole("button", { name: "Taslağı çıkar" }));
     expect(await screen.findByRole("heading", { level: 1, name: "Taslağı kontrol et" })).toBeInTheDocument();
-    const [, init] = api.mock.calls[0] as unknown as [string, RequestInit];
+    const [, init] = (api.mock.calls as unknown as [string, RequestInit][]).find(([u]) => u === "/api/import")!;
     expect(JSON.parse(String(init.body))).toMatchObject({ url: TIKTOK, householdId: useApp.getState().household!.id });
     expect(screen.getByRole("region", { name: "Kaynak" })).toHaveTextContent("@mutfakdefteri");
     expect(screen.getByText("Kontrol edip kaydet.")).toBeInTheDocument();

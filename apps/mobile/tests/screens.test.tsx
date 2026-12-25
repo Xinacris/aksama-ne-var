@@ -17,7 +17,7 @@ describe("Giriş", () => {
   it("loads the sample household with one tap", async () => {
     await freshStore();
     await render(<SignIn />);
-    expect(screen.getByText("Tekrar hoş geldin")).toBeTruthy();
+    expect(screen.getByText("Akşama ne var, birlikte bulalım")).toBeTruthy();
     await fireEvent.press(screen.getByTestId("demo"));
     expect(appStore.getState().status).toBe("ready");
     expect(appStore.getState().people.map((p) => p.name).sort()).toEqual(["Ali", "Zeynep"]);

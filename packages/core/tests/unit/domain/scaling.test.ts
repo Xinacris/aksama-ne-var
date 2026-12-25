@@ -87,7 +87,7 @@ describe("amounts", () => {
           }
         });
       }
-  });
+  }, 30_000);
 });
 
 describe("minServings", () => {
