@@ -42,6 +42,7 @@ Ask: with twice the food, does the MAIN (longest) time in this step change?
 Needed with every `mass` and `batch`. Also needed at least once when the recipe cooks meat, poultry, fish or egg: put it on the step where that is cooked through (that step may be `fixed`).
 - Short: 2 to 8 words, no full stop, lowercase start, no time and no amount. TR and EN say the same.
 - Match the food in THAT step: a stewed bean dish with some meat still needs a meat cue, but a step that only fries onions needs none. Copy the examples only when they fit.
+- Never a cue that says mince, poultry, liver or fish is ready while still pink or raw, even if the recipe text says so: use "suyu berrak akınca / juices run clear".
 - What you see, touch or check. Safe for the food: chicken/turkey → "en kalın yerinden berrak su çıkınca" / "juices run clear at the thickest part"; minced meat → "içinde pembelik kalmayınca" / "no pink left inside"; fish → "çatalla kolayca ayrılınca" / "flakes easily with a fork"; stewed meat → "et çatalla kolayca dağılınca" / "meat falls apart with a fork"; cake → "batırılan kürdan temiz çıkınca" / "a skewer comes out clean"; egg custard → "ortası hafif titrerken" / "just a slight wobble in the middle".
 - It must fit THIS step. Good Turkish: "-ınca/-ince" or "-ken" forms.
 

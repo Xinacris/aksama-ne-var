@@ -1,0 +1,151 @@
+{
+ "cipura-izgara": {
+  "steps": {
+   "2": { "time": "fixed" },
+   "3": { "time": "mass", "cue": { "tr": "çatalla kolayca ayrılınca", "en": "flakes easily with a fork" } }
+  }
+ },
+ "levrek-bugulama": {
+  "steps": {
+   "3": { "amounts": [ { "i": 9, "amount": 400, "unit": "ml", "tr": "400 ml", "en": "400 ml" } ] },
+   "4": { "time": "fixed", "cue": { "tr": "çatalla kolayca ayrılınca", "en": "flakes easily with a fork" } },
+   "5": { "time": "fixed" }
+  }
+ },
+ "somon-firin": {
+  "steps": {
+   "1": { "amounts": [ { "i": 4, "amount": 1, "unit": "yemek kaşığı", "tr": "1 yemek kaşığı", "en": "a tablespoon" } ] },
+   "2": { "time": "fixed" },
+   "5": { "time": "fixed", "cue": { "tr": "çatalla kolayca ayrılınca", "en": "flakes easily with a fork" } }
+  }
+ },
+ "alabalik-tava": {
+  "steps": {
+   "1": { "keep": "per-piece" },
+   "3": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "alt yüzü altın renk alınca", "en": "golden on the underside" } },
+   "4": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "çatalla kolayca ayrılınca", "en": "flakes easily with a fork" } }
+  }
+ },
+ "alabalik-bugulama": {
+  "steps": {
+   "1": { "amounts": [ { "i": 6, "amount": 3, "unit": "yemek kaşığı", "tr": "3 yemek kaşığı", "en": "3 tablespoons" } ] },
+   "4": { "time": "fixed", "amounts": [ { "i": 7, "amount": 150, "unit": "ml", "tr": "150 ml", "en": "150 ml" } ] },
+   "5": { "time": "fixed", "cue": { "tr": "çatalla kolayca ayrılınca", "en": "flakes easily with a fork" } }
+  }
+ },
+ "uskumru-dolmasi": {
+  "steps": {
+   "2": { "amounts": [ { "i": 5, "amount": 2, "unit": "yemek kaşığı", "tr": "2 yemek kaşığı", "en": "2 tablespoons" } ] },
+   "4": { "amounts": [
+     { "i": 5, "amount": 2, "unit": "yemek kaşığı", "tr": "2 yemek kaşığı", "en": "2 tablespoons" },
+     { "i": 7, "amount": 100, "unit": "ml", "tr": "100 ml", "en": "100 ml" }
+    ] },
+   "5": { "time": "fixed", "cue": { "tr": "çatalla kolayca ayrılınca", "en": "flakes easily with a fork" } }
+  }
+ },
+ "sardalya-izgara": {
+  "steps": {
+   "2": { "time": "fixed" },
+   "3": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "bir yüzü beyazlayınca", "en": "turns opaque on one side" } },
+   "4": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "çatalla kolayca ayrılınca", "en": "flakes easily with a fork" } }
+  }
+ },
+ "istavrit-tava": {
+  "steps": {
+   "1": { "keep": "per-piece" },
+   "3": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "alt yüzü altın renk alınca", "en": "golden on the underside" } },
+   "4": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "çatalla kolayca ayrılınca", "en": "flakes easily with a fork" } }
+  }
+ },
+ "mezgit-tava": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "5": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "çatalla kolayca ayrılınca", "en": "flakes easily with a fork" } }
+  }
+ },
+ "balik-guvec": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "3": { "amounts": [ { "i": 8, "amount": 200, "unit": "ml", "tr": "200 ml", "en": "200 ml" } ] },
+   "4": { "time": "mass", "cue": { "tr": "çatalla kolayca ayrılınca", "en": "flakes easily with a fork" } }
+  },
+  "minServings": 4
+ },
+ "balik-pilaki": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "3": { "amounts": [ { "i": 8, "amount": 200, "unit": "ml", "tr": "200 ml", "en": "200 ml" } ] },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed", "cue": { "tr": "çatalla kolayca ayrılınca", "en": "flakes easily with a fork" } },
+   "6": { "time": "fixed" }
+  }
+ },
+ "ahtapot-izgara": {
+  "steps": {
+   "1": { "amounts": [ { "i": 4, "amount": 2, "unit": "l", "tr": "2 litre", "en": "2 litres" } ] },
+   "2": { "time": "fixed", "cue": { "tr": "çatal kolayca batınca", "en": "a fork goes in easily" } },
+   "4": { "time": "fixed" },
+   "5": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "kenarları kızarınca", "en": "edges are charred" } }
+  }
+ },
+ "kalkan-tava": {
+  "ingredients": { "1": "fixed", "4": "pan" },
+  "steps": {
+   "0": { "keep": "per-piece" },
+   "2": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "alt yüzü altın renk alınca", "en": "golden on the underside" } },
+   "3": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "çatalla kolayca ayrılınca", "en": "flakes easily with a fork" } }
+  }
+ },
+ "ton-balikli-makarna": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "çatalla kolayca ayrılınca", "en": "flakes easily with a fork" } }
+  }
+ },
+ "somonlu-makarna": {
+  "steps": {
+   "0": { "time": "fixed", "keep": "one-language" },
+   "2": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "çatalla kolayca ayrılınca", "en": "flakes easily with a fork" } },
+   "3": { "time": "fixed", "keep": "one-language" }
+  }
+ },
+ "kiymali-makarna": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } }
+  }
+ },
+ "yogurtlu-makarna": {
+  "steps": {
+   "0": { "time": "fixed", "keep": "one-language" }
+  }
+ },
+ "peynirli-makarna": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" }
+  }
+ },
+ "tavuklu-makarna": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } }
+  }
+ },
+ "mantarli-makarna": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" }
+  }
+ }
+}
