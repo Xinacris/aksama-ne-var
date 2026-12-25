@@ -25,7 +25,7 @@ One entitlement check, `aksama.import_reserve`, under a lock per account: subscr
 | AdMob server-side verification | `GET /api/ads/admob` | Google's ECDSA signature, our ad unit, transaction once |
 | RevenueCat webhook | `POST /api/purchases/revenuecat` | HMAC signature not older than 5 minutes, our product, event once, older events ignored |
 
-Google signs all publishers' messages with the same keys, so the ad unit check is essential.
+Google signs all publishers' messages with the same keys, so the ad unit check is essential. A really signed message that isn't ours gets a 200 and no credit.
 
 ## Who is who
 

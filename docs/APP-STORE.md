@@ -14,7 +14,7 @@ State on 2026-12-25 (Round 3.7). Nothing has been submitted to a store.
 | Privacy policy, support | `https://aksama-ne-var.mustafalieren.tr/gizlilik` and `/destek`, linked on the first screen and in Ayarlar |
 | AI | Asked once before the first text is sent, naming Google (Gemini) and Anthropic (Claude); works without it; can be withdrawn in Ayarlar; the server enforces it |
 | Video | Only a page's public text is read; no video is downloaded |
-| Ads, purchases, tracking | None |
+| Ads, purchases, tracking | None in builds from `main`. On the branch `monetization/native`: rewarded AdMob ads and a monthly subscription, see below. No tracking in either |
 | iPad | Off (`supportsTablet: false`) |
 | Screen awake while cooking | `expo-keep-awake` on the cooking screen |
 
@@ -46,6 +46,28 @@ State on 2026-12-25 (Round 3.7). Nothing has been submitted to a store.
 6. **Read the privacy policy** and add the name of the person or company responsible (KVKK / GDPR). It was written from the code, not by a lawyer.
 7. **Store listing:** name, subtitle, description, keywords, category (Food & Drink), age rating, privacy answers (Data Not Linked to You: Other User Content; no tracking), screenshots from a real iPhone (6.9").
 8. **Test on a real iPhone** (list below), then TestFlight.
+
+## With ads and the subscription (branch `monetization/native`)
+
+Step by step in `docs/MONETIZATION.md`. What the store asks:
+
+**App Privacy** (from Google's and RevenueCat's own disclosure pages, 2026-12-25; "Used to track you": **no** for all). Compare with Xcode's privacy report of the real archive before answering.
+
+| Data | Linked | Purpose | From |
+| --- | --- | --- | --- |
+| Other user content | no | App functionality | recipe text and links |
+| User ID | no | App functionality | the app's random number (hashed) |
+| Purchase history | no | App functionality, analytics | RevenueCat |
+| Device ID, advertising data, product interaction, coarse location, performance data | yes | Third-party advertising, analytics | AdMob |
+| Crash data | no | Third-party advertising, analytics | AdMob |
+
+The same list is in the app's privacy manifest (`apps/mobile/app.json`). No App Tracking Transparency prompt: ads are non-personalised and the advertising id is not used. **Don't create an "IDFA message" in AdMob › Privacy & messaging**: it would show the prompt. Google Play: Data safety with the same answers, "Contains ads: yes", advertising id "no" (the permission is removed from the build).
+
+**Subscription information** (guideline 3.1.2): the purchase sheet shows title, length, price per month from the store, what is included, renewal, terms, privacy, restore. The App Store description needs a working link to the terms too: `https://aksama-ne-var.mustafalieren.tr/kosullar` (or choose Apple's standard EULA and link that).
+
+**Agreements:** App Store Connect › Business: Paid Apps agreement, bank account, tax forms (Türkiye and the US form). Until all are "Active" the store returns no price and the app says so. Google Play: payments profile and bank account. Apply for Apple's Small Business Program (15% instead of 30%).
+
+**Review notes:** say that a subscription opens reading of short public YouTube videos; give a link that works; the first subscription must be sent together with an app version.
 
 ### iPhone checklist
 

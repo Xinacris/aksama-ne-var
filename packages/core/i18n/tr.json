@@ -1620,7 +1620,7 @@
     "toApp": "Uygulamaya dön",
     "privacy": {
       "title": "Gizlilik",
-      "lead": "Kısaca: planların, listen ve tariflerin kendi cihazında durur. Reklam, izleme ve analiz aracı yok.",
+      "lead": "Kısaca: planların, listen ve tariflerin kendi cihazında durur. İzleme ve analiz aracı yok. Reklam yalnızca sen izlemeyi seçersen açılır.",
       "s1": {
         "title": "Cihazında duranlar",
         "text": "Adın, istersen girdiğin e-posta, ev bilgilerin, akşam planların, alışveriş listen, evde olanlar, seçtiklerin ve kendi tariflerin kullandığın telefonda ya da tarayıcıda saklanır. İzin verdiğin tarif önerileri dışında bunları sunucumuza göndermiyoruz ve göremeyiz."
@@ -1648,6 +1648,18 @@
       "s7": {
         "title": "Tarif önerirken",
         "text": "Yalnızca izin verirsen, yazdığın ya da linkten eklediğin tariflerin adı, malzemeleri, adımları, süreleri ve varsa kaynak linki sunucumuza öneri olarak gelir. Adın, e-postan, evin, notların ve fotoğrafların gönderilmez; kimin gönderdiğini tutmayız. Yanında yalnızca bu cihazın ürettiği rastgele bir numaranın özeti durur ve vazgeçtiğinde önerilerini silmeye yarar. Öneriyi kendi cümlelerimizle yeniden yazarken yapay zekâ hizmeti kullanabiliriz. Kataloğa eklenmiş tarifler kalır."
+      },
+      "s8": {
+        "title": "Videodan tarif çıkarırken",
+        "text": "Telefon uygulamasında bu özellik açıksa ve izin verirsen, YouTube, Instagram ya da TikTok bağlantısındaki açıklama yukarıdaki yapay zekâ hizmetlerinden birine gönderilir. Açıklamada tarif yoksa herkese açık YouTube videosunun bağlantısı Google’a (Gemini) gönderilir ve videoyu Google okur; biz video indirmeyiz. Çıkan tarif, aynı videoyu isteyen başkalarına da verilebilsin diye sunucumuzda saklanır; kimin istediği yazılmaz. Haklarını ve aboneliğini tutmak için uygulamanın ürettiği rastgele numaranın özetini saklarız. Adınla ya da e-postanla bağlantısı yoktur. Uygulamayı silersen bu numara da gider."
+      },
+      "s9": {
+        "title": "Reklamlar",
+        "text": "Reklamları Google AdMob gösterir ve yalnızca “Reklam izle” düğmesine bastığında çalışır. Kişiselleştirilmiş reklam istemeyiz, reklam kimliğini kullanmayız ve başka uygulamalardaki hareketlerini izlemek için izin istemeyiz. Google yine de IP adresini, ondan çıkan yaklaşık konumu, cihazınla ilgili teknik bilgileri, gösterilen reklamı ve reklamla etkileşimini işler. Yasanın istediği yerlerde önce izin formu gösterilir; bu izni Ayarlar’dan değiştirebilirsin."
+      },
+      "s10": {
+        "title": "Abonelik",
+        "text": "Ödemeyi App Store ya da Google Play alır; kart bilgilerini görmeyiz. Aboneliğin geçerli olup olmadığını RevenueCat adlı hizmet mağazadan öğrenip bize bildirir. RevenueCat satın alma geçmişini, ülkeni ve yukarıdaki rastgele numaranın özetini görür. Sunucumuzda aboneliğin başlangıç ve bitiş tarihi ile o dönemde okunan video sayısı durur."
       }
     },
     "support": {
@@ -1667,6 +1679,34 @@
       "q3": {
         "title": "Zamanlayıcı çalmıyor",
         "text": "Telefon ayarlarından uygulamanın bildirimlerine izin ver ve Ayarlar › Pişirme bölümünde zamanlayıcı sesinin açık olduğuna bak."
+      }
+    },
+    "terms": {
+      "title": "Kullanım koşulları",
+      "lead": "Videodan tarif çıkarma özelliği ve aylık abonelik için geçerli kurallar.",
+      "s1": {
+        "title": "Ne alırsın",
+        "text": "Abonelikle YouTube, Instagram ve TikTok bağlantılarından reklam izlemeden tarif çıkarırsın. Bir ayda okunabilecek video sayısı satın alma ekranında yazar; açıklamadan çıkan tarifler bu sayıya girmez. Reklamla ilerlersen sonuna kadar izlediğin her reklam bir tarif hakkı kazandırır ve hak yalnızca tarif çıkınca harcanır."
+      },
+      "s2": {
+        "title": "Ücret ve yenileme",
+        "text": "Fiyat satın almadan önce mağazanın kendi ekranında görünür ve vergileri içerir. Ücret Apple ya da Google hesabından alınır. Abonelik, dönem bitmeden en az 24 saat önce iptal edilmezse aynı süre için kendiliğinden yenilenir."
+      },
+      "s3": {
+        "title": "İptal ve iade",
+        "text": "Ayarlar › Videodan tarif › Aboneliği yönet’ten istediğin zaman iptal edersin; dönem sonuna kadar kullanmaya devam edersin. Uygulamayı silmek aboneliği iptal etmez. İade isteklerini Apple ya da Google değerlendirir; yasadan doğan hakların saklıdır."
+      },
+      "s4": {
+        "title": "Telefon değiştirirsen",
+        "text": "Aynı mağaza hesabıyla “Satın alımları geri yükle” deyince aboneliğin yeni telefona geçer. Kullanılmamış reklam hakları uygulama silinince kaybolur."
+      },
+      "s5": {
+        "title": "Tarifler",
+        "text": "Tarifi yapay zekâ çıkarır ve yanılabilir; malzemeleri, süreleri ve alerjenleri pişirmeden önce kontrol et. Video ve tarif, sahibine aittir; kaynak bağlantısı tarifte durur. Çıkardığın tarifi kendi kullanımın için sakla. Her videodan tarif çıkacağına söz veremeyiz."
+      },
+      "s6": {
+        "title": "Sorular",
+        "text": "Sorularını destek sayfasından iletebilirsin."
       }
     }
   },

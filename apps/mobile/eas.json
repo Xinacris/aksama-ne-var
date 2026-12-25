@@ -19,13 +19,19 @@
     "simulator": {
       "extends": "base",
       "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_ADMOB_TEST": "1"
+      },
       "ios": {
         "simulator": true
       }
     },
     "preview": {
       "extends": "base",
-      "distribution": "internal"
+      "distribution": "internal",
+      "env": {
+        "EXPO_PUBLIC_ADMOB_TEST": "1"
+      }
     },
     "production": {
       "extends": "base",

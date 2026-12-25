@@ -539,3 +539,12 @@ Doubtful, not changed, for the owner:
 - **AI cost of every route is recorded** (free import, translation, drafts too), because the budget is a total. It shows as a separate line next to the ledger and is not added to the totals: the provider's invoice will be entered as a real expense.
 - **Web keeps the free import** also when switched on. Ads and purchases exist only on the phone.
 - **RevenueCat for purchases** (compared in phase 4): the server side expects its signed webhook.
+
+### Native part (branch `monetization/native`, not merged)
+
+- **RevenueCat rather than a store library.** Compared on 2026-12-25: `expo-iap` 6.8 and `react-native-iap` 17.7 are free but leave checking Apple's and Google's signed notifications, renewals, refunds and moves between phones to our server, twice. RevenueCat does that, sends one signed message, supports Expo builds, and is free up to $2,500 a month (then 1% of the whole). It sees purchases and the hash of the installation number. Changing later means one new `PurchaseProvider` and one new webhook.
+- **`react-native-purchases` 11.1.1, not 12:** 12 needs React Native 0.88 and, on Expo, an experimental way of installing iOS libraries.
+- **`react-native-google-mobile-ads` 17.6.1**, no mediation. Non-personalised requests, no advertising id (permission removed), publisher first-party id off, no tracking prompt, rating up to PG. Google's code starts only when someone taps "Reklam izle".
+- **Google's test ids are the only ones in git.** The store build gets ours from EAS; without them it has no ads. Our unit without our app id stops the build.
+- **Reporting an ad:** "Uygunsuz reklam bildir" on the choice screen leads to `/destek`; Google's own AdChoices mark is on the ad.
+- **Signed but not ours: 200 without a credit**, because AdMob's "Verify URL" wants a 200.

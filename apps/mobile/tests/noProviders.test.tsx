@@ -4,7 +4,10 @@ import { adProvider, purchaseProvider } from "@/monetization/providers";
 import { resetWorld, serverFetch, VIDEO, world } from "./fakes";
 import { freshStore } from "./helpers";
 
-/** The build from `main`: no ad and no purchase library in it. */
+// A build without ids and keys: createAds() and createPurchases() give null (tests/providers.test.ts).
+jest.mock("@/monetization/providers", () => ({ adProvider: null, purchaseProvider: null }));
+
+/** No ad and no subscription in the build. */
 it("without a provider nothing changes, even with every switch on: the server isn't asked", async () => {
   expect([adProvider, purchaseProvider]).toEqual([null, null]);
   resetWorld();

@@ -6,8 +6,8 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { shell, SimpleShell } from "./SimpleShell";
 
-/** Gizlilik / Destek: public pages (no sign-in) that the stores and the phone app link to. */
-export function LegalPage({ page, sections, updated, children }: { page: "privacy" | "support"; sections: string[]; updated?: string; children?: ReactNode }) {
+/** Gizlilik / Destek / Kullanım koşulları: public pages (no sign-in) that the stores and the phone app link to. */
+export function LegalPage({ page, sections, updated, children }: { page: "privacy" | "support" | "terms"; sections: string[]; updated?: string; children?: ReactNode }) {
   return (
     <SimpleShell>
       <main className={shell.article}>

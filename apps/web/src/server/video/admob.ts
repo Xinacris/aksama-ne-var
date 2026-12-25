@@ -30,9 +30,10 @@ export class AdMobKeys {
 /**
  * One rewarded-ad message. Signed over the raw query up to "&signature=". Google signs every publisher's
  * messages with the same keys, so the ad unit must be ours too: otherwise anyone with an AdMob account
- * could have credits signed for our users.
+ * could have credits signed for our users. "not ours": really from Google, but nobody gets anything
+ * (another unit, or the trial message of AdMob's "Verify URL" button, which wants a 200).
  */
-export async function verifyAdMob(rawUrl: string, keys: AdMobKeys, adUnits: readonly string[]): Promise<{ transaction: string; account: string } | null> {
+export async function verifyAdMob(rawUrl: string, keys: AdMobKeys, adUnits: readonly string[]): Promise<{ transaction: string; account: string } | "not ours" | null> {
   const query = rawUrl.slice(rawUrl.indexOf("?") + 1);
   const at = query.indexOf("&signature=");
   if (at < 0 || !adUnits.length) return null;
@@ -55,7 +56,7 @@ export async function verifyAdMob(rawUrl: string, keys: AdMobKeys, adUnits: read
   if (new Set(p.keys()).size !== [...p.keys()].length) return null;
   const account = p.get("user_id") ?? "";
   const transaction = p.get("transaction_id") ?? "";
-  if (!adUnits.includes(p.get("ad_unit") ?? "") || !/^[0-9a-f]{64}$/.test(account) || !transaction || transaction.length > 200) return null;
+  if (!adUnits.includes(p.get("ad_unit") ?? "") || !/^[0-9a-f]{64}$/.test(account) || !transaction || transaction.length > 200) return "not ours";
   return { transaction, account };
 }
 
@@ -82,7 +83,7 @@ export async function handleAdMob(req: Request, deps: AdMobDeps): Promise<Respon
   try {
     const reward = await verifyAdMob(req.url, deps.keys, deps.adUnits);
     if (!reward) return new Response(null, { status: 403 });
-    await deps.credit(reward.transaction, reward.account);
+    if (reward !== "not ours") await deps.credit(reward.transaction, reward.account);
     return new Response(null, { status: 200 });
   } catch {
     // Google sends it again.

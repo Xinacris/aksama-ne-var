@@ -88,3 +88,7 @@ jest.mock("expo-notifications", () => {
     addNotificationResponseReceivedListener: jest.fn(() => ({ remove: jest.fn() })),
   };
 });
+
+// The ad and purchase libraries have no native side in Jest. Tests about them bring their own (tests/providers.test.ts).
+jest.mock("react-native-google-mobile-ads", () => ({ __esModule: true, default: jest.fn(), TestIds: { REWARDED: "test" }, AdEventType: {}, RewardedAdEventType: {}, MaxAdContentRating: {}, AdsConsentPrivacyOptionsRequirementStatus: {}, AdsConsent: { getConsentInfo: jest.fn(async () => ({})) }, RewardedAd: {} }));
+jest.mock("react-native-purchases", () => ({ __esModule: true, default: {}, PURCHASES_ERROR_CODE: {} }));

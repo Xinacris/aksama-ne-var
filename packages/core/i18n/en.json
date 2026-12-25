@@ -1620,7 +1620,7 @@
     "toApp": "Back to the app",
     "privacy": {
       "title": "Privacy",
-      "lead": "In short: your plans, list and recipes stay on your own device. No ads, tracking or analytics.",
+      "lead": "In short: your plans, list and recipes stay on your device. No tracking or analytics tools. An ad opens only if you choose to watch one.",
       "s1": {
         "title": "What stays on your device",
         "text": "Your name, the email you may enter, your household, dinner plans, shopping list, what’s at home, your picks and your own recipes are stored only on the phone or browser you use. Apart from recipe suggestions you allow, we don’t send them to our server and can’t see them."
@@ -1648,6 +1648,18 @@
       "s7": {
         "title": "When you suggest recipes",
         "text": "Only if you allow it, the name, ingredients, steps and times of recipes you write or add from a link, and the source link if there is one, reach our server as suggestions. Your name, email, household, notes and photos aren’t sent, and we don’t keep who sent it. Next to it is only a fingerprint of a random number this device made up, used to delete your suggestions when you change your mind. We may use an AI service when rewriting a suggestion in our own words. Recipes already added to the catalog stay."
+      },
+      "s8": {
+        "title": "When getting a recipe from a video",
+        "text": "If this is on in the phone app and you allow it, the description behind a YouTube, Instagram or TikTok link goes to one of the AI services above. If there is no recipe in it, the link of a public YouTube video goes to Google (Gemini), and Google reads the video; we never download videos. The recipe is kept on our server so that others asking for the same video can get it too; who asked is not written down. To keep your credits and subscription we store a hash of a random number the app made up. It has no connection to your name or email. If you delete the app, that number goes too."
+      },
+      "s9": {
+        "title": "Ads",
+        "text": "Ads are shown by Google AdMob and only run when you tap “Watch an ad”. We ask for non-personalised ads, don't use the advertising ID and don't ask to track you across other apps. Google still processes your IP address, the approximate location derived from it, technical details of your device, the ad shown and how you interact with it. Where the law requires it, a consent form comes first; you can change that in Settings."
+      },
+      "s10": {
+        "title": "Subscription",
+        "text": "The App Store or Google Play takes the payment; we never see your card. A service called RevenueCat learns from the store whether your subscription is valid and tells us. RevenueCat sees your purchase history, your country and the hash of the random number above. Our server keeps the start and end of the subscription and how many videos were read in that time."
       }
     },
     "support": {
@@ -1667,6 +1679,34 @@
       "q3": {
         "title": "The timer doesn’t ring",
         "text": "Allow the app’s notifications in the phone’s settings and check that the timer sound is on in Settings › Cooking."
+      }
+    },
+    "terms": {
+      "title": "Terms of use",
+      "lead": "The rules for getting recipes from videos and for the monthly subscription.",
+      "s1": {
+        "title": "What you get",
+        "text": "With the subscription you get recipes from YouTube, Instagram and TikTok links without ads. The number of videos that can be read in a month is on the purchase screen; recipes found in the description don't count. With ads, each ad you watch to the end gives one recipe, and it is spent only when a recipe comes out."
+      },
+      "s2": {
+        "title": "Price and renewal",
+        "text": "The price is shown by the store before you buy and includes taxes. It is charged to your Apple or Google account. The subscription renews by itself for the same period unless it is cancelled at least 24 hours before the period ends."
+      },
+      "s3": {
+        "title": "Cancelling and refunds",
+        "text": "Cancel any time under Settings › Recipe from a video › Manage subscription; it keeps working until the period ends. Deleting the app does not cancel it. Apple or Google decide on refund requests; your legal rights are not affected."
+      },
+      "s4": {
+        "title": "If you change phones",
+        "text": "With the same store account, “Restore purchases” moves your subscription to the new phone. Unused ad credits are lost when the app is deleted."
+      },
+      "s5": {
+        "title": "Recipes",
+        "text": "AI writes the recipe down and can be wrong; check ingredients, times and allergens before you cook. The video and the recipe belong to their owner; the link stays on the recipe. Keep it for your own use. We can't promise a recipe from every video."
+      },
+      "s6": {
+        "title": "Questions",
+        "text": "You can send your questions through the support page."
       }
     }
   },

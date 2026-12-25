@@ -395,13 +395,18 @@ describe("AdMob's messages", () => {
     ["signed by someone else", () => sign(query(), generateKeyPairSync("ec", { namedCurve: "P-256" }).privateKey)],
     ["changed after signing", () => sign(query()).replace("transaction_id=abc", "transaction_id=xyz")],
     ["without a signature", () => `https://x.test/api/ads/admob?${query()}`],
-    ["from another publisher's ad unit", () => sign(query({ ad_unit: "999" }))],
-    ["for no account", () => sign(query({ user_id: "me" }))],
     ["with an unknown key", () => sign(query()).replace("key_id=77", "key_id=78")],
     ["with a second transaction smuggled in", () => sign(`ad_unit=2747237135&custom_data=x&transaction_id=evil&transaction_id=abc&user_id=${ACCOUNT}`)],
   ])("a message %s gives nothing", async (_n, url) => {
     expect(await send(url())).toBe(403);
     expect(await credits()).toBe(0);
+  });
+  it.each([
+    ["from another publisher's ad unit", { ad_unit: "999" }],
+    ["for no account (AdMob's own trial message)", { user_id: "me" }],
+  ])("a real message %s is accepted, so Google stops repeating it, and gives nothing", async (_n, o) => {
+    expect(await send(sign(query(o)))).toBe(200);
+    expect(await t.sql("select 1 from aksama.ad_rewards")).toEqual([]);
   });
   it("doesn't exist until our ad units are set up, and asks to be told again when Google's keys can't be read", async () => {
     expect(await send(sign(query()), keys(), [])).toBe(404);

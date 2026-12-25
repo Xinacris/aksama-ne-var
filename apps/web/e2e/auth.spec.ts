@@ -61,10 +61,13 @@ test.describe("auth & protected routes", () => {
     await expect(page).toHaveURL(/\/giris/);
   });
 
-  test("privacy and support pages open without signing in", async ({ page }) => {
+  test("privacy, terms and support pages open without signing in", async ({ page }) => {
     await page.goto("/gizlilik");
     await expect(page.getByRole("heading", { level: 1, name: "Gizlilik" })).toBeVisible();
     await expect(page.getByText(/Google \(Gemini\)/).first()).toBeVisible();
+    await expect(page.getByRole("heading", { level: 2, name: "Reklamlar" })).toBeVisible();
+    await page.goto("/kosullar");
+    await expect(page.getByRole("heading", { level: 1, name: "Kullanım koşulları" })).toBeVisible();
     await page.goto("/destek");
     await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
   });
