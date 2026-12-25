@@ -1,3 +1,4 @@
+import { useSuggestConsent } from "@/components/SuggestConsentSheet";
 import { Stack } from "expo-router";
 import { useState } from "react";
 import Constants from "expo-constants";
@@ -50,6 +51,7 @@ export default function Settings() {
   const lang = getLocale();
   const guest = isGuest(me);
   const [consent, setConsent] = useAiConsent();
+  const [suggesting, setSuggesting] = useSuggestConsent();
 
   const lunchNote = !household
     ? ""
@@ -256,6 +258,8 @@ export default function Settings() {
         </Text>
         <OnOff label={t("ayarlar.aiReading")} on={consent === "yes"} onChange={setConsent} />
         <Text variant="small">{t("ayarlar.aiReadingNote", { names: AI_PROVIDER_NAMES })}</Text>
+        <OnOff label={t("suggest.setting")} on={suggesting} onChange={setSuggesting} />
+        <Text variant="small">{t("suggest.settingNote")}</Text>
       </Card>
 
       <Card>

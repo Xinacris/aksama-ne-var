@@ -64,7 +64,7 @@ export function geminiTaskBody(
       responseMimeType: "application/json",
       responseSchema: task.schema === RECIPE_JSON_SCHEMA ? RESPONSE_SCHEMA : toGeminiSchema(task.schema),
       temperature: 0.2,
-      maxOutputTokens: GEMINI_MAX_TOKENS,
+      maxOutputTokens: task.maxTokens ?? GEMINI_MAX_TOKENS,
       ...(thinking ? { thinkingConfig: thinking } : {}),
     },
   };

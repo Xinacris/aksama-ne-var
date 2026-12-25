@@ -27,7 +27,7 @@ export function claudeProvider(client: MessagesClient): LlmProvider {
       msg = await client.messages.create(
         {
           model: CLAUDE_MODEL,
-          max_tokens: CLAUDE_MAX_TOKENS,
+          max_tokens: task.maxTokens ?? CLAUDE_MAX_TOKENS,
           system: task.system,
           tools: [{ name: task.tool.name, description: task.tool.description, input_schema: task.schema } as Anthropic.Tool],
           tool_choice: { type: "tool", name: task.tool.name, disable_parallel_tool_use: true },

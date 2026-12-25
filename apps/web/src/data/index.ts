@@ -1,5 +1,7 @@
 import { createDataContext, type DataContext } from "@anv/core/data/context";
 import { memoryStore } from "@anv/core/data/storage";
+import { newId } from "@anv/core/lib/id";
+import { startRemote } from "@anv/core/services/remote";
 import { createBrowserBus } from "./browserBus";
 import { browserLocalStore, browserSessionStore } from "./browserStorage";
 
@@ -33,4 +35,17 @@ export function getData(): DataContext {
 
 export function setDataForTests(next: DataContext | null) {
   ctx = next;
+}
+
+/** Newly published recipes in, permitted recipe suggestions out. Returns the stop function. */
+export function startBrowserRemote(onCatalog: () => void): () => void {
+  const data = getData();
+  let store;
+  try {
+    store = browserLocalStore();
+    store.keys();
+  } catch {
+    store = memoryStore();
+  }
+  return startRemote({ ctx: data, store, fetch: (url, init) => fetch(url, init), uuid: newId, onCatalog });
 }
