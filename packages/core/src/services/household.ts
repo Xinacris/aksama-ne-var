@@ -39,6 +39,7 @@ export async function createHousehold(repos: Repos, user: User): Promise<Househo
     dinnerTime: "19:30",
     lunchAtHome: "yes",
     lunchDays: [],
+    householdSize: 1,
   });
   await repos.households.addMember({
     householdId: household.id,
@@ -81,6 +82,9 @@ export async function joinHousehold(repos: Repos, user: User, code: string): Pro
     color: MEMBER_COLORS.find((c) => !members.some((m) => m.color === c)) ?? MEMBER_COLORS[1],
     createdBy: user.id,
   });
+  // Someone new at the table: the size never stays below the people using the app here.
+  const size = look.household.householdSize ?? members.length;
+  if (size < members.length + 1) await repos.households.update(look.household.id, { householdSize: members.length + 1 });
   await repos.activity.add({
     householdId: look.household.id,
     actorId: user.id,
@@ -94,7 +98,13 @@ export async function joinHousehold(repos: Repos, user: User, code: string): Pro
 /** Leave the household. The last member leaving keeps the data dormant (no hard delete). */
 export async function leaveHousehold(repos: Repos, user: User): Promise<void> {
   const m = await repos.households.membershipOf(user.id);
-  if (m) await repos.households.removeMember(m.id);
+  if (!m) return;
+  const [household, members] = await Promise.all([repos.households.get(m.householdId), repos.households.listMembers(m.householdId)]);
+  await repos.households.removeMember(m.id);
+  // When the size was just the app's members, one fewer lives here now. Otherwise it's theirs to change.
+  if (household?.householdSize && members.length > 1 && household.householdSize === members.length) {
+    await repos.households.update(household.id, { householdSize: members.length - 1 });
+  }
 }
 
 /** Members' user rows in join order, each with its avatar color. */

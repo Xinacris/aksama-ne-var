@@ -2,7 +2,7 @@ import type { KeyValueStore } from "./storage";
 import { STORAGE_PREFIX } from "./sync";
 
 export const META_KEY = `${STORAGE_PREFIX}meta`;
-export const CURRENT_SCHEMA_VERSION = 11;
+export const CURRENT_SCHEMA_VERSION = 12;
 
 export interface Migration {
   version: number;
@@ -60,7 +60,9 @@ function platformOf(url: string): "instagram" | "youtube" | "tiktok" | "web" {
  * version 9 adds the "web" import provider and `writtenRecipeUrl` (old rows stay valid as they are);
  * version 10 makes recipes bilingual: `lang` (source language, "tr" for every existing recipe) and `translations`;
  * version 11 (Round 3.5) adds the pantry's "az kaldı" status and check time (optional) and the `pantryAnswers`
- * table, and the `tatli` plan slot: nothing to convert, every stored plan and pantry row stays valid.
+ * table, and the `tatli` plan slot: nothing to convert, every stored plan and pantry row stays valid;
+ * version 12 (Round 3.7) gives households a `householdSize`, starting from their member count. Planned
+ * evenings gain optional `eaters`, plan items `leftoverPortions`, sessions `portions`: old rows stay valid.
  */
 export const MIGRATIONS: Migration[] = [
   {
@@ -157,6 +159,16 @@ export const MIGRATIONS: Migration[] = [
     version: 11,
     description: "Pantry gains status (have | low) and checkedAt; new pantryAnswers table; plan slot 'tatli' (nothing to convert)",
     up: () => {},
+  },
+  {
+    version: 12,
+    description: "Households get a size (people eating at home), starting from their member count",
+    up: (store) => {
+      const members = readJsonArray(store, `${STORAGE_PREFIX}t:members`) ?? [];
+      mapRows(store, "households", (h) =>
+        typeof h.householdSize === "number" ? h : { ...h, householdSize: Math.min(12, Math.max(1, members.filter((m) => m?.householdId === h.id).length)) },
+      );
+    },
   },
 ];
 

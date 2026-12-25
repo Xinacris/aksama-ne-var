@@ -1505,5 +1505,40 @@
     "chosen_other": "{{count}} şey seçildi",
     "step22": "Adım 2 / 2",
     "step23": "Adım 2 / 3"
+  },
+  "scale": {
+    "approx": "yaklaşık {{time}}",
+    "batches_one": "{{count}} parti × {{time}}",
+    "batches_other": "{{count}} parti × {{time}}",
+    "batchN": "{{n}}. parti",
+    "taste": "tadına bakarak ayarla",
+    "baseAmounts": "Bu adımdaki ölçüler {{n}} kişilik tarife göre.",
+    "cue": "Olduğunu böyle anlarsın: {{cue}}"
+  },
+  "portions": {
+    "minNote_one": "Bu tarif en az {{min}} kişilik yapılır, kalanı {{count}} gün saklayabilirsin.",
+    "minNote_other": "Bu tarif en az {{min}} kişilik yapılır, kalanı {{count}} gün saklayabilirsin.",
+    "ask": "Bu yemeği kaç kişi yiyecek?",
+    "askMenu": "Bu akşam kaç kişisiniz?",
+    "people_one": "{{count}} kişi",
+    "people_other": "{{count}} kişi",
+    "onlyThis": "Yalnızca bu akşam için. Evdeki kişi sayısı değişmez.",
+    "plusLater_one": "+ {{count}} porsiyon sonraya",
+    "plusLater_other": "+ {{count}} porsiyon sonraya",
+    "extraTitle": "Fazladan gerekenler",
+    "extraSub_one": "{{count}} kişilik planlanmıştı. Başlamadan şunları da al:",
+    "extraSub_other": "{{count}} kişilik planlanmıştı. Başlamadan şunları da al:",
+    "fewer": "Bir kişi azalt",
+    "more": "Bir kişi artır",
+    "keep_one": "Yarına da kalsın ({{count}} porsiyon)",
+    "keep_other": "Yarına da kalsın ({{count}} porsiyon)",
+    "keepSub": "Biraz fazla pişer, kalanı yarının planına yazılır.",
+    "homeQ": "Evde kaç kişi yaşıyor?",
+    "homeSub": "Miktarlar ve alışveriş listesi buna göre hesaplanır. Çocuklar ve uygulamayı kullanmayanlar da sayılır.",
+    "homeMin_one": "Uygulamayı bu evde {{count}} kişi kullanıyor; sayı bundan az olamaz.",
+    "homeMin_other": "Uygulamayı bu evde {{count}} kişi kullanıyor; sayı bundan az olamaz.",
+    "boughtMore": "Bir kısmı alındı, bu kadarı eksik",
+    "importQ": "Bu tarif kaç kişilik?",
+    "importHint": "Tarifte yazmıyordu. Miktarlar bu sayıya göre ölçeklenir, kontrol eder misin?"
   }
 }

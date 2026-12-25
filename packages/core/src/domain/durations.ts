@@ -1,6 +1,6 @@
 import { t } from "../i18n";
 /**
- * Durations in Turkish recipe text: "20 dakika", "yarım saat", "10-15 dk"
+ * Durations in recipe text. Turkish: "20 dakika", "yarım saat", "10-15 dk"
  * (upper bound), "1 saat 15 dakika", "bir buçuk saat", "45 saniye".
  * Used by the cooking mode timers and the import parser.
  */
@@ -41,8 +41,40 @@ export interface FoundDuration {
   index: number;
 }
 
-/** Every duration mentioned in a step, in order. Longer than 12 hours ("bir gece") is ignored. */
+const EN_WORDS: Record<string, number> = { a: 1, an: 1, one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, twelve: 12, fifteen: 15, twenty: 20, thirty: 30, forty: 40, "forty-five": 45, fifty: 50, sixty: 60, ninety: 90, "half an": 0.5, "half a": 0.5, "a quarter of an": 0.25, "a couple of": 2 };
+const EN_NUM = `(?:\\d+(?:\\.\\d+)?|${Object.keys(EN_WORDS)
+  .sort((a, b) => b.length - a.length)
+  .join("|")})`;
+const EN_UNIT = `(hours?|hrs?|h|minutes?|mins?|seconds?|secs?)(?![\\p{L}])\\.?`;
+const EN_PATTERN = new RegExp(
+  `(?<![\\p{L}\\d.])(${EN_NUM})(?:\\s*(?:-|–|—|to|or)\\s*(${EN_NUM}))?(\\s+and a half)?(?:\\s+(?:more|extra|further))?\\s*-?\\s*${EN_UNIT}(?:\\s*(?:and\\s+)?(${EN_NUM})\\s*(?:minutes?|mins?|min)(?!\\p{L}))?`,
+  "giu",
+);
+const enNumber = (raw: string): number => EN_WORDS[raw.toLowerCase()] ?? Number(raw);
+
+/** "10-15 minutes", "1 h 15 min", "half an hour", "one and a half hours". */
+function findEnglish(text: string): FoundDuration[] {
+  const out: FoundDuration[] = [];
+  for (const m of text.matchAll(EN_PATTERN)) {
+    const [all, a, b, half, unit, tail] = m;
+    const u = unit.toLowerCase();
+    const per = u.startsWith("h") ? 3600 : u.startsWith("s") ? 1 : 60;
+    // "a minute" is a figure of speech more often than a time to set, unless something is done "for a minute".
+    if (/^an?$/i.test(a) && per !== 3600 && !/\bfor\s+$/i.test(text.slice(0, m.index))) continue;
+    let seconds = Math.round((Math.max(enNumber(a), b ? enNumber(b) : 0) + (half ? 0.5 : 0)) * per);
+    if (tail && per === 3600) seconds += Math.round(enNumber(tail) * 60);
+    if (seconds > 0 && seconds <= 12 * 3600) out.push({ seconds, text: all.trim(), index: m.index });
+  }
+  return out;
+}
+
+/** Every duration mentioned in a step (Turkish or English), in order. Longer than 12 hours ("bir gece") is ignored. */
 export function findDurations(text: string): FoundDuration[] {
+  const out = findTurkish(text);
+  return out.length ? out : findEnglish(text);
+}
+
+function findTurkish(text: string): FoundDuration[] {
   const out: FoundDuration[] = [];
   PATTERN.lastIndex = 0;
   let m: RegExpExecArray | null;

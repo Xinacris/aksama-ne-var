@@ -1505,5 +1505,40 @@
     "chosen_other": "{{count}} things picked",
     "step22": "Step 2 of 2",
     "step23": "Step 2 of 3"
+  },
+  "scale": {
+    "approx": "about {{time}}",
+    "batches_one": "{{count}} batch × {{time}}",
+    "batches_other": "{{count}} batches × {{time}}",
+    "batchN": "Batch {{n}}",
+    "taste": "adjust to taste",
+    "baseAmounts": "The amounts in this step are for the original recipe ({{n}} servings).",
+    "cue": "How to tell it's done: {{cue}}"
+  },
+  "portions": {
+    "minNote_one": "This recipe is made for at least {{min}}; the rest keeps for {{count}} day.",
+    "minNote_other": "This recipe is made for at least {{min}}; the rest keeps for {{count}} days.",
+    "ask": "How many people will eat this?",
+    "askMenu": "How many of you tonight?",
+    "people_one": "{{count}} person",
+    "people_other": "{{count}} people",
+    "onlyThis": "Just for this evening. Your household size stays the same.",
+    "plusLater_one": "+ {{count}} portion for later",
+    "plusLater_other": "+ {{count}} portions for later",
+    "extraTitle": "A bit more to get",
+    "extraSub_one": "This was planned for {{count}} person. Get these before you start:",
+    "extraSub_other": "This was planned for {{count}} people. Get these before you start:",
+    "fewer": "One person fewer",
+    "more": "One person more",
+    "keep_one": "Keep some for tomorrow ({{count}} portion)",
+    "keep_other": "Keep some for tomorrow ({{count}} portions)",
+    "keepSub": "Cooks a little extra and puts the rest on tomorrow's plan.",
+    "homeQ": "How many people live at home?",
+    "homeSub": "Amounts and the shopping list follow this. Count children and anyone who doesn't use the app.",
+    "homeMin_one": "{{count}} person uses the app in this household, so it can't go lower.",
+    "homeMin_other": "{{count}} people use the app in this household, so it can't go lower.",
+    "boughtMore": "Some is bought, this much is still missing",
+    "importQ": "How many people does this recipe serve?",
+    "importHint": "The recipe didn't say. Amounts scale from this number, so please check it."
   }
 }

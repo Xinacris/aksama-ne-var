@@ -37,6 +37,8 @@ export interface ListRow {
   manualItemId: string | null;
   checkedBy: string | null;
   checkedAt: string | null;
+  /** Ticked before the need grew (guests): this much is bought, `amounts` is what is still missing. */
+  bought?: Amount[];
 }
 
 // ───────────────────────── units ─────────────────────────
@@ -156,10 +158,10 @@ export function formatAmounts(name: string, amounts: Amount[]): string {
     .join(" + ");
 }
 
-/** Recipe-side quantity: "500 g", "1 yemek kaşığı", "3" (pieces show bare numbers as in the design). */
-export function formatIngredientQuantity(ing: Pick<Ingredient, "quantity" | "unit">, factor = 1): string {
+/** Recipe-side quantity: "500 g", "1 yemek kaşığı", "3" (pieces show bare numbers as in the design). Scaling is domain/scaling's job. */
+export function formatIngredientQuantity(ing: Pick<Ingredient, "quantity" | "unit">): string {
   if (ing.quantity === null) return "";
-  const q = ing.quantity * factor;
+  const q = ing.quantity;
   const rounded = ing.unit === "adet" ? Math.round(q * 2) / 2 : Math.round(q * 100) / 100;
   if (!ing.unit || ing.unit === "adet") return formatNumber(rounded);
   return unitAmount(rounded, ing.unit);
@@ -300,11 +302,42 @@ export function generateList(input: ListInput): ListRow[] {
   }
   for (const row of out) {
     const c = checksByKey.get(row.key);
-    if (c) {
-      row.checkedBy = c.checkedBy;
-      row.checkedAt = c.updatedAt;
+    if (!c) continue;
+    const missing = c.amounts ? stillMissing(row.name, row.amounts, c.amounts) : [];
+    if (missing.length) {
+      row.bought = c.amounts;
+      row.amounts = missing;
+      row.quantityText = formatAmounts(row.name, missing);
+      continue;
     }
+    row.checkedBy = c.checkedBy;
+    row.checkedAt = c.updatedAt;
   }
+  return out;
+}
+
+/** What the packs already bought don't cover. A pack usually has room for one more. */
+function stillMissing(name: string, need: Amount[], bought: Amount[]): Amount[] {
+  const out: Amount[] = [];
+  for (const n of need) {
+    if (n.amount === null) continue;
+    const b = bought.find((x) => x.unit === n.unit && x.amount !== null);
+    if (!b) {
+      if (bought.some((x) => x.amount === null)) continue; // ticked without a measure: it's there
+      out.push(n);
+      continue;
+    }
+    const left = n.amount - roundUpBought(name, b);
+    if (left > 1e-6) out.push({ amount: left, unit: n.unit });
+  }
+  return out;
+}
+
+/** The full need behind a row (what ticking it records). */
+export function rowNeed(row: Pick<ListRow, "amounts" | "bought">): Amount[] {
+  if (!row.bought) return row.amounts;
+  const out = row.bought.map((b) => ({ ...b }));
+  for (const a of row.amounts) addAmount(out, a);
   return out;
 }
 
@@ -361,7 +394,9 @@ const BASE_TO_UNIT: Record<string, Unit | null> = { g: "g", ml: "ml", adet: "ade
 export function planFinish(rows: ListRow[]): FinishPlan {
   const bought = rows.filter((r) => r.checkedBy);
   const pantryAdds: FinishPlan["pantryAdds"] = [];
-  for (const r of bought) {
+  // Half-bought rows (more people since): what was bought goes home, the rest stays on the list.
+  const partly = rows.filter((r) => !r.checkedBy && r.bought && !r.manualItemId).map((r) => ({ ...r, amounts: r.bought! }));
+  for (const r of [...bought, ...partly]) {
     if (r.manualItemId) continue;
     if (r.amounts.length === 0 || r.amounts.every((a) => a.amount === null)) {
       pantryAdds.push({ name: r.name, quantity: null, unit: null });
@@ -375,7 +410,7 @@ export function planFinish(rows: ListRow[]): FinishPlan {
   return {
     pantryAdds,
     manualToRemove: bought.filter((r) => r.manualItemId).map((r) => r.manualItemId!),
-    boughtCount: bought.length,
+    boughtCount: bought.length + partly.length,
   };
 }
 
@@ -415,7 +450,16 @@ export function consumePantry(pantry: PantryItem[], recipe: Recipe): { update: P
   return { update: update.filter((u) => !remove.includes(u.id)), remove };
 }
 
-/** Status of a recipe ingredient on the detail page. */
+/** Is there enough at home? Unmeasured "evde var" always counts; so does a measure that can't be compared. */
+function covers(stock: PantryItem[], ing: Pick<Ingredient, "name" | "quantity" | "unit">): boolean {
+  if (ing.quantity === null || stock.some((p) => p.quantity === null)) return true;
+  const need = toBase(ing.name, ing.quantity, ing.unit);
+  const have = stock.map((p) => toBase(p.name, p.quantity, p.unit));
+  if (have.some((h) => h.unit !== need.unit)) return true;
+  return have.reduce((s, h) => s + (h.amount ?? 0), 0) >= (need.amount ?? 0) - 1e-6;
+}
+
+/** Status of a recipe ingredient on the detail page. `ing` carries the amount for the servings cooked. */
 export type IngredientStatus = "evde" | "listede" | "eksik";
 
 export function ingredientStatus(
@@ -424,9 +468,10 @@ export function ingredientStatus(
   pantry: PantryItem[],
 ): IngredientStatus {
   if (ing.staple) return "evde";
-  if (pantry.some((p) => p.name === ing.name)) {
+  const mine = pantry.filter((p) => p.name === ing.name);
+  if (mine.length) {
     const row = rows.find((r) => r.key === ingredientKey(ing.name));
-    if (!row) return "evde";
+    if (!row) return covers(mine, ing) ? "evde" : "eksik";
   }
   const onList = rows.some((r) => (r.key === ingredientKey(ing.name) || r.name === ing.name) && !r.checkedBy);
   if (onList) return "listede";

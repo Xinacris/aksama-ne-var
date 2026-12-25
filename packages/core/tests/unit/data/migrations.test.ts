@@ -205,3 +205,22 @@ describe("v10: recipes become bilingual", () => {
     expect(recipeSchema.safeParse(r).success).toBe(true);
   });
 });
+
+describe("v12: household size", () => {
+  const h = (id: string, extra = {}) => ({ id, name: "Ev", inviteCode: `k7m2-${id.slice(0, 2)}`, dinnerTime: "19:30", createdBy: "00000000-0000-4000-8000-0000000000a1", createdAt: "2026-10-01T10:00:00.000Z", updatedAt: "2026-10-01T10:00:00.000Z", ...extra });
+  const one = "11111111-1111-4111-8111-111111111111";
+  const two = "22222222-2222-4222-8222-222222222222";
+  it("starts from the member count, keeps everything else, and leaves a size already there", () => {
+    const store = memoryStore({
+      "anv:meta": JSON.stringify({ schemaVersion: 11 }),
+      "anv:t:households": JSON.stringify([h(one), h(two), h("33333333-3333-4333-8333-333333333333", { householdSize: 5 })]),
+      "anv:t:members": JSON.stringify([{ householdId: one }, { householdId: two }, { householdId: two }]),
+      "anv:t:planItems": JSON.stringify([{ id: "p", recipeId: "menemen" }]),
+    });
+    expect(runMigrations(store).applied).toEqual([12]);
+    const rows = JSON.parse(store.getItem("anv:t:households")!);
+    expect(rows.map((r: { householdSize: number }) => r.householdSize)).toEqual([1, 2, 5]);
+    expect(rows[0].inviteCode).toBe(h(one).inviteCode);
+    expect(JSON.parse(store.getItem("anv:t:planItems")!)).toEqual([{ id: "p", recipeId: "menemen" }]);
+  });
+});

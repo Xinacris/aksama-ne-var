@@ -59,7 +59,7 @@ describe("unit conversion", () => {
     expect(formatIngredientQuantity({ quantity: 500, unit: "g" })).toBe("500 g");
     expect(formatIngredientQuantity({ quantity: 3, unit: "adet" })).toBe("3");
     expect(formatIngredientQuantity({ quantity: 1.5, unit: "su bardağı" })).toBe("1,5 su bardağı");
-    expect(formatIngredientQuantity({ quantity: 3, unit: "adet" }, 0.5)).toBe("1,5");
+    expect(formatIngredientQuantity({ quantity: 1.5, unit: "adet" })).toBe("1,5");
     expect(formatIngredientQuantity({ quantity: null, unit: null })).toBe("");
   });
 });

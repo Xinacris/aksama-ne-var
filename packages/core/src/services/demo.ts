@@ -89,6 +89,8 @@ export async function seedDemo(repos: Repos, today: string): Promise<string> {
       dinnerTime: "19:30",
       lunchAtHome: "yes",
       lunchDays: [],
+    // The demo home cooks for four, as its recipes are written.
+    householdSize: 4,
     }),
   );
   const hid = household.id;
