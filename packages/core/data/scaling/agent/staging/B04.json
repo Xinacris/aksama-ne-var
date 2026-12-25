@@ -1,0 +1,140 @@
+{
+ "fistikli-kebap": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "5": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } }
+  }
+ },
+ "sogan-kebabi": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "3": { "time": "fixed", "amounts": [ { "i": 7, "amount": 300, "unit": "ml", "tr": "300 ml", "en": "300 ml" } ] },
+   "4": { "time": "fixed", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } },
+   "5": { "time": "fixed" }
+  }
+ },
+ "kagit-kebabi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } },
+   "5": { "time": "fixed" }
+  }
+ },
+ "comlek-kebabi": {
+  "steps": {
+   "5": { "time": "mass", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } }
+  }
+ },
+ "tavuk-kanat": {
+  "steps": {
+   "2": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } }
+  }
+ },
+ "tavuk-pirzola": {
+  "steps": {
+   "2": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } }
+  }
+ },
+ "tavuk-cop-sis": {
+  "steps": {
+   "2": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } }
+  }
+ },
+ "tavuk-durum": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "3": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } }
+  }
+ },
+ "tavuk-doner": {
+  "minServings": 4,
+  "steps": {
+   "2": { "time": "fixed" },
+   "3": { "time": "mass", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } },
+   "4": { "time": "fixed" }
+  }
+ },
+ "et-doner": {
+  "minServings": 4,
+  "ingredients": { "7": "pan" },
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "mass", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } },
+   "4": { "time": "fixed" }
+  }
+ },
+ "tavuk-tantuni": {
+  "steps": {
+   "2": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "et-tantuni": {
+  "steps": {
+   "2": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "hunkar-tavuk": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "time": "fixed", "amounts": [ { "i": 2, "amount": 1, "unit": "yemek kaşığı", "tr": "1 yemek kaşığı", "en": "1 tablespoon" } ] },
+   "2": { "time": "mass", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } },
+   "3": { "time": "fixed", "amounts": [ { "i": 7, "amount": 200, "unit": "ml", "tr": "200 ml", "en": "200 ml" } ] },
+   "4": { "time": "fixed", "amounts": [ { "i": 2, "amount": 2, "unit": "yemek kaşığı", "tr": "2 yemek kaşığı", "en": "2 tablespoons" } ] }
+  }
+ },
+ "firinda-tavuk-but": {
+  "steps": {
+   "4": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } },
+   "5": { "time": "fixed" }
+  }
+ },
+ "tavuk-guvec": {
+  "steps": {
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "5": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } }
+  }
+ },
+ "tavuklu-bezelye": {
+  "steps": {
+   "4": { "time": "fixed", "keep": "one-language" },
+   "5": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } }
+  }
+ },
+ "tavuklu-nohut": {
+  "steps": {
+   "0": { "time": "fixed", "amounts": [ { "i": 1, "amount": 1, "unit": "l", "tr": "1 litre", "en": "1 litre" } ] },
+   "2": { "time": "fixed" },
+   "4": { "time": "fixed", "amounts": [ { "i": 1, "amount": 200, "unit": "ml", "tr": "200 ml", "en": "200 ml" } ] },
+   "5": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } }
+  }
+ },
+ "tavuklu-patates-yemegi": {
+  "steps": {
+   "2": { "time": "fixed" },
+   "5": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } }
+  }
+ },
+ "tavuk-haslama": {
+  "minServings": 4,
+  "steps": {
+   "1": { "time": "fixed", "amounts": [ { "i": 6, "amount": 2, "unit": "l", "tr": "2 litre", "en": "2 litres" } ] },
+   "3": { "time": "mass", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } },
+   "4": { "time": "fixed" }
+  }
+ },
+ "tavuklu-bamya": {
+  "steps": {
+   "4": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } }
+  }
+ }
+}

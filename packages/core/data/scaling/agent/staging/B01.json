@@ -1,0 +1,150 @@
+{
+ "karniyarik": {
+  "ingredients": {},
+  "steps": {
+   "2": { "keep": "one-language" },
+   "5": { "amounts": [ { "i": 1, "amount": 1, "unit": "su bardağı", "tr": "bir su bardağı", "en": "a cup" } ] },
+   "6": { "time": "mass", "cue": { "tr": "kıymanın içinde pembelik kalmayınca", "en": "no pink left in the mince" } }
+  },
+  "minServings": 4
+ },
+ "imam-bayildi": {
+  "ingredients": {},
+  "steps": {
+   "4": { "amounts": [ { "i": 7, "amount": 0.5, "unit": "su bardağı", "tr": "yarım su bardağı", "en": "half a cup" } ] },
+   "5": { "time": "mass", "cue": { "tr": "patlıcan çatalla kolayca batınca", "en": "aubergine gives easily to a fork" } }
+  },
+  "minServings": 4
+ },
+ "etli-nohut": {
+  "ingredients": {},
+  "steps": {
+   "4": { "time": "fixed", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } }
+  }
+ },
+ "taze-fasulye": {
+  "ingredients": {},
+  "steps": {
+   "2": { "time": "fixed" },
+   "3": { "amounts": [ { "i": 0, "amount": 0.5, "unit": "su bardağı", "tr": "yarım su bardağı", "en": "half a cup" } ] },
+   "4": { "time": "fixed" }
+  }
+ },
+ "tavuk-sote": {
+  "ingredients": {},
+  "steps": {
+   "1": { "time": "fixed", "cue": { "tr": "suyu çekip yüzeyi renk alınca", "en": "juices gone and surface coloured" } },
+   "2": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "patates-oturtma": {
+  "ingredients": {},
+  "steps": {
+   "2": { "keep": "per-piece" },
+   "4": { "amounts": [ { "i": 1, "amount": 1, "unit": "su bardağı", "tr": "bir su bardağı", "en": "a cup" } ] },
+   "5": { "time": "mass", "cue": { "tr": "kıymanın içinde pembelik kalmayınca", "en": "no pink left in the mince" } }
+  },
+  "minServings": 4
+ },
+ "manti": {
+  "ingredients": {},
+  "steps": {
+   "1": { "time": "fixed" }
+  }
+ },
+ "firin-makarna": {
+  "ingredients": {},
+  "steps": {
+   "0": { "time": "fixed" },
+   "4": { "time": "mass", "cue": { "tr": "ortası sertleşip üzeri kızarınca", "en": "set in the middle and golden on top" } }
+  },
+  "minServings": 4
+ },
+ "turlu": {
+  "ingredients": {},
+  "steps": {
+   "3": { "amounts": [ { "i": 0, "amount": 1, "unit": "su bardağı", "tr": "bir su bardağı", "en": "a cup" } ] },
+   "4": { "time": "fixed", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } }
+  }
+ },
+ "hunkar-begendi": {
+  "ingredients": {},
+  "steps": {
+   "1": { "time": "fixed", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } }
+  }
+ },
+ "firinda-patatesli-tavuk": {
+  "ingredients": {},
+  "steps": {
+   "2": { "amounts": [ { "i": 0, "amount": 0.5, "unit": "su bardağı", "tr": "yarım su bardağı", "en": "half a cup" } ] },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } }
+  }
+ },
+ "sulu-kofte": {
+  "ingredients": {},
+  "steps": {
+   "1": { "amounts": [ { "i": 0, "amount": 6, "unit": "su bardağı", "tr": "6 su bardağı", "en": "6 cups" } ] },
+   "3": { "time": "fixed", "cue": { "tr": "köftenin içinde pembelik kalmayınca", "en": "no pink left in the meatballs" } }
+  }
+ },
+ "etli-biber-dolmasi": {
+  "ingredients": {},
+  "steps": {
+   "1": { "keep": "one-language" },
+   "3": { "amounts": [ { "i": 1, "amount": 2, "unit": "su bardağı", "tr": "2 su bardağı", "en": "2 cups" } ] },
+   "4": { "time": "fixed", "cue": { "tr": "kıymanın içinde pembelik kalmayınca", "en": "no pink left in the mince" } }
+  }
+ },
+ "kiymali-ispanak": {
+  "ingredients": {},
+  "steps": {
+   "2": { "time": "fixed" },
+   "3": { "amounts": [ { "i": 0, "amount": 0.5, "unit": "su bardağı", "tr": "yarım su bardağı", "en": "half a cup" } ] },
+   "4": { "time": "fixed", "cue": { "tr": "kıymanın içinde pembelik kalmayınca", "en": "no pink left in the mince" } }
+  }
+ },
+ "zeytinyagli-pirasa": {
+  "ingredients": {},
+  "steps": {
+   "3": { "amounts": [ { "i": 0, "amount": 1, "unit": "su bardağı", "tr": "bir su bardağı", "en": "a cup" } ] },
+   "4": { "time": "fixed" }
+  }
+ },
+ "etli-bezelye": {
+  "ingredients": {},
+  "steps": {
+   "1": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } }
+  }
+ },
+ "barbunya-pilaki": {
+  "ingredients": {},
+  "steps": {
+   "0": { "time": "fixed" },
+   "3": { "time": "fixed" }
+  }
+ },
+ "yesil-mercimek-yemegi": {
+  "ingredients": { "6": "linear" },
+  "steps": {
+   "0": { "time": "fixed" },
+   "3": { "time": "fixed" }
+  }
+ },
+ "patlican-musakka": {
+  "ingredients": {},
+  "steps": {
+   "3": { "amounts": [ { "i": 1, "amount": 1, "unit": "su bardağı", "tr": "bir su bardağı", "en": "a cup" } ] },
+   "4": { "time": "mass", "cue": { "tr": "kıymanın içinde pembelik kalmayınca", "en": "no pink left in the mince" } }
+  },
+  "minServings": 4
+ },
+ "tas-kebabi": {
+  "ingredients": {},
+  "steps": {
+   "3": { "time": "fixed", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } }
+  }
+ }
+}
