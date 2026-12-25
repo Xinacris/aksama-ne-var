@@ -6,7 +6,7 @@ import { PantryQuickAdd } from "@/components/Pantry";
 import { askReminderPermission } from "@/reminders/notifications";
 import { useApp } from "@/store";
 import { useTheme } from "@/theme";
-import { Button, Screen, Text } from "@/ui";
+import { BottomBar, Button, Screen, Text } from "@/ui";
 
 /** Onboarding: "Evde neler var?" — a few taps, or skip. Last step for a partner who joined. */
 export default function PantryStep() {
@@ -38,22 +38,21 @@ export default function PantryStep() {
 
   return (
     <View style={{ flex: 1, backgroundColor: colors.bg }}>
-      <Screen header>
+      <Screen header tab>
         <Text variant="meta" weight="semibold">
           {t(last ? "onbPantry.step22" : "onbPantry.step23")}
         </Text>
         <Text variant="title">{t("onbPantry.title")}</Text>
         <Text color={colors.ink2}>{t("onbPantry.lead")}</Text>
         <PantryQuickAdd isOn={(n) => chosen.includes(n)} onToggle={toggle} onAdd={(n) => !chosen.includes(n) && setPicked([...chosen, n])} />
-        <View style={{ height: 140 }} />
       </Screen>
-      <View style={{ position: "absolute", left: 0, right: 0, bottom: 0, padding: 16, paddingBottom: 32, backgroundColor: colors.surface, borderTopWidth: 1, borderTopColor: colors.line, gap: 8 }}>
+      <BottomBar>
         <Text variant="meta" accessibilityLiveRegion="polite">
           {t("onbPantry.chosen", { count: chosen.length })}
         </Text>
         <Button title={t(last ? "onbPantry.letsStart" : "onbPantry.continue")} icon="arrowRight" busy={busy} onPress={() => next(true)} testID="pantry-continue" />
         <Button title={t("onbPantry.skip")} variant="ghost" disabled={busy} onPress={() => next(false)} />
-      </View>
+      </BottomBar>
     </View>
   );
 }

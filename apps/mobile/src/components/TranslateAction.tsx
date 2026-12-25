@@ -6,6 +6,8 @@ import { hasLocaleText } from "@anv/core/domain/recipeText";
 import { getLocale } from "@anv/core/i18n";
 import { requestTranslation, translateAvailable, type FetchLike } from "@anv/core/services/translate";
 import { API_URL } from "@/api";
+import { AiConsentSheet } from "@/components/AiConsentSheet";
+import { useAiConsent } from "@/import/aiConsent";
 import { useApp } from "@/store";
 import { useTheme } from "@/theme";
 import { Button, Text } from "@/ui";
@@ -19,6 +21,8 @@ export function TranslateAction({ raw }: { raw: Recipe }) {
   const setNotice = useApp((x) => x.setNotice);
   const [available, setAvailable] = useState(false);
   const [busy, setBusy] = useState(false);
+  const [consent, setConsent] = useAiConsent();
+  const [ask, setAsk] = useState(false);
   const locale = getLocale();
   const needed = raw.householdId !== null && !hasLocaleText(raw, locale);
   useEffect(() => {
@@ -29,6 +33,15 @@ export function TranslateAction({ raw }: { raw: Recipe }) {
       alive = false;
     };
   }, [needed]);
+  async function translate() {
+    setBusy(true);
+    const out = await requestTranslation(fetch as unknown as FetchLike, API_URL, raw, locale, household?.id ?? "");
+    if (out.ok) {
+      await saveTranslation(raw.id, locale, out.translation);
+      setNotice({ kind: "info", text: t("translate.done") });
+    } else setNotice({ kind: "error", text: out.error ?? t("translate.failed") });
+    setBusy(false);
+  }
   if (!needed || !available) return null;
   return (
     <View style={{ backgroundColor: colors.surface2, borderRadius: 18, padding: 12, gap: 8 }}>
@@ -38,14 +51,17 @@ export function TranslateAction({ raw }: { raw: Recipe }) {
         size="sm"
         variant="soft"
         busy={busy}
-        onPress={async () => {
-          setBusy(true);
-          const out = await requestTranslation(fetch as unknown as FetchLike, API_URL, raw, locale, household?.id ?? "");
-          if (out.ok) {
-            await saveTranslation(raw.id, locale, out.translation);
-            setNotice({ kind: "info", text: t("translate.done") });
-          } else setNotice({ kind: "error", text: out.error ?? t("translate.failed") });
-          setBusy(false);
+        onPress={() => (consent === "yes" ? void translate() : setAsk(true))}
+      />
+      <AiConsentSheet
+        visible={ask}
+        declineLabel={t("ai.cancel")}
+        onClose={() => setAsk(false)}
+        onAnswer={(allowed) => {
+          setAsk(false);
+          if (!allowed) return;
+          setConsent(true);
+          void translate();
         }}
       />
     </View>

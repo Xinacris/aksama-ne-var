@@ -33,7 +33,7 @@ export default function Week() {
 
   return (
     <View style={{ flex: 1, backgroundColor: colors.bg }}>
-      <Screen header>
+      <Screen header tab>
         <TabHeader
           eyebrow={eyebrow}
           title={week.range}
@@ -184,7 +184,7 @@ function DayCard({
                 ? t("week.emptyOk")
                 : "";
   return (
-    <Card style={{ opacity: day.isPast ? 0.7 : 1, borderColor: day.isToday ? colors.tomato : colors.line, borderWidth: day.isToday ? 1.5 : 1 }}>
+    <Card style={{ opacity: day.isPast ? 0.85 : 1, borderColor: day.isToday ? colors.tomato : colors.line, borderWidth: day.isToday ? 1.5 : 1 }}>
       <Row style={{ justifyContent: "space-between", flexWrap: "nowrap" }}>
         <View style={{ flex: 1 }}>
           <Text variant="h3">{full}</Text>
@@ -202,7 +202,8 @@ function DayCard({
           {day.returnedNames.length > 0 && <Text variant="meta">{t("week.returned", { dishes: day.returnedNames.join(", ").toLocaleLowerCase(intlTag()) })}</Text>}
         </View>
       ) : (
-        SLOTS.map((slot) => {
+        // A finished day keeps its main dish row and what was on the table; today stays near the top.
+        SLOTS.filter((slot) => !day.isPast || slot === "ana" || day.menu[slot]).map((slot) => {
           const cell = day.menu[slot];
           return (
             <View key={slot} style={{ flexDirection: "row", alignItems: "center", gap: 10, borderTopWidth: 1, borderTopColor: colors.line, minHeight: touchTarget }}>

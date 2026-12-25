@@ -133,6 +133,8 @@ export interface Repos {
   activity: ActivityRepo;
   imports: ImportLogRepo;
   cooking: CookingRepo;
+  /** Remove a person; when nobody is left in their household, everything of that household too. */
+  deleteAccount(userId: string): Promise<void>;
   /** Remove every stored row (Ayarlar › Tüm verileri sıfırla). */
   resetAll(): Promise<void>;
   /** Dump all tables for export. */

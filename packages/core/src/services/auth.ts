@@ -4,6 +4,7 @@ import type { Repos } from "../data/repos";
 import type { SessionStore } from "../data/session";
 import type { User } from "../data/models";
 import { hashPassword, randomSalt, verifyPassword } from "../lib/crypto";
+import { newId } from "../lib/id";
 import { AppError } from "./errors";
 
 export const signUpSchema = z.object({
@@ -40,6 +41,27 @@ export async function signUp(repos: Repos, session: SessionStore, input: SignUpI
     avatarInitial: initialOf(name),
     passwordSalt: salt,
     passwordHash: await hashPassword(password, salt),
+    onboarded: false,
+  });
+  session.set(user.id);
+  return user;
+}
+
+/** Someone using the app without an account: no email or password was ever asked. `.invalid` can't be a real address. */
+const GUEST_DOMAIN = "@misafir.invalid";
+export const isGuest = (user: Pick<User, "email"> | null | undefined): boolean => !!user?.email.endsWith(GUEST_DOMAIN);
+
+/** "Hesapsız başla": straight into onboarding. The name can be set later in Ayarlar. */
+export async function startAsGuest(repos: Repos, session: SessionStore): Promise<User> {
+  const name = t("auth.guestName");
+  const salt = randomSalt();
+  const user = await repos.auth.createUser({
+    email: `${newId()}${GUEST_DOMAIN}`,
+    name,
+    avatarInitial: initialOf(name),
+    passwordSalt: salt,
+    // Nobody signs in with this: a random secret, thrown away.
+    passwordHash: await hashPassword(randomSalt() + randomSalt(), salt),
     onboarded: false,
   });
   session.set(user.id);

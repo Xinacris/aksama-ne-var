@@ -6,6 +6,7 @@ import { hasLocaleText } from "@anv/core/domain/recipeText";
 import { getLocale, t } from "@anv/core/i18n";
 import { requestTranslation, translateAvailable, type FetchLike } from "@anv/core/services/translate";
 import { useApp } from "@/store/app";
+import { AiConsentDialog, useAiConsent } from "./AiConsent";
 import { Button } from "./ui/Button";
 import s from "@/app/(app)/tarif/[id]/page.module.css";
 
@@ -19,6 +20,8 @@ export function TranslateAction({ raw }: { raw: Recipe }) {
   const setNotice = useApp((x) => x.setNotice);
   const [available, setAvailable] = useState(false);
   const [busy, setBusy] = useState(false);
+  const [consent, setConsent] = useAiConsent();
+  const [ask, setAsk] = useState(false);
   const locale = getLocale();
   const needed = raw.householdId !== null && !hasLocaleText(raw, locale);
 
@@ -31,6 +34,16 @@ export function TranslateAction({ raw }: { raw: Recipe }) {
     };
   }, [needed]);
 
+  async function translate() {
+    setBusy(true);
+    const out = await requestTranslation(fetch as unknown as FetchLike, "", raw, locale, household?.id ?? "");
+    if (out.ok) {
+      await saveTranslation(raw.id, locale, out.translation);
+      setNotice({ kind: "info", text: t("translate.done") });
+    } else setNotice({ kind: "error", text: out.error ?? t("translate.failed") });
+    setBusy(false);
+  }
+
   if (!needed || !available) return null;
   return (
     <div className={s.translate} role="note">
@@ -39,18 +52,21 @@ export function TranslateAction({ raw }: { raw: Recipe }) {
         size="sm"
         variant="soft"
         disabled={busy}
-        onClick={async () => {
-          setBusy(true);
-          const out = await requestTranslation(fetch as unknown as FetchLike, "", raw, locale, household?.id ?? "");
-          if (out.ok) {
-            await saveTranslation(raw.id, locale, out.translation);
-            setNotice({ kind: "info", text: t("translate.done") });
-          } else setNotice({ kind: "error", text: out.error ?? t("translate.failed") });
-          setBusy(false);
-        }}
+        onClick={() => (consent === "yes" ? void translate() : setAsk(true))}
       >
         {busy ? t("translate.working") : t("translate.action")}
       </Button>
+      <AiConsentDialog
+        open={ask}
+        declineLabel={t("ai.cancel")}
+        onClose={() => setAsk(false)}
+        onAnswer={(allowed) => {
+          setAsk(false);
+          if (!allowed) return;
+          setConsent(true);
+          void translate();
+        }}
+      />
     </div>
   );
 }

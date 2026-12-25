@@ -2,12 +2,15 @@ import {
   PANTRY_DISMISSED_KEY,
   PANTRY_NOTIFIED_KEY,
   addToIdSet,
+  readAiConsent,
   readIdSet,
   readReminderSettings,
   readTimerSound,
   takeAlarmHint,
+  writeAiConsent,
   writeReminderSettings,
   writeTimerSound,
+  type AiConsent,
 } from "@anv/core/lib/devicePrefs";
 import type { ReminderSettings } from "@anv/core/domain/pantryReminders";
 import { THEME_STORAGE_KEY, type ThemePreference } from "@anv/core/lib/theme";
@@ -73,6 +76,13 @@ export const preferences = {
   },
   markPantryNotified(id: string): void {
     addToIdSet(local(), PANTRY_NOTIFIED_KEY, id);
+  },
+  /** May recipe text go to an AI service? null = not asked yet. */
+  getAiConsent(): AiConsent {
+    return readAiConsent(local());
+  },
+  setAiConsent(allowed: boolean): void {
+    writeAiConsent(local(), allowed);
   },
   /** True once per browser: the "notifications are off" hint. */
   takeAlarmHint(): boolean {

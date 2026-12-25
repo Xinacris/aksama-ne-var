@@ -266,6 +266,23 @@ export class KeyValueAdapter implements Repos {
     remove: async (id) => void this.tables.cookingSessions.remove((c) => c.id === id),
   };
 
+  async deleteAccount(userId: string): Promise<void> {
+    const mine = this.tables.members.all().filter((m) => m.userId === userId);
+    this.tables.members.remove((m) => m.userId === userId);
+    for (const { householdId } of mine) {
+      if (this.tables.members.all().some((m) => m.householdId === householdId)) {
+        // The other person keeps the household; what is personal goes.
+        this.tables.swipes.remove((s) => s.householdId === householdId && s.userId === userId);
+        this.tables.activity.remove((a) => a.householdId === householdId && a.actorId === userId);
+        continue;
+      }
+      const { users: _users, households, ...rest } = this.tables;
+      for (const table of Object.values(rest) as { remove(p: (r: { householdId?: string | null }) => boolean): unknown }[]) table.remove((r) => r.householdId === householdId);
+      households.remove((h) => h.id === householdId);
+    }
+    this.tables.users.remove((u) => u.id === userId);
+  }
+
   async resetAll(): Promise<void> {
     for (const k of this.opts.store.keys()) {
       if (k.startsWith(STORAGE_PREFIX) && k !== META_KEY) this.opts.store.removeItem(k);

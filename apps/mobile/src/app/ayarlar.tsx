@@ -1,11 +1,14 @@
 import { Stack } from "expo-router";
 import { useState } from "react";
-import { View } from "react-native";
+import Constants from "expo-constants";
+import { Linking, View } from "react-native";
 import { useTranslation } from "react-i18next";
 import type { Household } from "@anv/core/data/models";
 import { toIsoDate, weekdayName } from "@anv/core/domain/dates";
 import { importUsageText } from "@anv/core/domain/import/usage";
 import { householdSizeOf, livesAlone, MAX_HOUSEHOLD_SIZE } from "@anv/core/domain/portions";
+import { isGuest } from "@anv/core/services/auth";
+import { AI_PROVIDER_NAMES } from "@anv/core/lib/devicePrefs";
 import { getLocale, listJoin, LOCALES } from "@anv/core/i18n";
 import { now } from "@anv/core/lib/clock";
 import type { ThemePreference } from "@anv/core/lib/theme";
@@ -13,6 +16,8 @@ import { useTimerKind, useTimerSound } from "@/alarm/prefs";
 import { askReminderPermission } from "@/reminders/notifications";
 import { useReminderSettings } from "@/reminders/prefs";
 import { useMobileData } from "@/boot";
+import { useAiConsent } from "@/import/aiConsent";
+import { PRIVACY_URL, SUPPORT_URL } from "@/links";
 import { ServingsStepper } from "@/components/Portions";
 import { usePeople } from "@/hooks/usePeople";
 import { useSetLanguage } from "@/i18n";
@@ -28,7 +33,7 @@ const WEEKDAYS = [1, 2, 3, 4, 5, 6, 0];
 /** Ayarlar: profile, household (invite code, dinner time, lunch), language, theme, import usage, sync note, data. */
 export default function Settings() {
   const { t } = useTranslation();
-  const { colors, preference, setPreference } = useTheme();
+  const { preference, setPreference } = useTheme();
   const data = useMobileData();
   const setLanguage = useSetLanguage(data?.store ?? null);
   const st = useApp();
@@ -40,9 +45,11 @@ export default function Settings() {
   const { people } = usePeople();
   const [name, setName] = useState(me?.name ?? "");
   const [dinner, setDinner] = useState(household?.dinnerTime ?? "19:30");
-  const [confirm, setConfirm] = useState<"leave" | "reset" | null>(null);
+  const [confirm, setConfirm] = useState<"leave" | "reset" | "account" | null>(null);
   const size = householdSizeOf(household, members.length);
   const lang = getLocale();
+  const guest = isGuest(me);
+  const [consent, setConsent] = useAiConsent();
 
   const lunchNote = !household
     ? ""
@@ -72,9 +79,29 @@ export default function Settings() {
               st.setNotice({ kind: "info", text: t("ayarlar.profileSaved") });
             }}
           />
-          <Button title={t("ayarlar.logOut")} size="sm" variant="secondary" onPress={() => st.logOut()} />
+          {/* Without an account there is no way back in, so nothing to log out of. */}
+          {!guest && <Button title={t("ayarlar.logOut")} size="sm" variant="secondary" onPress={() => st.logOut()} />}
         </Row>
-        <Text variant="small">{me?.email}</Text>
+        <Text variant="small">{guest ? t("ayarlar.guest") : me?.email}</Text>
+        {confirm === "account" ? (
+          <View style={{ gap: 8 }}>
+            <Text variant="bodySmall" accessibilityLiveRegion="polite">{t("ayarlar.deleteAccountText")}</Text>
+            <Row>
+              <Button
+                title={t("ayarlar.deleteAccountYes")}
+                size="sm"
+                testID="delete-account-yes"
+                onPress={async () => {
+                  await st.deleteAccount();
+                  st.setNotice({ kind: "info", text: t("ayarlar.accountDeleted") });
+                }}
+              />
+              <Button title={t("form.bulk.cancel")} size="sm" variant="secondary" onPress={() => setConfirm(null)} />
+            </Row>
+          </View>
+        ) : (
+          <Button title={t(guest ? "ayarlar.deleteAccountGuest" : "ayarlar.deleteAccount")} variant="ghost" size="sm" testID="delete-account" onPress={() => setConfirm("account")} />
+        )}
       </Card>
 
       <Card tone="sand" style={{ borderWidth: 0 }}>
@@ -111,7 +138,7 @@ export default function Settings() {
               size="sm"
               variant="soft"
               onPress={async () => {
-                if (!/^\d{2}:\d{2}$/.test(dinner)) return;
+                if (!/^([01]\d|2[0-3]):[0-5]\d$/.test(dinner)) return st.setNotice({ kind: "error", text: t("ayarlar.dinnerBad") });
                 await st.setDinnerTime(dinner);
                 st.setNotice({ kind: "info", text: t("ayarlar.dinnerSaved", { time: dinner }) });
               }}
@@ -227,6 +254,8 @@ export default function Settings() {
         <Text variant="bodySmall" accessibilityLiveRegion="polite">
           {importUsageText(importLog, toIsoDate(now()).slice(0, 7))}
         </Text>
+        <OnOff label={t("ayarlar.aiReading")} on={consent === "yes"} onChange={setConsent} />
+        <Text variant="small">{t("ayarlar.aiReadingNote", { names: AI_PROVIDER_NAMES })}</Text>
       </Card>
 
       <Card>
@@ -246,7 +275,14 @@ export default function Settings() {
           <Button title={t("ayarlar.reset")} variant="ghost" size="sm" onPress={() => setConfirm("reset")} />
         )}
       </Card>
-      <View style={{ height: 8, backgroundColor: colors.bg }} />
+      <Card>
+        <Text variant="h3">{t("ayarlar.about")}</Text>
+        <Row>
+          <Button title={t("ayarlar.privacy")} size="sm" variant="soft" onPress={() => void Linking.openURL(PRIVACY_URL)} />
+          <Button title={t("ayarlar.support")} size="sm" variant="soft" onPress={() => void Linking.openURL(SUPPORT_URL)} />
+        </Row>
+        <Text variant="small">{t("app.name")} · {Constants.expoConfig?.version}</Text>
+      </Card>
     </Screen>
   );
 }

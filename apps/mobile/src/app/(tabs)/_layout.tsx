@@ -23,6 +23,9 @@ export default function TabLayout() {
     <Tabs
       screenOptions={{
         headerShown: false,
+        tabBarHideOnKeyboard: true,
+        // Five labels share one row; like the system's own tab bar they do not grow with the text size.
+        tabBarAllowFontScaling: false,
         tabBarActiveTintColor: colors.tomato,
         tabBarInactiveTintColor: colors.ink2,
         tabBarStyle: { backgroundColor: colors.surface, borderTopColor: colors.line },

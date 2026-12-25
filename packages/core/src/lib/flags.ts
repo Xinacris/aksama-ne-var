@@ -4,12 +4,12 @@
  */
 
 /**
- * Sign-in provider buttons on the welcome screens (Google, Apple, e-posta): UI only, shown as
- * "Yakında" until real accounts exist. On unless the env says 0 / false / off / no.
+ * Sign-in provider buttons on the welcome screens (Google, Apple, e-posta): UI only, not connected
+ * to anything yet, so hidden (stores refuse dead buttons). On only when the env says 1 / true / on / yes.
  * Web: NEXT_PUBLIC_AUTH_PROVIDERS_UI · phone: EXPO_PUBLIC_AUTH_PROVIDERS_UI.
  */
 export function authProvidersUi(raw: string | undefined): boolean {
-  return !/^(0|false|off|no)$/i.test((raw ?? "").trim());
+  return /^(1|true|on|yes)$/i.test((raw ?? "").trim());
 }
 
 export const AUTH_PROVIDERS = ["google", "apple", "email"] as const;

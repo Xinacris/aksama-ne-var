@@ -87,7 +87,8 @@ Spec: PROMPT-v2.2.md. Continue from the first unchecked M-item.
 - [x] Core: `domain/scaling.ts`, `domain/portions.ts`, `domain/cookingView.ts`, defaults per pantryKey, migration v12, unrounded list sums, batch timers, English durations.
 - [x] Web and phone: people stepper on the recipe page, tonight's menu, the day sheet and before cooking; the extra to get when more people come; mid-cooking change; step notes (batches, doneness cue, whose amounts); "Yarına da kalsın"; settings and onboarding size; Seçtiklerim for one person; servings question on import.
 - [x] Placement / pantry test timeout root-caused and fixed (cold Jest cache, see DECISIONS).
+- [x] Merged `6abbb67`, deployed, live site 200. Checks: core 500, web 209, mobile 84, e2e 108 passed / 18 skipped, expo-doctor 21/21, iOS + Android exports.
 
 ## In progress
 
-- Phase 1: full checks, then merge.
+- Phase 2, branch `round-3.7/phase-2-mobile-design`: screens checked and fixed, issues #11–#23 filed, `docs/APP-STORE.md` written. Next: full checks, merge, close the issues.

@@ -108,7 +108,7 @@ export default function MatchScreen() {
 
   return (
     <View style={{ flex: 1, backgroundColor: colors.bg }}>
-      <Screen header>
+      <Screen header tab>
         <TabHeader eyebrow={t("eslesme.context", { evening: eveningLabel(date, today), slot: SLOT_LABEL[slot].toLocaleLowerCase(intlTag()) })} title={t("eslesme.title")} />
         <Row style={{ justifyContent: "space-between" }}>
           <Button title={chooser ? t("form.bulk.cancel") : t("eslesme.chooser")} variant="ghost" size="sm" icon="calendar" onPress={() => setChooser((v) => !v)} />

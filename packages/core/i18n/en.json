@@ -228,7 +228,7 @@
     "yourName": "Your name",
     "email": "Email",
     "password": "Password",
-    "passwordHint": "At least 6 characters. This is a demo: your password stays only in this browser, hashed.",
+    "passwordHint": "At least 6 characters. Your password stays only in this browser, scrambled.",
     "preparing": "Setting up…",
     "signingIn": "Signing in…",
     "signIn": "Sign in",
@@ -239,11 +239,14 @@
       "soon": "Soon",
       "soonLabel": "{{name}} (coming soon)",
       "region": "Sign in with an account",
-      "note": "Accounts are coming soon; for now everything stays on this device."
+      "note": "Accounts aren’t connected yet; for now everything stays on this device."
     },
     "continueLocal": "Continue without signing in",
     "continueLocalNote": "Create a profile on this device; your plan and list stay here.",
-    "thisDevice": "Use your profile on this device"
+    "thisDevice": "Use your profile on this device",
+    "guestName": "Me",
+    "guestStart": "Start without an account",
+    "guestNote": "No email or password needed. Everything stays on this device."
   },
   "household": {
     "invite": "Shall we decide what’s for dinner together? Join my household with this link:\n{{link}}",
@@ -1128,7 +1131,7 @@
     "languageNote": "Recipes show in this language when they have a translation.",
     "import": "Recipes from links",
     "data": "Data",
-    "dataNote": "This is a demo: everything stays in this browser only. Passwords are stored hashed, but that isn’t real security.",
+    "dataNote": "Everything stays only in this browser. Clearing the browser’s data removes it too.",
     "loadDemo": "Load demo data",
     "export": "Export as JSON",
     "activity": "Household activity",
@@ -1158,7 +1161,19 @@
     "browserNotifOff": "Off: reminders show inside the app, at the top.",
     "browserNotifNone": "This browser can’t show notifications; reminders show inside the app.",
     "leaveText_solo": "If you leave, the plan, list and picks stay with this household; you can set up a new one or join another.",
-    "inviteSolo": "Moving in with someone, or want to decide together? You can invite them. Your plans and picks stay."
+    "inviteSolo": "Moving in with someone, or want to decide together? You can invite them. Your plans and picks stay.",
+    "guest": "You’re using the app without an account; everything stays on this device.",
+    "deleteAccount": "Delete my account",
+    "deleteAccountGuest": "Delete my data",
+    "deleteAccountText": "Your profile is deleted. If nobody else is in the household, its plans, list, recipes and picks are deleted too. This can’t be undone.",
+    "deleteAccountYes": "Yes, delete",
+    "accountDeleted": "Your account and data were deleted.",
+    "dinnerBad": "Please write the time like 19:30.",
+    "about": "About",
+    "privacy": "Privacy",
+    "support": "Support and contact",
+    "aiReading": "AI may read recipes",
+    "aiReadingNote": "When on, the text of a recipe you import or translate goes to one of these services: {{names}}. Your name and email never do. When off, we read the text in a simpler way."
   },
   "language": {
     "tr": "Türkçe",
@@ -1180,15 +1195,15 @@
       "join": "Join",
       "inviteTitle": "Decide together",
       "inviteLead": "Your partner or housemate joins with this code.",
-      "syncSoon": "Sync is coming soon: for now everything stays on this phone and two phones don’t see each other. The code works for a second account on the same phone.",
+      "syncSoon": "Data stays on this phone; two phones don’t see each other. The code works for joining with a second account on the same phone.",
       "start": "Let’s start"
     },
     "sync": {
-      "title": "Sync is coming soon",
-      "text": "For now everything stays on this phone, and two phones don’t see each other. Once shared accounts arrive, the plan, list and matches will update for both of you at once."
+      "title": "Data stays on this phone",
+      "text": "The plan, list and matches stay only on this phone; two phones don’t see each other."
     },
     "data": {
-      "note": "This is a demo: everything stays on this phone only. Passwords are stored hashed, but that isn’t real security.",
+      "note": "Everything stays only on this phone. Deleting the app removes it too.",
       "resetText": "Every account, household, plan and list on this phone is deleted. This can’t be undone."
     },
     "inviteCode": "Invite code: {{code}}",
@@ -1197,6 +1212,10 @@
       "moveTo": "To which evening?",
       "swapWith": "Swaps with {{dish}}",
       "dayOptions": "Day options"
+    },
+    "welcome": {
+      "title": "Let’s work out what’s for dinner",
+      "lead": "Plan your evenings, get the list ready, cook step by step."
     }
   },
   "unitCount": {
@@ -1497,7 +1516,7 @@
     "lead": "What’s at home stays off the list, and dishes you can make with it come first.",
     "addTitle": "Add",
     "search": "Search or type an ingredient",
-    "searchPlaceholder": "e.g. onion, chickpeas, homemade paste",
+    "searchPlaceholder": "e.g. onion, chickpeas, feta",
     "addFree": "Add “{{name}}”",
     "common": "Common things",
     "emptyTitle": "We don’t know what’s at home yet",
@@ -1588,5 +1607,63 @@
     "importQ": "How many people does this recipe serve?",
     "importHint": "The recipe didn't say. Amounts scale from this number, so please check it.",
     "midCook": "Amounts and the steps you haven’t started update; a running timer is left alone."
+  },
+  "ai": {
+    "askTitle": "May AI read the recipe?",
+    "askText": "For a better draft, the recipe’s text is sent to one of these services: {{names}}. Your name, email and plans are not sent. You can change this in Settings any time.",
+    "allow": "Allow",
+    "without": "Continue without AI",
+    "cancel": "Cancel"
+  },
+  "legal": {
+    "updated": "Last updated: {{date}}",
+    "toApp": "Back to the app",
+    "privacy": {
+      "title": "Privacy",
+      "lead": "In short: your plans, list and recipes stay on your own device. No ads, tracking or analytics.",
+      "s1": {
+        "title": "What stays on your device",
+        "text": "Your name, the email you may enter, your household, dinner plans, shopping list, what’s at home, your picks and your own recipes are stored only on the phone or browser you use. We don’t send them to our server and can’t see them."
+      },
+      "s2": {
+        "title": "When you add a recipe from a link or text",
+        "text": "The link and text you paste go to our server to make a draft. The server reads the public information of the linked page; it doesn’t download videos. We don’t keep the text or the draft. For the daily limit, your household’s random number or your IP address is held briefly in the server’s memory."
+      },
+      "s3": {
+        "title": "AI",
+        "text": "Only if you allow it, the text of a recipe you add or translate is sent to one of these services: {{names}}. Your name, email and plans are not sent. You can take the permission back in Settings; the text is then read in a simpler way and translation is off."
+      },
+      "s4": {
+        "title": "Photos and notifications",
+        "text": "When reading a recipe from screenshots, the app only sees the images you choose; the text is read on your phone and the images never leave it. Timer and pantry reminders are prepared on your phone."
+      },
+      "s5": {
+        "title": "Deleting",
+        "text": "You can delete your account and data in Settings › Profile. Removing the app or clearing the browser’s data also deletes everything on the device."
+      },
+      "s6": {
+        "title": "Questions",
+        "text": "You can send questions about privacy through the support page."
+      }
+    },
+    "support": {
+      "title": "Support",
+      "lead": "If something isn’t working or you have an idea, write to us; we read it and get back to you.",
+      "email": "Send an email",
+      "issues": "Report on GitHub",
+      "issuesNote": "Reports on GitHub are public; please don’t include personal information.",
+      "q1": {
+        "title": "Where is my data?",
+        "text": "On the device you use. There is no sync between devices."
+      },
+      "q2": {
+        "title": "How do I delete my account?",
+        "text": "Settings › Profile › Delete my account. Without an account, the same place says “Delete my data”."
+      },
+      "q3": {
+        "title": "The timer doesn’t ring",
+        "text": "Allow the app’s notifications in the phone’s settings and check that the timer sound is on in Settings › Cooking."
+      }
+    }
   }
 }

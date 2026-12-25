@@ -262,3 +262,35 @@ describe("Evde ne var? (Round 3.5)", () => {
     });
   });
 });
+
+describe("without an account, and leaving (Round 3.7)", () => {
+  it("a guest can use everything; deleting removes the person and the whole household", async () => {
+    const me = await appStore.getState().startAsGuest();
+    expect(me.email).toMatch(/@misafir\.invalid$/);
+    await appStore.getState().createHousehold();
+    await appStore.getState().addToPlan({ date: "2026-10-12", slot: "ana", recipeId: id("İzmir köfte"), source: "manual" });
+    await appStore.getState().refresh();
+    expect(appStore.getState().planItems).toHaveLength(1);
+
+    await appStore.getState().deleteAccount();
+    expect(appStore.getState().status).toBe("anon");
+    const left = await d.repos.exportAll();
+    for (const [table, rows] of Object.entries(left)) expect(rows, table).toEqual([]);
+  });
+
+  it("when someone else lives there, only the person goes: the household keeps its plan", async () => {
+    await signUpWithHousehold("Ali", "ali@ornek.com");
+    const code = appStore.getState().household!.inviteCode;
+    await appStore.getState().addToPlan({ date: "2026-10-12", slot: "ana", recipeId: id("İzmir köfte"), source: "manual" });
+    appStore.getState().logOut();
+    await appStore.getState().signUp({ name: "Zeynep", email: "zeynep@ornek.com", password: "123456" });
+    await appStore.getState().joinHousehold(code);
+    await appStore.getState().deleteAccount();
+
+    await expect(appStore.getState().logIn({ email: "zeynep@ornek.com", password: "123456" })).rejects.toThrow();
+    await appStore.getState().logIn({ email: "ali@ornek.com", password: "123456" });
+    await appStore.getState().refresh();
+    expect(appStore.getState().people.map((p) => p.name)).toEqual(["Ali"]);
+    expect(appStore.getState().planItems).toHaveLength(1);
+  });
+});

@@ -56,7 +56,7 @@ function deps(env: TranslateDeps["env"], geminiFetch?: ReturnType<typeof vi.fn>,
 }
 
 const post = (body: unknown, headers: Record<string, string> = {}) =>
-  new Request("http://localhost/api/translate", { method: "POST", body: JSON.stringify(body), headers: { "content-type": "application/json", ...headers } });
+  new Request("http://localhost/api/translate", { method: "POST", body: JSON.stringify({ ai: true, ...(body as object) }), headers: { "content-type": "application/json", ...headers } });
 
 describe("translation task and validation", () => {
   it("asks for the target language and lines up steps and prep labels", () => {
@@ -161,7 +161,7 @@ describe("import in other languages", () => {
       geminiFetch,
       limiter: new DailyLimiter(30),
     }) as HandlerDeps;
-  const importPost = (body: unknown) => new Request("http://localhost/api/import", { method: "POST", body: JSON.stringify(body), headers: { "content-type": "application/json" } });
+  const importPost = (body: unknown) => new Request("http://localhost/api/import", { method: "POST", body: JSON.stringify({ ai: true, ...(body as object) }), headers: { "content-type": "application/json" } });
   const ITALIAN = "Pasta al pomodoro\nIngredienti:\n200 g di spaghetti\n4 pomodori maturi\nOlio d'oliva\nCuocere la pasta in acqua salata.\nSaltare con il sugo.";
 
   it("the prompt asks for the draft in the user's language and the source language code", () => {

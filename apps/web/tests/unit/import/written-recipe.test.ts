@@ -43,7 +43,8 @@ function deps(over: Partial<HandlerDeps> = {}, gemini?: ReturnType<typeof vi.fn>
   } satisfies HandlerDeps;
 }
 
-const post = (body: unknown) => new Request("http://localhost/api/import", { method: "POST", body: JSON.stringify(body), headers: { "content-type": "application/json" } });
+/** The person said yes to AI reading (the default here; "no consent" has its own tests). */
+const post = (body: unknown) => new Request("http://localhost/api/import", { method: "POST", body: JSON.stringify({ ai: true, ...(body as object) }), headers: { "content-type": "application/json" } });
 
 let warn: ReturnType<typeof vi.spyOn>;
 beforeEach(() => {

@@ -7,8 +7,12 @@ import { extractUrl } from "@anv/core/domain/import/detect";
 import type { ImportProvider, ImportResult } from "@anv/core/domain/import/types";
 import { getLocale } from "@anv/core/i18n";
 import { keepSource, sourceCredit, toRecipeDraft } from "@anv/core/services/importDraft";
+import type { AiConsent } from "@anv/core/lib/devicePrefs";
+import { translateAvailable, type FetchLike } from "@anv/core/services/translate";
 import type { RecipeDraft } from "@anv/core/services/recipeForm";
-import { postJson } from "@/api";
+import { AiConsentSheet } from "@/components/AiConsentSheet";
+import { useAiConsent } from "@/import/aiConsent";
+import { API_URL, postJson } from "@/api";
 import { RecipeForm } from "@/components/RecipeForm";
 import { readCaptionFromScreenshots, screenshotReadingAvailable } from "@/import/screenshots";
 import { useApp } from "@/store";
@@ -40,18 +44,26 @@ export default function ImportRecipe() {
   const [result, setResult] = useState<ImportResult | null>(null);
   const [draft, setDraft] = useState<RecipeDraft | null>(null);
   const [attempt, setAttempt] = useState(0);
+  const [consent, setConsent] = useAiConsent();
+  const [ask, setAsk] = useState<{ caption: string; ocr: boolean } | null>(null);
   const auto = useRef(false);
   const lastTags = useRef("");
 
-  async function run(caption: string = text, ocr: boolean = fromOcr && !!caption.trim()) {
+  async function run(caption: string = text, ocr: boolean = fromOcr && !!caption.trim(), allowed: AiConsent = consent) {
     if (!url.trim() && !caption.trim()) {
       setError(t("import.needLink"));
       return;
     }
     setBusy(true);
     setError(null);
+    // Before the first text goes to an AI service: ask, naming who gets it (only when the server has one).
+    if (allowed === null && (await translateAvailable(fetch as unknown as FetchLike, API_URL))) {
+      setBusy(false);
+      setAsk({ caption, ocr });
+      return;
+    }
     try {
-      const res = await postJson<ApiResponse>("/api/import", { url: url.trim(), text: caption.trim(), householdId: household?.id ?? "", locale: getLocale(), ...(ocr ? { textOrigin: "ocr" } : {}) });
+      const res = await postJson<ApiResponse>("/api/import", { url: url.trim(), text: caption.trim(), householdId: household?.id ?? "", locale: getLocale(), ai: allowed === "yes", ...(ocr ? { textOrigin: "ocr" } : {}) });
       const body = res.body;
       if (!res.ok || body.error) {
         setError(body.error ?? t("import.failed"));
@@ -214,6 +226,16 @@ export default function ImportRecipe() {
       )}
       <Button title={busy ? t("import.working") : t("import.go")} size="lg" busy={busy} onPress={() => void run()} />
       <Text variant="small">{t("import.note")}</Text>
+      <AiConsentSheet
+        visible={!!ask}
+        onClose={() => setAsk(null)}
+        onAnswer={(allowed) => {
+          const next = ask;
+          setAsk(null);
+          setConsent(allowed);
+          if (next) void run(next.caption, next.ocr, allowed ? "yes" : "no");
+        }}
+      />
     </Screen>
   );
 }

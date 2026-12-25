@@ -1,4 +1,11 @@
 {
-  "ios": { "CFBundleDisplayName": "Akşama ne var?", "CFBundleName": "Akşama ne var?", "NSAlarmKitUsageDescription": "Pişirme zamanlayıcıların süre dolunca telefonun alarmı gibi çalsın diye; sessiz modda ve kilit ekranında da." },
-  "android": { "app_name": "Akşama ne var?" }
+  "ios": {
+    "CFBundleDisplayName": "Akşama ne var?",
+    "CFBundleName": "Akşama ne var?",
+    "NSAlarmKitUsageDescription": "Pişirme zamanlayıcıların süre dolunca telefonun alarmı gibi çalsın diye; sessiz modda ve kilit ekranında da.",
+    "NSPhotoLibraryUsageDescription": "Seçtiğin ekran görüntüsündeki tarif metni telefonunda okunur; fotoğraf hiçbir yere gönderilmez."
+  },
+  "android": {
+    "app_name": "Akşama ne var?"
+  }
 }

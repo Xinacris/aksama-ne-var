@@ -13,6 +13,8 @@ export type Lang = keyof typeof LANG_NAME;
 
 export const translationRequestSchema = z.object({
   householdId: z.string().max(100).optional().default(""),
+  /** The person allowed sending the text to an AI service; there is no translation without it. */
+  ai: z.literal(true),
   from: z.enum(["tr", "en"]),
   to: z.enum(["tr", "en"]),
   recipe: z.object({

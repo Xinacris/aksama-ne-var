@@ -23,10 +23,10 @@ repositories, migrations, store and copy as the web (`packages/core`); data live
    ```
 
    (Expo may offer to install `@expo/ngrok` once; no account is needed.)
-4. In the app: **Örnek evle dene · Ali ve Zeynep** (sample household), or create a local account.
+4. In the app: **Örnek evle dene · Ali ve Zeynep** (sample household), **Hesapsız başla**, or create a local account.
 
 Import and translation call the web app's API (`EXPO_PUBLIC_API_URL`, default
-`https://aksama-ne-var.vercel.app`). When the server has no LLM key, `/api/translate` reports
+`https://aksama-ne-var.mustafalieren.tr`). When the server has no LLM key, `/api/translate` reports
 itself unavailable and the phone hides "Çevir / Translate".
 To use a local web server instead: `EXPO_PUBLIC_API_URL=http://<computer-ip>:3000 npm run mobile`
 (with `npm run dev` running).
@@ -52,9 +52,9 @@ To use a local web server instead: `EXPO_PUBLIC_API_URL=http://<computer-ip>:300
 ## What doesn't (yet)
 
 - **Sync between devices.** Two phones (or a phone and a browser) don't see each other; Ayarlar says
-  "Eşitleme yakında". Comes with the Supabase round (`docs/SUPABASE_MIGRATION.md`).
+  "Veriler bu telefonda". Comes with the Supabase round (`docs/SUPABASE_MIGRATION.md`).
 - **Push notifications** for prep reminders (reminders show inside the app).
-- **Store builds** (EAS) and real icons/splash artwork.
+- **Store builds** (EAS): the config is ready, see `docs/APP-STORE.md`.
 
 ## Timer alarm
 

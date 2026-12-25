@@ -52,7 +52,7 @@ test("the tab title and description follow English (#8)", async ({ browser }) =>
   const page = await ctx.newPage();
   await page.goto("/giris");
   await expect(page).toHaveTitle("What’s for dinner?");
-  await page.getByRole("link", { name: "Continue without signing in" }).click();
+  await page.getByRole("link", { name: "Create account" }).click();
   await expect(page).toHaveURL(/\/kayit/);
   await expect(page).toHaveTitle("What’s for dinner?");
   await expect(page.locator('meta[name="description"]')).toHaveAttribute("content", /Decide dinner together/);

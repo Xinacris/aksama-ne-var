@@ -228,7 +228,7 @@
     "yourName": "Adın",
     "email": "E-posta",
     "password": "Şifre",
-    "passwordHint": "En az 6 karakter. Bu bir demo; şifren yalnızca bu tarayıcıda, karıştırılmış olarak durur.",
+    "passwordHint": "En az 6 karakter. Şifren yalnızca bu tarayıcıda, karıştırılmış olarak durur.",
     "preparing": "Hazırlanıyor…",
     "signingIn": "Giriliyor…",
     "signIn": "Giriş yap",
@@ -239,11 +239,14 @@
       "soon": "Yakında",
       "soonLabel": "{{name}} (yakında)",
       "region": "Hesapla giriş",
-      "note": "Hesaplar yakında geliyor; şimdilik her şey bu cihazda durur."
+      "note": "Hesaplar henüz bağlı değil; şimdilik her şey bu cihazda durur."
     },
     "continueLocal": "Giriş yapmadan devam et",
     "continueLocalNote": "Bu cihazda bir profil oluştur; plan ve liste burada durur.",
-    "thisDevice": "Bu cihazdaki profilinle gir"
+    "thisDevice": "Bu cihazdaki profilinle gir",
+    "guestName": "Ben",
+    "guestStart": "Hesapsız başla",
+    "guestNote": "E-posta ya da şifre gerekmez. Her şey bu cihazda durur."
   },
   "household": {
     "invite": "Akşama ne yiyeceğimize birlikte karar verelim mi? Bu linkle evime katıl:\n{{link}}",
@@ -1128,7 +1131,7 @@
     "languageNote": "Tarifler, varsa bu dildeki çevirisiyle görünür.",
     "import": "Linkten tarif",
     "data": "Veri",
-    "dataNote": "Bu bir demo: her şey yalnızca bu tarayıcıda durur. Şifreler karıştırılarak saklanır ama bu gerçek bir güvenlik sağlamaz.",
+    "dataNote": "Her şey yalnızca bu tarayıcıda durur. Tarayıcı verilerini silersen buradakiler de gider.",
     "loadDemo": "Demo verisini yükle",
     "export": "JSON olarak dışa aktar",
     "activity": "Ev hareketleri",
@@ -1158,7 +1161,19 @@
     "browserNotifOff": "Kapalı: hatırlatmalar uygulamanın içinde, üstte görünür.",
     "browserNotifNone": "Bu tarayıcı bildirim göstermiyor; hatırlatmalar uygulamanın içinde görünür.",
     "leaveText_solo": "Evden ayrılırsan plan, liste ve seçtiklerin bu evde kalır; yeni bir ev kurabilir ya da başka bir eve katılabilirsin.",
-    "inviteSolo": "Biriyle yaşamaya başlarsan ya da birlikte karar vermek istersen davet edebilirsin. Planların ve seçtiklerin kalır."
+    "inviteSolo": "Biriyle yaşamaya başlarsan ya da birlikte karar vermek istersen davet edebilirsin. Planların ve seçtiklerin kalır.",
+    "guest": "Hesapsız kullanıyorsun; her şey bu cihazda durur.",
+    "deleteAccount": "Hesabımı sil",
+    "deleteAccountGuest": "Verilerimi sil",
+    "deleteAccountText": "Profilin silinir. Evde senden başka kimse yoksa planlar, liste, tarifler ve seçimler de silinir. Geri alınamaz.",
+    "deleteAccountYes": "Evet, sil",
+    "accountDeleted": "Hesabın ve verilerin silindi.",
+    "dinnerBad": "Saati 19:30 gibi yazar mısın?",
+    "about": "Hakkında",
+    "privacy": "Gizlilik",
+    "support": "Destek ve iletişim",
+    "aiReading": "Tarifleri yapay zekâ okuyabilir",
+    "aiReadingNote": "Açıksa içe aktardığın ya da çevirdiğin tarifin metni şu hizmetlerden birine gider: {{names}}. Adın ve e-postan gitmez. Kapalıyken metni basitçe okuruz."
   },
   "language": {
     "tr": "Türkçe",
@@ -1180,15 +1195,15 @@
       "join": "Katıl",
       "inviteTitle": "Birlikte karar verin",
       "inviteLead": "Eşin ya da ev arkadaşın bu kodla katılır.",
-      "syncSoon": "Eşitleme yakında: şimdilik veriler bu telefonda durur, iki telefon birbirini görmez. Kod, aynı telefonda ikinci bir hesapla katılmak için çalışır.",
+      "syncSoon": "Veriler bu telefonda durur, iki telefon birbirini görmez. Kod, aynı telefonda ikinci bir hesapla katılmak için çalışır.",
       "start": "Başlayalım"
     },
     "sync": {
-      "title": "Eşitleme yakında",
-      "text": "Şimdilik her şey bu telefonda durur; iki telefon birbirini görmez. Ortak hesaplar geldiğinde plan, liste ve eşleşmeler ikinizde aynı anda güncellenecek."
+      "title": "Veriler bu telefonda",
+      "text": "Plan, liste ve eşleşmeler yalnızca bu telefonda durur; iki telefon birbirini görmez."
     },
     "data": {
-      "note": "Bu bir demo: her şey yalnızca bu telefonda durur. Şifreler karıştırılarak saklanır ama bu gerçek bir güvenlik sağlamaz.",
+      "note": "Her şey yalnızca bu telefonda durur. Uygulamayı silersen buradakiler de gider.",
       "resetText": "Bu telefondaki bütün hesaplar, evler, planlar ve listeler silinir. Geri alınamaz."
     },
     "inviteCode": "Davet kodu: {{code}}",
@@ -1197,6 +1212,10 @@
       "moveTo": "Hangi akşama?",
       "swapWith": "{{dish}} ile yer değiştirir",
       "dayOptions": "Gün seçenekleri"
+    },
+    "welcome": {
+      "title": "Akşama ne var, birlikte bulalım",
+      "lead": "Akşamları planla, listen hazır olsun, adım adım pişir."
     }
   },
   "unitCount": {
@@ -1497,7 +1516,7 @@
     "lead": "Evdekileri listeye yazmayız; evdekilerle yapılabilen yemekleri öne çıkarırız.",
     "addTitle": "Ekle",
     "search": "Malzeme ara ya da yaz",
-    "searchPlaceholder": "ör. soğan, nohut, annemin salçası",
+    "searchPlaceholder": "ör. soğan, nohut, salça",
     "addFree": "“{{name}}” ekle",
     "common": "Sık olanlar",
     "emptyTitle": "Evde ne var, henüz bilmiyoruz",
@@ -1588,5 +1607,63 @@
     "importQ": "Bu tarif kaç kişilik?",
     "importHint": "Tarifte yazmıyordu. Miktarlar bu sayıya göre ölçeklenir, kontrol eder misin?",
     "midCook": "Miktarlar ve henüz başlamadığın adımlar güncellenir; çalışan zamanlayıcıya dokunulmaz."
+  },
+  "ai": {
+    "askTitle": "Tarifi yapay zekâ okusun mu?",
+    "askText": "Daha iyi bir taslak için tarifin metni şu hizmetlerden birine gönderilir: {{names}}. Adın, e-postan ve planların gönderilmez. Ayarlar’dan istediğin zaman değiştirebilirsin.",
+    "allow": "İzin ver",
+    "without": "Yapay zekâ olmadan devam et",
+    "cancel": "Vazgeç"
+  },
+  "legal": {
+    "updated": "Son güncelleme: {{date}}",
+    "toApp": "Uygulamaya dön",
+    "privacy": {
+      "title": "Gizlilik",
+      "lead": "Kısaca: planların, listen ve tariflerin kendi cihazında durur. Reklam, izleme ve analiz aracı yok.",
+      "s1": {
+        "title": "Cihazında duranlar",
+        "text": "Adın, istersen girdiğin e-posta, ev bilgilerin, akşam planların, alışveriş listen, evde olanlar, seçtiklerin ve kendi tariflerin yalnızca kullandığın telefonda ya da tarayıcıda saklanır. Bunları sunucumuza göndermiyoruz ve göremeyiz."
+      },
+      "s2": {
+        "title": "Linkten ya da metinden tarif eklerken",
+        "text": "Yapıştırdığın link ve metin, taslağı çıkarmak için sunucumuza gelir. Sunucu linkteki sayfanın herkese açık bilgisini okur; video indirmez. Metni ve taslağı saklamayız. Günlük sınır için evinin rastgele numarası ya da IP adresin sunucunun belleğinde kısa süre tutulur."
+      },
+      "s3": {
+        "title": "Yapay zekâ",
+        "text": "Yalnızca izin verirsen, eklediğin ya da çevirdiğin tarifin metni şu hizmetlerden birine gönderilir: {{names}}. Adın, e-postan ve planların gönderilmez. İzni Ayarlar’dan geri alabilirsin; o zaman metin daha basit bir yöntemle okunur ve çeviri kapanır."
+      },
+      "s4": {
+        "title": "Fotoğraflar ve bildirimler",
+        "text": "Ekran görüntüsünden tarif okurken yalnızca seçtiğin görüntülere bakılır; yazı telefonunda okunur ve görüntüler telefondan çıkmaz. Zamanlayıcı ve mutfak hatırlatmaları telefonunda hazırlanır."
+      },
+      "s5": {
+        "title": "Silme",
+        "text": "Ayarlar › Profil bölümünden hesabını ve verilerini silebilirsin. Uygulamayı kaldırmak ya da tarayıcı verilerini temizlemek de cihazdaki her şeyi siler."
+      },
+      "s6": {
+        "title": "Sorular",
+        "text": "Gizlilikle ilgili sorularını destek sayfasından iletebilirsin."
+      }
+    },
+    "support": {
+      "title": "Destek",
+      "lead": "Bir şey çalışmıyorsa ya da bir fikrin varsa yaz; okuyup dönüyoruz.",
+      "email": "E-posta gönder",
+      "issues": "GitHub’da bildir",
+      "issuesNote": "GitHub’daki bildirimler herkese açıktır; kişisel bilgi yazma.",
+      "q1": {
+        "title": "Verilerim nerede?",
+        "text": "Kullandığın cihazda. İki cihaz arasında eşitleme yok."
+      },
+      "q2": {
+        "title": "Hesabımı nasıl silerim?",
+        "text": "Ayarlar › Profil › Hesabımı sil. Hesapsız kullanıyorsan aynı yerde “Verilerimi sil” yazar."
+      },
+      "q3": {
+        "title": "Zamanlayıcı çalmıyor",
+        "text": "Telefon ayarlarından uygulamanın bildirimlerine izin ver ve Ayarlar › Pişirme bölümünde zamanlayıcı sesinin açık olduğuna bak."
+      }
+    }
   }
 }

@@ -78,10 +78,10 @@ describe("Pişirme modu", () => {
 });
 
 describe("Ayarlar", () => {
-  it("says sync is coming, switches language and theme, shows the import usage line", async () => {
+  it("says where the data is, switches language and theme, shows the import usage line", async () => {
     await freshStore({ demo: true });
     await render(<Settings />);
-    expect(screen.getByText("Eşitleme yakında")).toBeTruthy();
+    expect(screen.getByText("Veriler bu telefonda")).toBeTruthy();
     expect(screen.getByText(/Bu ay/)).toBeTruthy();
     await fireEvent.press(screen.getByRole("button", { name: "English" }));
     expect(getLocale()).toBe("en");

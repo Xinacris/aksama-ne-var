@@ -15,6 +15,7 @@ COPY --from=deps /repo/node_modules ./node_modules
 COPY --from=deps /repo/apps/web/node_modules* ./apps/web/node_modules
 COPY . .
 ARG NEXT_PUBLIC_AUTH_PROVIDERS_UI
+ARG NEXT_PUBLIC_SUPPORT_EMAIL
 RUN npm run build -w @anv/web
 
 FROM node:24-alpine AS run

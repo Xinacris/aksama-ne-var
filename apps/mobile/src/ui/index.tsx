@@ -20,6 +20,7 @@ import {
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { fonts, radius, space, touchTarget, type as typeScale } from "@anv/core/design/tokens";
 import type { IconName } from "@anv/core/design/icons";
+import { useKeyboardPadding } from "../hooks/useKeyboardPadding";
 import { useTheme } from "../theme";
 import { Icon } from "./Icon";
 
@@ -51,7 +52,8 @@ export function Text({
   const base: TextStyle = {
     fontFamily: family,
     fontSize: scale.size,
-    lineHeight: scale.line,
+    // The web's line heights cut the tails of Young Serif (ş, g) on phones.
+    lineHeight: serif ? Math.max(scale.line, Math.round(scale.size * 1.36)) : scale.line,
     color: color ?? (variant === "meta" || variant === "small" ? colors.ink2 : variant === "eyebrow" ? colors.tomato : colors.ink),
     ...(variant === "eyebrow" ? { letterSpacing: scale.letterSpacing, textTransform: "uppercase" } : {}),
   };
@@ -103,6 +105,8 @@ export function Button({
         {
           minHeight: height,
           paddingHorizontal: size === "sm" ? space.lg : space.xl,
+          // Text that wraps (large type) keeps off the edge.
+          paddingVertical: space.xs,
           borderRadius: radius.pill,
           backgroundColor: bg,
           borderWidth: variant === "secondary" ? 1.5 : 0,
@@ -117,7 +121,7 @@ export function Button({
       ]}
     >
       {busy ? <ActivityIndicator color={fg} /> : icon ? <Icon name={icon} size={18} color={fg} /> : null}
-      <Text variant={size === "sm" ? "bodySmall" : "body"} weight="bold" color={fg} numberOfLines={singleLine ? 1 : undefined}>
+      <Text variant={size === "sm" ? "bodySmall" : "body"} weight="bold" color={fg} numberOfLines={singleLine ? 1 : undefined} style={{ flexShrink: 1, textAlign: "center" }}>
         {title}
       </Text>
     </Pressable>
@@ -159,13 +163,26 @@ export function Card({ children, style, tone = "surface" }: { children: ReactNod
   );
 }
 
-/** Scrolling screen body on the app background, with the bottom safe area. */
+/** Room kept free above a sticky bottom bar. */
+export function useBarPadding() {
+  return Math.max(useSafeAreaInsets().bottom, space.lg) + space.sm;
+}
+
+/** The bar with a screen's main action, fixed at the bottom within thumb reach, above the home indicator. */
+export function BottomBar({ children, style }: { children: ReactNode; style?: StyleProp<ViewStyle> }) {
+  const { colors } = useTheme();
+  const paddingBottom = useBarPadding();
+  return <View style={[{ padding: space.lg, paddingBottom, backgroundColor: colors.surface, borderTopWidth: 1, borderTopColor: colors.line, gap: space.sm }, style]}>{children}</View>;
+}
+
+/** Scrolling screen body on the app background, with the bottom safe area. Fields stay above the keyboard. */
 export function Screen({
   children,
   scroll = true,
   padded = true,
   style,
   header,
+  tab,
 }: {
   children: ReactNode;
   scroll?: boolean;
@@ -173,15 +190,20 @@ export function Screen({
   style?: StyleProp<ViewStyle>;
   /** Top safe area for screens without a native header (tabs). */
   header?: boolean;
+  /** Inside the tab bar, which already covers the bottom safe area. */
+  tab?: boolean;
 }) {
   const { colors } = useTheme();
   const insets = useSafeAreaInsets();
-  const content: ViewStyle = { padding: padded ? space.lg : 0, paddingTop: (header ? insets.top : 0) + (padded ? space.lg : 0), gap: space.lg, paddingBottom: space.xxxl };
-  if (!scroll) return <View style={[{ flex: 1, backgroundColor: colors.bg }, content, style]}>{children}</View>;
+  const keyboard = useKeyboardPadding();
+  const content: ViewStyle = { padding: padded ? space.lg : 0, gap: space.lg, paddingBottom: space.xxxl + (tab ? 0 : insets.bottom) };
+  if (!scroll) return <View style={[{ flex: 1, backgroundColor: colors.bg }, content, header && { paddingTop: insets.top + (padded ? space.lg : 0) }, style]}>{children}</View>;
   return (
-    <ScrollView style={{ flex: 1, backgroundColor: colors.bg }} contentContainerStyle={[content, style]} keyboardShouldPersistTaps="handled">
-      {children}
-    </ScrollView>
+    <View style={{ flex: 1, backgroundColor: colors.bg, paddingTop: header ? insets.top : 0, paddingBottom: keyboard }}>
+      <ScrollView style={{ flex: 1 }} contentContainerStyle={[content, style]} keyboardShouldPersistTaps="handled" automaticallyAdjustKeyboardInsets>
+        {children}
+      </ScrollView>
+    </View>
   );
 }
 
@@ -260,6 +282,9 @@ export const Field = forwardRef<TextInput, TextInputProps & { label: string; hin
             placeholderTextColor={colors.ink2}
             keyboardAppearance={scheme}
             multiline={multiline}
+            // One line stays one line, also for a long placeholder at large text.
+            numberOfLines={multiline ? undefined : 1}
+            maxFontSizeMultiplier={1.6}
             style={[
               { flex: 1, color: colors.ink, fontFamily: fonts.sans, fontSize: 16, paddingVertical: multiline ? 14 : 0, minHeight: multiline ? 96 : 50, textAlignVertical: multiline ? "top" : "center" },
               style,
@@ -302,17 +327,20 @@ export function EmptyState({ title, text, children, icon = "emptyPlate" }: { tit
 export function Sheet({ visible, onClose, title, children, closeLabel }: { visible: boolean; onClose: () => void; title: string; children: ReactNode; closeLabel: string }) {
   const { colors } = useTheme();
   const insets = useSafeAreaInsets();
+  const keyboard = useKeyboardPadding();
   return (
-    <Modal visible={visible} transparent animationType="slide" onRequestClose={onClose} statusBarTranslucent>
-      <KeyboardAvoidingView behavior={Platform.OS === "ios" ? "padding" : undefined} style={{ flex: 1 }}>
+    <Modal visible={visible} transparent animationType="slide" onRequestClose={onClose} statusBarTranslucent navigationBarTranslucent>
+      <KeyboardAvoidingView behavior={Platform.OS === "ios" ? "padding" : undefined} style={{ flex: 1, paddingBottom: keyboard }}>
         <Pressable style={[StyleSheet.absoluteFill, { backgroundColor: "rgba(27,22,18,0.45)" }]} onPress={onClose} accessibilityLabel={closeLabel} accessibilityRole="button" />
         <View style={{ flex: 1 }} pointerEvents="box-none" />
         <View
           accessibilityViewIsModal
           style={{ backgroundColor: colors.bg, borderTopLeftRadius: radius.sheet, borderTopRightRadius: radius.sheet, padding: space.xl, paddingBottom: space.xl + insets.bottom, gap: space.lg, maxHeight: "88%" }}
         >
-          <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between" }}>
-            <Text variant="h2">{title}</Text>
+          <View style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: space.md }}>
+            <Text variant="h2" style={{ flex: 1 }}>
+              {title}
+            </Text>
             <IconButton icon="close" label={closeLabel} onPress={onClose} filled />
           </View>
           <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={{ gap: space.lg }}>

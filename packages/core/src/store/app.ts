@@ -163,8 +163,12 @@ export interface AppState extends AppData {
   setNotice(n: Notice | null): void;
 
   signUp(input: auth.SignUpInput): Promise<User>;
+  /** "Hesapsız başla": no email, no password. */
+  startAsGuest(): Promise<User>;
   logIn(input: { email: string; password: string }): Promise<User>;
   logOut(): void;
+  /** "Hesabımı sil": the person, and their household's data when nobody else is in it. */
+  deleteAccount(): Promise<void>;
   updateProfile(patch: { name?: string; avatarInitial?: string; locale?: "tr" | "en" }): Promise<void>;
 
   lookupInvite(code: string): Promise<InviteInfo>;
@@ -603,6 +607,11 @@ export const appStore = createStore<AppState>()((set, get) => {
       startPresence();
       return u;
     },
+    async startAsGuest() {
+      const u = await run(() => auth.startAsGuest(ctx().repos, ctx().session), { rethrow: true });
+      startPresence();
+      return u;
+    },
     async logIn(input) {
       const u = await run(() => auth.logIn(ctx().repos, ctx().session, input), { rethrow: true });
       await doRollover();
@@ -614,6 +623,12 @@ export const appStore = createStore<AppState>()((set, get) => {
       if (me) ctx().bus.publish({ kind: "leave", userId: me.id, origin: ctx().bus.tabId });
       auth.logOut(ctx().session);
       set({ ...EMPTY, me: null, status: "anon", presence: {} });
+    },
+    async deleteAccount() {
+      const me = get().me;
+      if (!me) return;
+      await run(() => ctx().repos.deleteAccount(me.id), { refresh: false, rethrow: true });
+      get().logOut();
     },
     async updateProfile(patch) {
       const me = get().me;

@@ -37,6 +37,8 @@ export async function requestTranslation(
 ): Promise<{ ok: true; translation: RecipeTranslation } | { ok: false; error: string | null }> {
   const body = {
     householdId,
+    // Callers ask first (lib/devicePrefs AI_CONSENT_KEY).
+    ai: true,
     from: raw.lang ?? "tr",
     to,
     recipe: translationPayload(raw, (n) => !!catalogEntry(n)),

@@ -51,7 +51,8 @@ function deps(env: HandlerDeps["env"], gemini: Mock = vi.fn(async () => geminiOk
   };
 }
 
-const post = (body: unknown) => new Request("http://localhost/api/import", { method: "POST", body: JSON.stringify(body), headers: { "content-type": "application/json" } });
+/** The person said yes to AI reading (the default here; "no consent" has its own tests). */
+const post = (body: unknown) => new Request("http://localhost/api/import", { method: "POST", body: JSON.stringify({ ai: true, ...(body as object) }), headers: { "content-type": "application/json" } });
 const run = async (d: ReturnType<typeof deps>, body: unknown = { url: TIKTOK, householdId: "ev-ali-zeynep" }) => (await handleImport(post(body), d)).json();
 
 let warn: ReturnType<typeof vi.spyOn>;
@@ -59,6 +60,17 @@ beforeEach(() => {
   warn = vi.spyOn(console, "warn").mockImplementation(() => {});
 });
 afterEach(() => warn.mockRestore());
+
+describe("AI needs the person's permission", () => {
+  it.each([{ ai: false }, { ai: undefined }])("without it no provider is called; the rules still make a draft (%o)", async (consent) => {
+    const d = deps({ GEMINI_API_KEY: "g", ANTHROPIC_API_KEY: "a" });
+    const body = await run(d, { url: TIKTOK, householdId: "ev", ...consent });
+    expect(d.gemini).not.toHaveBeenCalled();
+    expect(d.create).not.toHaveBeenCalled();
+    expect(body.provider).toBe("rules");
+    expect(body.draft).toBeTruthy();
+  });
+});
 
 describe("provider selection", () => {
   const names = (env: HandlerDeps["env"]) => providersFromEnv(env, deps(env)).map((p) => p.name);
@@ -332,7 +344,7 @@ describe("privacy", () => {
     const d = deps({ GEMINI_API_KEY: "g" });
     const req = new Request("http://localhost/api/import", {
       method: "POST",
-      body: JSON.stringify({ url: TIKTOK, householdId: "ev-ali-zeynep-42" }),
+      body: JSON.stringify({ url: TIKTOK, householdId: "ev-ali-zeynep-42", ai: true }),
       headers: { "content-type": "application/json", cookie: "anv_session=ali@demo.ev", "x-forwarded-for": "203.0.113.9" },
     });
     await handleImport(req, d);

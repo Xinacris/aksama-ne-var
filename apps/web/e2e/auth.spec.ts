@@ -38,19 +38,34 @@ test.describe("auth & protected routes", () => {
     await expect(page).toHaveURL(/\/bugun/);
   });
 
-  test("Google / Apple / e-posta are shown as Yakında and do nothing; the local flow continues (Round 3.5)", async ({ page }) => {
+  test("no unconnected provider buttons; Hesapsız başla goes straight to setup, and the data can be deleted (Round 3.7)", async ({ page }) => {
     await page.goto("/giris");
-    const providers = page.getByTestId("auth-providers");
-    for (const name of ["Google ile giriş yap (yakında)", "Apple ile giriş yap (yakında)", "E-posta ile giriş yap (yakında)"]) {
-      const b = providers.getByRole("button", { name });
-      await expect(b).toHaveAttribute("aria-disabled", "true");
-      await expect(b).toBeDisabled();
-      await b.click({ force: true });
-    }
-    await expect(page).toHaveURL(/\/giris$/);
-    await page.getByRole("link", { name: "Giriş yapmadan devam et" }).click();
-    await expect(page).toHaveURL(/\/kayit/);
-    await expect(page.getByRole("heading", { name: "Giriş yapmadan devam et" })).toBeVisible();
-    await expect(page.getByTestId("auth-providers")).toBeVisible();
+    await expect(page.getByTestId("auth-providers")).toHaveCount(0);
+    await expect(page.getByText(/yakında/i)).toHaveCount(0);
+    await page.getByRole("button", { name: "Hesapsız başla" }).click();
+    await expect(page).toHaveURL(/\/onboarding\/1/);
+  });
+
+  test("account deletion asks first, then the account can no longer sign in", async ({ page }) => {
+    await page.goto("/giris");
+    await page.getByRole("button", { name: /Örnek evle dene/ }).click();
+    await expect(page).toHaveURL(/\/bugun/);
+    await page.goto("/ayarlar");
+    await page.getByRole("button", { name: "Hesabımı sil" }).click();
+    await expect(page.getByText(/Geri alınamaz/)).toBeVisible();
+    await page.getByRole("button", { name: "Evet, sil" }).click();
+    await expect(page).toHaveURL(/\/giris/);
+    const users = await page.evaluate(() => JSON.parse(localStorage.getItem("anv:t:users") ?? "[]") as { name: string }[]);
+    expect(users.map((u) => u.name)).toEqual(["Zeynep"]);
+    await page.goto("/bugun");
+    await expect(page).toHaveURL(/\/giris/);
+  });
+
+  test("privacy and support pages open without signing in", async ({ page }) => {
+    await page.goto("/gizlilik");
+    await expect(page.getByRole("heading", { level: 1, name: "Gizlilik" })).toBeVisible();
+    await expect(page.getByText(/Google \(Gemini\)/).first()).toBeVisible();
+    await page.goto("/destek");
+    await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
   });
 });
