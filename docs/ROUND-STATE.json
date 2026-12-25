@@ -32,8 +32,8 @@
     },
     "4": {
       "name": "Haiku scaling labels",
-      "status": "in-progress",
-      "mergeSha": null,
+      "status": "done",
+      "mergeSha": "81bec6c868f8bcdb1b2a638dab70d6d5d3dda2bf",
       "batches": [
         { "batch": "P1", "merged": 20, "failed": 0 },
         { "batch": "B01", "merged": 20, "failed": 0 },
@@ -90,7 +90,9 @@
       "subagentTokens": 4410934,
       "ownerReview": [
         "ciger-kavurma: recipe step 5 tells the cook to leave the liver slightly pink (food safety); recipe text not changed"
-      ]
+      ],
+      "labelled": 1000,
+      "defaulted": 0
     }
   },
   "blocked": []

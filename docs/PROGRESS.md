@@ -106,7 +106,57 @@ Spec: PROMPT-v2.2.md. Continue from the first unchecked M-item.
 - [x] 49 more batches with Haiku subagents, 4 at a time: 1,000 merged, 0 failed, none left on defaults. 4.41 M subagent tokens.
 - [x] Read afterwards: every "per piece" mark, every note-only step where both languages state an amount, every minimum, and 30 random recipes at 1 and 6 people. Corrected by hand: 5 counts that grow with the people, 15 unmarked oil amounts, 20 needless notes, 29 packets of yeast / baking powder, minimums that were too high for about 30 oven dishes.
 - [x] `tests/unit/recipes/scalingLabels.test.ts` keeps labels and recipes in step: changing a recipe's text fails the test until it is labelled again (`scaling-batch.ts retry <NEW> <slug…>`).
+- [x] Merged `81bec6c`, deployed, live site 200; two labelled recipes opened and scaled on the live site. Checks: core 534, web 244, mobile 87, e2e 118 passed / 18 skipped, expo-doctor 21/21, iOS + Android exports.
 
 ## In progress
 
-- Phase 4 (Haiku labels), branch `round-3.7/phase-4-labels`: 1,000 / 1,000 labelled, sample read; full checks, then merge.
+- Nothing. Round 3.7 is finished; what is left needs the owner (below).
+
+## Sabah notu
+
+Dört iş de bitti, `main`'e birleşti ve yayında.
+
+**Şu an çalışanlar**
+
+| İş | Merge |
+|---|---|
+| 1. Kişi sayısına göre tarif, ev büyüklüğü, misafir, yalnız yaşayan | `6abbb67` |
+| 2. Mobil tasarım kontrolü (#11–#23 kapandı), `docs/APP-STORE.md` | `c410b80` |
+| 3. Sadece sana açık yönetim paneli | `562a85f` |
+| 4. 1.000 tarifin etiketleri | `81bec6c` |
+
+**Veritabanı: B durumu.** Kendi Supabase'in yayında, ama uygulama verileri hâlâ cihazda duruyor. Panel için bunun anlamı: gelir-gider, tarif önerileri ve kataloğa eklediklerin veritabanında ve çalışıyor. Öneriler sadece izin veren kullanıcılardan gelir; eskiden kaydedilmiş tarifler kendiliğinden panele düşmez. App Store ve Google Play gelirleri bağlı değil, elle girilir. Bekleyen migration yok.
+
+**Etiketler:** 1.000 etiketli, varsayılanda kalan 0. 50 grup, Haiku alt ajanları toplam 4,41 milyon token kullandı. Pilot 20 tarifi ve rastgele 30 tarifi (1 ve 6 kişilik) okudum. Hepsini tek tek okumadım; kuralları denetleyici 1, 2, 4, 6, 8 ve 12 kişi için kontrol ediyor.
+
+**Gerçekten denenenler**
+- Web: tarayıcıda telefon ve masaüstü genişliğinde. Canlı sitede iki tarif açılıp kişi sayısı değiştirildi.
+- Android: emülatörde üç ekran boyutu, açık/koyu, Türkçe/İngilizce.
+- Panel: yerelde, sahte veritabanıyla baştan sona. Canlıda erişim kuralları denendi (27/27) ve yabancıya 404 döndüğü görüldü.
+
+**Denenmeyenler**
+- iOS hiç ekranda görülmedi, sadece paket çıktısı alındı. Gerçek telefonda da deneme yok.
+- Canlı panele gerçek hesapla giriş: hesabı sen oluşturacaksın.
+- Telefondaki öneri izni penceresi ve ayarı: sadece otomatik testte.
+
+**Senin yapman gerekenler**
+1. Panel hesabını oluştur: proje klasöründe `node scripts/create-owner.mjs`. E-posta ve en az 12 karakterlik şifre sorar.
+2. Panele gir: gizli giriş adresi `.secrets/self-host.env` içinde, `ADMIN_LOGIN_URL` satırında. Adresi kimseyle paylaşma.
+3. **Ciğer kavurma tarifine bak:** 5. adım ciğerin ortasını hafif pembe bırakmayı söylüyor. Gıda güvenliği açısından iyi pişmesi daha doğru; tarif metnini değiştirmedim.
+4. Apple Developer üyeliği (yıllık ücretli): https://developer.apple.com/programs/enroll/ ve Google Play Console (tek seferlik ücret): https://play.google.com/console/signup
+5. Android paket adını seç: `apps/mobile/app.json` içinde hâlâ `com.PLACEHOLDER.mealplanner`. İlk Play yüklemesinden önce değişmeli; yeni ad, telefonlara ayrı uygulama olarak kurulur. iOS paket kimliğini de ilk yüklemeden önce onayla, sonra değişmez.
+6. EAS girişi ve ilk derleme:
+   ```bash
+   cd apps/mobile
+   npx eas-cli@latest login
+   npx eas-cli@latest init
+   npx eas-cli@latest build -p ios --profile simulator
+   npx eas-cli@latest build -p ios --profile production
+   ```
+   `init` proje kimliğini `app.json`'a yazar; onu commit'le.
+7. Coolify'da derleme değişkeni olarak `NEXT_PUBLIC_SUPPORT_EMAIL` ekle. O zamana kadar destek sayfası GitHub'a yönlendiriyor.
+8. Gizlilik metnini oku, sorumlu kişi ya da şirket adını ekle (KVKK). Metni avukat yazmadı.
+9. Gerçek iPhone'da `docs/APP-STORE.md` listesini dene, sonra TestFlight.
+10. Mağaza sayfası: ad, açıklama, anahtar kelimeler, yaş sınırı, gizlilik yanıtları, 6,9" iPhone ekran görüntüleri.
+
+**Bilgin olsun:** Sunucudaki 23 ve 24 Aralık veritabanı yedekleri boş, çünkü o günlerde veritabanı kapalıydı. 25 Aralık yedeği sorunsuz alındı. Boş `.tmp` dosyalarına dokunmadım. Disk %62 dolu.

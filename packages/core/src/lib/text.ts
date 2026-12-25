@@ -64,8 +64,13 @@ export function capitalizeTr(s: string): string {
   return s ? s.charAt(0).toLocaleUpperCase("tr") + s.slice(1) : s;
 }
 
+/** First letter small, by the language's rules. "Instant maya" keeps its foreign i: not "ınstant". */
+export function lowerFirst(s: string, tag: string): string {
+  return s ? s.charAt(0).toLocaleLowerCase(s.startsWith("Instant") ? "en" : tag) + s.slice(1) : s;
+}
+
 export function lowerFirstTr(s: string): string {
-  return s ? s.charAt(0).toLocaleLowerCase("tr") + s.slice(1) : s;
+  return lowerFirst(s, "tr");
 }
 
 /** Number + accusative possessive as read aloud: 8 → "8'ini", 3 → "3'ünü", 6 → "6'sını", 10 → "10'unu". */

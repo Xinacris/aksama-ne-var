@@ -29,7 +29,7 @@ import { dishInSentence, offsetLabel } from "@anv/core/domain/prep";
 import { daysSinceCooked, lastCookedMap, rotationLabel } from "@anv/core/domain/rotation";
 import { formatIngredientQuantity, ingredientStatus, recipeLabel } from "@anv/core/domain/shopping";
 import { usePeople } from "@/hooks/usePeople";
-import { dative } from "@anv/core/lib/text";
+import { dative, lowerFirst } from "@anv/core/lib/text";
 import { recipesMap, selectList, useApp } from "@/store/app";
 import s from "./page.module.css";
 
@@ -137,7 +137,7 @@ function TarifInner() {
     }
     const st2 = ingredientStatus(ing, rows, pantry);
     const shown = ing.label ?? ing.name;
-    const name = shown.charAt(0).toLocaleLowerCase(intlTag()) + shown.slice(1);
+    const name = lowerFirst(shown, intlTag());
     if (st2 === "evde") {
       const removable = pantry.some((p) => p.name === ing.name && p.quantity === null);
       return removable
@@ -320,7 +320,7 @@ function TarifInner() {
               return (
                 <li key={ing.name} className={s.ing}>
                   <span className={s.ingText}>
-                    {q && <strong>{q}</strong>} {ing.quantity === null ? (ing.label ?? ing.name) : (ing.label ?? ing.name).charAt(0).toLocaleLowerCase(intlTag()) + (ing.label ?? ing.name).slice(1)}
+                    {q && <strong>{q}</strong>} {ing.quantity === null ? (ing.label ?? ing.name) : lowerFirst(ing.label ?? ing.name, intlTag())}
                     {ing.note ? ` (${ing.note})` : ""}
                     {ing.tasteHint && <span className={s.ingSub}>{tr("scale.taste")}</span>}
                     {ing.substitute && <span className={s.ingSub}>{ing.substitute.note}</span>}
@@ -335,7 +335,7 @@ function TarifInner() {
               <li className={s.ing}>
                 <span className={s.ingText}>
                   {staples
-                    .map((i, idx) => (idx === 0 ? (i.label ?? i.name) : (i.label ?? i.name).charAt(0).toLocaleLowerCase(intlTag()) + (i.label ?? i.name).slice(1)))
+                    .map((i, idx) => (idx === 0 ? (i.label ?? i.name) : lowerFirst(i.label ?? i.name, intlTag())))
                     .join(", ")}
                 </span>
                 <StatusPill tone="olive">{tr("tarif.inHome")}</StatusPill>

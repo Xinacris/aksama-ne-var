@@ -15,7 +15,7 @@ import type { ScaledIngredient } from "@anv/core/domain/scaling";
 import { formatIngredientQuantity, ingredientStatus, recipeLabel } from "@anv/core/domain/shopping";
 import { sourceCredit } from "@anv/core/services/importDraft";
 import { intlTag, t as tr } from "@anv/core/i18n";
-import { dative } from "@anv/core/lib/text";
+import { dative, lowerFirst as lowerFirstIn } from "@anv/core/lib/text";
 import { touchTarget } from "@anv/core/design/tokens";
 import { DayPicker, type DayTarget } from "@/components/DayPicker";
 import { KeepForTomorrow, ServingsStepper, StepNotes } from "@/components/Portions";
@@ -26,7 +26,7 @@ import { useTheme } from "@/theme";
 import { Button, Card, Divider, EmptyState, Icon, IconButton, Row, Screen, Sheet, Text } from "@/ui";
 import { Eyebrow, Pill } from "@/ui/more";
 
-const lowerFirst = (s: string) => s.charAt(0).toLocaleLowerCase(intlTag()) + s.slice(1);
+const lowerFirst = (s: string) => lowerFirstIn(s, intlTag());
 
 /** Recipe page: menu context (?gun=), prep timeline, ingredient statuses, steps, actions. */
 export default function RecipePage() {
