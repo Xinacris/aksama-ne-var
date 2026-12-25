@@ -6,17 +6,16 @@ COPY package.json package-lock.json ./
 COPY apps/web/package.json apps/web/
 COPY packages/core/package.json packages/core/
 COPY apps/mobile/package.json apps/mobile/
-RUN npm ci -w @anv/web -w @anv/core --include-workspace-root --no-audit --no-fund
+# Every layer stays in the server's build cache until the nightly cleanup, so nothing is left in one that no later step reads.
+RUN npm ci -w @anv/web -w @anv/core --include-workspace-root --no-audit --no-fund && rm -rf /root/.npm
 
-FROM node:24-alpine AS build
-WORKDIR /repo
+# From deps rather than COPY --from=deps: that would store node_modules a second time.
+FROM deps AS build
 ENV NEXT_TELEMETRY_DISABLED=1 NEXT_OUTPUT=standalone
-COPY --from=deps /repo/node_modules ./node_modules
-COPY --from=deps /repo/apps/web/node_modules* ./apps/web/node_modules
 COPY . .
 ARG NEXT_PUBLIC_AUTH_PROVIDERS_UI
 ARG NEXT_PUBLIC_SUPPORT_EMAIL
-RUN npm run build -w @anv/web
+RUN npm run build -w @anv/web && rm -rf apps/web/.next/cache
 
 FROM node:24-alpine AS run
 WORKDIR /app
