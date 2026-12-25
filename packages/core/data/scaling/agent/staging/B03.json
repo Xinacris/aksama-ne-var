@@ -136,7 +136,7 @@
   "steps": {
    "0": { "time": "fixed", "amounts": [ { "i": 7, "amount": 150, "unit": "ml", "tr": "150 ml", "en": "150 ml" } ] },
    "2": { "time": "fixed" },
-   "4": { "time": "batch", "servingsPerBatch": 4, "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } }
+   "4": { "time": "fixed", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } }
   }
 }
 }
