@@ -14,7 +14,9 @@ import { AiConsentSheet } from "@/components/AiConsentSheet";
 import { useAiConsent } from "@/import/aiConsent";
 import { API_URL, postJson } from "@/api";
 import { RecipeForm } from "@/components/RecipeForm";
+import { VideoImportSheets, VideoImportStatus } from "@/components/VideoImportSheets";
 import { readCaptionFromScreenshots, screenshotReadingAvailable } from "@/import/screenshots";
+import { useVideoImport } from "@/import/useVideoImport";
 import { useApp } from "@/store";
 import { useTheme } from "@/theme";
 import { Button, Card, Field, Screen, Text } from "@/ui";
@@ -49,13 +51,48 @@ export default function ImportRecipe() {
   const auto = useRef(false);
   const lastTags = useRef("");
 
-  async function run(caption: string = text, ocr: boolean = fromOcr && !!caption.trim(), allowed: AiConsent = consent) {
+  /** A finished import: note it, then the review form or the paste box. */
+  async function show(body: ApiResponse) {
+    const source = keepSource(result?.source ?? null, body.source);
+    setResult({ ...body, source });
+    if (body.counted) await logImport({ platform: body.counted.platform, provider: body.counted.provider });
+    if (body.needsPaste) {
+      setPasteOpen(true);
+      setDraft(null);
+    } else if (body.draft) {
+      setDraft({
+        ...toRecipeDraft(body.draft, source, lastTags.current, body.writtenRecipeUrl ?? null),
+        ...(body.sourceLang ? { sourceLang: body.sourceLang } : {}),
+        ...(body.sourceText ? { sourceText: body.sourceText } : {}),
+      });
+      lastTags.current = "";
+      setAttempt((n) => n + 1);
+    }
+  }
+
+  // Social links with an ad or a subscription. Does nothing in a build without them or while switched off.
+  const video = useVideoImport({
+    result: (r) => void show({ ...r, counted: r.provider ? { platform: r.source?.platform ?? null, provider: r.provider } : null }),
+    paste: (r, message) => {
+      if (r) setResult({ ...r, message: null });
+      setNote(null);
+      setError(message);
+      setPasteOpen(true);
+    },
+    free: () => void run(text, false, consent, true),
+  });
+
+  async function run(caption: string = text, ocr: boolean = fromOcr && !!caption.trim(), allowed: AiConsent = consent, free = false) {
     if (!url.trim() && !caption.trim()) {
       setError(t("import.needLink"));
       return;
     }
     setBusy(true);
     setError(null);
+    if (!free && !caption.trim() && (await video.begin(url.trim()))) {
+      setBusy(false);
+      return;
+    }
     // Before the first text goes to an AI service: ask, naming who gets it (only when the server has one).
     if (allowed === null && (await translateAvailable(fetch as unknown as FetchLike, API_URL))) {
       setBusy(false);
@@ -70,21 +107,7 @@ export default function ImportRecipe() {
         setPasteOpen(true);
         return;
       }
-      const source = keepSource(result?.source ?? null, body.source);
-      setResult({ ...body, source });
-      if (body.counted) await logImport({ platform: body.counted.platform, provider: body.counted.provider });
-      if (body.needsPaste) {
-        setPasteOpen(true);
-        setDraft(null);
-      } else if (body.draft) {
-        setDraft({
-          ...toRecipeDraft(body.draft, source, lastTags.current, body.writtenRecipeUrl ?? null),
-          ...(body.sourceLang ? { sourceLang: body.sourceLang } : {}),
-          ...(body.sourceText ? { sourceText: body.sourceText } : {}),
-        });
-        lastTags.current = "";
-        setAttempt((n) => n + 1);
-      }
+      await show(body);
     } catch {
       setError(t("import.offline"));
       setPasteOpen(true);
@@ -224,8 +247,10 @@ export default function ImportRecipe() {
           <Text weight="semibold">{error}</Text>
         </View>
       )}
-      <Button title={busy ? t("import.working") : t("import.go")} size="lg" busy={busy} onPress={() => void run()} />
+      <VideoImportStatus video={video} />
+      <Button title={busy || video.step.at === "busy" ? t("import.working") : t("import.go")} size="lg" busy={busy || video.step.at === "busy"} onPress={() => void run()} />
       <Text variant="small">{t("import.note")}</Text>
+      <VideoImportSheets video={video} />
       <AiConsentSheet
         visible={!!ask}
         onClose={() => setAsk(null)}

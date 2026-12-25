@@ -91,7 +91,8 @@ describe("Linkten ekle", () => {
       counted: { platform: "youtube", provider: "rules" },
     };
     const f = vi.fn().mockImplementationOnce(async () => Response.json(first)).mockImplementationOnce(async () => Response.json(second));
-    vi.stubGlobal("fetch", f);
+    // The switches of "recipe from a video" are a question of their own; the server has them off.
+    vi.stubGlobal("fetch", (url: string, init?: RequestInit) => (url === "/api/import/options" ? Promise.resolve(Response.json({ videoAnalysis: false, rewardedAds: false, subscription: false })) : f(url, init)));
     render(<IceAktarPage />);
     await userEvent.type(screen.getByLabelText("Link"), YT);
     await userEvent.click(screen.getByRole("button", { name: "Taslağı çıkar" }));
@@ -152,6 +153,23 @@ describe("Linkten ekle", () => {
     await waitFor(() => expect(screen.getByLabelText("Açıklamayı buraya yapıştır")).toHaveFocus());
     expect(screen.getByRole("button", { name: "Açıklama kutusunu gizle" })).toHaveAttribute("aria-expanded", "true");
     expect(useApp.getState().importLog).toHaveLength(0);
+  });
+
+  it.each([
+    [{ videoAnalysis: true, rewardedAds: true, subscription: false }, true],
+    [{ videoAnalysis: true, rewardedAds: false, subscription: false }, false],
+    [{ videoAnalysis: false, rewardedAds: false, subscription: false }, false],
+  ])("YouTube without a recipe in the description, switches %o: the phone app is mentioned: %s", async (switches, shown) => {
+    await freshStore({ demo: true });
+    const f = vi.fn(async (url: string) => new Response(JSON.stringify(url.endsWith("/options") ? switches : { source: { platform: "youtube", url: "https://youtu.be/abcdefghijk", author: "Usta", title: "Menemen", thumbnailUrl: null, needsPaste: true, hasText: false }, draft: null, path: null, provider: null, needsPaste: true, message: "Açıklamayı yapıştır.", counted: null }), { status: 200 }));
+    vi.stubGlobal("fetch", f);
+    render(<IceAktarPage />);
+    await userEvent.type(screen.getByLabelText("Link"), "https://youtu.be/abcdefghijk");
+    await userEvent.click(screen.getByRole("button", { name: "Taslağı çıkar" }));
+    expect(await screen.findByText("Açıklamayı yapıştır.")).toBeInTheDocument();
+    await waitFor(() => expect(f.mock.calls.some(([u]) => u === "/api/import/options")).toBe(true));
+    if (shown) expect(await screen.findByText(/telefondaki uygulama okuyabilir/)).toBeInTheDocument();
+    else expect(screen.queryByText(/reklam|abonelik/i)).toBeNull();
   });
 
   it("shared link (Web Share Target) runs on its own", async () => {

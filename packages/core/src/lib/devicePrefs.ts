@@ -131,18 +131,26 @@ export const AI_CONSENT_KEY = "anv.aiConsent";
 export const AI_PROVIDER_NAMES = "Google (Gemini), Anthropic (Claude)";
 export type AiConsent = "yes" | "no" | null;
 
-export function readAiConsent(store: Pick<KeyValueStore, "getItem"> | null | undefined): AiConsent {
+/** The same question for videos (Round 3.8): the caption, and for YouTube the video itself. Asked on its own. */
+export const AI_VIDEO_CONSENT_KEY = "anv.aiVideoConsent";
+
+export const readAiVideoConsent = (store: Pick<KeyValueStore, "getItem"> | null | undefined) => readConsent(store, AI_VIDEO_CONSENT_KEY);
+export const writeAiVideoConsent = (store: Pick<KeyValueStore, "setItem"> | null | undefined, allowed: boolean) => writeConsent(store, AI_VIDEO_CONSENT_KEY, allowed);
+export const readAiConsent = (store: Pick<KeyValueStore, "getItem"> | null | undefined) => readConsent(store, AI_CONSENT_KEY);
+export const writeAiConsent = (store: Pick<KeyValueStore, "setItem"> | null | undefined, allowed: boolean) => writeConsent(store, AI_CONSENT_KEY, allowed);
+
+function readConsent(store: Pick<KeyValueStore, "getItem"> | null | undefined, key: string): AiConsent {
   try {
-    const v = store?.getItem(AI_CONSENT_KEY);
+    const v = store?.getItem(key);
     return v === "yes" || v === "no" ? v : null;
   } catch {
     return null;
   }
 }
 
-export function writeAiConsent(store: Pick<KeyValueStore, "setItem"> | null | undefined, allowed: boolean): void {
+function writeConsent(store: Pick<KeyValueStore, "setItem"> | null | undefined, key: string, allowed: boolean): void {
   try {
-    store?.setItem(AI_CONSENT_KEY, allowed ? "yes" : "no");
+    store?.setItem(key, allowed ? "yes" : "no");
   } catch {
     // storage unavailable: asked again next time
   }

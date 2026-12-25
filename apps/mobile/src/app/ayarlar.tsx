@@ -19,6 +19,7 @@ import { useReminderSettings } from "@/reminders/prefs";
 import { useMobileData } from "@/boot";
 import { useAiConsent } from "@/import/aiConsent";
 import { PRIVACY_URL, SUPPORT_URL } from "@/links";
+import { VideoSettings } from "@/components/VideoSettings";
 import { ServingsStepper } from "@/components/Portions";
 import { usePeople } from "@/hooks/usePeople";
 import { useSetLanguage } from "@/i18n";
@@ -261,6 +262,8 @@ export default function Settings() {
         <OnOff label={t("suggest.setting")} on={suggesting} onChange={setSuggesting} />
         <Text variant="small">{t("suggest.settingNote")}</Text>
       </Card>
+
+      <VideoSettings />
 
       <Card>
         <Text variant="h3">{t("ayarlar.data")}</Text>
