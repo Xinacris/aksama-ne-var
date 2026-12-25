@@ -138,9 +138,9 @@ export async function seedDemo(repos: Repos, today: string): Promise<string> {
   }
 
   // The week on the board.
-  const add = (date: string, slot: Slot, name: string, by: string, source: PlanItem["source"] = "manual", ts?: string) =>
+  const add = (date: string, slot: Slot, name: string, by: string, source: PlanItem["source"] = "manual", ts?: string, leftoverPortions?: number) =>
     withNow(ts ?? at(T(-3), 21), () =>
-      repos.plan.addItem({ householdId: hid, date, slot, recipeId: id(name), source, createdBy: by }),
+      repos.plan.addItem({ householdId: hid, date, slot, recipeId: id(name), source, ...(leftoverPortions === undefined ? {} : { leftoverPortions }), createdBy: by }),
     );
   // Friday: etli biber dolması, cooked; what is left sits in the fridge (Bugün's "Dolapta").
   const fri = T(-3);
@@ -152,7 +152,7 @@ export async function seedDemo(repos: Repos, today: string): Promise<string> {
 
   const sun = T(-1);
   await add(sun, "corba", "Tarhana çorbası", ali.id);
-  await add(sun, "ana", "Kuru fasulye", ali.id);
+  await add(sun, "ana", "Kuru fasulye", ali.id, "manual", undefined, 2);
   await add(sun, "yaninda", "Tereyağlı pirinç pilavı", ali.id);
   await add(sun, "salata", "Turşu", ali.id);
   await repos.plan.upsertDay(hid, sun, { status: "cooked", leftoverChoice: "lunch", leftoverChoiceBy: ali.id, approvals: [ali.id, zeynep.id], cookedAt: at(sun, 20) }, ali.id);
@@ -168,7 +168,8 @@ export async function seedDemo(repos: Repos, today: string): Promise<string> {
 
   const tue = T(1);
   await add(tue, "corba", "Yayla çorbası", zeynep.id);
-  await add(tue, "ana", "Karnıyarık", ali.id, "match");
+  // Karnıyarık is made as written (six halves for four): what is left is lunch.
+  await add(tue, "ana", "Karnıyarık", ali.id, "match", undefined, 0);
   await add(tue, "yaninda", "Şehriyeli pilav", zeynep.id);
   await add(tue, "salata", "Cacık", zeynep.id);
   await repos.plan.upsertDay(hid, tue, { approvals: [ali.id], leftoverChoice: "lunch", leftoverChoiceBy: ali.id }, ali.id);

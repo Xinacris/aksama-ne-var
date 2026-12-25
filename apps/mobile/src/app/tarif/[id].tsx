@@ -5,16 +5,20 @@ import { Linking, Pressable, View } from "react-native";
 import { useTranslation } from "react-i18next";
 import { COURSE_LABEL, SLOTS, SLOT_SHORT, type Ingredient } from "@anv/core/data/models";
 import { clockTime, dayMonth, dayName, formatDuration, toIsoDate } from "@anv/core/domain/dates";
+import { eveningMinutes, recipePortions } from "@anv/core/domain/cookingView";
 import { eveningLeftover, policyMeta } from "@anv/core/domain/leftovers";
-import { menuFor, menuItems, menuTitle, totalMinutes } from "@anv/core/domain/plan";
+import { menuFor, menuItems, menuTitle } from "@anv/core/domain/plan";
+import { MAX_EATERS, minServingsNote } from "@anv/core/domain/portions";
 import { dishInSentence, offsetLabel } from "@anv/core/domain/prep";
 import { daysSinceCooked, lastCookedMap, rotationLabel } from "@anv/core/domain/rotation";
+import type { ScaledIngredient } from "@anv/core/domain/scaling";
 import { formatIngredientQuantity, ingredientStatus, recipeLabel } from "@anv/core/domain/shopping";
 import { sourceCredit } from "@anv/core/services/importDraft";
 import { intlTag, t as tr } from "@anv/core/i18n";
 import { dative } from "@anv/core/lib/text";
 import { touchTarget } from "@anv/core/design/tokens";
 import { DayPicker, type DayTarget } from "@/components/DayPicker";
+import { KeepForTomorrow, ServingsStepper, StepNotes } from "@/components/Portions";
 import { TranslateAction } from "@/components/TranslateAction";
 import { usePeople } from "@/hooks/usePeople";
 import { recipesMap, selectList, useApp } from "@/store";
@@ -37,9 +41,9 @@ export default function RecipePage() {
   const [confirmDelete, setConfirmDelete] = useState(false);
   const [place, setPlace] = useState<DayTarget | null>(null);
   const byId = recipesMap(recipes);
-  const recipe = byId.get(params.id);
+  const plain = byId.get(params.id);
 
-  if (!recipe) {
+  if (!plain) {
     return (
       <Screen>
         <Stack.Screen options={{ title: "" }} />
@@ -53,10 +57,12 @@ export default function RecipePage() {
   const gun = params.gun === "today" ? today : params.gun && /^\d{4}-\d{2}-\d{2}$/.test(params.gun) ? params.gun : null;
   const menu = gun ? menuFor(planItems, gun) : {};
   const items = menuItems(menu);
-  const ctx = gun && items.some((i) => i.recipeId === recipe.id) ? gun : null;
+  const ctx = gun && items.some((i) => i.recipeId === plain.id) ? gun : null;
+  const portions = recipePortions(st, plain, ctx, servings);
+  const recipe = portions.recipe;
+  const minNote = minServingsNote(recipe.portions, recipe);
+  const changeServings = (n: number) => (portions.date ? void st.setEaters(portions.date, n) : setServings(n));
   const evening = ctx && household ? eveningLeftover({ items: planItems, days: planDays, matches: [], recipesById: byId }, household, ctx, people.length, today) : null;
-  const shown = servings ?? recipe.servings;
-  const factor = shown / recipe.servings;
   const solo = people.length < 2;
   const isFav = favorites.some((f) => f.recipeId === recipe.id);
   const custom = recipe.householdId !== null;
@@ -68,7 +74,7 @@ export default function RecipePage() {
     ctx
       ? [
           t("tarif.parts", { count: items.length }),
-          t("tarif.about", { time: formatDuration(totalMinutes(menu, byId)) }),
+          t("tarif.about", { time: formatDuration(eveningMinutes(st, ctx)) }),
           `${t("tarif.serves", { n: recipe.servings })}${evening?.outcome.kind === "lunch" ? t("tarif.lastsTomorrow") : evening?.outcome.kind === "fridge" ? t("tarif.leftoverFridge") : ""}`,
         ]
       : [
@@ -97,7 +103,7 @@ export default function RecipePage() {
     return {
       tone: "tomato",
       label: t("tarif.missingAdd"),
-      action: () => st.addManualItem({ name: ing.name, quantity: ing.quantity ? ing.quantity * factor : null, unit: ing.unit, side: ing.side, aisle: ing.aisle, forRecipeId: recipe!.id }),
+      action: () => st.addManualItem({ name: ing.name, quantity: ing.quantity, unit: ing.unit, side: ing.side, aisle: ing.aisle, forRecipeId: recipe!.id }),
       aria: t("cook.addNamed", { name }),
     };
   }
@@ -240,16 +246,16 @@ export default function RecipePage() {
         <Card>
           <Row style={{ justifyContent: "space-between" }}>
             <Text variant="h3">{t("tarif.ingredients")}</Text>
-            <Row style={{ flexWrap: "nowrap" }}>
-              <IconButton icon="minus" label={t("tarif.fewer")} filled onPress={() => setServings(Math.max(1, shown - 1))} />
-              <Text variant="bodySmall" weight="semibold" accessibilityLiveRegion="polite">
-                {t("tarif.servingsN", { n: shown })}
-              </Text>
-              <IconButton icon="plus" label={t("tarif.more1")} filled onPress={() => setServings(Math.min(12, shown + 1))} />
-            </Row>
+            <ServingsStepper label={t("portions.ask")} value={portions.eaters} max={MAX_EATERS} onChange={changeServings} />
           </Row>
+          {(portions.leftover > 0 || minNote) && (
+            <Text variant="meta" accessibilityLiveRegion="polite">
+              {[portions.leftover > 0 ? t("portions.plusLater", { count: portions.leftover }) : null, minNote].filter(Boolean).join(" · ")}
+            </Text>
+          )}
+          {portions.keep && <KeepForTomorrow keep={portions.keep} />}
           {main.map((ing) => {
-            const q = formatIngredientQuantity(ing, factor);
+            const q = formatIngredientQuantity(ing);
             const s = status(ing);
             return (
               <View key={ing.name}>
@@ -262,6 +268,7 @@ export default function RecipePage() {
                   </Text>
                   <Pill tone={s.tone} label={s.label} onPress={s.action} accessibilityLabel={s.aria} />
                 </Row>
+                {(ing as ScaledIngredient).tasteHint && <Text variant="meta">{t("scale.taste")}</Text>}
                 {ing.substitute && (
                   <Text variant="meta" style={{ marginTop: 4 }}>
                     {ing.substitute.note}
@@ -292,7 +299,10 @@ export default function RecipePage() {
                   {i + 1}
                 </Text>
               </View>
-              <Text style={{ flex: 1 }}>{text}</Text>
+              <View style={{ flex: 1, gap: 4 }}>
+                <Text>{text}</Text>
+                <StepNotes view={recipe.stepViews[i]} base={plain.servings} />
+              </View>
             </Row>
           ))}
         </Card>
@@ -300,7 +310,7 @@ export default function RecipePage() {
 
       <View style={{ gap: 10 }}>
         {recipe.steps.length > 0 && (
-          <Button title={ctx && items.length > 1 ? t("tarif.cookMenu") : t("bugun.startCooking")} size="lg" onPress={() => router.push(`/pisir/${ctx ?? recipe.id}`)} />
+          <Button title={ctx && items.length > 1 ? t("tarif.cookMenu") : t("bugun.startCooking")} size="lg" onPress={() => router.push(ctx ? `/pisir/${ctx}` : `/pisir/${recipe.id}${servings ? `?kisi=${servings}` : ""}`)} />
         )}
         <Button title={t("place.addToDay")} variant="secondary" onPress={() => setPlace({ recipe })} />
       </View>

@@ -125,13 +125,15 @@ export function Button({
 }
 
 /** Round icon-only button with a 44 pt target and a spoken label. */
-export function IconButton({ icon, label, onPress, color, filled }: { icon: IconName; label: string; onPress?: () => void; color?: string; filled?: boolean }) {
+export function IconButton({ icon, label, onPress, color, filled, disabled }: { icon: IconName; label: string; onPress?: () => void; color?: string; filled?: boolean; disabled?: boolean }) {
   const { colors } = useTheme();
   return (
     <Pressable
       onPress={onPress}
       accessibilityRole="button"
       accessibilityLabel={label}
+      accessibilityState={disabled ? { disabled: true } : undefined}
+      disabled={disabled}
       style={({ pressed }) => ({
         width: touchTarget,
         height: touchTarget,
@@ -139,7 +141,7 @@ export function IconButton({ icon, label, onPress, color, filled }: { icon: Icon
         alignItems: "center",
         justifyContent: "center",
         backgroundColor: filled ? colors.surface2 : "transparent",
-        opacity: pressed ? 0.7 : 1,
+        opacity: disabled ? 0.4 : pressed ? 0.7 : 1,
       })}
     >
       <Icon name={icon} size={20} color={color ?? colors.ink} />

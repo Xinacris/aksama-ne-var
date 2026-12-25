@@ -1,7 +1,8 @@
-import type { CookingSession, CookingTimer, Ingredient, PantryItem, PlanItem, PrepTask, Recipe, Slot } from "../data/models";
+import type { CookingSession, CookingTimer, Ingredient, PantryItem, PlanItem, PrepTask, Recipe, Slot, Unit } from "../data/models";
 import { findDurations, formatTimerLength, type FoundDuration } from "./durations";
 import { scaleRecipe, stepViewOf, type ScaledRecipe } from "./scaling";
 import { formatIngredientQuantity, ingredientStatus, recipeLabel, type ListRow } from "./shopping";
+import { METRIC_ML } from "./units";
 import { t } from "../i18n";
 
 /**
@@ -65,12 +66,17 @@ export function mergedIngredients(recipes: Recipe[]): PrepListRow[] {
   return out.sort((a, b) => Number(a.staple) - Number(b.staple));
 }
 
+/** Several dishes together: nobody measures 6,75 spoons, so above four the total goes to halves. */
+function measurableSum(sum: number, unit: Unit | null): number {
+  return unit && METRIC_ML[unit] && unit !== "ml" && unit !== "l" && sum > 4 ? Math.round(sum * 2) / 2 : sum;
+}
+
 function mergeAmounts(parts: Ingredient[]): string {
   const measured = parts.filter((p) => p.quantity !== null);
   if (!measured.length) return "";
   if (measured.length === 1) return formatIngredientQuantity(measured[0]);
   const sameUnit = measured.every((p) => p.unit === measured[0].unit);
-  if (sameUnit) return formatIngredientQuantity({ quantity: measured.reduce((s, p) => s + (p.quantity ?? 0), 0), unit: measured[0].unit });
+  if (sameUnit) return formatIngredientQuantity({ quantity: measurableSum(measured.reduce((s, p) => s + (p.quantity ?? 0), 0), measured[0].unit), unit: measured[0].unit });
   // Different kitchen measures: list them ("1 yemek kaşığı + 2 tatlı kaşığı").
   return measured.map((p) => formatIngredientQuantity(p)).join(" + ");
 }

@@ -52,7 +52,7 @@ export function StepTimers({ slots, label, now, actions, handedOff }: { slots: T
           return (
             <Button
               key={slot.slot}
-              title={t("cook.startTimer", { length: formatTimerLength(slot.duration.seconds) })}
+              title={`${slot.batch ? `${t("scale.batchN", { n: slot.batch.n })} · ` : ""}${t("cook.startTimer", { length: formatTimerLength(slot.duration.seconds) })}`}
               icon="clock"
               variant="soft"
               onPress={() => actions.start(slot)}

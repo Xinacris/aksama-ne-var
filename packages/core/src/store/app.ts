@@ -1,4 +1,4 @@
-import { getLocale, i18n, t as tx } from "../i18n";
+import { getLocale, i18n, setSoloCopy, t as tx } from "../i18n";
 import { SEED_TIMESTAMP } from "../data/seed/build";
 import { removedRecipes } from "../recipes/filters";
 import { ingredientLabel, localizeRecipe, localizeTask } from "../domain/recipeText";
@@ -41,7 +41,7 @@ import { leftoverSource } from "../domain/leftovers";
 import { generatePrepTasks } from "../domain/prep";
 import { consumePantry, generateList, planFinish, rowNeed, type ListRow } from "../domain/shopping";
 import { changeSessionServings, parseCookTarget, sessionServings } from "../domain/cooking";
-import { clampHouseholdSize, householdSizeOf, mealPortions, MAX_EATERS, plannedNeeds } from "../domain/portions";
+import { clampHouseholdSize, householdSizeOf, livesAlone, mealPortions, MAX_EATERS, plannedNeeds } from "../domain/portions";
 import { recipeNeeds } from "../domain/scaling";
 import { now, nowIso } from "../lib/clock";
 import { slugify } from "../lib/text";
@@ -515,12 +515,14 @@ export const appStore = createStore<AppState>()((set, get) => {
         const me = await auth.currentUser(repos, session);
         const today = toIsoDate(now());
         if (!me) {
+          setSoloCopy(false);
           set({ ...EMPTY, me: null, status: "anon", today });
           return;
         }
         const membership = await repos.households.membershipOf(me.id);
         const household = membership ? await repos.households.get(membership.householdId) : null;
         if (!household) {
+          setSoloCopy(false);
           const raw = await repos.recipes.list(null);
           set({ ...EMPTY, me, recipes: raw.map((r) => localizeRecipe(r)), rawRecipes: raw, status: "no-household", today });
           return;
@@ -545,6 +547,7 @@ export const appStore = createStore<AppState>()((set, get) => {
             repos.imports.list(hid),
             repos.cooking.list(hid),
           ]);
+        setSoloCopy(livesAlone(household, people.members));
         const rawById = new Map(recipes.map((r) => [r.id, r]));
         // Planned meals whose recipe no longer exists show "Tarif kaldırıldı" instead of vanishing.
         const removed = removedRecipes(

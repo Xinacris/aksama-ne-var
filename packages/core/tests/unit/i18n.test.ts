@@ -1,9 +1,9 @@
 import { readdirSync, readFileSync, statSync } from "node:fs";
 import { join, relative } from "node:path";
-import { describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it } from "vitest";
 import en from "../../i18n/en.json";
 import tr from "../../i18n/tr.json";
-import { detectLocale, i18n, setLocale, t } from "@/i18n";
+import { detectLocale, i18n, setLocale, setSoloCopy, t } from "@/i18n";
 
 type Tree = { [k: string]: string | Tree };
 function flatten(o: Tree, prefix = ""): Map<string, string> {
@@ -128,5 +128,19 @@ describe("no hard-coded Turkish in app components", () => {
         for (const h of hardCodedTurkish(readFileSync(f, "utf8"))) found.push(`${rel}: ${h}`);
       }
     expect(found).toEqual([]);
+  });
+});
+
+describe("copy for someone living alone", () => {
+  afterEach(() => setSoloCopy(false));
+  it("uses the _solo wording where there is one, in `t` and in the instance's fixed `t`", () => {
+    const fixed = i18n.getFixedT("tr") as unknown as (k: string, o?: object) => string;
+    expect(t("eslesme.matches")).toBe("Eşleşmeler");
+    setSoloCopy(true);
+    expect(t("eslesme.matches")).toBe("Seçtiklerim");
+    expect(fixed("eslesme.matches")).toBe("Seçtiklerim");
+    expect(fixed("rotation.last", { ago: "dün" })).toBe("En son dün yaptın");
+    expect(t("eslesme.title")).toBe("Ne dersin?");
+    expect(t("portions.people", { count: 2 })).toBe("2 kişi");
   });
 });

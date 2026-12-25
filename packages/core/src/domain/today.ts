@@ -7,6 +7,7 @@ import { dayFor, menuFor, menuItems, menuLine, menuTitle } from "./plan";
 import { eveningLeftover, fridgeItems, type EveningLeftover } from "./leftovers";
 import { offsetLabel, reminderMeta, reminderSentence, topReminder } from "./prep";
 import { recipeLabel } from "./shopping";
+import { eveningRecipes } from "./cookingView";
 import { overallProgress } from "./cooking";
 import { now } from "../lib/clock";
 import { recipesMap, selectList, usersMap, type AppState } from "../store/app";
@@ -114,6 +115,7 @@ export function buildToday(state: AppState): TodayModel {
     const ateOut = day?.status === "ate-out";
     const menu = menuFor(planItems, today);
     const items = menuItems(menu);
+    const scaled = eveningRecipes(state, today);
     const tonight =
       !ateOut && items.length
         ? {
@@ -129,7 +131,7 @@ export function buildToday(state: AppState): TodayModel {
                 slot: sl,
                 name: r ? r.name : null,
                 href: r ? `/tarif/${r.id}?gun=${today}` : undefined,
-                time: r ? recipeTime(r) : "",
+                time: r ? recipeTime(scaled.get(r.id) ?? r) : "",
               };
             }),
             mainId: (menu.ana ?? items[0]).recipeId,

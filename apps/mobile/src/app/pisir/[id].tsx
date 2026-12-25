@@ -4,7 +4,7 @@ import { router, Stack, useLocalSearchParams } from "expo-router";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Pressable, ScrollView, View } from "react-native";
 import { useTranslation } from "react-i18next";
-import type { CookingSession, CookingTimer, Recipe } from "@anv/core/data/models";
+import type { CookingSession, CookingTimer } from "@anv/core/data/models";
 import {
   addTimerTime,
   dishesToCook,
@@ -25,6 +25,9 @@ import {
   type CookTarget,
   type TimerSlot,
 } from "@anv/core/domain/cooking";
+import { beforeCooking, cookingPortions } from "@anv/core/domain/cookingView";
+import { MAX_EATERS } from "@anv/core/domain/portions";
+import { stepViewOf, type ScaledRecipe } from "@anv/core/domain/scaling";
 import { eveningLeftover } from "@anv/core/domain/leftovers";
 import { menuFor, menuTitle } from "@anv/core/domain/plan";
 import { dishInSentence, offsetLabel } from "@anv/core/domain/prep";
@@ -39,14 +42,11 @@ import { ensureNotificationPermission } from "@/alarm/notifications";
 import { phoneClockAvailable, setOnPhoneClock } from "@/alarm/phoneClock";
 import { useHandoffs, useTakeAlarmHint, useTimerKind } from "@/alarm/prefs";
 import { OtherTimersStrip, StepTimers, type TimerActions } from "@/components/CookTimers";
+import { ServingsStepper, StepNotes } from "@/components/Portions";
 import { LeftoverChoices } from "@/components/LeftoverChoices";
-import { recipesMap, selectList, useApp, type AppState } from "@/store";
+import { recipesMap, selectList, useApp } from "@/store";
 import { useTheme } from "@/theme";
 import { Button, Card, EmptyState, Field, Row, Screen, Sheet, Text } from "@/ui";
-
-function missingNow(st: AppState, recipes: Recipe[], target: CookTarget) {
-  return missingForCooking({ recipes, rows: selectList(st), pantry: st.pantry, tasks: st.prepTasks, target, today: st.today });
-}
 
 /** Re-render every second while something counts down. */
 function useTick(active: boolean): Date {
@@ -66,9 +66,11 @@ function useTick(active: boolean): Date {
 export default function Cooking() {
   useKeepAwake();
   const { t } = useTranslation();
-  const { id } = useLocalSearchParams<{ id: string }>();
+  const { id, kisi } = useLocalSearchParams<{ id: string; kisi?: string }>();
+  const eaters = Number.isInteger(Number(kisi)) && Number(kisi) > 0 ? Number(kisi) : undefined;
   const target = useMemo(() => parseCookTarget(id), [id]);
-  const recipes = useApp((x) => x.recipes);
+  const state = useApp();
+  const recipes = state.recipes;
   const planItems = useApp((x) => x.planItems);
   const today = useApp((x) => x.today);
   const sessions = useApp((x) => x.cookingSessions);
@@ -83,14 +85,13 @@ export default function Cooking() {
   useEffect(() => {
     if (!ids || started.current === `${key}|${ids}`) return;
     started.current = `${key}|${ids}`;
-    const nothingMissing = missingNow(useApp.getState(), dishes, target).count === 0;
-    void startCooking(key, ids.split(","), { skipPrep: nothingMissing }).then((s) => s && setSessionId(s.id));
-    // eslint-disable-next-line react-hooks/exhaustive-deps -- `dishes` is keyed by `ids`
+    void startCooking(key, ids.split(","), { eaters }).then((x) => x && setSessionId(x.id));
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- `eaters` only matters when the session starts
   }, [ids, key]);
 
   const session = sessions.find((c) => c.id === sessionId) ?? null;
   const title = target.kind === "menu" ? menuTitle(menuFor(planItems, target.date), byId) : (byId.get(target.recipeId)?.name ?? t("cook.recipe"));
-  const cooked = session ? session.recipeIds.map((rid) => byId.get(rid)).filter((r): r is Recipe => !!r && r.steps.length > 0) : [];
+  const cooked = session ? cookingPortions(state, target, session).dishes : [];
   const progress = session ? overallProgress(session, cooked) : null;
   const back = () => (router.canGoBack() ? router.back() : router.replace(target.kind === "menu" && target.date === today ? "/bugun" : "/tarifler"));
 
@@ -108,9 +109,9 @@ export default function Cooking() {
           <Text accessibilityLiveRegion="polite">{t("cook.preparing")}</Text>
         </Screen>
       ) : session.phase === "prep" ? (
-        <PrepScreen session={session} recipes={cooked} target={target} />
+        <PrepScreen session={session} target={target} />
       ) : session.phase === "steps" ? (
-        <StepsScreen session={session} recipes={cooked} />
+        <StepsScreen session={session} recipes={cooked} target={target} />
       ) : (
         <FinishScreen session={session} target={target} onBack={back} />
       )}
@@ -118,19 +119,59 @@ export default function Cooking() {
   );
 }
 
-function PrepScreen({ session, recipes, target }: { session: CookingSession; recipes: Recipe[]; target: CookTarget }) {
+/** "Bu yemeği kaç kişi yiyecek?" This meal only; the household size stays. */
+function PeopleQuestion({ session, target, eaters }: { session: CookingSession; target: CookTarget; eaters: number }) {
+  const { t } = useTranslation();
+  const setEaters = useApp((x) => x.setEaters);
+  const setCookingEaters = useApp((x) => x.setCookingEaters);
+  return (
+    <ServingsStepper
+      large
+      label={t("portions.ask")}
+      value={eaters}
+      max={MAX_EATERS}
+      onChange={(n) => void (target.kind === "menu" ? setEaters(target.date, n) : setCookingEaters(session.id, n))}
+    />
+  );
+}
+
+/** Before the first step: how many will eat, then what is missing, if anything. Nothing blocks cooking. */
+function PrepScreen({ session, target }: { session: CookingSession; target: CookTarget }) {
   const { t } = useTranslation();
   const { colors } = useTheme();
   const st = useApp();
-  const missing = missingNow(st, recipes, target);
+  // Compared with what the evening was planned for when this screen opened.
+  const [plannedFor] = useState(() => cookingPortions(st, target, session).eaters);
+  const { dishes: recipes, eaters, extra } = cookingPortions(st, target, session, { plannedFor });
+  const rows = selectList(st);
+  const missing = beforeCooking(missingForCooking({ recipes, rows, pantry: st.pantry, tasks: st.prepTasks, target, today: st.today }), extra, rows, st.pantry);
+  const [headsUp] = useState(missing.count > 0);
+  const question = t("portions.ask");
   return (
     <Screen>
       <Row style={{ justifyContent: "space-between" }}>
-        <Text variant="title">{t("cook.before")}</Text>
+        <Text variant="title" accessibilityRole="header">{headsUp ? t("cook.before") : question}</Text>
         <Text variant="meta" accessibilityLiveRegion="polite">
           {missing.count ? t("cook.missingCount", { count: missing.count }) : t("cook.allSet")}
         </Text>
       </Row>
+      <Card>
+        {headsUp && <Text variant="h3">{question}</Text>}
+        <PeopleQuestion session={session} target={target} eaters={eaters} />
+        <Text variant="small">{t("portions.onlyThis")}</Text>
+      </Card>
+      {missing.extra.length > 0 && (
+        <Card>
+          <Text variant="h3">{t("portions.extraTitle")}</Text>
+          <Text variant="meta">{t("portions.extraSub", { count: plannedFor })}</Text>
+          {missing.extra.map((e) => (
+            <Text key={e.name}>
+              <Text weight="bold">{e.text} </Text>
+              {e.label}
+            </Text>
+          ))}
+        </Card>
+      )}
       {missing.prep.length > 0 && (
         <Card>
           <Text variant="h3">{t("cook.prepAhead")}</Text>
@@ -185,10 +226,11 @@ function PrepScreen({ session, recipes, target }: { session: CookingSession; rec
   );
 }
 
-function StepsScreen({ session, recipes }: { session: CookingSession; recipes: Recipe[] }) {
+function StepsScreen({ session, recipes, target }: { session: CookingSession; recipes: ScaledRecipe[]; target: CookTarget }) {
   const { t } = useTranslation();
   const { colors } = useTheme();
-  const updateCooking = useApp((x) => x.updateCooking);
+  const st = useApp();
+  const updateCooking = st.updateCooking;
   const finishCooking = useApp((x) => x.finishCooking);
   const [sheet, setSheet] = useState(false);
   const dishIndex = Math.min(session.dishIndex, recipes.length - 1);
@@ -275,6 +317,7 @@ function StepsScreen({ session, recipes }: { session: CookingSession; recipes: R
         <Text style={{ fontSize: 22, lineHeight: 31 }} accessibilityLiveRegion="polite">
           {recipe.steps[step]}
         </Text>
+        <StepNotes view={stepViewOf(recipe, step)} base={recipesMap(st.recipes).get(recipe.id)?.servings ?? recipe.servings} />
         <StepTimers slots={slots} label={timerStepLabel({ recipeId: recipe.id, step }, recipe, recipes.length > 1)} now={tick} actions={actions} handedOff={handedOff} />
         <OtherTimersStrip timers={others} byId={byId} withDish={recipes.length > 1} now={tick} onOpen={openTimerStep} onClose={dismiss} />
       </ScrollView>
@@ -302,6 +345,8 @@ function StepsScreen({ session, recipes }: { session: CookingSession; recipes: R
       </View>
       <Sheet visible={sheet} onClose={() => setSheet(false)} title={t("cook.ingredients")} closeLabel={t("common.close")}>
         <Text variant="meta">{recipes.length > 1 ? t("cook.wholeMenu") : recipeLabel(recipes[0])}</Text>
+        <PeopleQuestion session={session} target={target} eaters={cookingPortions(st, target, session).eaters} />
+        <Text variant="small">{t("portions.midCook")}</Text>
         {rows.map((r) => (
           <View key={r.key} style={{ borderTopWidth: 1, borderTopColor: colors.line, paddingTop: 6 }}>
             <Text>

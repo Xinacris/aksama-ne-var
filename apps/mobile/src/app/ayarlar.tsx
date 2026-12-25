@@ -5,6 +5,7 @@ import { useTranslation } from "react-i18next";
 import type { Household } from "@anv/core/data/models";
 import { toIsoDate, weekdayName } from "@anv/core/domain/dates";
 import { importUsageText } from "@anv/core/domain/import/usage";
+import { householdSizeOf, livesAlone, MAX_HOUSEHOLD_SIZE } from "@anv/core/domain/portions";
 import { getLocale, listJoin, LOCALES } from "@anv/core/i18n";
 import { now } from "@anv/core/lib/clock";
 import type { ThemePreference } from "@anv/core/lib/theme";
@@ -12,6 +13,7 @@ import { useTimerKind, useTimerSound } from "@/alarm/prefs";
 import { askReminderPermission } from "@/reminders/notifications";
 import { useReminderSettings } from "@/reminders/prefs";
 import { useMobileData } from "@/boot";
+import { ServingsStepper } from "@/components/Portions";
 import { usePeople } from "@/hooks/usePeople";
 import { useSetLanguage } from "@/i18n";
 import { useApp } from "@/store";
@@ -39,6 +41,7 @@ export default function Settings() {
   const [name, setName] = useState(me?.name ?? "");
   const [dinner, setDinner] = useState(household?.dinnerTime ?? "19:30");
   const [confirm, setConfirm] = useState<"leave" | "reset" | null>(null);
+  const size = householdSizeOf(household, members.length);
   const lang = getLocale();
 
   const lunchNote = !household
@@ -94,7 +97,11 @@ export default function Settings() {
               </View>
             </Row>
           ))}
+          {livesAlone(household, members) && <Text variant="small">{t("ayarlar.inviteSolo")}</Text>}
           {people.length < 2 ? <Text selectable weight="semibold">{t("mobile.inviteCode", { code: household.inviteCode })}</Text> : <Text variant="meta">{t("ayarlar.complete")}</Text>}
+          <Text variant="label">{t("portions.homeQ")}</Text>
+          <ServingsStepper label={t("portions.homeQ")} value={size} min={Math.max(1, members.length)} max={MAX_HOUSEHOLD_SIZE} onChange={(n) => void st.setHouseholdSize(n)} />
+          <Text variant="small">{members.length > 1 && size === members.length ? t("portions.homeMin", { count: members.length }) : t("portions.homeSub")}</Text>
           <Row style={{ flexWrap: "nowrap", alignItems: "flex-end" }}>
             <View style={{ flex: 1 }}>
               <Field label={t("ayarlar.dinnerTime")} value={dinner} onChangeText={setDinner} keyboardType="numbers-and-punctuation" placeholder="19:30" />

@@ -99,7 +99,7 @@ function spoonful(n: number, unit: Unit): { quantity: number; unit: Unit } {
   if (unit === "çay bardağı" && n < 0.5) return spoonful(ml / 15, "yemek kaşığı");
   if ((unit === "yemek kaşığı" || unit === "tatlı kaşığı") && n < 0.5) return { quantity: toStep(ml / 5, 0.25), unit: "çay kaşığı" };
   if (unit === "çay kaşığı" && n >= 6) return { quantity: toStep(ml / 15, 0.25), unit: "yemek kaşığı" };
-  return { quantity: toStep(n, 0.25), unit };
+  return { quantity: toStep(n, n > 4 ? 0.5 : 0.25), unit };
 }
 
 function pieces(n: number, base: number, halvable: boolean): number {

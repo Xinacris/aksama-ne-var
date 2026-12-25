@@ -51,6 +51,8 @@ export interface RecipeDraft {
   /** Import: the caption's language and original text, carried into the saved recipe. */
   sourceLang?: string;
   sourceText?: string;
+  /** The imported recipe didn't say how many it serves: the form asks once, up front. */
+  askServings?: boolean;
 }
 
 export const emptyIngredient = (): IngredientDraft => ({ name: "", quantity: "", unit: "adet", side: "market", aisle: "Diğer" });

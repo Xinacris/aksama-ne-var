@@ -229,6 +229,9 @@ export function RecipeForm({
               </option>
             ))}
           </SelectField>
+          {initial.askServings && (
+            <TextField label={t("portions.importQ")} hint={t("portions.importHint")} inputMode="numeric" value={d.servings} onChange={(e) => set("servings", e.target.value)} />
+          )}
         </section>
 
         <section className={s.card} aria-labelledby="f-malzeme">
@@ -359,7 +362,9 @@ export function RecipeForm({
                   value={d.waitMinutes}
                   onChange={(e) => set("waitMinutes", e.target.value)}
                 />
-                <TextField label={t("form.servings")} inputMode="numeric" value={d.servings} onChange={(e) => set("servings", e.target.value)} />
+                {!initial.askServings && (
+                  <TextField label={t("form.servings")} inputMode="numeric" value={d.servings} onChange={(e) => set("servings", e.target.value)} />
+                )}
               </div>
               <p className={s.formNote}>{t("form.cookNote")}</p>
               <TextField label={t("form.tags")} hint={t("form.tagsHint")} value={d.tags} onChange={(e) => set("tags", e.target.value)} />

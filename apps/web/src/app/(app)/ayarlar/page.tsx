@@ -18,6 +18,8 @@ import { usePeople } from "@/hooks/usePeople";
 import { useTheme } from "@/hooks/useTheme";
 import { initialOf } from "@anv/core/services/auth";
 import { whatsappShareUrl } from "@anv/core/services/household";
+import { householdSizeOf, livesAlone, MAX_HOUSEHOLD_SIZE } from "@anv/core/domain/portions";
+import { ServingsStepper } from "@/components/ui/ServingsStepper";
 import { useApp } from "@/store/app";
 import type { Household, ImportLog } from "@anv/core/data/models";
 import { toIsoDate } from "@anv/core/domain/dates";
@@ -80,6 +82,22 @@ function LunchSetting() {
         </div>
       )}
       <p className={s.note}>{note}</p>
+    </div>
+  );
+}
+
+/** "Evde kaç kişi yaşıyor?": amounts and the list follow it. */
+function HouseholdSizeSetting() {
+  const household = useApp((x) => x.household);
+  const members = useApp((x) => x.members);
+  const setHouseholdSize = useApp((x) => x.setHouseholdSize);
+  if (!household) return null;
+  const size = householdSizeOf(household, members.length);
+  return (
+    <div className={s.lunch}>
+      <span className={s.label}>{t("portions.homeQ")}</span>
+      <ServingsStepper label={t("portions.homeQ")} value={size} min={Math.max(1, members.length)} max={MAX_HOUSEHOLD_SIZE} onChange={(n) => void setHouseholdSize(n)} />
+      <p className={s.note}>{members.length > 1 && size === members.length ? t("portions.homeMin", { count: members.length }) : t("portions.homeSub")}</p>
     </div>
   );
 }
@@ -223,6 +241,8 @@ export default function AyarlarPage() {
             );
           })}
         </ul>
+        <HouseholdSizeSetting />
+        {livesAlone(household, members) && <p className={s.note}>{t("ayarlar.inviteSolo")}</p>}
         {people.length < 2 ? (
           <>
             <label htmlFor="ayar-davet" className={s.label}>

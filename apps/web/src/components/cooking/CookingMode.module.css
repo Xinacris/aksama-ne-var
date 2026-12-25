@@ -299,3 +299,18 @@
     font-size: 40px;
   }
 }
+.people {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+.people p {
+  margin: 0;
+}
+.stepNote {
+  margin: 10px 0 0;
+  font-size: 16px;
+  line-height: 1.45;
+  color: var(--ink2);
+}

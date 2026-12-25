@@ -1,6 +1,7 @@
-import type { CookingSession, Recipe } from "../data/models";
+import type { CookingSession, PantryItem, Recipe } from "../data/models";
 import { recipesMap, type AppState } from "../store/app";
-import { dishesToCook, sessionDish, type CookTarget } from "./cooking";
+import { dishesToCook, sessionDish, type CookTarget, type MissingForCooking } from "./cooking";
+import { ingredientKey, type ListRow } from "./shopping";
 import { dayFor, menuFor, menuItems, totalMinutes, type PlanState } from "./plan";
 import { eatersOn, extraNeeds, householdSizeOf, keepsForTomorrow, mealPortions, plannedRecipe, type ExtraNeed, type MealPortions } from "./portions";
 import { isLeftoverSource } from "./leftovers";
@@ -104,3 +105,16 @@ export function cookingPortions(
   return { dishes, eaters, extra };
 }
 
+
+/**
+ * The heads-up before cooking without saying anything twice: what was partly bought or is partly at
+ * home goes under "extra" with just the difference; what isn't there at all stays under "missing".
+ */
+export function beforeCooking(missing: MissingForCooking, extra: ExtraNeed[], rows: ListRow[], pantry: PantryItem[]): MissingForCooking & { extra: ExtraNeed[] } {
+  const partly = (name: string) => rows.some((r) => r.key === ingredientKey(name) && (!!r.bought || !!r.checkedBy)) || pantry.some((p) => p.name === name);
+  const gone = new Set(missing.ingredients.map((m) => m.name));
+  const shown = extra.filter((e) => partly(e.name) || !gone.has(e.name));
+  const names = new Set(shown.map((e) => e.name));
+  const ingredients = missing.ingredients.filter((m) => !names.has(m.name));
+  return { prep: missing.prep, ingredients, extra: shown, count: missing.prep.length + ingredients.length + shown.length };
+}

@@ -1,6 +1,7 @@
 import { t } from "../i18n";
 import type { Household, Member, User } from "../data/models";
 import type { Repos } from "../data/repos";
+import { DEFAULT_SIZE } from "../domain/portions";
 import { AppError } from "./errors";
 
 /** Avatar colors from the design, assigned in join order. */
@@ -39,7 +40,8 @@ export async function createHousehold(repos: Repos, user: User): Promise<Househo
     dinnerTime: "19:30",
     lunchAtHome: "yes",
     lunchDays: [],
-    householdSize: 1,
+    // Two until onboarding's "Evde kaç kişi yaşıyor?" is answered.
+    householdSize: DEFAULT_SIZE,
   });
   await repos.households.addMember({
     householdId: household.id,

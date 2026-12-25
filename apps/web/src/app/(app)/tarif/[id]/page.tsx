@@ -7,9 +7,12 @@ import { Suspense, useMemo, useState } from "react";
 import { Loading } from "@/components/Guard";
 import { sourceCredit } from "@/components/ImportSourceCard";
 import { TranslateAction } from "@/components/TranslateAction";
-import { IconCheck, IconChevronLeft, IconImport, IconMinus, IconMore, IconPlus } from "@/components/icons";
+import { IconCheck, IconChevronLeft, IconImport, IconMore } from "@/components/icons";
 import { Button, ButtonLink } from "@/components/ui/Button";
 import { StatusPill } from "@/components/ui/Chip";
+import { StepNotes } from "@/components/StepNotes";
+import { ServingsStepper } from "@/components/ui/ServingsStepper";
+import { KeepForTomorrow } from "@/components/EveningPortions";
 import { Dialog } from "@/components/ui/Dialog";
 import { EmptyState, PhotoPlaceholder } from "@/components/ui/Misc";
 import { DayPicker, RecipePicker } from "@/components/week/Dialogs";
@@ -17,7 +20,10 @@ import dialogStyles from "@/components/week/Dialogs.module.css";
 import { useWeek } from "@/components/week/useWeek";
 import { COURSE_LABEL, SLOTS, SLOT_SHORT, type Ingredient, type Recipe, type Slot } from "@anv/core/data/models";
 import { clockTime, dayMonth, dayName, formatDuration, toIsoDate } from "@anv/core/domain/dates";
-import { menuFor, menuItems, menuTitle, totalMinutes } from "@anv/core/domain/plan";
+import { menuFor, menuItems, menuTitle } from "@anv/core/domain/plan";
+import { eveningMinutes, recipePortions } from "@anv/core/domain/cookingView";
+import { MAX_EATERS, minServingsNote } from "@anv/core/domain/portions";
+import type { ScaledIngredient } from "@anv/core/domain/scaling";
 import { eveningLeftover, policyMeta } from "@anv/core/domain/leftovers";
 import { dishInSentence, offsetLabel } from "@anv/core/domain/prep";
 import { daysSinceCooked, lastCookedMap, rotationLabel } from "@anv/core/domain/rotation";
@@ -38,7 +44,7 @@ function TarifInner() {
   const { byId: personById, people } = usePeople();
   const rows = useMemo(() => selectList(st), [st]);
   const byId = recipesMap(recipes);
-  const recipe = byId.get(id);
+  const plain = byId.get(id);
   const rawRecipe = st.rawRecipes.find((r) => r.id === id);
   const gunParam = params.get("gun");
   const gun = gunParam === "today" ? today : gunParam && ISO.test(gunParam) ? gunParam : null;
@@ -47,6 +53,7 @@ function TarifInner() {
   const addManualItem = useApp((x) => x.addManualItem);
   const markHave = useApp((x) => x.markHave);
   const unmarkHave = useApp((x) => x.unmarkHave);
+  const setEaters = useApp((x) => x.setEaters);
   const toggleFavorite = useApp((x) => x.toggleFavorite);
   const deleteRecipe = useApp((x) => x.deleteRecipe);
   const [servings, setServings] = useState<number | null>(null);
@@ -56,7 +63,7 @@ function TarifInner() {
   const [place, setPlace] = useState<{ recipe: Recipe } | null>(null);
   const week = useWeek(0);
 
-  if (!recipe) {
+  if (!plain) {
     return (
       <main className={s.page}>
         <div className={s.bar}>
@@ -82,13 +89,14 @@ function TarifInner() {
 
   const menu = gun ? menuFor(planItems, gun) : {};
   const items = menuItems(menu);
-  const inMenu = items.some((i) => i.recipeId === recipe.id);
+  const inMenu = items.some((i) => i.recipeId === plain.id);
   const ctx = gun && inMenu ? gun : null;
+  const portions = recipePortions(st, plain, ctx, servings);
+  const recipe = portions.recipe;
+  const minNote = minServingsNote(recipe.portions, recipe);
+  const changeServings = (n: number) => (portions.date ? void setEaters(portions.date, n) : setServings(n));
   const mySlot = ctx ? SLOTS.find((sl) => menu[sl]?.recipeId === recipe.id) ?? null : null;
   const evening = ctx && household ? eveningLeftover({ items: planItems, days: planDays, matches: [], recipesById: byId }, household, ctx, people.length, today) : null;
-  const factorBase = recipe.servings;
-  const shownServings = servings ?? recipe.servings;
-  const factor = shownServings / factorBase;
   const last = lastCookedMap(cookLog);
   const solo = people.length < 2;
   const isFav = favorites.some((f) => f.recipeId === recipe.id);
@@ -102,7 +110,7 @@ function TarifInner() {
   const metaParts = ctx
     ? [
         tr("tarif.parts", { count: items.length }),
-        tr("tarif.about", { time: formatDuration(totalMinutes(menu, byId)) }),
+        tr("tarif.about", { time: formatDuration(eveningMinutes(st, ctx)) }),
         `${tr("tarif.serves", { n: recipe.servings })}${evening?.outcome.kind === "lunch" ? tr("tarif.lastsTomorrow") : evening?.outcome.kind === "fridge" ? tr("tarif.leftoverFridge") : ""}`,
       ]
     : [
@@ -141,7 +149,7 @@ function TarifInner() {
       tone: "tomato",
       label: tr("tarif.missingAdd"),
       action: () =>
-        addManualItem({ name: ing.name, quantity: ing.quantity ? ing.quantity * factor : null, unit: ing.unit, side: ing.side, aisle: ing.aisle, forRecipeId: recipe!.id }),
+        addManualItem({ name: ing.name, quantity: ing.quantity, unit: ing.unit, side: ing.side, aisle: ing.aisle, forRecipeId: recipe!.id }),
       aria: tr("cook.addNamed", { name }),
     };
   }
@@ -297,27 +305,24 @@ function TarifInner() {
             <h2 id="malzemeler" className={s.secTitle}>
               {tr("tarif.ingredients")}
             </h2>
-            <div className={s.scaler}>
-              <span className={s.secNote}>
-                {tr("tarif.people", { dish: recipeLabel(recipe), n: shownServings })}
-              </span>
-              <button type="button" className={s.scaleBtn} aria-label={tr("tarif.fewer")} disabled={shownServings <= 1} onClick={() => setServings(Math.max(1, shownServings - 1))}>
-                <IconMinus size={16} />
-              </button>
-              <button type="button" className={s.scaleBtn} aria-label={tr("tarif.more1")} disabled={shownServings >= 12} onClick={() => setServings(Math.min(12, shownServings + 1))}>
-                <IconPlus size={16} />
-              </button>
-            </div>
+            <ServingsStepper label={tr("portions.ask")} value={portions.eaters} max={MAX_EATERS} onChange={changeServings} />
           </div>
+          {(portions.leftover > 0 || minNote) && (
+            <p className={s.portionNote} role="status">
+              {[portions.leftover > 0 ? tr("portions.plusLater", { count: portions.leftover }) : null, minNote].filter(Boolean).join(" · ")}
+            </p>
+          )}
+          {portions.keep && <KeepForTomorrow keep={portions.keep} />}
           <ul className={s.ingList}>
-            {main.map((ing) => {
-              const q = formatIngredientQuantity(ing, factor);
+            {main.map((ing: ScaledIngredient) => {
+              const q = formatIngredientQuantity(ing);
               const stt = status(ing);
               return (
                 <li key={ing.name} className={s.ing}>
                   <span className={s.ingText}>
                     {q && <strong>{q}</strong>} {ing.quantity === null ? (ing.label ?? ing.name) : (ing.label ?? ing.name).charAt(0).toLocaleLowerCase(intlTag()) + (ing.label ?? ing.name).slice(1)}
                     {ing.note ? ` (${ing.note})` : ""}
+                    {ing.tasteHint && <span className={s.ingSub}>{tr("scale.taste")}</span>}
                     {ing.substitute && <span className={s.ingSub}>{ing.substitute.note}</span>}
                   </span>
                   <StatusPill tone={stt.tone} onClick={stt.action} label={stt.aria}>
@@ -351,7 +356,10 @@ function TarifInner() {
                 <span className={s.stepNum} aria-hidden="true">
                   {i + 1}
                 </span>
-                <p className={s.stepText}>{text}</p>
+                <div className={s.stepText}>
+                  <p className={s.stepLine}>{text}</p>
+                  <StepNotes view={recipe.stepViews[i]} base={plain.servings} className={s.stepNote} />
+                </div>
               </li>
             ))}
           </ol>
@@ -360,7 +368,7 @@ function TarifInner() {
 
       <div className={s.actions}>
         {recipe.steps.length > 0 && (
-          <ButtonLink size="lg" href={`/pisir/${ctx ?? recipe.id}`}>
+          <ButtonLink size="lg" href={ctx ? `/pisir/${ctx}` : `/pisir/${recipe.id}${servings ? `?kisi=${servings}` : ""}`}>
             {ctx && items.length > 1 ? tr("tarif.cookMenu") : tr("bugun.startCooking")}
           </ButtonLink>
         )}

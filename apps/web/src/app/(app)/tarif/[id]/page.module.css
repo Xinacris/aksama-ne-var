@@ -247,30 +247,20 @@
   flex-direction: column;
   gap: 10px;
 }
-.scaler {
-  display: flex;
-  align-items: center;
-  gap: 6px;
+.portionNote {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--ink2);
 }
-.scaleBtn {
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  border: 1px solid var(--line);
-  background: var(--surface);
-  color: var(--ink);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  position: relative;
+.stepLine {
+  margin: 0;
 }
-.scaleBtn::after {
-  content: "";
-  position: absolute;
-  inset: -4px;
-}
-.scaleBtn:disabled {
-  opacity: 0.4;
+.stepNote {
+  margin: 6px 0 0;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--ink2);
 }
 .ingList {
   list-style: none;

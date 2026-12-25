@@ -230,6 +230,7 @@ function Row({
           </span>
           <span className={s.line2}>
             <span className={s.for}>{row.forLabel || t("liste.manual")}</span>
+            {row.bought && !checked && <span className={s.for}>{t("portions.boughtMore")}</span>}
             {fresh && who && <span className={s.freshNote}>{t("liste.gotJustNow", { name: who.name })}</span>}
           </span>
         </span>

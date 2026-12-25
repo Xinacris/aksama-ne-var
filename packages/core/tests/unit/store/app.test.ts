@@ -200,7 +200,8 @@ describe("Evde ne var? (Round 3.5)", () => {
 
     it("the list follows the household size, guests change one evening only", async () => {
       await signUpWithHousehold("Ali", "ali@ornek.com");
-      expect(S().household?.householdSize).toBe(1);
+      expect(S().household?.householdSize).toBe(2);
+      await S().setHouseholdSize(1);
       await S().addToPlan({ date: MON, slot: "ana", recipeId: id("İzmir köfte"), source: "manual" });
       expect(kiyma()).toBe(125);
       await S().setHouseholdSize(4);
@@ -212,6 +213,7 @@ describe("Evde ne var? (Round 3.5)", () => {
 
     it("alone → two → alone: picks and plans stay; matching follows the people here", async () => {
       await signUpWithHousehold("Ali", "ali@ornek.com");
+      await S().setHouseholdSize(1);
       const code = S().household!.inviteCode;
       const aliId = S().me!.id;
       const pick = await S().swipe(id("Karnıyarık"), "2026-10-13", "ana", "like");
@@ -236,6 +238,7 @@ describe("Evde ne var? (Round 3.5)", () => {
 
     it("cooking uses up what was cooked, for the people who ate", async () => {
       await signUpWithHousehold("Ali", "ali@ornek.com");
+      await S().setHouseholdSize(1);
       await S().addPantryItems([{ name: "Kıyma", quantity: 1, unit: "kg" }]);
       await S().addToPlan({ date: MON, slot: "ana", recipeId: id("İzmir köfte"), source: "manual" });
       const sess = (await S().startCooking(MON, [id("İzmir köfte")], { skipPrep: true }))!;
@@ -248,6 +251,7 @@ describe("Evde ne var? (Round 3.5)", () => {
 
     it("'Yarına da kalsın' buys for two portions and plans tomorrow; removing tomorrow undoes it", async () => {
       await signUpWithHousehold("Ali", "ali@ornek.com");
+      await S().setHouseholdSize(1);
       await S().addToPlan({ date: MON, slot: "ana", recipeId: id("İzmir köfte"), source: "manual" });
       await S().keepForTomorrow(S().planItems[0].id, true);
       expect(kiyma()).toBe(250);

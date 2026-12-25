@@ -11,6 +11,9 @@ AccessibilityInfo.addEventListener?.("reduceMotionChanged", (v) => {
   reduce = v;
 });
 
+/** True when nothing should move. */
+export const reducedMotion = (): boolean => reduce;
+
 /**
  * A dish snapping into its slot (or leaving it): the next layout change animates briefly. Call it
  * right before the store change. Nothing moves when the phone asks for reduced motion.

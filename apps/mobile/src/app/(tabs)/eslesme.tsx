@@ -14,6 +14,8 @@ import { numberAccusative } from "@anv/core/lib/text";
 import { touchTarget } from "@anv/core/design/tokens";
 import { SwipeCard, type DeckCardView } from "@/components/SwipeCard";
 import { cuisineLabelKey, toggleCuisine } from "@anv/core/recipes/cuisines";
+import { DayPicker, type DayTarget } from "@/components/DayPicker";
+import { livesAlone } from "@anv/core/domain/portions";
 import { usePeople } from "@/hooks/usePeople";
 import { useSwipeCuisines } from "@/hooks/useSwipeCuisines";
 import { pantryNames } from "@anv/core/domain/pantry";
@@ -43,6 +45,8 @@ export default function MatchScreen() {
   const byId = recipesMap(recipes);
   const last = useMemo(() => lastCookedMap(cookLog), [cookLog]);
   const solo = people.length < 2;
+  const alone = livesAlone(st.household, st.members);
+  const [place, setPlace] = useState<DayTarget | null>(null);
   const pool = useMemo(
     () => buildDeck({ recipes, favorites, lastCooked: last, slot, date, plannedRecipeIds: recentlyPlannedIds(planItems, today, addDays), matches, size: Infinity, pantry: pantryNames(pantry) }),
     [recipes, favorites, last, slot, date, planItems, today, matches, pantry],
@@ -72,7 +76,9 @@ export default function MatchScreen() {
     if (m) {
       seen.current?.add(m.id);
       void Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success).catch(() => {});
-      setMoment(m);
+      // On your own a like is simply a pick: no celebration in between, the next card comes.
+      if (alone) st.setNotice({ kind: "info", text: t("eslesme.picked", { dish: card.name }) });
+      else setMoment(m);
     }
   }
 
@@ -197,6 +203,9 @@ export default function MatchScreen() {
                   <Text weight="semibold">{v.recipe.name}</Text>
                   <Text variant="meta">{v.note}</Text>
                 </View>
+                {v.match.status !== "placed" && (
+                  <Button title={t("place.addToDay")} size="sm" variant="ghost" accessibilityLabel={`${v.recipe.name}: ${t("place.addToDay")}`} onPress={() => setPlace({ recipe: v.recipe, match: v.match })} />
+                )}
               </Row>
             ))
           ) : (
@@ -205,6 +214,8 @@ export default function MatchScreen() {
           <Text variant="small">{t("eslesme.deckNote")}</Text>
         </Card>
       </Screen>
+
+      <DayPicker target={place} onClose={() => setPlace(null)} />
 
       <Modal visible={!!moment && !!momentRecipe} animationType="fade" onRequestClose={() => setMoment(null)}>
         {moment && momentRecipe && (

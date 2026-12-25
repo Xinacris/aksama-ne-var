@@ -12,6 +12,8 @@ import { formatAmounts, toBase, type Amount } from "./shopping";
  */
 
 export const MAX_HOUSEHOLD_SIZE = 12;
+/** What onboarding starts from: the answer is one tap away either side. */
+export const DEFAULT_SIZE = 2;
 /** A dinner with guests can be bigger than any household. */
 export const MAX_EATERS = 20;
 

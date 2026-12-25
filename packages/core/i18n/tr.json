@@ -31,7 +31,10 @@
     "last": "En son {{ago}} yaptınız",
     "shortNever": "ilk kez",
     "shortToday": "bugün yapıldı",
-    "shortLast": "en son {{ago}}"
+    "shortLast": "en son {{ago}}",
+    "never_solo": "Henüz yapmadın",
+    "today_solo": "Bugün yaptın",
+    "last_solo": "En son {{ago}} yaptın"
   },
   "activity": {
     "aDish": "bir yemek",
@@ -70,7 +73,9 @@
     "cookDoneDay": "{{day}} yemeğini pişirdi",
     "cookDoneDish": "{{dish}} pişirdi",
     "imported": "{{dish}} tarifini bir bağlantıdan ekledi",
-    "other": "bir şey güncelledi"
+    "other": "bir şey güncelledi",
+    "ateOutToday_solo": "bugün dışarıda yediğini işaretledi",
+    "ateOutDay_solo": "{{day}} akşamı dışarıda yediğini işaretledi"
   },
   "approval": {
     "both": "İkiniz de onayladınız",
@@ -450,7 +455,8 @@
     "itemsLeft_one": "{{count}} ürün kaldı",
     "itemsLeft_other": "{{count}} ürün kaldı",
     "partnerHere": "{{name}} de burada",
-    "evde": "Evde"
+    "evde": "Evde",
+    "eslesme_solo": "Seç"
   },
   "sync": {
     "live": "Canlı",
@@ -468,7 +474,8 @@
     "keepSwiping": "Kaydırmaya devam",
     "placedOn": "{{dayDat}} kondu",
     "returnedFrom": "{{dayAbl}} geri döndü",
-    "empty": "Henüz eşleşme yok. Birlikte kaydırınca burada birikir."
+    "empty": "Henüz eşleşme yok. Birlikte kaydırınca burada birikir.",
+    "empty_solo": "Henüz bir şey seçmedin. “Olur” dediğin yemekler burada birikir."
   },
   "menu": {
     "tonight": "Bu akşam",
@@ -513,7 +520,8 @@
     "yesterday": "Dün",
     "emptyTitle": "Henüz sessiz",
     "emptyText": "Plana yemek eklendikçe, eşleştikçe ve alışveriş yapıldıkça burada birikir.",
-    "startSwiping": "Kaydırmaya başla"
+    "startSwiping": "Kaydırmaya başla",
+    "emptyText_solo": "Plana yemek ekledikçe, seçtikçe ve alışveriş yaptıkça burada birikir."
   },
   "app": {
     "name": "Akşama ne var?",
@@ -528,7 +536,8 @@
     "toRecipes": "Tariflere git",
     "titleComplete": "{{name}} · tarifi tamamla",
     "title": "{{name}} · düzenle",
-    "save": "Değişiklikleri kaydet"
+    "save": "Değişiklikleri kaydet",
+    "builtinText_solo": "Sana özel bir kopyasını açıp istediğin gibi değiştirebilirsin."
   },
   "quickAdd": {
     "importLink": "Linkten içe aktar",
@@ -601,7 +610,11 @@
     "add": "Tarif ekle",
     "addNamed": "“{{name}}” ekle",
     "more_one": "Daha fazla göster ({{count}} tarif daha)",
-    "more_other": "Daha fazla göster ({{count}} tarif daha)"
+    "more_other": "Daha fazla göster ({{count}} tarif daha)",
+    "favorites_solo": "Sık yaptıklarım",
+    "ours_solo": "Benim tarifim",
+    "unfav_solo": "{{name}}: sık yaptıklarımdan çıkar",
+    "fav_solo": "{{name}}: sık yaptıklarıma ekle"
   },
   "eslesme": {
     "dish": "Yemek",
@@ -637,7 +650,15 @@
     "allCuisines": "Tümü",
     "filteredOut": "Seçtiğiniz mutfaklarda kart kalmadı",
     "filteredOutText": "Filtreyi temizlerseniz tüm mutfaklardan kart gelir.",
-    "clearFilters": "Filtreyi temizle"
+    "clearFilters": "Filtreyi temizle",
+    "solo_solo": "Beğendiğin yemek doğrudan Seçtiklerim'e gider; istediğin güne koyarsın.",
+    "noCommon_solo": "Desteyi bitirdin. Seçtiklerini bir güne koyabilir ya da başka bir güne bakabilirsin.",
+    "noneFit_solo": "Bu hafta planlananlar dışında uygun yemek bulamadık. Tarif ekleyerek desteyi büyütebilirsin.",
+    "matches_solo": "Seçtiklerim",
+    "deckNote_solo": "Kartlar sık yaptıklarından ve bir süredir yapmadıklarından gelir.",
+    "filteredOut_solo": "Seçtiğin mutfaklarda kart kalmadı",
+    "filteredOutText_solo": "Filtreyi temizlersen tüm mutfaklardan kart gelir.",
+    "picked": "{{dish}} Seçtiklerim'de."
   },
   "onb2": {
     "copyFailed": "Kopyalayamadık; link seçili, elle kopyalayabilirsin.",
@@ -780,7 +801,11 @@
     "fromMatch": "Eşleşmeden",
     "light": "Hafif akşam",
     "addedBy": "{{name}} ekledi",
-    "emptyOk": "Boş bırakmak da olur"
+    "emptyOk": "Boş bırakmak da olur",
+    "fromMatches_solo": "Seçtiklerimden",
+    "frequent_solo": "Sık yaptıkların",
+    "returned_solo": "Planlanan {{dishes}} Seçtiklerim'e geri döndü.",
+    "fromMatch_solo": "Seçtiklerimden"
   },
   "board": {
     "dish": "Yemek",
@@ -821,7 +846,9 @@
     "slotValid": "{{slot}} buraya",
     "slotDisabled": "Bu yemek buraya girmez",
     "askSlot": "Hangi bölüm?",
-    "moreRecipes": "Tüm tarifler"
+    "moreRecipes": "Tüm tarifler",
+    "recipesHint_solo": "Bir güne sürükle.",
+    "dragFav_solo": "Bir güne sürükle; kendi bölümüne yerleşir."
   },
   "dlg": {
     "addToPlan": "Plana ekle",
@@ -856,7 +883,10 @@
     "ifLeftoverNow": "Artarsa · şu an: {{now}}",
     "ateOut": "Dışarıda yedik",
     "ateOutSub": "Ana yemek eşleşmelere döner, malzemeler listede kalır.",
-    "clear": "Bu akşamı boşalt"
+    "clear": "Bu akşamı boşalt",
+    "undoAteOut_solo": "Dışarıda yemedim, geri al",
+    "ateOut_solo": "Dışarıda yedim",
+    "ateOutSub_solo": "Ana yemek Seçtiklerim'e döner, malzemeler listede kalır."
   },
   "unit": {
     "g": "g",
@@ -927,7 +957,9 @@
     "chosen_other": "{{count}} yemek",
     "chosenTail": " seçildi · sonradan her zaman değişir",
     "letsStart": "Başlayalım",
-    "continue": "Devam et"
+    "continue": "Devam et",
+    "title_solo": "En sık yaptığın yemekler hangileri?",
+    "lead_solo": "Birkaç tane seçmen yeter. İlk haftanın planını ve kartları bunlardan hazırlarız."
   },
   "bugun": {
     "ateOutNotice": "Afiyet olsun. Menü eşleşmelere döndü, malzemeler listede kalıyor.",
@@ -980,7 +1012,16 @@
     "putShort": "Akşama koy",
     "doneNamed": "{{name}}: bitti",
     "recent": "Evde son hareketler",
-    "all": "Hepsi"
+    "all": "Hepsi",
+    "ateOutNotice_solo": "Afiyet olsun. Menü Seçtiklerim'e döndü, malzemeler listede kalıyor.",
+    "outTonight_solo": "Bu akşam dışarıdasın",
+    "freeText_solo": "Canın ne isterse. Fikrin değişirse Seçtiklerim burada.",
+    "emptyText_solo": "Seçtiklerinden bir şey koyabilir ya da öyle bırakabilirsin.",
+    "pickMatch_solo": "Yemek seç",
+    "ateOutToday_solo": "Bugün dışarıda yedim",
+    "sendBack_solo": "Seçtiklerim'e geri gönder",
+    "changeNote_solo": "Olur böyle günler. Menü yarına ya da Seçtiklerim'e geri döner, malzemeler listede kalır.",
+    "tomorrowEmptySub_solo": "Kartlardan seçebilirsin"
   },
   "tarif": {
     "back": "Tarifler",
@@ -1039,7 +1080,10 @@
     "confirmDelete": "Evet, sil",
     "deleteSub": "Plandaysa o gün “silinmiş tarif” olarak görünür.",
     "delete": "Tarifi sil",
-    "servingsN": "{{n}} kişi"
+    "servingsN": "{{n}} kişi",
+    "unfav_solo": "Sık yaptıklarımdan çıkar",
+    "fav_solo": "Sık yaptıklarıma ekle",
+    "copySub_solo": "Hazır tarif değişmez; sana özel bir kopyası açılır."
   },
   "theme": {
     "light": "Açık",
@@ -1112,7 +1156,9 @@
     "browserNotifAllow": "Bildirimlere izin ver",
     "browserNotifOn": "Açık: sekme arkadayken de haber veririz.",
     "browserNotifOff": "Kapalı: hatırlatmalar uygulamanın içinde, üstte görünür.",
-    "browserNotifNone": "Bu tarayıcı bildirim göstermiyor; hatırlatmalar uygulamanın içinde görünür."
+    "browserNotifNone": "Bu tarayıcı bildirim göstermiyor; hatırlatmalar uygulamanın içinde görünür.",
+    "leaveText_solo": "Evden ayrılırsan plan, liste ve seçtiklerin bu evde kalır; yeni bir ev kurabilir ya da başka bir eve katılabilirsin.",
+    "inviteSolo": "Biriyle yaşamaya başlarsan ya da birlikte karar vermek istersen davet edebilirsin. Planların ve seçtiklerin kalır."
   },
   "language": {
     "tr": "Türkçe",
@@ -1432,7 +1478,8 @@
     "addToDayNamed": "{{name}}: güne ekle",
     "whichDay": "Hangi güne?",
     "goesTo": "{{slot}} bölümüne",
-    "uncategorized": "Kategorisi yok; bölümü seçeceksin"
+    "uncategorized": "Kategorisi yok; bölümü seçeceksin",
+    "backToMatches_solo": "{{name}} Seçtiklerim'e döndü."
   },
   "pantry": {
     "remind": {
@@ -1519,10 +1566,10 @@
     "minNote_one": "Bu tarif en az {{min}} kişilik yapılır, kalanı {{count}} gün saklayabilirsin.",
     "minNote_other": "Bu tarif en az {{min}} kişilik yapılır, kalanı {{count}} gün saklayabilirsin.",
     "ask": "Bu yemeği kaç kişi yiyecek?",
-    "askMenu": "Bu akşam kaç kişisiniz?",
+    "askMenu": "Sofrada kaç kişi olacak?",
     "people_one": "{{count}} kişi",
     "people_other": "{{count}} kişi",
-    "onlyThis": "Yalnızca bu akşam için. Evdeki kişi sayısı değişmez.",
+    "onlyThis": "Yalnızca bu yemek için. Evdeki kişi sayısı değişmez.",
     "plusLater_one": "+ {{count}} porsiyon sonraya",
     "plusLater_other": "+ {{count}} porsiyon sonraya",
     "extraTitle": "Fazladan gerekenler",
@@ -1539,6 +1586,7 @@
     "homeMin_other": "Uygulamayı bu evde {{count}} kişi kullanıyor; sayı bundan az olamaz.",
     "boughtMore": "Bir kısmı alındı, bu kadarı eksik",
     "importQ": "Bu tarif kaç kişilik?",
-    "importHint": "Tarifte yazmıyordu. Miktarlar bu sayıya göre ölçeklenir, kontrol eder misin?"
+    "importHint": "Tarifte yazmıyordu. Miktarlar bu sayıya göre ölçeklenir, kontrol eder misin?",
+    "midCook": "Miktarlar ve henüz başlamadığın adımlar güncellenir; çalışan zamanlayıcıya dokunulmaz."
   }
 }

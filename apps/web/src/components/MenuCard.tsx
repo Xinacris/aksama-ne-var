@@ -81,6 +81,7 @@ export function TonightCard({
   approval,
   href,
   action,
+  people,
   cook,
 }: {
   photoDish: string;
@@ -89,6 +90,8 @@ export function TonightCard({
   approval: Approval;
   href: string;
   action?: ReactNode;
+  /** "Bu akşam kaç kişisiniz?" */
+  people?: ReactNode;
   /** "Pişirmeye başla" / "Pişiyor · adım 3/7" row. */
   cook?: ReactNode;
 }) {
@@ -102,6 +105,7 @@ export function TonightCard({
         </div>
         <h2 className={s.title}>{title}</h2>
         <Rows rows={rows} withTime />
+        {people}
         {action}
         {cook}
         <Link href={href} className={s.open}>

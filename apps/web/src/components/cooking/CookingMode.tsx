@@ -5,14 +5,19 @@ import Link from "next/link";
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import type { CookingSession, Recipe } from "@anv/core/data/models";
 import { dishesToCook, mergedIngredients, missingForCooking, moveStep, overallProgress, parseCookTarget, stepOf, type CookTarget } from "@anv/core/domain/cooking";
+import { beforeCooking, cookingPortions } from "@anv/core/domain/cookingView";
+import { MAX_EATERS } from "@anv/core/domain/portions";
+import { stepViewOf, type ScaledRecipe } from "@anv/core/domain/scaling";
 import { menuFor, menuTitle } from "@anv/core/domain/plan";
 import { offsetLabel } from "@anv/core/domain/prep";
 import { recipeLabel } from "@anv/core/domain/shopping";
-import { recipesMap, selectList, useApp, type AppState } from "@/store/app";
+import { recipesMap, selectList, useApp } from "@/store/app";
 import { IconCheck, IconChevronLeft, IconChevronRight, IconClose } from "../icons";
 import { Button, ButtonLink } from "../ui/Button";
+import { StepNotes } from "../StepNotes";
 import { Dialog } from "../ui/Dialog";
 import { EmptyState } from "../ui/Misc";
+import { ServingsStepper } from "../ui/ServingsStepper";
 import s from "./CookingMode.module.css";
 
 export interface CookingExtras {
@@ -25,9 +30,10 @@ export interface CookingExtras {
 }
 
 /** Full-screen cooking mode for one recipe or an evening's menu. */
-export function CookingMode({ id, extras = {} }: { id: string; extras?: CookingExtras }) {
+export function CookingMode({ id, eaters, extras = {} }: { id: string; /** People chosen on the recipe page (a recipe cooked on its own). */ eaters?: number; extras?: CookingExtras }) {
   const target = useMemo(() => parseCookTarget(id), [id]);
-  const recipes = useApp((x) => x.recipes);
+  const state = useApp();
+  const recipes = state.recipes;
   const planItems = useApp((x) => x.planItems);
   const today = useApp((x) => x.today);
   const sessions = useApp((x) => x.cookingSessions);
@@ -42,10 +48,8 @@ export function CookingMode({ id, extras = {} }: { id: string; extras?: CookingE
   useEffect(() => {
     if (!ids || started.current === `${key}|${ids}`) return;
     started.current = `${key}|${ids}`;
-    // Decided once, on opening: nothing missing → straight to step 1, no "Başlamadan önce".
-    const nothingMissing = missingNow(useApp.getState(), dishes, target).count === 0;
-    void startCooking(key, ids.split(","), { skipPrep: nothingMissing }).then((sess) => sess && setSessionId(sess.id));
-    // eslint-disable-next-line react-hooks/exhaustive-deps -- `dishes` is keyed by `ids`
+    void startCooking(key, ids.split(","), { eaters }).then((sess) => sess && setSessionId(sess.id));
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- `eaters` only matters when the session starts
   }, [key, ids, startCooking]);
 
   const session = sessions.find((c) => c.id === sessionId) ?? null;
@@ -83,14 +87,14 @@ export function CookingMode({ id, extras = {} }: { id: string; extras?: CookingE
     );
   }
 
-  const cooked = session.recipeIds.map((rid) => byId.get(rid)).filter((r): r is Recipe => !!r && r.steps.length > 0);
+  const { dishes: cooked } = cookingPortions(state, target, session);
   const progress = overallProgress(session, cooked);
 
   return (
     <main className={s.page}>
       <TopBar exitHref={exitHref} title={title} progress={session.phase === "steps" ? tr("cook.progress", { step: progress.step, total: progress.total }) : undefined} />
-      {session.phase === "prep" && <PrepScreen session={session} recipes={cooked} target={target} />}
-      {session.phase === "steps" && <StepsScreen session={session} recipes={cooked} extras={extras} />}
+      {session.phase === "prep" && <PrepScreen session={session} target={target} />}
+      {session.phase === "steps" && <StepsScreen session={session} recipes={cooked} target={target} extras={extras} />}
       {session.phase === "done" &&
         (extras.finish ? (
           extras.finish(session, cooked, target)
@@ -101,10 +105,6 @@ export function CookingMode({ id, extras = {} }: { id: string; extras?: CookingE
         ))}
     </main>
   );
-}
-
-function missingNow(st: AppState, recipes: Recipe[], target: CookTarget) {
-  return missingForCooking({ recipes, rows: selectList(st), pantry: st.pantry, tasks: st.prepTasks, target, today: st.today });
 }
 
 function TopBar({ exitHref, title, progress }: { exitHref: string; title: string; progress?: string }) {
@@ -120,31 +120,72 @@ function TopBar({ exitHref, title, progress }: { exitHref: string; title: string
   );
 }
 
+/** "Bu yemeği kaç kişi yiyecek?" This meal only; the household size stays. */
+function PeopleQuestion({ session, target, eaters }: { session: CookingSession; target: CookTarget; eaters: number }) {
+  const setEaters = useApp((x) => x.setEaters);
+  const setCookingEaters = useApp((x) => x.setCookingEaters);
+  const change = (n: number) => void (target.kind === "menu" ? setEaters(target.date, n) : setCookingEaters(session.id, n));
+  return <ServingsStepper size="lg" label={tr("portions.ask")} value={eaters} max={MAX_EATERS} onChange={change} />;
+}
+
 /**
- * "Başlamadan önce": a heads-up, only when something is missing — prep-ahead
- * tasks not done, then ingredients neither bought nor "evde var". Nothing blocks
- * cooking: "Yine de başla" always works.
+ * Before the first step: how many will eat, then — only when something is missing — "Başlamadan
+ * önce": prep-ahead tasks not done, the extra amounts for more people, and ingredients neither
+ * bought nor "evde var". Nothing blocks cooking: "Yine de başla" always works.
  */
-function PrepScreen({ session, recipes, target }: { session: CookingSession; recipes: Recipe[]; target: CookTarget }) {
+function PrepScreen({ session, target }: { session: CookingSession; target: CookTarget }) {
   const state = useApp();
   const updateCooking = useApp((x) => x.updateCooking);
   const completeTask = useApp((x) => x.completeTask);
   const markHave = useApp((x) => x.markHave);
   const addManualItem = useApp((x) => x.addManualItem);
-  const missing = missingNow(state, recipes, target);
+  // Compared with what the evening was planned for when this screen opened.
+  const [plannedFor] = useState(() => cookingPortions(state, target, session).eaters);
+  const { dishes: recipes, eaters, extra } = cookingPortions(state, target, session, { plannedFor });
+  const rows = selectList(state);
+  const missing = beforeCooking(missingForCooking({ recipes, rows, pantry: state.pantry, tasks: state.prepTasks, target, today: state.today }), extra, rows, state.pantry);
+  const [headsUp] = useState(missing.count > 0);
   const headRef = useRef<HTMLHeadingElement>(null);
   useEffect(() => headRef.current?.focus(), []);
+  const question = tr("portions.ask");
 
   return (
     <div className={s.body}>
       <div className={s.prepHead}>
         <h1 className={s.screenTitle} ref={headRef} tabIndex={-1}>
-          {tr("cook.before")}
+          {headsUp ? tr("cook.before") : question}
         </h1>
         <span className={s.muted} role="status">
           {missing.count ? tr("cook.missingCount", { count: missing.count }) : tr("cook.allSet")}
         </span>
       </div>
+
+      <section className={s.people} aria-label={question}>
+        {headsUp && <h2 className={s.smallTitle}>{question}</h2>}
+        <PeopleQuestion session={session} target={target} eaters={eaters} />
+        <p className={s.muted}>{tr("portions.onlyThis")}</p>
+      </section>
+
+      {missing.extra.length > 0 && (
+        <section aria-labelledby="pisir-fazla">
+          <h2 id="pisir-fazla" className={s.smallTitle}>
+            {tr("portions.extraTitle")}
+          </h2>
+          <p className={s.muted}>{tr("portions.extraSub", { count: plannedFor })}</p>
+          <ul className={s.missingList} aria-label={tr("portions.extraTitle")}>
+            {missing.extra.map((e) => (
+              <li key={e.name} className={s.missingRow}>
+                <span className={s.checkText}>
+                  <span className={s.checkName}>
+                    <strong>{e.text} </strong>
+                    {e.label}
+                  </span>
+                </span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       {missing.prep.length > 0 && (
         <section className={s.reminders} aria-labelledby="pisir-hatirlat">
@@ -217,15 +258,21 @@ function PrepScreen({ session, recipes, target }: { session: CookingSession; rec
 }
 
 /** "Malzemeler" bottom sheet in the step view: the full merged list, amounts and dishes. */
-function IngredientsSheet({ recipes }: { recipes: Recipe[] }) {
+function IngredientsSheet({ recipes, session, target }: { recipes: ScaledRecipe[]; session: CookingSession; target: CookTarget }) {
   const [open, setOpen] = useState(false);
   const rows = useMemo(() => mergedIngredients(recipes), [recipes]);
+  const state = useApp();
+  const { eaters } = cookingPortions(state, target, session);
   return (
     <>
       <button type="button" className={s.ingBtn} onClick={() => setOpen(true)} aria-haspopup="dialog">
         {tr("cook.ingredients")}
       </button>
       <Dialog open={open} onClose={() => setOpen(false)} readOnly eyebrow={recipes.length > 1 ? tr("cook.wholeMenu") : recipeLabel(recipes[0])} title={tr("cook.ingredients")}>
+        <div className={s.people}>
+          <PeopleQuestion session={session} target={target} eaters={eaters} />
+          <p className={s.muted}>{tr("portions.midCook")}</p>
+        </div>
         <ul className={s.sheetList}>
           {rows.map((r) => (
             <li key={r.key} className={s.sheetRow}>
@@ -243,8 +290,9 @@ function IngredientsSheet({ recipes }: { recipes: Recipe[] }) {
 }
 
 /** One step per screen; dish tabs for menus, each dish keeping its own step. */
-function StepsScreen({ session, recipes, extras }: { session: CookingSession; recipes: Recipe[]; extras: CookingExtras }) {
+function StepsScreen({ session, recipes, target, extras }: { session: CookingSession; recipes: ScaledRecipe[]; target: CookTarget; extras: CookingExtras }) {
   const updateCooking = useApp((x) => x.updateCooking);
+  const rawRecipes = useApp((x) => x.recipes);
   const finishCooking = useApp((x) => x.finishCooking);
   const dishIndex = Math.min(session.dishIndex, recipes.length - 1);
   const recipe = recipes[dishIndex];
@@ -341,7 +389,7 @@ function StepsScreen({ session, recipes, extras }: { session: CookingSession; re
         }}
       >
         <div className={s.stepTools}>
-          <IngredientsSheet recipes={recipes} />
+          <IngredientsSheet recipes={recipes} session={session} target={target} />
         </div>
         <div key={`${recipe.id}-${step}`} className={[s.step, dir === "next" && s.fromRight, dir === "prev" && s.fromLeft].filter(Boolean).join(" ")}>
           <h1 className={s.stepEyebrow} ref={headRef} tabIndex={-1}>
@@ -349,6 +397,7 @@ function StepsScreen({ session, recipes, extras }: { session: CookingSession; re
             {tr("cook.step", { n: step + 1, total: recipe.steps.length })}
           </h1>
           <p className={s.stepText}>{recipe.steps[step]}</p>
+          <StepNotes view={stepViewOf(recipe, step) ?? undefined} base={recipesMap(rawRecipes).get(recipe.id)?.servings ?? recipe.servings} className={s.stepNote} />
           {extras.stepActions?.({ session, recipes, recipe, step })}
         </div>
       </section>

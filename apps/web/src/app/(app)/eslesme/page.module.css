@@ -108,6 +108,13 @@
 .aside {
   display: none;
 }
+/* On your own this list is the point of the page, so phones show it too (under the cards). */
+.asideShown {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 0 20px 28px;
+}
 .asideCard {
   background: var(--surface);
   border: 1px solid var(--line);
@@ -156,6 +163,7 @@
     flex-direction: column;
     gap: 12px;
     width: 340px;
+    padding-inline: 0;
     margin-top: 100px;
   }
   .momentWrap {

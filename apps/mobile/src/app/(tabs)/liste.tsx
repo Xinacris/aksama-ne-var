@@ -144,6 +144,7 @@ function ListItem({ row, meId, who }: { row: ListRow; meId?: string; who: { name
             {row.forLabel || t("liste.manual")}
             {fresh && who ? ` · ${t("liste.gotJustNow", { name: who.name })}` : ""}
           </Text>
+          {row.bought && !checked && <Text variant="small">{t("portions.boughtMore")}</Text>}
         </View>
       </Pressable>
       {row.manualItemId ? (

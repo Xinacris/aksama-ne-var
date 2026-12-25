@@ -31,7 +31,10 @@
     "last": "Last made {{ago}}",
     "shortNever": "first time",
     "shortToday": "made today",
-    "shortLast": "last {{ago}}"
+    "shortLast": "last {{ago}}",
+    "never_solo": "You haven’t made it yet",
+    "today_solo": "Made today",
+    "last_solo": "Last made {{ago}}"
   },
   "activity": {
     "aDish": "a dish",
@@ -70,7 +73,9 @@
     "cookDoneDay": "cooked {{day}}’s dinner",
     "cookDoneDish": "cooked {{dish}}",
     "imported": "added the {{dish}} recipe from a link",
-    "other": "updated something"
+    "other": "updated something",
+    "ateOutToday_solo": "marked that you ate out today",
+    "ateOutDay_solo": "marked that you ate out on {{day}} evening"
   },
   "approval": {
     "both": "You’ve both approved",
@@ -450,7 +455,8 @@
     "itemsLeft_one": "{{count}} item left",
     "itemsLeft_other": "{{count}} items left",
     "partnerHere": "{{name}} is here too",
-    "evde": "Pantry"
+    "evde": "Pantry",
+    "eslesme_solo": "Pick"
   },
   "sync": {
     "live": "Live",
@@ -468,7 +474,8 @@
     "keepSwiping": "Keep swiping",
     "placedOn": "Put on {{day}}",
     "returnedFrom": "Came back from {{day}}",
-    "empty": "No matches yet. They collect here as you swipe together."
+    "empty": "No matches yet. They collect here as you swipe together.",
+    "empty_solo": "Nothing picked yet. Dishes you say yes to collect here."
   },
   "menu": {
     "tonight": "Tonight",
@@ -513,7 +520,8 @@
     "yesterday": "Yesterday",
     "emptyTitle": "All quiet so far",
     "emptyText": "As you plan, match and shop, it collects here.",
-    "startSwiping": "Start swiping"
+    "startSwiping": "Start swiping",
+    "emptyText_solo": "As you plan, pick and shop, it collects here."
   },
   "app": {
     "name": "What’s for dinner?",
@@ -528,7 +536,8 @@
     "toRecipes": "Go to recipes",
     "titleComplete": "{{name}} · complete the recipe",
     "title": "{{name}} · edit",
-    "save": "Save changes"
+    "save": "Save changes",
+    "builtinText_solo": "Open your own copy and change it however you like."
   },
   "quickAdd": {
     "importLink": "Import from link",
@@ -601,7 +610,11 @@
     "add": "Add a recipe",
     "addNamed": "Add “{{name}}”",
     "more_one": "Show more ({{count}} more recipe)",
-    "more_other": "Show more ({{count}} more recipes)"
+    "more_other": "Show more ({{count}} more recipes)",
+    "favorites_solo": "My regulars",
+    "ours_solo": "My recipe",
+    "unfav_solo": "{{name}}: remove from my regulars",
+    "fav_solo": "{{name}}: add to my regulars"
   },
   "eslesme": {
     "dish": "The dish",
@@ -637,7 +650,15 @@
     "allCuisines": "All",
     "filteredOut": "No cards left for these cuisines",
     "filteredOutText": "Clear the filter to get cards from every cuisine.",
-    "clearFilters": "Clear filters"
+    "clearFilters": "Clear filters",
+    "solo_solo": "A dish you like goes straight to My picks; put it on any day.",
+    "noCommon_solo": "That’s the whole deck. Put your picks on a day, or try another one.",
+    "noneFit_solo": "Apart from what’s planned this week, nothing fits. Adding recipes grows the deck.",
+    "matches_solo": "My picks",
+    "deckNote_solo": "Cards come from your regulars and dishes you haven’t made in a while.",
+    "filteredOut_solo": "No cards left for these cuisines",
+    "filteredOutText_solo": "Clear the filter to get cards from every cuisine.",
+    "picked": "{{dish}} is in My picks."
   },
   "onb2": {
     "copyFailed": "We couldn’t copy it; the link is selected so you can copy it yourself.",
@@ -780,7 +801,11 @@
     "fromMatch": "From a match",
     "light": "Light evening",
     "addedBy": "{{name}} added it",
-    "emptyOk": "Leaving it empty is fine too"
+    "emptyOk": "Leaving it empty is fine too",
+    "fromMatches_solo": "From my picks",
+    "frequent_solo": "Your regulars",
+    "returned_solo": "The planned {{dishes}} went back to My picks.",
+    "fromMatch_solo": "From my picks"
   },
   "board": {
     "dish": "Dish",
@@ -821,7 +846,9 @@
     "slotValid": "{{slot}} goes here",
     "slotDisabled": "This dish doesn’t go here",
     "askSlot": "Which slot?",
-    "moreRecipes": "All recipes"
+    "moreRecipes": "All recipes",
+    "recipesHint_solo": "Drag onto a day.",
+    "dragFav_solo": "Drag onto a day; it lands in its own slot."
   },
   "dlg": {
     "addToPlan": "Add to plan",
@@ -856,7 +883,10 @@
     "ifLeftoverNow": "If there are leftovers · now: {{now}}",
     "ateOut": "We ate out",
     "ateOutSub": "The main goes back to matches; ingredients stay on the list.",
-    "clear": "Clear this evening"
+    "clear": "Clear this evening",
+    "undoAteOut_solo": "I didn’t eat out — undo",
+    "ateOut_solo": "I ate out",
+    "ateOutSub_solo": "The main goes back to My picks; ingredients stay on the list."
   },
   "unit": {
     "g": "g",
@@ -927,7 +957,9 @@
     "chosen_other": "{{count}} dishes",
     "chosenTail": " picked · you can always change this",
     "letsStart": "Let’s start",
-    "continue": "Continue"
+    "continue": "Continue",
+    "title_solo": "Which dishes do you make most?",
+    "lead_solo": "A few are enough. We build the first week’s plan and the cards from them."
   },
   "bugun": {
     "ateOutNotice": "Enjoy. The menu went back to matches; ingredients stay on the list.",
@@ -980,7 +1012,16 @@
     "putShort": "Put on an evening",
     "doneNamed": "{{name}}: all eaten",
     "recent": "Lately at home",
-    "all": "All"
+    "all": "All",
+    "ateOutNotice_solo": "Enjoy. The menu went back to My picks; ingredients stay on the list.",
+    "outTonight_solo": "You’re out tonight",
+    "freeText_solo": "Whatever you feel like. If you change your mind, your picks are here.",
+    "emptyText_solo": "Use one of your picks, or leave it as it is.",
+    "pickMatch_solo": "Pick a dish",
+    "ateOutToday_solo": "I ate out today",
+    "sendBack_solo": "Send back to My picks",
+    "changeNote_solo": "Days like this happen. The menu moves to tomorrow or back to My picks; ingredients stay on the list.",
+    "tomorrowEmptySub_solo": "Pick from the cards"
   },
   "tarif": {
     "back": "Recipes",
@@ -1039,7 +1080,10 @@
     "confirmDelete": "Yes, delete",
     "deleteSub": "If it’s in the plan, that day shows “deleted recipe”.",
     "delete": "Delete recipe",
-    "servingsN": "{{n}} people"
+    "servingsN": "{{n}} people",
+    "unfav_solo": "Remove from my regulars",
+    "fav_solo": "Add to my regulars",
+    "copySub_solo": "The built-in recipe stays as it is; you get your own copy."
   },
   "theme": {
     "light": "Light",
@@ -1112,7 +1156,9 @@
     "browserNotifAllow": "Allow notifications",
     "browserNotifOn": "On: we let you know even when the tab is in the background.",
     "browserNotifOff": "Off: reminders show inside the app, at the top.",
-    "browserNotifNone": "This browser can’t show notifications; reminders show inside the app."
+    "browserNotifNone": "This browser can’t show notifications; reminders show inside the app.",
+    "leaveText_solo": "If you leave, the plan, list and picks stay with this household; you can set up a new one or join another.",
+    "inviteSolo": "Moving in with someone, or want to decide together? You can invite them. Your plans and picks stay."
   },
   "language": {
     "tr": "Türkçe",
@@ -1432,7 +1478,8 @@
     "addToDayNamed": "{{name}}: add to a day",
     "whichDay": "Which day?",
     "goesTo": "Into {{slot}}",
-    "uncategorized": "No category yet; you’ll pick the slot"
+    "uncategorized": "No category yet; you’ll pick the slot",
+    "backToMatches_solo": "{{name}} went back to My picks."
   },
   "pantry": {
     "remind": {
@@ -1519,10 +1566,10 @@
     "minNote_one": "This recipe is made for at least {{min}}; the rest keeps for {{count}} day.",
     "minNote_other": "This recipe is made for at least {{min}}; the rest keeps for {{count}} days.",
     "ask": "How many people will eat this?",
-    "askMenu": "How many of you tonight?",
+    "askMenu": "How many at the table?",
     "people_one": "{{count}} person",
     "people_other": "{{count}} people",
-    "onlyThis": "Just for this evening. Your household size stays the same.",
+    "onlyThis": "Only for this meal. Your household size stays the same.",
     "plusLater_one": "+ {{count}} portion for later",
     "plusLater_other": "+ {{count}} portions for later",
     "extraTitle": "A bit more to get",
@@ -1539,6 +1586,7 @@
     "homeMin_other": "{{count}} people use the app in this household, so it can't go lower.",
     "boughtMore": "Some is bought, this much is still missing",
     "importQ": "How many people does this recipe serve?",
-    "importHint": "The recipe didn't say. Amounts scale from this number, so please check it."
+    "importHint": "The recipe didn't say. Amounts scale from this number, so please check it.",
+    "midCook": "Amounts and the steps you haven’t started update; a running timer is left alone."
   }
 }

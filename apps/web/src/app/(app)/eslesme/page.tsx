@@ -20,6 +20,7 @@ import { buildDeck, cuisineDeck, nextCard, nextOpenEvening, progress, recentlyPl
 import { daysSinceCooked, lastCookedMap, rotationLabel, rotationShort } from "@anv/core/domain/rotation";
 import { dishInSentence } from "@anv/core/domain/prep";
 import { cuisineLabelKey, toggleCuisine } from "@anv/core/recipes/cuisines";
+import { livesAlone } from "@anv/core/domain/portions";
 import { usePeople } from "@/hooks/usePeople";
 import { useSwipeCuisines } from "@/hooks/useSwipeCuisines";
 import { pantryNames } from "@anv/core/domain/pantry";
@@ -53,6 +54,7 @@ function EslesmeInner() {
   const byId = recipesMap(recipes);
   const last = useMemo(() => lastCookedMap(cookLog), [cookLog]);
   const solo = people.length < 2;
+  const alone = livesAlone(st.household, st.members);
 
   const pool = useMemo(
     () =>
@@ -99,7 +101,9 @@ function EslesmeInner() {
     const m = await swipe(card.id, date, slot, decision);
     if (m) {
       seenMatches.current?.add(m.id);
-      setMoment(m);
+      // On your own a like is simply a pick: no celebration in between, the next card comes.
+      if (alone) setNotice({ kind: "info", text: t("eslesme.picked", { dish: card.name }) });
+      else setMoment(m);
     }
   }
 
@@ -255,7 +259,7 @@ function EslesmeInner() {
         )}
       </div>
 
-      <aside className={s.aside} aria-labelledby="eslesmeler-baslik">
+      <aside className={[s.aside, alone && s.asideShown].filter(Boolean).join(" ")} aria-labelledby="eslesmeler-baslik">
         <div className={s.asideCard}>
           <div className={s.asideHead}>
             <h2 id="eslesmeler-baslik" className={s.asideTitle}>

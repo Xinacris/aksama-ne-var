@@ -152,7 +152,7 @@ describe("changing servings while cooking", () => {
   });
   it("one timer button per batch", () => {
     const dish = sessionDish({}, r, 12);
-    const list = stepTimerSlots([], dish, 2).slots;
+    const list = stepTimerSlots([], dish, 2);
     expect(list).toHaveLength(3);
     expect(list[1]).toMatchObject({ slot: 1, batch: { n: 2, of: 3 }, duration: { seconds: 360 } });
   });
