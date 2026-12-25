@@ -503,4 +503,24 @@ Data-model plan (each change ships with a versioned migration in `src/data/migra
 - **`keep` on a step:** true = the amounts hold for any number of people ("a spoonful on each leaf"); false = checked, but it can't be scaled (often stated in one language only), so the cook sees whose amounts they are.
 - **Packets, tins and jars stay whole by default** (as specified). Yeast, baking powder and vanilla packets are labelled `linear` and may be ¼ or ½: a whole packet of yeast in a dough for one ruins it.
 - **Minimum servings:** 4 for cakes, börek, whole birds and joints; 2 for oven dishes that work in a smaller dish (karnıyarık, musakka, güveç, cottage pie), otherwise a household of two could never cook them for two.
-- **No doneness cue calls pink liver, mince, poultry or fish ready.** `ciger-kavurma` says so in its own step 5; the recipe text was not changed (out of scope for labels), it is listed for the owner.
+- **No doneness cue calls pink liver, mince, poultry or fish ready.** `ciger-kavurma` said so in its own step 5; corrected afterwards, see "Food safety".
+
+### Food safety in the catalog (after round 3.7)
+All 1,000 recipes were searched (keywords in both languages, then the steps of the poultry, mince and offal recipes) for undercooked poultry, mince, offal or egg, washing raw poultry, and cooked food left out. Labels were rebuilt for the changed recipes; `foodSafety.test.ts` guards the corrected patterns. Not a guarantee that every sentence of every recipe was read.
+
+Changed:
+- `ciger-kavurma` step 5: "slightly pink", 2 minutes → no pink inside, 71°C at the centre, 4 minutes; cooking time 12 → 14 minutes; cue says the same.
+- `ciger-sote` description, step 6 and cue: "a little pink" → no pink inside, 71°C, 3 minutes with a timer; cooking time 18 → 21 minutes.
+- Raw poultry is patted dry, no longer washed (splashes spread bacteria), step 1: `firinda-tavuk-but`, `firinda-butun-tavuk`, `tavuk-haslama`, `cerkez-tavugu`, `kremali-tavuk-corbasi`, `arpa-sehriyeli-tavuk-corbasi`, `kuskuslu-tavuk-corbasi`, `tavuklu-noodle-corbasi`; step 2: `tavuk-ciger-sote`.
+- `ayam-bakar` steps 2, 4, 5: the marinade that touched raw chicken was brushed on until the last 2 minutes → some is set aside first and only that is used; the 1-hour marinade is in the fridge.
+
+Doubtful, not changed, for the owner:
+- Raw egg: `tiramisu`, `cikolatali-mousse` (eggs never heated).
+- Runny egg by design: `cilbir`, `eggs-benedict`, `sahanda-yumurta`, `peynirli-menemen`, `huevos-rotos`, `galette`, `omlet-aux-fines-herbes`, `nasi-goreng`, `full-english`.
+- Raw fish cured for only 2 hours, no mention of freezing first (parasites): `hamsi-salatasi`, `lakerda-salatasi`, `boquerones-en-vinagre`.
+- Short time or no doneness in the step itself: `arnavut-cigeri` (liver 3 minutes, "until the outside is browned"), `dana-ciger-tava` and `kuzu-ciger-tava` (4 minutes), `klasik-hamburger` (1.5 cm patties, 6 minutes; the cue shown when scaled says no pink), `bildircin-kizartmasi` (whole quail, 8 minutes after browning), `nasi-kuning` (chicken fried "until golden").
+- `rajma`: kidney beans are only simmered; 10 minutes at a full boil first is the usual advice.
+- Lamb's liver is rinsed in `ciger-kavurma`, `ciger-sote`, `ciger-corbasi`: same splash question as poultry, but not poultry.
+
+### Android package name
+- **`tr.mustafalieren.aksamanevar`, the same as iOS** (owner's request). Valid: three segments, lower-case letters only, no Java or Kotlin keyword. This replaces the earlier "Android package left alone": an older APK stays as a separate app and its data doesn't move.

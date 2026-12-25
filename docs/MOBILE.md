@@ -231,13 +231,12 @@ adb logcat -d | grep -iE "PackageManager|PackageInstaller"   # more detail
 Check a file without a phone: `apksigner verify --verbose --print-certs`, `aapt2 dump badging`
 (`minSdkVersion`, `native-code`), `zipalign -c -P 16 4`, all under `~/Android/Sdk/build-tools/<ver>/`.
 
-## Decision for the owner: bundle ID / package name
+## Bundle ID / package name
 
-`app.json` uses the placeholder **`com.PLACEHOLDER.mealplanner`** for both
-`ios.bundleIdentifier` and `android.package` (also `slug`/`scheme`: `mealplanner`). It must be
-replaced before the first store build, and **it can't be changed after the first release**
-(the store treats a new ID as a new app). Neutral, not Turkish-specific, e.g.
-`com.<your-company>.mealplanner` or `app.<brand>.dinner`. Display names: "Akşama ne var?" (Turkish),
+`tr.mustafalieren.aksamanevar` on both iOS and Android (`slug`/`scheme` stay `mealplanner`). The owner
+confirms it before the first store upload; **it can't be changed after the first release** (the store
+treats a new ID as a new app). APKs built before 2026-12-25 were `com.PLACEHOLDER.mealplanner`: the new
+one installs next to them and starts empty. Display names: "Akşama ne var?" (Turkish),
 "What’s for dinner?" (English) via `app.json` `locales`.
 
 ## Share-sheet import and screenshots

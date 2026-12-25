@@ -41,7 +41,7 @@ State on 2026-12-25 (Round 3.7). Nothing has been submitted to a store.
    npx eas-cli@latest build -p ios --profile production   # asks for the Apple account
    ```
 3. **Confirm the bundle ID** before the first production build; it can't change afterwards.
-4. **Android package name.** Still `com.PLACEHOLDER.mealplanner` on purpose: another name installs as a separate app and the data on phones that already have it does not move. Change it (`expo.android.package`) before the first Play upload.
+4. **Confirm the Android package name** `tr.mustafalieren.aksamanevar` (same as iOS) before the first Play upload; it can't change afterwards. Phones with an older APK (`com.PLACEHOLDER.mealplanner`) get it as a separate app, and the data in the old one does not move.
 5. **Support address:** set `NEXT_PUBLIC_SUPPORT_EMAIL` as a build variable in Coolify. Until then `/destek` links to the project's public GitHub issues.
 6. **Read the privacy policy** and add the name of the person or company responsible (KVKK / GDPR). It was written from the code, not by a lawyer.
 7. **Store listing:** name, subtitle, description, keywords, category (Food & Drink), age rating, privacy answers (Data Not Linked to You: Other User Content; no tracking), screenshots from a real iPhone (6.9").

@@ -142,9 +142,9 @@ Dört iş de bitti, `main`'e birleşti ve yayında.
 **Senin yapman gerekenler**
 1. Panel hesabını oluştur: proje klasöründe `node scripts/create-owner.mjs`. E-posta ve en az 12 karakterlik şifre sorar.
 2. Panele gir: gizli giriş adresi `.secrets/self-host.env` içinde, `ADMIN_LOGIN_URL` satırında. Adresi kimseyle paylaşma.
-3. **Ciğer kavurma tarifine bak:** 5. adım ciğerin ortasını hafif pembe bırakmayı söylüyor. Gıda güvenliği açısından iyi pişmesi daha doğru; tarif metnini değiştirmedim.
+3. ~~Ciğer kavurma tarifi~~: düzeltildi (25 Aralık). Kararsız kalınan tarifler `docs/DECISIONS.md` › "Food safety" altında.
 4. Apple Developer üyeliği (yıllık ücretli): https://developer.apple.com/programs/enroll/ ve Google Play Console (tek seferlik ücret): https://play.google.com/console/signup
-5. Android paket adını seç: `apps/mobile/app.json` içinde hâlâ `com.PLACEHOLDER.mealplanner`. İlk Play yüklemesinden önce değişmeli; yeni ad, telefonlara ayrı uygulama olarak kurulur. iOS paket kimliğini de ilk yüklemeden önce onayla, sonra değişmez.
+5. Uygulama kimliğini onayla: iOS ve Android'de `tr.mustafalieren.aksamanevar`. İlk mağaza yüklemesinden sonra değişmez. Eski APK'nın yanına ayrı uygulama olarak kurulur, eski uygulamadaki veriler taşınmaz.
 6. EAS girişi ve ilk derleme:
    ```bash
    cd apps/mobile
