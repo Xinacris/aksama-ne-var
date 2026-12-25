@@ -1,0 +1,146 @@
+{
+ "kavurma": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } }
+  }
+ },
+ "sac-kavurma": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } }
+  }
+ },
+ "kusbasili-guvec": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "4": { "time": "mass", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } }
+  },
+  "minServings": 4
+ },
+ "etli-turlu": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "3": { "time": "fixed", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } },
+   "4": { "time": "fixed" }
+  }
+ },
+ "etli-kuru-fasulye": {
+  "steps": {
+   "4": { "time": "fixed", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } },
+   "6": { "time": "fixed" }
+  }
+ },
+ "etli-barbunya": {
+  "steps": {
+   "4": { "time": "fixed", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } },
+   "6": { "time": "fixed" }
+  }
+ },
+ "etli-taze-fasulye": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } }
+  }
+ },
+ "etli-yesil-mercimek": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } }
+  }
+ },
+ "etli-kereviz": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } }
+  }
+ },
+ "etli-pirasa": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } }
+  }
+ },
+ "etli-enginar": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } },
+   "5": { "time": "fixed" }
+  }
+ },
+ "etli-patates-yemegi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } }
+  }
+ },
+ "etli-lahana-yemegi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } }
+  }
+ },
+ "etli-kabak": {
+  "steps": {
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } },
+   "5": { "time": "fixed" }
+  }
+ },
+ "etli-patlican": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } }
+  }
+ },
+ "etli-karnabahar": {
+  "steps": {
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } },
+   "5": { "time": "fixed" }
+  }
+ },
+ "etli-ayva": {
+  "steps": {
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } },
+   "5": { "time": "fixed" }
+  }
+ },
+ "etli-erik": {
+  "steps": {
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } },
+   "5": { "time": "fixed" }
+  }
+ },
+ "etli-kayisi-yahni": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } },
+   "5": { "time": "fixed" }
+  }
+ },
+ "etli-kabak-dolmasi": {
+  "steps": {
+   "4": { "time": "fixed", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } },
+   "5": { "time": "fixed" }
+  }
+ }
+}
