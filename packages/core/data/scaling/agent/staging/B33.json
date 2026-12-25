@@ -1,0 +1,150 @@
+{
+ "ayva-tatlisi": {
+  "steps": {
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" }
+  }
+ },
+ "elma-tatlisi": {
+  "steps": {
+   "3": { "amounts": [ { "i": 7, "amount": 100, "unit": "ml", "tr": "100 ml", "en": "100 ml" } ] },
+   "4": { "time": "fixed" }
+  }
+ },
+ "incir-tatlisi": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "kayisi-tatlisi": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "time": "fixed" }
+  }
+ },
+ "ekmek-kadayifi": {
+  "steps": {
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" }
+  }
+ },
+ "kalburabasti": {
+  "steps": {
+   "2": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed", "cue": { "tr": "kenarları altın sarısı olunca", "en": "golden at the edges" } },
+   "6": { "time": "fixed" }
+  }
+ },
+ "hurma-tatlisi": {
+  "steps": {
+   "2": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed" },
+   "6": { "time": "fixed" }
+  }
+ },
+ "saray-sarmasi": {
+  "steps": {
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed" },
+   "6": { "time": "fixed" }
+  },
+  "minServings": 4
+ },
+ "burma-kadayif": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "6": { "time": "fixed" }
+  },
+  "minServings": 4
+ },
+ "fistikli-sarma": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed" }
+  },
+  "minServings": 4
+ },
+ "katmer": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "5": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "iki yüzü altın rengi olunca", "en": "golden on both sides" } }
+  }
+ },
+ "un-helvasi": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "hosmerim": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "peynir-helvasi": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "5": { "time": "fixed" }
+  }
+ },
+ "mozaik-pasta": {
+  "steps": {
+   "5": { "time": "fixed" }
+  },
+  "minServings": 4
+ },
+ "islak-kek": {
+  "ingredients": { "3": "linear" },
+  "steps": {
+   "1": { "time": "fixed" },
+   "4": { "time": "mass", "cue": { "tr": "batırılan kürdan temiz çıkınca", "en": "a skewer comes out clean" } },
+   "5": { "time": "fixed" }
+  },
+  "minServings": 4
+ },
+ "portakalli-kek": {
+  "ingredients": { "4": "linear" },
+  "steps": {
+   "1": { "time": "fixed" },
+   "4": { "time": "mass", "cue": { "tr": "batırılan kürdan temiz çıkınca", "en": "a skewer comes out clean" } },
+   "5": { "time": "fixed" }
+  },
+  "minServings": 4
+ },
+ "havuclu-tarcinli-kek": {
+  "ingredients": { "3": "linear" },
+  "steps": {
+   "1": { "time": "fixed" },
+   "4": { "time": "mass", "cue": { "tr": "batırılan kürdan temiz çıkınca", "en": "a skewer comes out clean" } },
+   "5": { "time": "fixed" }
+  },
+  "minServings": 4
+ },
+ "elmali-kurabiye": {
+  "steps": {
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed", "amounts": [ { "i": 1, "amount": 2, "unit": "yemek kaşığı", "tr": "2 yemek kaşığı", "en": "2 tablespoons" } ] },
+   "5": { "keep": "per-piece" },
+   "6": { "time": "fixed", "cue": { "tr": "kenarları hafif altınlaşınca", "en": "edges just turning golden" } }
+  }
+ },
+ "un-kurabiyesi": {
+  "steps": {
+   "3": { "time": "fixed" },
+   "6": { "time": "fixed", "cue": { "tr": "kenarları hafif sarılınca", "en": "edges just turning golden" } },
+   "7": { "time": "fixed" }
+  }
+ }
+}
