@@ -118,7 +118,7 @@ Spec: PROMPT-v3.8.md (local only). How it works: `docs/VIDEO-IMPORT.md`. Everyth
 
 - [x] Phase 2 `video-import`: order, cache, credits, limits, budget, cost, switches, callbacks, panel.
   Merged `449b4a7`, live, `/api/import/options` answers all false. Migration applied after the backup `pre-video-20261226.dump`; `video_import_scenarios.sql` 32/32 on the live database. Two requests at once checked on a real Postgres 17.12: 20 at once with one credit give one.
-- [x] Phase 3 `video-import-screens`: phone flow and web note, behind the switches. Looked at on the Android emulator with temporary stand-ins (never committed). Two tests that had nothing to do with this fell once and not again: the board's keyboard test (now waits for each announcement) and `cooking.test.tsx` › Başlamadan önce (once in 9 full runs, cause not found).
+- [x] Phase 3 `video-import-screens`: phone flow and web note, behind the switches. Looked at on the Android emulator with temporary stand-ins (never committed). Two tests that had nothing to do with this fell once and not again: the board's keyboard test (now waits for each announcement) and `cooking.test.tsx` › Başlamadan önce (cause found afterwards: the heading got the focus a moment after it appeared; fixed, 60 runs of 60 pass).
   Merged `942adc4`, live, switches off.
 - [x] Phase 4 `monetization/native` (`6c12dc4`): AdMob 17.6.1 and RevenueCat 11.1.1. All checks green, pushed, **not merged**. Android debug build made with both libraries; Google's test ad played in the emulator, the reward arrived, and after a stand-in server confirmed it the recipe opened. Never built for iOS. Set-up guide: `docs/MONETIZATION.md` on that branch.
 - [x] Phase 5 quality test: **skipped**, there is no paid Gemini key. Two single calls were made with the local free key: an invented caption with hidden orders in it (ignored by the model), and one public YouTube video to see that the request is accepted (14,555 tokens in, 104 out, $0.0038 at list price, no recipe in the video).
@@ -159,7 +159,6 @@ Yani 100 videoluk sınırda beklenen durumda kâr kalır, en kötü durumda kalm
 - Gerçek satın alma, iade ve geri yükleme: mağaza hesabı ister. Sunucu tarafı örnek mesajlarla denendi.
 - AdMob'un gerçek onay mesajı: Google'ın test reklamları bu mesajı göndermiyor. Kendi reklam birimin gerekiyor.
 - Videodan çıkan tariflerin doğruluğu.
-- `cooking.test.tsx` içindeki bir test bir kez düştü, sonraki koşuların hiçbirinde tekrarlamadı. Nedenini bulamadım.
 
 **Hesapsız kullanımın sınırları:** Uygulamada giriş olmadığı için haklar, telefondaki rastgele bir numaraya bağlı. Uygulama silinirse kullanılmamış reklam hakları kaybolur. Abonelik "Satın alımları geri yükle" ile geri gelir ve aynı anda tek telefonda çalışır.
 
@@ -200,4 +199,4 @@ Videodan tarifi açmak için, bu sırayla. Ayrıntılar `monetization/native` da
 15. AdMob ve RevenueCat kimliklerini EAS'a ekle, yeni derleme al, sandbox listesini dene (`docs/MONETIZATION.md`, 6. ve 7. adım).
 16. Panel › Videodan tarif: "Kurulum" satırlarının hepsi "Hazır" olunca anahtarları aç. Kapatmak da aynı yerden, saniyeler içinde geçerli olur.
 
-**Bilgin olsun:** Sunucu diski %72 dolu (dün %62'ydi). %80'i geçerse yeni sürüm göndermeden önce yer açmak gerekir. 23 ve 24 Aralık veritabanı yedekleri boş, 25 Aralık yedeği sağlam.
+**Bilgin olsun:** Sunucu diski %74 dolu. En çok yer kaplayan, bu uygulama değil whattowatch'ın TMDB önbelleği (5,7 GB, günde yaklaşık 3 GB büyüyor). Bu uygulamanın derleme artıkları azaltıldı. %80'i geçerse yeni sürüm göndermeden önce yer açmak gerekir. 23 ve 24 Aralık veritabanı yedekleri boş, 25 Aralık yedeği sağlam.
