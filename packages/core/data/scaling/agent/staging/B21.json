@@ -1,0 +1,145 @@
+{
+ "rezene-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "5": { "time": "fixed" }
+  }
+ },
+ "tatli-patates-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "5": { "time": "fixed" },
+   "6": { "keep": "per-piece" }
+  }
+ },
+ "taze-fasulye-corbasi": {
+  "steps": {
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "tavuklu-eriste-corbasi": {
+  "steps": {
+   "1": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "6": { "time": "fixed" }
+  }
+ },
+ "tavuklu-mantar-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } },
+   "5": { "time": "fixed" }
+  }
+ },
+ "kaburga-corbasi": {
+  "steps": {
+   "1": { "time": "fixed", "cue": { "tr": "et kemikten kolayca ayrılınca", "en": "meat pulls easily off the bone" } },
+   "5": { "time": "fixed" }
+  }
+ },
+ "somon-corbasi": {
+  "steps": {
+   "2": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "çatalla kolayca ayrılınca", "en": "flakes easily with a fork" } }
+  }
+ },
+ "kalamar-corbasi": {
+  "steps": {
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "kalamar tamamen beyazlayınca", "en": "squid turns fully white" } }
+  }
+ },
+ "levrek-corbasi": {
+  "steps": {
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed", "cue": { "tr": "çatalla kolayca ayrılınca", "en": "flakes easily with a fork" } }
+  }
+ },
+ "ceviz-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "5": { "time": "fixed", "cue": { "tr": "çorba yumurtayla hafifçe koyulaşınca", "en": "soup thickens lightly from the egg" } }
+  }
+ },
+ "soguk-yogurt-corbasi": {
+  "steps": {
+   "4": { "time": "fixed" }
+  }
+ },
+ "soguk-domates-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "yogurtlu-ispanak-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "5": { "time": "fixed", "cue": { "tr": "çorba yumurtayla hafifçe koyulaşınca", "en": "soup thickens lightly from the egg" } }
+  }
+ },
+ "dereotlu-patates-corbasi": {
+  "steps": {
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" }
+  }
+ },
+ "patatesli-pirasa-corbasi": {
+  "steps": {
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "5": { "time": "fixed" }
+  }
+ },
+ "domatesli-bulgur-corbasi": {
+  "steps": {
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "5": { "time": "fixed" }
+  }
+ },
+ "pirincli-domates-corbasi": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "kirmizi-fasulye-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "5": { "time": "fixed" }
+  }
+ },
+ "sari-mercimek-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" }
+  }
+ },
+ "mercimekli-ispanak-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ }
+}
