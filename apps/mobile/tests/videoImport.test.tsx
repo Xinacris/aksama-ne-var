@@ -75,6 +75,7 @@ describe("switched on", () => {
     expect(world.calls.some((c) => c.body.op === "extract")).toBe(false);
     await press("Reklam izle, tarifi kaydet");
     expect(await screen.findByDisplayValue("Tava menemen")).toBeTruthy();
+    expect(screen.getByText(/Tarifi yapay zekâ çıkardı/)).toBeTruthy();
     expect(screen.getAllByText(/Usta/).length).toBeGreaterThan(0);
     expect(ads.showRewarded).toHaveBeenCalledWith("a".repeat(64));
     expect(world.credits).toBe(0);

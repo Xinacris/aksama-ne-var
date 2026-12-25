@@ -2,7 +2,7 @@ import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { detectPlatform } from "@anv/core/domain/import/detect";
 import type { ImportResult } from "@anv/core/domain/import/types";
-import { isSocial, type ImportRights } from "@anv/core/domain/import/videoImport";
+import { isSocial, type ImportRights, type ImportRoute } from "@anv/core/domain/import/videoImport";
 import { getLocale } from "@anv/core/i18n";
 import type { AiConsent } from "@anv/core/lib/devicePrefs";
 import type { SubscriptionOffer } from "@anv/core/services/monetization";
@@ -32,7 +32,7 @@ export type VideoStep =
  * subscription → recipe. The server decides who may; this only walks through it. Every dead end hands
  * over to pasting, which is free.
  */
-export function useVideoImport(on: { result: (r: ImportResult) => void; paste: (r: ImportResult | null, message: string | null) => void; free: (url: string) => void }) {
+export function useVideoImport(on: { result: (r: ImportResult, route: ImportRoute | null) => void; paste: (r: ImportResult | null, message: string | null) => void; free: (url: string) => void }) {
   const { t } = useTranslation();
   const client = useVideoClient();
   const [consent, setConsent] = useAiVideoConsent();
@@ -51,7 +51,7 @@ export function useVideoImport(on: { result: (r: ImportResult) => void; paste: (
       case "done":
       case "free":
         idle();
-        return on.result(a.result);
+        return on.result(a.result, a.state === "done" ? a.route : null);
       case "off":
         idle();
         client.setOpen(null);

@@ -5,6 +5,7 @@ import { useTranslation } from "react-i18next";
 import type { SourcePlatform } from "@anv/core/data/models";
 import { extractUrl } from "@anv/core/domain/import/detect";
 import type { ImportProvider, ImportResult } from "@anv/core/domain/import/types";
+import type { ImportRoute } from "@anv/core/domain/import/videoImport";
 import { getLocale } from "@anv/core/i18n";
 import { keepSource, sourceCredit, toRecipeDraft } from "@anv/core/services/importDraft";
 import type { AiConsent } from "@anv/core/lib/devicePrefs";
@@ -48,12 +49,15 @@ export default function ImportRecipe() {
   const [attempt, setAttempt] = useState(0);
   const [consent, setConsent] = useAiConsent();
   const [ask, setAsk] = useState<{ caption: string; ocr: boolean } | null>(null);
+  // Read from the video, or by someone before: not "from the description".
+  const [byVideo, setByVideo] = useState(false);
   const auto = useRef(false);
   const lastTags = useRef("");
 
   /** A finished import: note it, then the review form or the paste box. */
-  async function show(body: ApiResponse) {
+  async function show(body: ApiResponse, route: ImportRoute | null = null) {
     const source = keepSource(result?.source ?? null, body.source);
+    setByVideo(route === "video" || route === "cache");
     setResult({ ...body, source });
     if (body.counted) await logImport({ platform: body.counted.platform, provider: body.counted.provider });
     if (body.needsPaste) {
@@ -72,7 +76,7 @@ export default function ImportRecipe() {
 
   // Social links with an ad or a subscription. Does nothing in a build without them or while switched off.
   const video = useVideoImport({
-    result: (r) => void show({ ...r, counted: r.provider ? { platform: r.source?.platform ?? null, provider: r.provider } : null }),
+    result: (r, route) => void show({ ...r, counted: r.provider ? { platform: r.source?.platform ?? null, provider: r.provider } : null }, route),
     paste: (r, message) => {
       if (r) setResult({ ...r, message: null });
       setNote(null);
@@ -161,7 +165,9 @@ export default function ImportRecipe() {
                 <Text variant="bodySmall" weight="bold">
                   {t("import.checkSave")}
                 </Text>{" "}
-                {result.provider === "web"
+                {byVideo
+                  ? t("video.fromVideo")
+                  : result.provider === "web"
                   ? t(result.writtenRecipeUrl ? "import.fromWritten" : "import.fromPage")
                   : result.path === "llm"
                     ? t("import.fromLlm")
