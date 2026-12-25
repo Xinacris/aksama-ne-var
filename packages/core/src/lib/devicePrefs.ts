@@ -29,6 +29,25 @@ export function writeTimerSound(store: Pick<KeyValueStore, "setItem"> | null | u
   }
 }
 
+/** "Besin değerlerini göster": on unless turned off. */
+export const NUTRITION_KEY = "anv.nutrition";
+
+export function readShowNutrition(store: Pick<KeyValueStore, "getItem"> | null | undefined): boolean {
+  try {
+    return store?.getItem(NUTRITION_KEY) !== "off";
+  } catch {
+    return true;
+  }
+}
+
+export function writeShowNutrition(store: Pick<KeyValueStore, "setItem"> | null | undefined, on: boolean): void {
+  try {
+    store?.setItem(NUTRITION_KEY, on ? "on" : "off");
+  } catch {
+    // storage unavailable: the choice applies until reload
+  }
+}
+
 /** True the first time only: show the "notifications are off" hint once per device. */
 export function takeAlarmHint(store: Pick<KeyValueStore, "getItem" | "setItem"> | null | undefined): boolean {
   try {

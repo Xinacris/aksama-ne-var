@@ -5,10 +5,12 @@ import {
   readAiConsent,
   readIdSet,
   readReminderSettings,
+  readShowNutrition,
   readTimerSound,
   takeAlarmHint,
   writeAiConsent,
   writeReminderSettings,
+  writeShowNutrition,
   writeTimerSound,
   type AiConsent,
 } from "@anv/core/lib/devicePrefs";
@@ -48,6 +50,13 @@ export const preferences = {
   },
   setTimerSound(on: boolean): void {
     writeTimerSound(local(), on);
+  },
+  /** "Besin değerlerini göster": on unless turned off. */
+  getShowNutrition(): boolean {
+    return readShowNutrition(local());
+  },
+  setShowNutrition(on: boolean): void {
+    writeShowNutrition(local(), on);
   },
   /** Eşleş's cuisine pills (unknown keys dropped; no storage = this page only). */
   getSwipeCuisines(): Cuisine[] {

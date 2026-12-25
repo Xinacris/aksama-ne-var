@@ -17,6 +17,7 @@ import { SelectField, TextArea, TextField } from "../ui/Field";
 import s from "./admin.module.css";
 import { adminApi } from "./api";
 import { blankIngredient, blankStep, slugFrom } from "./model";
+import { NutritionCheck } from "./NutritionCheck";
 import { a, type AdminKey } from "./strings";
 import { Original } from "./Suggestions";
 
@@ -318,6 +319,8 @@ export function Editor({ start, onClose }: { start: EditorStart; onClose: () => 
           {a("addStep")}
         </Button>
       </section>
+
+      <NutritionCheck recipe={fromForm(f).recipe} />
 
       <section className={s.card} aria-labelledby="e-publish">
         <h2 id="e-publish" className={s.h2}>

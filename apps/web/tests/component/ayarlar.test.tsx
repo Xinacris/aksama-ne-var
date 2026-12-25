@@ -48,6 +48,16 @@ describe("Ayarlar", () => {
     expect(document.documentElement).toHaveAttribute("data-theme", "light");
   });
 
+  it("Besin değerlerini göster is on by default and can be turned off on this device", async () => {
+    await freshStore({ demo: true });
+    render(<AyarlarPage />);
+    const group = screen.getByRole("group", { name: "Besin değerlerini göster" });
+    expect(within(group).getByRole("button", { name: "Açık" })).toHaveAttribute("aria-pressed", "true");
+    await userEvent.click(within(group).getByRole("button", { name: "Kapalı" }));
+    expect(localStorage.getItem("anv.nutrition")).toBe("off");
+    localStorage.removeItem("anv.nutrition");
+  });
+
   it("Zamanlayıcı sesi is on by default and turning it off persists on this device", async () => {
     await freshStore({ demo: true });
     render(<AyarlarPage />);

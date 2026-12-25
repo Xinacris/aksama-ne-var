@@ -545,3 +545,13 @@ Second round, the 24 recipes that were left to the owner; all approved and appli
 - **AI cost of every route is recorded** (free import, translation, drafts too), because the budget is a total. It shows as a separate line next to the ledger and is not added to the totals: the provider's invoice will be entered as a real expense.
 - **Web keeps the free import** also when switched on. Ads and purchases exist only on the phone.
 - **RevenueCat for purchases** (compared in phase 4): the server side expects its signed webhook.
+
+## Round 3.9 — nutrition values, and recipes a first-time cook can follow (2026-12-26)
+
+- **The old "no calories" rule is replaced** (owner): nutrition is information, never pressure. No targets, tracking, streaks, warnings, colours, health labels, sorting or filtering by it. The import AI is still told not to add nutrition: values are only ever calculated.
+- **Calculated on the device, stored nowhere.** Core function over a 33 KB table; on the web in its own file, fetched when a recipe is opened.
+- **Foundation Foods of April 2026, not October**: the October zip lacks the tables. SR Legacy where Foundation misses a value.
+- **All white rice uses one row** (long-grain): the short-grain rows have no sugar or fibre, and the energy differs by 2%.
+- **Screens calculate from the untranslated recipe**, so Turkish and English always agree, and the number of people changes nothing.
+- **No recipe was changed for its values.** Servings that look small for the amounts are listed in `docs/NUTRITION.md` for the owner.
+- Frying oil, yufka weights, coatings and other estimates: `docs/NUTRITION.md`.

@@ -1865,7 +1865,11 @@
     "cat_ads": "Ads",
     "cat_subscription": "Subscription",
     "income": "By kind of income",
-    "noIncome": "No entries"
+    "noIncome": "No entries",
+    "nutrition": "Nutrition (1 serving)",
+    "nutritionKeys": "Unmatched ingredients: {{x}}",
+    "nutritionAmounts": "Amount missing or cannot be turned into a weight: {{x}}",
+    "nutritionServings": "Calculated once servings and ingredients are filled in."
   },
   "video": {
     "noAmount": "amount not stated",
@@ -1931,5 +1935,26 @@
       "long": "This video is longer than {{n}} minutes, so we can't read it. You can paste the recipe from the caption below.",
       "rate": "Too many links were tried today. Try again tomorrow, or paste the recipe below."
     }
+  },
+  "nutrition": {
+    "title": "Nutrition",
+    "line": "1 serving: about {{kcal}} kcal",
+    "protein": "Protein",
+    "carbs": "Carbohydrate",
+    "sugar": "Sugar",
+    "fiber": "Fibre",
+    "fat": "Fat",
+    "saturated": "Saturated fat",
+    "alcohol": "Alcohol",
+    "grams": "{{n}} g",
+    "about": "Approximate values calculated from the ingredients, not medical advice. Optional ingredients and anything served on the side are not counted.",
+    "notCounted": "Not counted in this recipe: {{names}}.",
+    "oilLeft": "Only the frying oil the food soaks up is counted.",
+    "approx": "Calculated with the closest food: {{names}}.",
+    "source": "Source: {{name}}",
+    "missing": "Nutrition: it could not be calculated because amounts are missing.",
+    "unknown": "Nutrition: it could not be calculated because the values of some ingredients are not known ({{names}}).",
+    "setting": "Show nutrition values",
+    "settingNote": "Approximate values for one serving, under the ingredients on the recipe page. When off, they appear nowhere."
   }
 }

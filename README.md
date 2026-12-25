@@ -3,7 +3,7 @@
 A household meal planner for two people in Turkish homes: decide "what's for dinner" together by
 swiping, plan the week as menus (çorba + ana yemek + yanında + salata), get a shared shopping list
 generated from the plan, and get prep reminders at the right moment
-("Akşama İzmir köfte var, kıymayı buzluktan çıkarmayı unutma."). No calories, streaks or guilt.
+("Akşama İzmir köfte var, kıymayı buzluktan çıkarmayı unutma."). Nutrition values are information, never pressure: no targets, streaks or guilt.
 
 Round 2 added: **recipe import from a link** (Instagram Reels, YouTube Shorts, TikTok, recipe sites
 — with a paste fallback), **leftovers as a choice** (per recipe, per household lunch habit, per
