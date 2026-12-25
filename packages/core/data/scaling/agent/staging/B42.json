@@ -1,174 +1,467 @@
 {
  "rajma": {
   "steps": {
-   "1": { "time": "fixed", "amounts": [ { "i": 4, "amount": 1, "unit": "diş", "tr": "1 diş", "en": "one garlic clove" } ], "keep": "per-piece" },
-   "3": { "time": "fixed" },
-   "4": { "time": "fixed" },
-   "5": { "time": "fixed" },
-   "6": { "time": "fixed", "amounts": [ { "i": 0, "amount": 200, "unit": "ml", "tr": "200 ml", "en": "200 ml" } ] }
+   "1": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 1,
+      "amount": 0.5,
+      "unit": null,
+      "tr": "yarım",
+      "en": "half an"
+     },
+     {
+      "i": 4,
+      "amount": 1,
+      "unit": "diş",
+      "tr": "1 diş",
+      "en": "one garlic clove"
+     }
+    ]
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 0,
+      "amount": 200,
+      "unit": "ml",
+      "tr": "200 ml",
+      "en": "200 ml"
+     }
+    ]
+   }
   }
  },
  "palak-paneer": {
   "steps": {
-   "0": { "time": "fixed" },
-   "3": { "time": "fixed" },
-   "4": { "time": "fixed" },
-   "5": { "time": "fixed" },
-   "6": { "time": "fixed" },
-   "7": { "time": "fixed" }
+   "0": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "fixed"
+   },
+   "7": {
+    "time": "fixed"
+   }
   }
  },
  "shahi-paneer": {
   "steps": {
-   "0": { "time": "fixed" },
-   "2": { "time": "fixed" },
-   "3": { "time": "fixed" },
-   "4": { "time": "fixed" },
-   "5": { "time": "fixed" },
-   "6": { "time": "fixed" }
+   "0": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "fixed"
+   }
   }
  },
  "paneer-tikka-masala": {
   "steps": {
-   "1": { "time": "fixed" },
-   "2": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "her yüzü altın rengi alınca", "en": "golden on every side" } },
-   "3": { "time": "fixed" },
-   "5": { "time": "fixed" }
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "her yüzü altın rengi alınca",
+     "en": "golden on every side"
+    }
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   }
   }
  },
  "aloo-gobi": {
   "steps": {
-   "2": { "time": "fixed" },
-   "3": { "time": "fixed" },
-   "4": { "time": "fixed" },
-   "5": { "time": "fixed", "amounts": [ { "i": 11, "amount": 2, "unit": "yemek kaşığı", "tr": "2 yemek kaşığı", "en": "2 tablespoons" } ] },
-   "6": { "time": "fixed" }
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 11,
+      "amount": 2,
+      "unit": "yemek kaşığı",
+      "tr": "2 yemek kaşığı",
+      "en": "2 tablespoons"
+     }
+    ]
+   },
+   "6": {
+    "time": "fixed"
+   }
   }
  },
  "baingan-bharta": {
   "steps": {
-   "3": { "time": "fixed" },
-   "4": { "time": "fixed" },
-   "5": { "time": "fixed" },
-   "6": { "time": "fixed" }
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "fixed"
+   }
   }
  },
  "sebzeli-biryani": {
   "steps": {
-   "0": { "time": "fixed" },
-   "2": { "time": "fixed" },
-   "4": { "time": "fixed" },
-   "6": { "time": "fixed" },
-   "7": { "time": "fixed" }
+   "0": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "fixed"
+   },
+   "7": {
+    "time": "fixed"
+   }
   }
  },
  "tandir-tavuk": {
   "steps": {
-   "2": { "time": "fixed" },
-   "4": { "time": "fixed" },
-   "5": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } },
-   "6": { "time": "fixed" }
+   "2": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed",
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   },
+   "6": {
+    "time": "fixed"
+   }
   }
  },
  "tavuk-vindaloo": {
   "steps": {
-   "0": { "amounts": [ { "i": 3, "amount": 3, "unit": "diş", "tr": "3 diş", "en": "three garlic cloves" }, { "i": 11, "amount": 100, "unit": "ml", "tr": "100 ml", "en": "100 ml" } ] },
-   "1": { "time": "fixed" },
-   "3": { "time": "fixed" },
-   "4": { "time": "fixed", "amounts": [ { "i": 11, "amount": 100, "unit": "ml", "tr": "100 ml", "en": "100 ml" } ], "cue": { "tr": "suyu berrak akınca", "en": "juices run clear" } },
-   "5": { "time": "fixed" }
+   "0": {
+    "amounts": [
+     {
+      "i": 3,
+      "amount": 3,
+      "unit": "diş",
+      "tr": "3 diş",
+      "en": "three garlic cloves"
+     },
+     {
+      "i": 11,
+      "amount": 100,
+      "unit": "ml",
+      "tr": "100 ml",
+      "en": "100 ml"
+     }
+    ]
+   },
+   "1": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 11,
+      "amount": 100,
+      "unit": "ml",
+      "tr": "100 ml",
+      "en": "100 ml"
+     }
+    ],
+    "cue": {
+     "tr": "suyu berrak akınca",
+     "en": "juices run clear"
+    }
+   },
+   "5": {
+    "time": "fixed"
+   }
   }
  },
  "balik-kori": {
   "steps": {
-   "0": { "time": "fixed" },
-   "3": { "time": "fixed" },
-   "4": { "time": "fixed" },
-   "5": { "time": "fixed", "amounts": [ { "i": 11, "amount": 150, "unit": "ml", "tr": "150 ml", "en": "150 ml" } ] },
-   "6": { "time": "fixed", "cue": { "tr": "çatalla kolayca ayrılınca", "en": "flakes easily with a fork" } }
+   "0": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 11,
+      "amount": 150,
+      "unit": "ml",
+      "tr": "150 ml",
+      "en": "150 ml"
+     }
+    ]
+   },
+   "6": {
+    "time": "fixed",
+    "cue": {
+     "tr": "çatalla kolayca ayrılınca",
+     "en": "flakes easily with a fork"
+    }
+   }
   }
  },
  "karides-kori": {
   "steps": {
-   "2": { "time": "fixed" },
-   "3": { "time": "fixed" },
-   "4": { "time": "fixed" },
-   "6": { "time": "fixed" },
-   "7": { "time": "fixed", "cue": { "tr": "karidesler pembeleşip kıvrılınca", "en": "prawns turn pink and curl" } }
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "fixed"
+   },
+   "7": {
+    "time": "fixed",
+    "cue": {
+     "tr": "karidesler pembeleşip kıvrılınca",
+     "en": "prawns turn pink and curl"
+    }
+   }
   }
  },
  "yumurta-kori": {
   "steps": {
-   "0": { "time": "fixed", "cue": { "tr": "sarısı tamamen katılaşınca", "en": "yolk fully set" } },
-   "3": { "time": "fixed" },
-   "4": { "time": "fixed" },
-   "5": { "time": "fixed" },
-   "7": { "time": "fixed" },
-   "8": { "time": "fixed" }
+   "0": {
+    "time": "fixed",
+    "cue": {
+     "tr": "sarısı tamamen katılaşınca",
+     "en": "yolk fully set"
+    }
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   },
+   "7": {
+    "time": "fixed"
+   },
+   "8": {
+    "time": "fixed"
+   }
   }
  },
  "tavuk-tikka": {
-  "ingredients": { "5": "linear" },
+  "ingredients": {
+   "5": "linear"
+  },
   "steps": {
-   "2": { "time": "fixed" },
-   "4": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } }
+   "2": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed",
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   }
   }
  },
  "kuzu-seekh-kebab": {
   "steps": {
-   "1": { "time": "fixed" },
-   "2": { "time": "fixed" },
-   "4": { "time": "fixed", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } }
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed",
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   }
   }
  },
  "malai-kofta": {
   "steps": {
-   "0": { "time": "fixed" },
-   "3": { "time": "fixed" },
-   "4": { "time": "fixed" },
-   "5": { "time": "fixed" },
-   "7": { "time": "fixed" }
+   "0": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   },
+   "7": {
+    "time": "fixed"
+   }
   }
  },
  "kitchari": {
   "steps": {
-   "0": { "time": "fixed" },
-   "2": { "time": "fixed" },
-   "3": { "time": "fixed" },
-   "4": { "time": "fixed" }
+   "0": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   }
   }
  },
  "tavuk-saag": {
   "steps": {
-   "0": { "time": "fixed" },
-   "2": { "time": "fixed" },
-   "3": { "time": "fixed" },
-   "4": { "time": "fixed" },
-   "5": { "time": "fixed", "cue": { "tr": "suyu berrak akınca", "en": "juices run clear" } }
+   "0": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed",
+    "cue": {
+     "tr": "suyu berrak akınca",
+     "en": "juices run clear"
+    }
+   }
   }
  },
  "mulligatawny": {
   "steps": {
-   "1": { "time": "fixed" },
-   "2": { "time": "fixed" },
-   "3": { "time": "fixed", "cue": { "tr": "suyu berrak akınca", "en": "juices run clear" } }
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed",
+    "cue": {
+     "tr": "suyu berrak akınca",
+     "en": "juices run clear"
+    }
+   }
   }
  },
  "domates-rasam": {
   "steps": {
-   "0": { "time": "fixed" },
-   "1": { "time": "fixed" },
-   "2": { "time": "fixed" },
-   "3": { "time": "fixed" },
-   "4": { "time": "fixed", "keep": "one-language" }
+   "0": {
+    "time": "fixed"
+   },
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed",
+    "keep": "one-language"
+   }
   }
  },
  "mercimek-shorba": {
   "steps": {
-   "1": { "time": "fixed" },
-   "2": { "time": "fixed" },
-   "3": { "time": "fixed" },
-   "5": { "time": "fixed" }
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   }
   }
  }
 }
