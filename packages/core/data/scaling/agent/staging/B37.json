@@ -1,0 +1,177 @@
+{
+ "tavuk-parmigiana": {
+  "ingredients": { "7": "pan" },
+  "steps": {
+   "2": { "amounts": [ { "i": 7, "amount": 3, "unit": "yemek kaşığı", "tr": "3 yemek kaşığı", "en": "3 tablespoons" } ] },
+   "3": { "time": "fixed", "keep": "one-language" },
+   "4": { "time": "fixed" },
+   "6": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } }
+  }
+ },
+ "osso-buco": {
+  "ingredients": {},
+  "steps": {
+   "0": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } }
+  }
+ },
+ "dana-scaloppine": {
+  "ingredients": { "4": "pan" },
+  "steps": {
+   "1": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" }, "keep": "one-language" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "italyan-koftesi": {
+  "ingredients": {},
+  "steps": {
+   "0": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "amounts": [ { "i": 7, "amount": 2, "unit": "yemek kaşığı", "tr": "2 yemek kaşığı", "en": "2 tablespoons" } ] },
+   "4": { "time": "fixed" },
+   "6": { "time": "fixed", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } }
+  }
+ },
+ "balik-acqua-pazza": {
+  "ingredients": {},
+  "steps": {
+   "0": { "keep": "per-piece" },
+   "1": { "time": "fixed", "amounts": [ { "i": 2, "amount": 3, "unit": "yemek kaşığı", "tr": "3 yemek kaşığı", "en": "3 tablespoons" } ] },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "çatalla kolayca ayrılınca", "en": "flakes easily with a fork" } }
+  }
+ },
+ "firinda-levrek-italyan-usulu": {
+  "ingredients": {},
+  "steps": {
+   "2": { "amounts": [ { "i": 4, "amount": 3, "unit": "yemek kaşığı", "tr": "3 yemek kaşığı", "en": "3 tablespoons" } ] },
+   "3": { "time": "fixed", "cue": { "tr": "çatalla kolayca ayrılınca", "en": "flakes easily with a fork" } },
+   "4": { "time": "fixed" }
+  }
+ },
+ "midye-marinara": {
+  "ingredients": {},
+  "steps": {
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed", "cue": { "tr": "kabukları açılınca", "en": "once the shells have opened" } },
+   "6": { "time": "fixed" }
+  }
+ },
+ "frittata": {
+  "ingredients": {},
+  "steps": {
+   "1": { "time": "fixed", "keep": "one-language" },
+   "2": { "time": "fixed" },
+   "5": { "time": "mass", "cue": { "tr": "ortası tamamen sertleşince", "en": "set all the way through" } }
+  }
+ },
+ "polenta-mantar-soslu": {
+  "ingredients": {},
+  "steps": {
+   "1": { "time": "fixed", "amounts": [ { "i": 3, "amount": 20, "unit": "g", "tr": "20 g", "en": "20 g" } ], "keep": "one-language" },
+   "2": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "arancini": {
+  "ingredients": {},
+  "steps": {
+   "1": { "amounts": [ { "i": 2, "amount": 20, "unit": "g", "tr": "20 g", "en": "20 g" } ] },
+   "2": { "time": "fixed" },
+   "3": { "amounts": [ { "i": 2, "amount": 20, "unit": "g", "tr": "20 g", "en": "20 g" } ] },
+   "6": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "dışı altın rengi, içi sıcak olunca", "en": "golden outside and hot inside" } }
+  }
+ },
+ "ravioli-ispanakli": {
+  "ingredients": {},
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "6": { "time": "fixed", "cue": { "tr": "içi de yumuşayınca", "en": "tender right through" } }
+  }
+ },
+ "orecchiette-brokoli": {
+  "ingredients": {},
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "kremali-somon-tagliatelle": {
+  "ingredients": {},
+  "steps": {
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "somon çatalla kolayca ayrılınca", "en": "salmon flakes easily with a fork" } }
+  }
+ },
+ "firinda-kuzu-italyan-usulu": {
+  "ingredients": {},
+  "minServings": 4,
+  "steps": {
+   "2": { "amounts": [ { "i": 4, "amount": 2, "unit": "yemek kaşığı", "tr": "2 yemek kaşığı", "en": "2 tablespoons" } ] },
+   "3": { "keep": "one-language" },
+   "4": { "time": "mass", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } },
+   "6": { "time": "fixed" }
+  }
+ },
+ "minestrone": {
+  "ingredients": {},
+  "steps": {
+   "1": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "pasta-e-fagioli": {
+  "ingredients": {},
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed" }
+  }
+ },
+ "ribollita": {
+  "ingredients": {},
+  "steps": {
+   "0": { "time": "fixed", "amounts": [ { "i": 0, "amount": 3, "unit": "yemek kaşığı", "tr": "3 yemek kaşığı", "en": "3 tablespoons" } ] },
+   "3": { "time": "fixed" },
+   "5": { "time": "fixed" }
+  }
+ },
+ "stracciatella": {
+  "ingredients": {},
+  "steps": {
+   "3": { "time": "fixed", "cue": { "tr": "yumurta telleri katılaşınca", "en": "egg strands have set" } }
+  }
+ },
+ "pappa-al-pomodoro": {
+  "ingredients": {},
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "tortellini-in-brodo": {
+  "ingredients": {},
+  "steps": {
+   "0": { "time": "fixed" },
+   "2": { "time": "fixed" }
+  }
+ }
+}
