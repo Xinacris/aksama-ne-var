@@ -11,6 +11,7 @@ import { SafeAreaProvider } from "react-native-safe-area-context";
 import { fonts } from "@anv/core/design/tokens";
 import { AlarmHost } from "@/alarm/AlarmHost";
 import { PantryReminderHost } from "@/reminders/PantryReminderHost";
+import { SuggestConsentHost } from "@/components/SuggestConsentSheet";
 import { bootMobile, type MobileData } from "@/boot";
 import { useApp } from "@/store";
 import { LocaleProvider } from "@/i18n";
@@ -97,6 +98,7 @@ function Navigation() {
       </Stack>
       {inApp && <AlarmHost />}
       {inApp && <PantryReminderHost />}
+      {inApp && <SuggestConsentHost />}
       <NoticeHost />
     </NavThemeProvider>
   );

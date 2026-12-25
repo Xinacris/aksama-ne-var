@@ -16,14 +16,15 @@
     },
     "2": {
       "name": "Mobile design check",
-      "status": "in-progress",
-      "mergeSha": null,
+      "status": "done",
+      "mergeSha": "c410b8091b57ac20535571d9924db894726908f6",
       "branch": "round-3.7/phase-2-mobile-design"
     },
     "3": {
       "name": "Admin panel",
-      "status": "pending",
-      "mergeSha": null
+      "status": "in-progress",
+      "mergeSha": null,
+      "branch": "round-3.7/phase-3-admin"
     },
     "gate": {
       "status": "closed"

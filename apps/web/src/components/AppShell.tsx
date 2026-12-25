@@ -9,6 +9,7 @@ import { usePeople } from "@/hooks/usePeople";
 import { usePartnerPresence } from "@/hooks/usePresence";
 import { selectList, useApp } from "@/store/app";
 import { IconBasket, IconBook, IconCalendar, IconCards, IconHome, IconSettings } from "./icons";
+import { SuggestConsentDialog } from "./SuggestConsent";
 import { PantryReminderBanner } from "./pantry/PantryReminderBanner";
 import { AvatarStack } from "./ui/Avatar";
 import { SyncInline } from "./ui/Misc";
@@ -80,6 +81,7 @@ export function AppShell({ children }: { children: ReactNode }) {
         </div>
       </header>
       <PantryReminderBanner />
+      <SuggestConsentDialog />
       <div className={s.content}>{children}</div>
       <nav aria-label={t("nav.main")} className={s.bottom}>
         {TABS.map(({ href, label, Icon, also }) => {

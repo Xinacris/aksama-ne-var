@@ -479,3 +479,20 @@ Data-model plan (each change ships with a versioned migration in `src/data/migra
 - **Hafta on the phone:** past days show the main dish row and what was planned. The web keeps all rows, it has the room.
 - **Tab labels don't grow with the text size**, like the system's own tab bar; everything else does, up to 1.6×.
 - **Import e2e tests mock whether the server has AI**, because the result depended on the keys of the machine that ran them.
+
+### Owner's admin panel (phase 3)
+- **The web server has no database service key.** Every admin query runs with the owner's own sign-in, so RLS decides; the code's own owner check is a second lock. A leaked web environment gives no access to the tables.
+- **One door for the admin API** (`server/admin/handler.ts`): apart from signing in, nothing runs before the database has said "owner"; everyone else gets the 404 of a page that doesn't exist. The page checks again on the server; `proxy.ts` only renews the sign-in and hides.
+- **The sign-in page has a secret address** (`/admin/giris/<ADMIN_LOGIN_KEY>`), because "404 for everyone else" has to include the login form. The password is still needed; the key alone opens nothing.
+- **Cookies:** HttpOnly, Secure, SameSite=Strict, only for `/admin`; changes also need our own Origin.
+- **The owner account is made by `scripts/create-owner.mjs`**, run by the owner. No user list, no roles screen, no banning.
+- **Suggestions carry a random token** the device makes up when permission is given; the server keeps its SHA-256, and the database lets nobody read it (not even the owner). Withdrawing deletes what isn't in the catalog yet, also our unpublished draft if nobody else suggested the dish. The free-text source, notes, photos and the parts of a link that say who shared it (igsh, si, utm) are never sent.
+- **Closing the question counts as no.** It is asked only when suggestions can be received, once per device, and never blocks saving. Copies of our own catalog recipes are not suggested.
+- **"The same recipe"** = same page address and dish name; without an address, same name, ingredients and steps.
+- **Rate limits in memory** (60 per address, 2,000 in all per day) plus a limit inside the database function. Addresses are not stored.
+- **Scheduled needs no job:** a recipe is out when its date has passed, decided by the database's own clock. Default: next Monday 06:00 in Istanbul.
+- **Copying is checked, not only forbidden:** a step sharing eight words in a row with any suggested version can't be published.
+- **Additions reach the apps through `GET /api/catalog`**, cached on the device, on top of the bundled 1,000. A recipe an older app can't read (new pantry key) is skipped there.
+- **Taking a published recipe down is possible, deleting it isn't:** it goes back to being a draft.
+- **Ledger amounts are positive; the type gives the direction.** Net is what counts in the result. An amount like "1.234" is refused rather than guessed.
+- **Admin texts are in the shared catalogs** (`admin.*`, TR and EN) like all others. Validator messages stay in English.

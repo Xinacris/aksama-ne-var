@@ -1,0 +1,30 @@
+.page { width: 100%; max-width: 980px; margin: 0 auto; padding: 22px 16px 64px; display: flex; flex-direction: column; gap: 16px; }
+.head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.title { margin: 0; font-family: var(--font-serif); font-weight: 400; font-size: 30px; line-height: 1.15; }
+.h2 { margin: 0; font-family: var(--font-serif); font-weight: 400; font-size: 21px; }
+.h3 { margin: 0; font-size: 15px; font-weight: 600; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 24px; padding: 18px; display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.login { max-width: 420px; }
+.note { margin: 0; font-size: 14px; line-height: 1.5; color: var(--ink2); }
+.error { margin: 0; font-size: 14px; line-height: 1.5; color: var(--tomato); font-weight: 600; }
+.ok { margin: 0; font-size: 14px; color: var(--olive); font-weight: 600; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; align-items: end; }
+.wide { grid-column: 1 / -1; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.scroll { overflow-x: auto; }
+.table { width: 100%; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
+.table th { text-align: left; font-weight: 600; color: var(--ink2); padding: 8px 10px 8px 0; white-space: nowrap; }
+.table td { padding: 8px 10px 8px 0; border-top: 1px solid var(--line); vertical-align: middle; white-space: nowrap; }
+.table .num { text-align: right; white-space: nowrap; }
+.list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+.row { border-top: 1px solid var(--line); padding-top: 12px; display: flex; flex-direction: column; gap: 8px; min-width: 0; overflow-wrap: anywhere; }
+.row:first-child { border-top: 0; padding-top: 0; }
+.rowTitle { margin: 0; font-weight: 600; font-size: 16px; }
+.problems { margin: 0; padding-left: 20px; font-size: 14px; line-height: 1.5; }
+.original { font-size: 14px; line-height: 1.5; }
+.original ul, .original ol { margin: 6px 0; padding-left: 20px; }
+.block { border: 1px solid var(--line); border-radius: 16px; padding: 14px; display: flex; flex-direction: column; gap: 12px; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 14px; }
+.tags label { display: inline-flex; gap: 6px; align-items: center; min-height: 32px; }
+.stores { display: flex; justify-content: space-between; gap: 12px; font-size: 15px; }

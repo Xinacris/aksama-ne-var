@@ -46,6 +46,7 @@ import { recipeNeeds } from "../domain/scaling";
 import { now, nowIso } from "../lib/clock";
 import { slugify } from "../lib/text";
 import { catalogEntry, normalizeIngredientName } from "../data/seed/ingredients";
+import { suggestions } from "../services/suggestions";
 import * as auth from "../services/auth";
 import { AppError, messageOf } from "../services/errors";
 import * as households from "../services/household";
@@ -628,6 +629,7 @@ export const appStore = createStore<AppState>()((set, get) => {
       const me = get().me;
       if (!me) return;
       await run(() => ctx().repos.deleteAccount(me.id), { refresh: false, rethrow: true });
+      if (suggestions()?.getConsent() === "yes") void suggestions()!.setConsent(false);
       get().logOut();
     },
     async updateProfile(patch) {
@@ -1025,6 +1027,10 @@ export const appStore = createStore<AppState>()((set, get) => {
       return run(async () => {
         const r = await ctx().repos.recipes.create({ lang: getLocale(), ...input, householdId: household.id, createdBy: me.id, stub: false });
         await log(opts?.imported ? "recipe.imported" : "recipe.created", { recipeId: r.id, platform: input.sourcePlatform ?? null });
+        return r;
+      }).then((r) => {
+        // Suggesting it for the catalog (only with permission) never holds up or fails the save.
+        if (r) void suggestions()?.recipeSaved(r);
         return r;
       });
     },

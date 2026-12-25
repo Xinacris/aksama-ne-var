@@ -89,6 +89,15 @@ Spec: PROMPT-v2.2.md. Continue from the first unchecked M-item.
 - [x] Placement / pantry test timeout root-caused and fixed (cold Jest cache, see DECISIONS).
 - [x] Merged `6abbb67`, deployed, live site 200. Checks: core 500, web 209, mobile 84, e2e 108 passed / 18 skipped, expo-doctor 21/21, iOS + Android exports.
 
+### Phase 3 — owner's admin panel
+
+- [x] Migration `20261225000100_owner_admin.sql` (additive, RLS on all four tables); backup `pre-admin-20261225.dump` on the server first; applied to the live database; `supabase/tests/admin_rls_scenarios.sql` 27/27 there (rolled back).
+- [x] Owner access: secret sign-in address, 404 for everyone else, `scripts/create-owner.mjs`.
+- [x] Ledger with months, platform filter, CSV; stores shown as "Bağlı değil".
+- [x] Permission question, settings switch, withdrawal, offline outbox (web + phone); privacy page.
+- [x] Suggested recipes, catalog editor (AI draft or by hand), scheduling; `GET /api/catalog` for web and phone.
+- [x] Coolify runtime settings SUPABASE_URL, SUPABASE_ANON_KEY, ADMIN_LOGIN_KEY (also in `.secrets/self-host.env`).
+
 ## In progress
 
-- Phase 2, branch `round-3.7/phase-2-mobile-design`: screens checked and fixed, issues #11–#23 filed, `docs/APP-STORE.md` written. Next: full checks, merge, close the issues.
+- Phase 3 (admin), branch `round-3.7/phase-3-admin`: built and tested; full checks, then merge.

@@ -3,6 +3,7 @@
 import { listJoin, t } from "@anv/core/i18n";
 import { weekdayName } from "@anv/core/domain/dates";
 import { AiConsentSetting } from "@/components/AiConsent";
+import { SuggestConsentSetting } from "@/components/SuggestConsent";
 import { LanguageSetting } from "@/components/LanguageSetting";
 import { TimerSoundSetting } from "@/components/TimerSoundSetting";
 import { PantryReminderSetting } from "@/components/PantryReminderSetting";
@@ -356,6 +357,7 @@ export default function AyarlarPage() {
         </h2>
         <ImportUsage log={importLog} />
         <AiConsentSetting />
+        <SuggestConsentSetting />
         <Link href="/tarifler/ice-aktar" className={buttonClass({ size: "sm", variant: "soft" })} style={{ alignSelf: "flex-start" }}>
           {t("tarifler.fromLink")}
         </Link>

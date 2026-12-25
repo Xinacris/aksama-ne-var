@@ -2,7 +2,7 @@
 
 import { usePathname } from "next/navigation";
 import { useEffect, type ReactNode } from "react";
-import { onCorruptData } from "@/data";
+import { onCorruptData, startBrowserRemote } from "@/data";
 import { STORAGE_ERROR_MESSAGE } from "@anv/core/data/storage";
 import { useApp } from "@/store/app";
 import { Notice } from "./ui/Misc";
@@ -16,10 +16,12 @@ export function AppProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     const off = onCorruptData(() => useApp.getState().setNotice({ kind: "error", text: STORAGE_ERROR_MESSAGE.corrupt }));
     void useApp.getState().boot();
+    const stopRemote = startBrowserRemote(() => void useApp.getState().refresh());
     // Keep "today" fresh across midnight.
     const t = setInterval(() => void useApp.getState().refresh(), 60_000);
     return () => {
       off();
+      stopRemote();
       clearInterval(t);
     };
   }, []);

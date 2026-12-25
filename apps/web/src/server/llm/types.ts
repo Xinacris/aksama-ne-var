@@ -22,6 +22,8 @@ export interface LlmTask {
   schema: JsonSchema;
   /** Claude's forced tool (name + description); Gemini ignores it. */
   tool: { name: string; description: string };
+  /** Answers longer than a recipe import need more room. */
+  maxTokens?: number;
 }
 
 /** Why a provider gave up; every kind moves on to the next provider. */
