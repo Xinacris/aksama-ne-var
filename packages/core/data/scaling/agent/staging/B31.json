@@ -1,0 +1,147 @@
+{
+ "karides-guvec": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "karidesler beyazlaşıp kıvrılınca", "en": "prawns turn opaque and curl" } },
+   "5": { "time": "fixed" }
+  }
+ },
+ "firinda-mantar": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "5": { "time": "fixed" }
+  }
+ },
+ "icli-kofte": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "amounts": [ { "i": 5, "amount": 2, "unit": "yemek kaşığı", "tr": "2 yemek kaşığı", "en": "2 tablespoons" } ] },
+   "6": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } }
+  }
+ },
+ "cig-kofte": {
+  "steps": {
+   "0": { "time": "fixed" }
+  }
+ },
+ "patlican-kizartmasi": {
+  "steps": {
+   "1": { "time": "fixed" }
+  }
+ },
+ "kabak-kizartmasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "4": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "hamuru altın rengi olup sertleşince", "en": "batter golden and set" } }
+  }
+ },
+ "biber-kizartmasi": {
+  "steps": {
+   "1": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "kabukları kabarıp rengi koyulaşınca", "en": "skins blistered and darkened" } }
+  }
+ },
+ "karnabahar-kizartmasi": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "2": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "hamuru altın rengi olup sertleşince", "en": "batter golden and set" } }
+  }
+ },
+ "domates-soslu-patlican": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "5": { "time": "fixed" }
+  }
+ },
+ "zeytinyagli-yaprak-sarma": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "amounts": [ { "i": 3, "amount": 3, "unit": "yemek kaşığı", "tr": "3 yemek kaşığı", "en": "3 tablespoons" } ] },
+   "3": { "keep": "per-piece" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "zeytinyagli-biber-dolmasi": {
+  "steps": {
+   "1": { "amounts": [ { "i": 3, "amount": 2, "unit": "yemek kaşığı", "tr": "2 yemek kaşığı", "en": "2 tablespoons" } ] },
+   "4": { "time": "fixed", "keep": "one-language" }
+  }
+ },
+ "zeytinyagli-kabak-dolmasi": {
+  "steps": {
+   "4": { "time": "fixed", "amounts": [ { "i": 9, "amount": 300, "unit": "ml", "tr": "300 ml", "en": "300 ml" } ] }
+  }
+ },
+ "misir-ekmegi": {
+  "minServings": 4,
+  "steps": {
+   "2": { "time": "fixed" },
+   "5": { "time": "mass", "cue": { "tr": "kürdan temiz çıkınca", "en": "a skewer comes out clean" } },
+   "6": { "time": "fixed" }
+  }
+ },
+ "bazlama": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "4": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "altları kızarıp kabarınca", "en": "puffed up with browned spots underneath" } }
+  }
+ },
+ "kete": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "5": { "time": "fixed" },
+   "7": { "time": "fixed", "cue": { "tr": "üstü altın rengi olunca", "en": "golden on top" } }
+  }
+ },
+ "pogaca": {
+  "steps": {
+   "0": { "keep": "one-language" },
+   "1": { "time": "fixed" },
+   "2": { "keep": "per-piece" },
+   "4": { "time": "fixed", "cue": { "tr": "üstü altın rengi olunca", "en": "golden on top" } }
+  }
+ },
+ "simit-pogaca": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "5": { "time": "fixed", "cue": { "tr": "üstü altın rengi olunca", "en": "golden on top" } },
+   "6": { "time": "fixed" }
+  }
+ },
+ "cevizli-bulgur-pilavi": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed" }
+  }
+ },
+ "domatesli-pirinc-pilavi": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "mantarli-pilav": {
+  "ingredients": { "3": "linear" },
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed" }
+  }
+ }
+}
