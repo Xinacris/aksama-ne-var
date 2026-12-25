@@ -42,8 +42,12 @@ insert into res(t,ok) select 'a callback gives a credit', aksama.grant_ad_credit
 insert into res(t,ok) select 'the same callback gives nothing', not aksama.grant_ad_credit('scenario-1', :A);
 insert into res(t,ok) select 'one credit, first request', aksama.import_reserve(:A, :R1, false, 0) = 'credit';
 insert into res(t,ok) select 'one credit, second request', aksama.import_reserve(:A, :R2, false, 0) = 'none';
-insert into res(t,ok) select 'failed: goes back', aksama.import_finish(:R1, null, 'error') and (aksama.import_status(:A, 0)->>'credits')::int = 1;
-insert into res(t,ok) select 'delivered: spent', aksama.import_reserve(:A, :R2, false, 0) = 'credit' and aksama.import_finish(:R2, 'caption', null) and (aksama.import_status(:A, 0)->>'credits')::int = 0;
+insert into res(t,ok) select 'failed: closed', aksama.import_finish(:R1, null, 'error');
+-- A statement of its own: import_status reads the state from before its statement began.
+insert into res(t,ok) select 'failed: the credit is back', (aksama.import_status(:A, 0)->>'credits')::int = 1;
+insert into res(t,ok) select 'the credit works again', aksama.import_reserve(:A, :R2, false, 0) = 'credit';
+insert into res(t,ok) select 'delivered: closed', aksama.import_finish(:R2, 'caption', null);
+insert into res(t,ok) select 'delivered: the credit is spent', (aksama.import_status(:A, 0)->>'credits')::int = 0;
 insert into res(t,ok) select 'the same request again is free', aksama.import_reserve(:A, :R2, false, 0) = 'done';
 select pg_temp.expect_fail('the server role reads no table: '||t, format('select 1 from aksama.%I', t)) from unnest(array['ad_rewards','import_settings','profiles','recipes','ledger_entries','app_owners']) t;
 reset role;
