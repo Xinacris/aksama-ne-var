@@ -142,6 +142,7 @@ export default function Week() {
                 ateOut: day.ateOut,
                 approved: !!st.me && day.approvals.includes(st.me.id),
                 filled: day.filled,
+                open: !day.isPast && !day.cooked,
               }
             : null
         }

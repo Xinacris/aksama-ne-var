@@ -3,6 +3,7 @@ import { addDays, dayName, fromIsoDate } from "./dates";
 import { dative } from "../lib/text";
 import { labelRecord, t } from "../i18n";
 import { dayFor, menuFor, type Menu, type PlanState } from "./plan";
+import { mealPortions, type SizedHousehold } from "./portions";
 
 /**
  * Leftover rules. The outcome of an evening is derived, never stored:
@@ -71,6 +72,20 @@ export function leftoverSource(menu: Menu): PlanItem | null {
   return main && main.source !== "leftover" ? main : null;
 }
 
+/** Is this planned dish the one whose leftovers matter that evening? */
+export function isLeftoverSource(menu: Menu, item: PlanItem): boolean {
+  return leftoverSource(menu)?.id === item.id;
+}
+
+/** What happens to an evening's leftovers; null when there is no dish to leave any. */
+export function eveningOutcome(state: PlanState, household: LunchSetting, date: string): LeftoverOutcome | null {
+  const day = dayFor(state.days, date);
+  if (day?.status === "ate-out") return null;
+  const src = leftoverSource(menuFor(state.items, date));
+  const recipe = src ? state.recipesById.get(src.recipeId) : undefined;
+  return recipe ? resolveLeftover({ recipe, fromDate: date, choice: day?.leftoverChoice ?? null, household }) : null;
+}
+
 export interface EveningLeftover {
   fromDate: string;
   recipe: Recipe;
@@ -83,7 +98,7 @@ export interface EveningLeftover {
   cooked: boolean;
 }
 
-export function eveningLeftover(state: PlanState, household: LunchSetting, date: string, memberCount: number, todayIso: string): EveningLeftover | null {
+export function eveningLeftover(state: PlanState, household: SizedHousehold, date: string, memberCount: number, todayIso: string): EveningLeftover | null {
   const day: PlanDay | undefined = dayFor(state.days, date);
   if (day?.status === "ate-out") return null;
   const src = leftoverSource(menuFor(state.items, date));
@@ -91,20 +106,21 @@ export function eveningLeftover(state: PlanState, household: LunchSetting, date:
   if (!recipe) return null;
   const choice = day?.leftoverChoice ?? null;
   const planned = state.items.find((i) => i.source === "leftover" && i.leftoverFrom === date);
+  const cooked = mealPortions(state, household, src!, memberCount);
   return {
     fromDate: date,
     recipe,
     outcome: resolveLeftover({ recipe, fromDate: date, choice, household }),
     choice,
     choiceBy: day?.leftoverChoiceBy ?? null,
-    portions: Math.max(1, recipe.servings - Math.max(1, memberCount)),
+    portions: Math.max(1, cooked.servings - cooked.eaters),
     plannedDate: planned?.date ?? null,
     cooked: day?.status === "cooked" || date < todayIso,
   };
 }
 
 /** The leftover eaten for lunch on `date` (yesterday's dinner resolved to lunch today). */
-export function lunchOn(state: PlanState, household: LunchSetting, date: string, memberCount: number, todayIso: string): EveningLeftover | null {
+export function lunchOn(state: PlanState, household: SizedHousehold, date: string, memberCount: number, todayIso: string): EveningLeftover | null {
   const ev = eveningLeftover(state, household, addDays(date, -1), memberCount, todayIso);
   return ev && ev.outcome.kind === "lunch" && ev.outcome.date === date && !ev.plannedDate ? ev : null;
 }
@@ -114,7 +130,7 @@ export function lunchOn(state: PlanState, household: LunchSetting, date: string,
  * good on `todayIso` (looks back four days, the longest keep). Already planned
  * ones are included with `plannedDate` so Bugün can say where they went.
  */
-export function fridgeItems(state: PlanState, household: LunchSetting, todayIso: string, memberCount: number): EveningLeftover[] {
+export function fridgeItems(state: PlanState, household: SizedHousehold, todayIso: string, memberCount: number): EveningLeftover[] {
   const out: EveningLeftover[] = [];
   for (let back = 4; back >= 0; back--) {
     const date = addDays(todayIso, -back);
@@ -148,6 +164,6 @@ export function policyMeta(r: Pick<Recipe, "leftoverPolicy" | "leftoverDays">): 
 }
 
 /** Days the board shows "Öğlen · …" on: lunch outcomes only. */
-export function lunchLine(state: PlanState, household: LunchSetting, date: string, todayIso: string): Recipe | null {
+export function lunchLine(state: PlanState, household: SizedHousehold, date: string, todayIso: string): Recipe | null {
   return lunchOn(state, household, date, 1, todayIso)?.recipe ?? null;
 }

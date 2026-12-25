@@ -203,6 +203,7 @@ export function RecipeForm({
         <Text variant="h3">{t("form.general")}</Text>
         <Field label={t("form.name")} value={d.name} onChangeText={(v) => set("name", v)} testID="recipe-name" />
         <SelectSheet label={t("form.course")} value={d.course} options={COURSES.map((c) => ({ value: c as string, label: COURSE_LABEL[c] }))} onChange={(v) => set("course", v)} />
+        {initial.askServings && <Field label={t("portions.importQ")} hint={t("portions.importHint")} keyboardType="number-pad" value={d.servings} onChangeText={(v) => set("servings", v)} testID="import-servings" />}
       </Card>
 
       <Card>
@@ -291,9 +292,11 @@ export function RecipeForm({
             <View style={{ flex: 1 }}>
               <Field label={t("form.waitMin")} keyboardType="number-pad" placeholder="0" value={d.waitMinutes} onChangeText={(v) => set("waitMinutes", v)} />
             </View>
-            <View style={{ flex: 1 }}>
-              <Field label={t("form.servings")} keyboardType="number-pad" value={d.servings} onChangeText={(v) => set("servings", v)} />
-            </View>
+            {!initial.askServings && (
+              <View style={{ flex: 1 }}>
+                <Field label={t("form.servings")} keyboardType="number-pad" value={d.servings} onChangeText={(v) => set("servings", v)} />
+              </View>
+            )}
           </Row>
           <Text variant="small">{t("form.cookNote")}</Text>
           <Field label={t("form.tags")} hint={t("form.tagsHint")} value={d.tags} onChangeText={(v) => set("tags", v)} />

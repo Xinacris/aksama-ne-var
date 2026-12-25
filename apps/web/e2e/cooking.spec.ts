@@ -106,13 +106,15 @@ async function buy(page: import("@playwright/test").Page, names: string[]) {
   }
 }
 
-test("all ingredients bought → Pişirmeye başla opens step 1 directly", async ({ page }) => {
+test("all ingredients bought → Pişirmeye başla only asks how many eat → step 1", async ({ page }) => {
   await demoAt(page);
   await buy(page, NEEDED);
   await page.goto(FASULYE);
   await page.getByRole("link", { name: "Pişirmeye başla" }).click();
-  await expect(page.getByRole("heading", { level: 1 })).toContainText("Adım 1 /");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("kaç kişi yiyecek?");
   await expect(page.getByRole("heading", { name: "Başlamadan önce" })).toHaveCount(0);
+  await page.getByRole("button", { name: "Başla", exact: true }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Adım 1 /");
   // the full list is still one tap away
   await page.getByRole("button", { name: "Malzemeler" }).click();
   await expect(page.getByRole("dialog", { name: "Malzemeler" })).toContainText("Kuru fasulye");

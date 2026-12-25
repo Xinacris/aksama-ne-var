@@ -17,6 +17,7 @@ import { menuFor, menuItems } from "@anv/core/domain/plan";
 import { dishInSentence } from "@anv/core/domain/prep";
 import { addDays, dayName, eveningLabel } from "@anv/core/domain/dates";
 import { keepUntilLabel, type EveningLeftover } from "@anv/core/domain/leftovers";
+import { EveningPortions } from "@/components/EveningPortions";
 import { LeftoverChoices } from "@/components/LeftoverChoices";
 import { DayPicker } from "@/components/week/Dialogs";
 import { now } from "@anv/core/lib/clock";
@@ -106,6 +107,7 @@ export default function BugunPage() {
                     </ButtonLink>
                   )
                 }
+                people={model.tonight.cooked || model.tonight.cooking ? undefined : <EveningPortions date={model.today} />}
                 action={
                   model.tonight.leftover ? (
                     <LeftoverChoices ev={model.tonight.leftover} when="tonight" />

@@ -70,12 +70,15 @@ describe("cooking mode", () => {
     expect(within(missing).getByRole("button", { name: `${name} evde var` })).toBeInTheDocument();
   });
 
-  it("nothing missing: opens straight on step 1", async () => {
+  it("nothing missing: only asks how many will eat, then step 1", async () => {
     await freshStore({ demo: true });
     for (const i of R("Menemen").ingredients) if (!i.staple) await useApp.getState().markHave(i.name);
     render(<CookingMode id="menemen" />);
-    expect(await screen.findByText(R("Menemen").steps[0])).toBeInTheDocument();
+    expect(await screen.findByRole("heading", { level: 1, name: "Bu yemeği kaç kişi yiyecek?" })).toBeInTheDocument();
     expect(screen.queryByRole("heading", { name: "Başlamadan önce" })).not.toBeInTheDocument();
+    expect(screen.queryByRole("list", { name: "Eksik malzemeler" })).not.toBeInTheDocument();
+    await userEvent.click(screen.getByRole("button", { name: "Başla" }));
+    expect(await screen.findByText(R("Menemen").steps[0])).toBeInTheDocument();
     expect(useApp.getState().cookingSessions[0].phase).toBe("steps");
   });
 

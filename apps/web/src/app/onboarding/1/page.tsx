@@ -9,6 +9,8 @@ import { IconArrowRight, IconSearch } from "@/components/icons";
 import { SimpleShell } from "@/components/SimpleShell";
 import { DishChip } from "@/components/ui/Chip";
 import { TextField } from "@/components/ui/Field";
+import { ServingsStepper } from "@/components/ui/ServingsStepper";
+import { DEFAULT_SIZE, MAX_HOUSEHOLD_SIZE } from "@anv/core/domain/portions";
 import type { Recipe } from "@anv/core/data/models";
 import { recipeLabel } from "@anv/core/domain/shopping";
 import { searchKey } from "@anv/core/lib/text";
@@ -30,11 +32,13 @@ function Step1() {
   const people = useApp((st) => st.people);
   const me = useApp((st) => st.me);
   const createHousehold = useApp((st) => st.createHousehold);
+  const setHouseholdSize = useApp((st) => st.setHouseholdSize);
   const setFavorites = useApp((st) => st.setFavorites);
   const addStubRecipe = useApp((st) => st.addStubRecipe);
   const [query, setQuery] = useState("");
   const [selected, setSelected] = useState<Set<string> | null>(null);
   const [busy, setBusy] = useState(false);
+  const [size, setSize] = useState<number | null>(null);
   const creating = useRef(false);
 
   // A brand-new account may arrive here before its household exists.
@@ -73,6 +77,10 @@ function Step1() {
 
   const partner = people.find((p) => p.id !== me?.id);
   const householdFull = members.length >= 2;
+  const asksSize = !joining && !householdFull;
+  // Two until told otherwise; one means no partner step and a personal "Seçtiklerim".
+  const people_ = size ?? DEFAULT_SIZE;
+  const alone = asksSize && people_ === 1;
 
   function toggle(id: string) {
     const next = new Set(chosen);
@@ -92,17 +100,27 @@ function Step1() {
   async function next() {
     setBusy(true);
     await setFavorites([...chosen]);
+    if (asksSize) await setHouseholdSize(people_);
     // Next: "Evde ne var?" (skippable); it is the last step for a partner who joined.
-    router.push(joining || householdFull ? "/onboarding/evde?son=1" : "/onboarding/evde");
+    router.push(joining || householdFull || alone ? "/onboarding/evde?son=1" : "/onboarding/evde");
   }
 
   return (
-    <SimpleShell aside={t(joining || householdFull ? "onb1.step11" : "onb1.step12")}>
+    <SimpleShell aside={t(joining || householdFull || alone ? "onb1.step11" : "onb1.step12")}>
         <main className={s.main1}>
+          {asksSize && (
+            <section className={s.size} aria-labelledby="kac-kisi">
+              <h2 id="kac-kisi" className={s.sizeTitle}>
+                {t("portions.homeQ")}
+              </h2>
+              <ServingsStepper size="lg" label={t("portions.homeQ")} value={people_} max={MAX_HOUSEHOLD_SIZE} onChange={setSize} />
+              <p className={s.sizeNote}>{t("portions.homeSub")}</p>
+            </section>
+          )}
           <div className={s.intro}>
-            <h1 className={s.title}>{t("onb1.title")}</h1>
+            <h1 className={s.title}>{t("onb1.title", alone ? { context: "solo" } : undefined)}</h1>
             <p className={s.lead}>
-              {t("onb1.lead")}
+              {t("onb1.lead", alone ? { context: "solo" } : undefined)}
             </p>
           </div>
           {joining && partner && (

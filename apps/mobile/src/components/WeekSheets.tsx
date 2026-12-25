@@ -13,6 +13,7 @@ import type { AsideMatch } from "@anv/core/domain/week";
 import { labelRecord } from "@anv/core/i18n";
 import { searchKey } from "@anv/core/lib/text";
 import { touchTarget } from "@anv/core/design/tokens";
+import { EveningPortions } from "./Portions";
 import { browsableRecipes, recipesMap, useApp } from "@/store";
 import { useTheme } from "@/theme";
 import { snapNextLayout } from "@/ui/motion";
@@ -178,7 +179,7 @@ export function DaySheet({
   target,
   onClose,
 }: {
-  target: { date: string; leftover: { choice: LeftoverChoice | null; kind: LeftoverOutcome["kind"] } | null; ateOut: boolean; approved: boolean; filled: number } | null;
+  target: { date: string; leftover: { choice: LeftoverChoice | null; kind: LeftoverOutcome["kind"] } | null; ateOut: boolean; approved: boolean; filled: number; open: boolean } | null;
   onClose: () => void;
 }) {
   const { t } = useTranslation();
@@ -195,6 +196,7 @@ export function DaySheet({
         <Option title={t("dlg.undoAteOut")} onPress={run(() => st.clearAteOut(target.date))} />
       ) : (
         <>
+          {target.filled > 0 && target.open && <EveningPortions date={target.date} />}
           {target.filled > 0 && !target.approved && <Option title={t("dlg.approve")} onPress={run(() => st.approve(target.date))} />}
           {target.leftover && (
             <View style={{ gap: 8 }}>

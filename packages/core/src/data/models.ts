@@ -1,5 +1,6 @@
 import { z } from "zod";
 import { labelRecord, t } from "../i18n";
+import type { RecipeScaling } from "../domain/scaling";
 import { slugify } from "../lib/text";
 
 /**
@@ -211,6 +212,8 @@ export const recipeSchema = z.object({
   difficulty: z.number().int().min(1).max(3).optional(),
   /** Runtime only: a planned meal points at a recipe that no longer exists ("Tarif kaldırıldı"). Never stored. */
   removed: z.boolean().optional(),
+  /** How amounts and times follow the servings (domain/scaling); catalog recipes look theirs up instead. */
+  scaling: z.custom<RecipeScaling>((v) => v !== null && typeof v === "object" && !Array.isArray(v)).optional().catch(undefined),
   /** How likely it is to carry over to the next day: the planner's leftover hint. Never a choice made for the household. */
   leftoverLikelihood: z.enum(["low", "medium", "high"]).optional(),
   createdBy: uuid.nullable(),
@@ -247,6 +250,8 @@ export const householdSchema = z.object({
   lunchDays: z.array(z.number().int().min(0).max(6)),
   /** "Alkollü malzemelerde alternatifi kullan": the shopping list takes the alcohol-free substitute. Off by default. */
   alcoholFreeSubstitutes: z.boolean().optional(),
+  /** "Evde kaç kişi yaşıyor?": who eats here, app users or not. Migration v12 starts it from the member count. */
+  householdSize: z.number().int().min(1).max(12).optional(),
 });
 export type Household = z.infer<typeof householdSchema>;
 
@@ -287,6 +292,8 @@ export const planItemSchema = z.object({
   source: z.enum(["match", "favorite", "manual", "moved", "leftover"]),
   /** For `leftover` items: the evening the dish was cooked (a dolapta dish eaten again). */
   leftoverFrom: isoDate.optional(),
+  /** Portions cooked on top of tonight's for later ("Yarına da kalsın"). Absent = the leftover settings decide. */
+  leftoverPortions: z.number().int().min(0).max(12).optional(),
   createdBy: uuid,
 });
 export type PlanItem = z.infer<typeof planItemSchema>;
@@ -312,6 +319,8 @@ export const planDaySchema = z.object({
   /** Recipe names returned to matches when the day changed (for neutral copy). */
   returnedRecipeIds: z.array(z.string()),
   cookedAt: isoDateTime.nullable(),
+  /** "Bu yemeği kaç kişi yiyecek?" for this evening (guests, someone away). Absent or null = everyone at home. */
+  eaters: z.number().int().min(1).max(20).nullable().optional(),
   createdBy: uuid,
 });
 export type PlanDay = z.infer<typeof planDaySchema>;
@@ -346,6 +355,8 @@ export const shoppingCheckSchema = z.object({
   householdId: uuid,
   /** Stable key of the derived list row (see domain/shopping). */
   itemKey: z.string(),
+  /** What was bought, in base units: when the need grows afterwards (guests), only the difference comes back. */
+  amounts: z.array(z.object({ amount: z.number().nullable(), unit: z.string() })).optional(),
   checkedBy: uuid,
   createdBy: uuid,
 });
@@ -465,6 +476,13 @@ export const cookingSessionSchema = z.object({
   /** Checked ingredient keys on the "Hazırlık" list. */
   checked: z.array(z.string()),
   timers: z.array(cookingTimerSchema),
+  /**
+   * Servings being cooked per recipe id. A change while cooking adds an entry that starts at the first
+   * step not yet begun, so finished steps keep their amounts. Absent = as planned.
+   */
+  portions: z.record(z.string(), z.array(z.object({ from: z.number().int().min(0), servings: z.number().int().min(1).max(40) })).min(1)).optional(),
+  /** How many people this session was started for. */
+  eaters: z.number().int().min(1).max(20).optional(),
   finishedAt: isoDateTime.nullable(),
   createdBy: uuid,
 });

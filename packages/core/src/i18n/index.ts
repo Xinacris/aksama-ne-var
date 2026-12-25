@@ -27,6 +27,21 @@ void i18n.init({
   initAsync: false,
 });
 
+let solo = false;
+const translate = i18n.t.bind(i18n) as unknown as (key: unknown, options?: unknown, ...rest: unknown[]) => unknown;
+// On the instance, so `t` here and react-i18next's `useTranslation().t` (which calls it) agree.
+i18n.t = ((key: unknown, options?: unknown, ...rest: unknown[]) =>
+  solo && (options === undefined || (typeof options === "object" && options !== null))
+    ? translate(key, { context: "solo", ...(options as object | undefined) }, ...rest)
+    : translate(key, options, ...rest)) as unknown as typeof i18n.t;
+/**
+ * Someone living alone reads "Seçtiklerim", not "Eşleşmeler": keys with a `_solo` variant use it, every
+ * other key is unchanged. Set by the store from the household (domain/portions `livesAlone`).
+ */
+export function setSoloCopy(on: boolean): void {
+  solo = on;
+}
+
 export function t(key: string, options?: Record<string, unknown>): string {
   return i18n.t(key, options as never) as unknown as string;
 }

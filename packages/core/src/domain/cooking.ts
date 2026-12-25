@@ -1,6 +1,8 @@
-import type { CookingSession, CookingTimer, Ingredient, PantryItem, PlanItem, PrepTask, Recipe, Slot } from "../data/models";
+import type { CookingSession, CookingTimer, Ingredient, PantryItem, PlanItem, PrepTask, Recipe, Slot, Unit } from "../data/models";
 import { findDurations, formatTimerLength, type FoundDuration } from "./durations";
+import { scaleRecipe, stepViewOf, type ScaledRecipe } from "./scaling";
 import { formatIngredientQuantity, ingredientStatus, recipeLabel, type ListRow } from "./shopping";
+import { METRIC_ML } from "./units";
 import { t } from "../i18n";
 
 /**
@@ -17,8 +19,8 @@ export function parseCookTarget(id: string): CookTarget {
   return ISO.test(id) ? { kind: "menu", date: id } : { kind: "recipe", recipeId: id };
 }
 
-/** Cooking order of a menu: soup, main, side, salad — the design's tab order. */
-const ORDER: Slot[] = ["corba", "ana", "yaninda", "salata"];
+/** Cooking order of a menu: soup, main, side, salad — the design's tab order — then dessert. */
+const ORDER: Slot[] = ["corba", "ana", "yaninda", "salata", "tatli"];
 
 /** Dishes to cook: planned, with steps, not a dolapta leftover (already cooked). */
 export function dishesToCook(target: CookTarget, items: PlanItem[], recipesById: Map<string, Recipe>): Recipe[] {
@@ -64,12 +66,17 @@ export function mergedIngredients(recipes: Recipe[]): PrepListRow[] {
   return out.sort((a, b) => Number(a.staple) - Number(b.staple));
 }
 
+/** Several dishes together: nobody measures 6,75 spoons, so above four the total goes to halves. */
+function measurableSum(sum: number, unit: Unit | null): number {
+  return unit && METRIC_ML[unit] && unit !== "ml" && unit !== "l" && sum > 4 ? Math.round(sum * 2) / 2 : sum;
+}
+
 function mergeAmounts(parts: Ingredient[]): string {
   const measured = parts.filter((p) => p.quantity !== null);
   if (!measured.length) return "";
   if (measured.length === 1) return formatIngredientQuantity(measured[0]);
   const sameUnit = measured.every((p) => p.unit === measured[0].unit);
-  if (sameUnit) return formatIngredientQuantity({ quantity: measured.reduce((s, p) => s + (p.quantity ?? 0), 0), unit: measured[0].unit });
+  if (sameUnit) return formatIngredientQuantity({ quantity: measurableSum(measured.reduce((s, p) => s + (p.quantity ?? 0), 0), measured[0].unit), unit: measured[0].unit });
   // Different kitchen measures: list them ("1 yemek kaşığı + 2 tatlı kaşığı").
   return measured.map((p) => formatIngredientQuantity(p)).join(" + ");
 }
@@ -110,7 +117,13 @@ export function missingForCooking(args: {
 }): MissingForCooking {
   const prep = pendingPrep(args.tasks, args.target, args.recipes.map((r) => r.id), args.today);
   const firstUse = new Map<string, { ing: Ingredient; recipeId: string }>();
-  for (const r of args.recipes) for (const ing of r.ingredients) if (!firstUse.has(ing.name)) firstUse.set(ing.name, { ing, recipeId: r.id });
+  for (const r of args.recipes)
+    for (const ing of r.ingredients) {
+      const seen = firstUse.get(ing.name);
+      if (!seen) firstUse.set(ing.name, { ing, recipeId: r.id });
+      // The whole menu's need decides whether the stock is enough.
+      else if (seen.ing.unit === ing.unit && seen.ing.quantity !== null && ing.quantity !== null) firstUse.set(ing.name, { ...seen, ing: { ...seen.ing, quantity: seen.ing.quantity + ing.quantity } });
+    }
   const ingredients: MissingIngredient[] = [];
   for (const row of mergedIngredients(args.recipes)) {
     if (row.staple) continue;
@@ -147,6 +160,64 @@ export function overallProgress(session: Pick<CookingSession, "positions" | "pha
 /** Timer buttons for a step: at most two durations ("10 dakika haşla, sonra 1 saat pişir"). */
 export function stepTimers(text: string): FoundDuration[] {
   return findDurations(text).slice(0, 2);
+}
+
+/** Buttons for a step cooked pan by pan: one per batch, at most this many. */
+const MAX_BATCH_TIMERS = 10;
+
+/** The step's times for the servings cooked, with one entry per batch where it goes pan by pan. */
+function stepButtons(recipe: Recipe | ScaledRecipe, step: number): { duration: FoundDuration; batch?: { n: number; of: number } }[] {
+  const view = stepViewOf(recipe, step);
+  if (!view) return stepTimers(recipe.steps[step] ?? "").map((duration) => ({ duration }));
+  const found = view.durations.slice(0, 2);
+  if (!view.batches) return found.map((duration) => ({ duration }));
+  const { count, seconds } = view.batches;
+  const of = Math.min(count, MAX_BATCH_TIMERS);
+  const main = view.durations.find((d) => d.seconds === seconds) ?? { seconds, text: "", index: 0 };
+  // Slots stay put when the number of batches changes: other times first, then the batches.
+  return [...found.filter((d) => d !== main).map((duration) => ({ duration })), ...Array.from({ length: of }, (_, i) => ({ duration: main, batch: { n: i + 1, of } }))];
+}
+
+// ───────────────────────── servings while cooking ─────────────────────────
+
+/** Servings being cooked now: the session's latest word, else what was planned. */
+export function sessionServings(session: Pick<CookingSession, "portions">, recipeId: string, planned: number): number {
+  return session.portions?.[recipeId]?.at(-1)?.servings ?? planned;
+}
+
+function servingsAtStep(history: { from: number; servings: number }[], step: number): number {
+  let out = history[0].servings;
+  for (const h of history) if (h.from <= step) out = h.servings;
+  return out;
+}
+
+/** The dish as this session cooks it: amounts for the latest servings, steps already begun for theirs. */
+export function sessionDish(session: Pick<CookingSession, "portions">, recipe: Recipe, planned: number): ScaledRecipe {
+  const history = session.portions?.[recipe.id];
+  return scaleRecipe(recipe, sessionServings(session, recipe.id, planned), history && history.length > 1 ? (i) => servingsAtStep(history, i) : undefined);
+}
+
+/** A step counts as begun once it is behind the cook, or a timer was started from it. */
+function firstUnbegunStep(session: Pick<CookingSession, "positions" | "timers" | "phase">, recipeId: string): number {
+  if (session.phase === "prep") return 0;
+  const at = session.positions[recipeId] ?? 0;
+  const timed = session.timers.filter((x) => x.recipeId === recipeId).map((x) => x.step);
+  return Math.max(at, ...timed.map((s) => s + 1));
+}
+
+/** One more (or one fewer) at the table while cooking: amounts and steps not begun follow; timers are left alone. */
+export function changeSessionServings(
+  session: Pick<CookingSession, "portions" | "positions" | "timers" | "phase">,
+  dishes: readonly { recipeId: string; servings: number; was: number }[],
+): NonNullable<CookingSession["portions"]> {
+  const out = { ...session.portions };
+  for (const d of dishes) {
+    const from = firstUnbegunStep(session, d.recipeId);
+    const history = out[d.recipeId] ?? [{ from: 0, servings: d.was }];
+    const kept = history.filter((h) => h.from < from);
+    out[d.recipeId] = [...kept, { from, servings: d.servings }];
+  }
+  return out;
 }
 
 // ───────────────────────── timers ─────────────────────────
@@ -218,6 +289,8 @@ export interface TimerSlot {
   slot: number;
   /** The timer this button started, while it isn't closed. */
   timer: CookingTimer | null;
+  /** "1. parti": which pan this is, when the step is cooked in batches. */
+  batch?: { n: number; of: number };
 }
 
 /**
@@ -226,7 +299,7 @@ export interface TimerSlot {
  * a slot fall back to the length, then to the first free button.
  */
 export function stepTimerSlots(timers: CookingTimer[], recipe: Recipe, step: number): TimerSlot[] {
-  const found = stepTimers(recipe.steps[step] ?? "");
+  const found = stepButtons(recipe, step);
   const mine = timers.filter((t) => t.recipeId === recipe.id && t.step === step && !t.dismissed);
   const used = new Set<string>();
   const take = (pred: (t: CookingTimer) => boolean) => {
@@ -234,7 +307,7 @@ export function stepTimerSlots(timers: CookingTimer[], recipe: Recipe, step: num
     if (t) used.add(t.id);
     return t;
   };
-  const slots = found.map((duration, slot) => ({ duration, slot, timer: take((t) => t.slot === slot) }));
+  const slots: TimerSlot[] = found.map((f, slot) => ({ ...f, slot, timer: take((t) => t.slot === slot) }));
   for (const s of slots) s.timer ??= take((t) => t.slot == null && t.seconds === s.duration.seconds);
   for (const s of slots) s.timer ??= take((t) => t.slot == null);
   return slots;

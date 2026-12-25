@@ -448,3 +448,22 @@ Data-model plan (each change ships with a versioned migration in `src/data/migra
 - **Phase 3 stops here; the seed waits.** The app is localStorage-only, and the seed's row shape is defined by the adapter's mapper (plan §2, §5), so loading it now would be a guess.
 - **Web on Coolify: Dockerfile, not Nixpacks.** It guarantees Node 24, installs only web + core (Expo's dependencies stay out) and builds a small standalone image (~50 MB of app), which matters with ~8 GB of disk free. Standalone only turns on with `NEXT_OUTPUT=standalone`, so the Vercel build is unchanged.
 - **Next 16.4.0's `SecurityFatalError`** only fires when agent environment variables are set (`CLAUDECODE`, `AI_AGENT`, …). Coolify and Vercel builds pass. Locally an agent has to build without those variables. The upgrade is still open (HANDOFF).
+
+## Round 3.7 — portions, design check, admin, labels (2026-12-25)
+
+### Portions and living alone
+- **Scaling is resolved, not stored per amount.** Per-recipe label, then the pantryKey default (`data/seed/scalingDefaults.ts`), then `whole` for countable units, then `linear`. Neutral oils default to `pan`; olive oil and butter to `linear`, because in this catalog they are mostly part of the dish. Single leaves and "tutam" are `fixed`.
+- **Rounding only happens when the ratio isn't 1**, so a recipe cooked as written shows exactly its own amounts. Grams go in steps of 5 below 100 g; spoons in quarters (halves above four); eggs, tins and packets whole and never 0; vegetables and fruit in halves below three.
+- **The list adds unrounded needs** (`recipeNeeds`) and rounds once at the end.
+- **Guests are stored on the evening** (`planDay.eaters`), extra portions on the dish (`planItem.leftoverPortions`). One table has one number of people, but each dish keeps differently.
+- **Leftovers aren't counted twice:** when the household's own leftover setting says the main dish is lunch or goes in the fridge, it is cooked for one more household meal; an explicit "Yarına da kalsın" replaces that, it doesn't add to it. It never overwrites a dish already planned for tomorrow.
+- **Household size:** existing households start from their member count (migration v12). New ones start at 2 until onboarding asks. Someone joining raises it when needed; someone leaving lowers it only if it equalled the member count. It can't go below the number of members.
+- **Ticked list items remember the amount they were ticked for**, so adding guests afterwards brings back only the difference ("Bir kısmı alındı, bu kadarı eksik").
+- **Cooking always opens on "Bu yemeği kaç kişi yiyecek?"**, also when nothing is missing. It used to jump to step 1 then; the prompt asks for the question every time. The unit and e2e tests that expected the jump now press "Başla" first.
+- **Copy for one person through i18next's `context`:** keys with a `_solo` variant are used when size and members are both 1. Set once on the i18n instance, so web, phone and core agree.
+- **Living alone keeps the match records** (a pick is a match with one member), so 1 → 2+ and back loses nothing. The invite stays visible in settings.
+- **Import:** when the source doesn't state servings the form asks at the top, prefilled with 4 (the old silent default).
+- **Demo household size is 4**, so the sample amounts stay the ones in the design.
+
+### Mobile test timeout (placement, pantry)
+- Cause: with a cold Jest cache, React Native's lazily required components were compiled by Babel inside the first test of each file, up to 7.8 s against a 5 s limit. `tests/warm.tsx` loads them in a `beforeAll`; no test's limit was raised.

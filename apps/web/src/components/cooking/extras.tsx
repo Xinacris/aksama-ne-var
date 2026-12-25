@@ -93,6 +93,7 @@ function StepTimerButtons({ session, recipe, step, multi }: { session: CookingSe
           return (
             <Button key={slot.slot} variant="soft" size="lg" className={s.startBtn} onClick={() => void start(slot)}>
               <IconClock size={20} />
+              {slot.batch ? `${tr("scale.batchN", { n: slot.batch.n })} · ` : ""}
               {tr("cook.startTimer", { length: formatTimerLength(slot.duration.seconds) })}
             </Button>
           );

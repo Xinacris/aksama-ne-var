@@ -1,4 +1,5 @@
 import type { Match, PlanItem, Recipe, Slot } from "../data/models";
+import { eveningRecipes } from "./cookingView";
 import { SLOTS } from "../data/models";
 import { intlTag, t } from "../i18n";
 import { ablativeSuffix, dative } from "../lib/text";
@@ -137,7 +138,7 @@ export function buildWeek(st: AppState, offsetWeeks: number): WeekModel {
         market: rows.filter((r) => r.side === "market").length,
         partnerBought,
       },
-      freezer: freezerLines(prepTasks, dates, byId, usersMap(people)),
+      freezer: freezerLines(prepTasks, dates, byId, usersMap(people), (date, id) => eveningRecipes(st, date).get(id) ?? null),
       matches: asideMatches,
       frequent,
       fridge: household ? fridgeItems(state, household, today, people.length).filter((f) => !f.plannedDate) : [],

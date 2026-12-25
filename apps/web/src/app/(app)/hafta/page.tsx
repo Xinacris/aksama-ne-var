@@ -129,6 +129,7 @@ export default function HaftaPage() {
                 ateOut: day.ateOut,
                 approved: !!me && day.approvals.includes(me.id),
                 filled: day.filled,
+                open: !day.isPast && !day.cooked,
               }
             : null
         }

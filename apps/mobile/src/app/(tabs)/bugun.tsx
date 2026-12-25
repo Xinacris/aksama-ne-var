@@ -11,6 +11,7 @@ import { dishInSentence } from "@anv/core/domain/prep";
 import { approvalPill, buildToday } from "@anv/core/domain/today";
 import { intlTag } from "@anv/core/i18n";
 import { touchTarget } from "@anv/core/design/tokens";
+import { EveningPortions } from "@/components/Portions";
 import { LeftoverChoices } from "@/components/LeftoverChoices";
 import { usePeople } from "@/hooks/usePeople";
 import { useApp } from "@/store";
@@ -118,6 +119,7 @@ export default function Today() {
               </Pressable>
             ))}
           </View>
+          {!model.tonight.cooked && !model.tonight.cooking && <EveningPortions date={model.today} />}
           {model.tonight.leftover ? (
             <LeftoverChoices ev={model.tonight.leftover} when="tonight" />
           ) : canApprove ? (

@@ -4,8 +4,10 @@ import { View } from "react-native";
 import { useTranslation } from "react-i18next";
 import type { Recipe } from "@anv/core/data/models";
 import { ONBOARDING_GROUPS } from "@anv/core/domain/onboarding";
+import { DEFAULT_SIZE, MAX_HOUSEHOLD_SIZE } from "@anv/core/domain/portions";
 import { recipeLabel } from "@anv/core/domain/shopping";
 import { searchKey } from "@anv/core/lib/text";
+import { ServingsStepper } from "@/components/Portions";
 import { usePeople } from "@/hooks/usePeople";
 import { useApp } from "@/store";
 import { useTheme } from "@/theme";
@@ -20,6 +22,7 @@ export default function PickDishes() {
   const recipes = useApp((s) => s.recipes);
   const favorites = useApp((s) => s.favorites);
   const members = useApp((s) => s.members);
+  const setHouseholdSize = useApp((s) => s.setHouseholdSize);
   const setFavorites = useApp((s) => s.setFavorites);
   const addStubRecipe = useApp((s) => s.addStubRecipe);
   const { partner } = usePeople();
@@ -29,6 +32,10 @@ export default function PickDishes() {
   const initial = useMemo(() => new Set(favorites.map((f) => f.recipeId)), [favorites]);
   const chosen = selected ?? initial;
   const full = members.length >= 2;
+  const asksSize = !joining && !full;
+  const [size, setSize] = useState(DEFAULT_SIZE);
+  // One means no partner step and a personal "Seçtiklerim".
+  const short = joining || full || size === 1;
   const q = searchKey(query);
 
   const groups = useMemo(() => {
@@ -63,8 +70,9 @@ export default function PickDishes() {
   async function next() {
     setBusy(true);
     await setFavorites([...chosen]);
+    if (asksSize) await setHouseholdSize(size);
     // Next: "Evde ne var?" (skippable); the last step for a partner who joined.
-    router.push(joining || full ? "/onboarding/evde?son=1" : "/onboarding/evde");
+    router.push(short ? "/onboarding/evde?son=1" : "/onboarding/evde");
     setBusy(false);
   }
 
@@ -72,10 +80,19 @@ export default function PickDishes() {
     <View style={{ flex: 1, backgroundColor: colors.bg }}>
       <Screen header>
         <Text variant="meta" weight="semibold">
-          {t(joining || full ? "onb1.step11" : "onb1.step12")}
+          {t(short ? "onb1.step11" : "onb1.step12")}
         </Text>
-        <Text variant="title">{t("onb1.title")}</Text>
-        <Text color={colors.ink2}>{t("onb1.lead")}</Text>
+        {asksSize && (
+          <View style={{ gap: 10, alignItems: "flex-start" }}>
+            <Text variant="h3" accessibilityRole="header">
+              {t("portions.homeQ")}
+            </Text>
+            <ServingsStepper large label={t("portions.homeQ")} value={size} max={MAX_HOUSEHOLD_SIZE} onChange={setSize} />
+            <Text variant="small">{t("portions.homeSub")}</Text>
+          </View>
+        )}
+        <Text variant="title">{t("onb1.title", size === 1 && asksSize ? { context: "solo" } : undefined)}</Text>
+        <Text color={colors.ink2}>{t("onb1.lead", size === 1 && asksSize ? { context: "solo" } : undefined)}</Text>
         {joining && partner && (
           <Text variant="bodySmall">
             {partner.name} {t("onb1.partnerPicked")}

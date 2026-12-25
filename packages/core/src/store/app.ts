@@ -1,4 +1,4 @@
-import { getLocale, i18n, t as tx } from "../i18n";
+import { getLocale, i18n, setSoloCopy, t as tx } from "../i18n";
 import { SEED_TIMESTAMP } from "../data/seed/build";
 import { removedRecipes } from "../recipes/filters";
 import { ingredientLabel, localizeRecipe, localizeTask } from "../domain/recipeText";
@@ -39,7 +39,10 @@ import { menuFor } from "../domain/plan";
 import * as placement from "../domain/placement";
 import { leftoverSource } from "../domain/leftovers";
 import { generatePrepTasks } from "../domain/prep";
-import { consumePantry, generateList, planFinish, type ListRow } from "../domain/shopping";
+import { consumePantry, generateList, planFinish, rowNeed, type ListRow } from "../domain/shopping";
+import { changeSessionServings, parseCookTarget, sessionServings } from "../domain/cooking";
+import { clampHouseholdSize, householdSizeOf, livesAlone, mealPortions, MAX_EATERS, plannedNeeds } from "../domain/portions";
+import { recipeNeeds } from "../domain/scaling";
 import { now, nowIso } from "../lib/clock";
 import { slugify } from "../lib/text";
 import { catalogEntry, normalizeIngredientName } from "../data/seed/ingredients";
@@ -199,10 +202,18 @@ export interface AppState extends AppData {
   setLunchAtHome(setting: Pick<Household, "lunchAtHome" | "lunchDays">): Promise<void>;
   /** "Alkollü malzemelerde alternatifi kullan": the list buys the alcohol-free substitutes. */
   setAlcoholFreeSubstitutes(on: boolean): Promise<void>;
+  /** "Evde kaç kişi yaşıyor?" Never below the number of app members. */
+  setHouseholdSize(size: number): Promise<void>;
+  /** "Bu yemeği kaç kişi yiyecek?" for one evening; an open cooking session follows from its next step. */
+  setEaters(date: string, eaters: number): Promise<void>;
+  /** The same question for a recipe cooked on its own (no plan). */
+  setCookingEaters(sessionId: string, eaters: number): Promise<void>;
+  /** "Yarına da kalsın": cook one more meal of this dish and plan it for tomorrow. */
+  keepForTomorrow(itemId: string, on: boolean): Promise<void>;
 
   swipe(recipeId: string, date: string, slot: Slot, decision: Swipe["decision"]): Promise<Match | null>;
 
-  toggleCheck(row: Pick<ListRow, "key" | "name" | "checkedBy">): Promise<void>;
+  toggleCheck(row: Pick<ListRow, "key" | "name" | "checkedBy"> & Partial<Pick<ListRow, "amounts" | "bought" | "manualItemId">>): Promise<void>;
   addManualItem(input: { name: string; quantity: number | null; unit: Unit | null; side?: Side; aisle?: Aisle; forRecipeId?: string | null }): Promise<void>;
   removeManualItem(id: string): Promise<void>;
   finishShopping(): Promise<number>;
@@ -234,7 +245,7 @@ export interface AppState extends AppData {
    * Open cooking mode: resume the household's session for this menu/recipe or start one.
    * `skipPrep` (nothing missing): a new session — or one still on "Başlamadan önce" — opens on step 1.
    */
-  startCooking(key: string, recipeIds: string[], opts?: { skipPrep?: boolean }): Promise<CookingSession | null>;
+  startCooking(key: string, recipeIds: string[], opts?: { skipPrep?: boolean; eaters?: number }): Promise<CookingSession | null>;
   updateCooking(id: string, patch: Partial<Pick<CookingSession, "phase" | "dishIndex" | "positions" | "checked" | "timers">>): Promise<void>;
   /** "Afiyet olsun": session done; a menu's evening becomes cooked (cook log, pantry). */
   finishCooking(id: string): Promise<void>;
@@ -372,9 +383,42 @@ export const appStore = createStore<AppState>()((set, get) => {
 
   async function planChange(ops: plan.PlanOp[], activity?: [ActivityType, Activity["data"]]) {
     if (ops.length === 0) return;
+    const before = planState();
     await applyOps(ops);
+    const { household } = requireCtx();
+    const [after, days] = await Promise.all([ctx().repos.plan.listItems(household.id), ctx().repos.plan.listDays(household.id)]);
+    await applyOps(plan.leftoverFollowUps(before.items, after, days));
     await syncPrepTasks();
     if (activity) await log(activity[0], activity[1]);
+  }
+
+  /** Take cooked dishes' amounts out of the measured pantry. */
+  async function usePantry(cooked: Recipe[]) {
+    const { household } = requireCtx();
+    const start = get().pantry;
+    let pantry = start;
+    for (const r of cooked) {
+      const { update, remove } = consumePantry(pantry, r);
+      if (!update.length && !remove.length) continue;
+      pantry = pantry.filter((p) => !remove.includes(p.id)).map((p) => update.find((u) => u.id === p.id) ?? p);
+    }
+    if (pantry === start) return;
+    await ctx().repos.shopping.replacePantry(
+      household.id,
+      pantry.map((p) => ({ householdId: p.householdId, name: p.name, quantity: p.quantity, unit: p.unit, ...(p.status ? { status: p.status } : {}), ...(p.checkedAt ? { checkedAt: p.checkedAt } : {}), createdBy: p.createdBy })),
+    );
+  }
+
+  /** What an evening's cooked dishes used, for the servings they were cooked for. */
+  function cookedNeeds(st: plan.PlanState, cooked: { date: string; recipeId: string }[], session?: CookingSession): Recipe[] {
+    const { household, members } = get();
+    return cooked.flatMap((c) => {
+      const recipe = st.recipesById.get(c.recipeId);
+      const item = st.items.find((i) => i.date === c.date && i.recipeId === c.recipeId && i.source !== "leftover");
+      if (!recipe || !item) return [];
+      const planned = mealPortions(st, household, item, members.length).requested;
+      return [recipeNeeds(recipe, session ? sessionServings(session, recipe.id, planned) : planned)];
+    });
   }
 
   /** Past planned evenings become "cooked": rotation memory + pantry use. */
@@ -386,21 +430,7 @@ export const appStore = createStore<AppState>()((set, get) => {
     const { ops, cooked } = plan.rollover(st, get().cookLog, today, me.id, nowIso());
     if (ops.length === 0) return;
     await applyOps(ops);
-    let pantry = get().pantry;
-    for (const c of cooked) {
-      const r = st.recipesById.get(c.recipeId);
-      if (!r) continue;
-      const { update, remove } = consumePantry(pantry, r);
-      for (const id of remove) await ctx().repos.shopping.removePantry(id);
-      pantry = pantry.filter((p) => !remove.includes(p.id));
-      if (update.length) {
-        pantry = pantry.map((p) => update.find((u) => u.id === p.id) ?? p);
-        await ctx().repos.shopping.replacePantry(
-          household.id,
-          pantry.map((p) => ({ householdId: p.householdId, name: p.name, quantity: p.quantity, unit: p.unit, ...(p.status ? { status: p.status } : {}), ...(p.checkedAt ? { checkedAt: p.checkedAt } : {}), createdBy: p.createdBy })),
-        );
-      }
-    }
+    await usePantry(cookedNeeds(st, cooked));
   }
 
   function startPresence() {
@@ -485,12 +515,14 @@ export const appStore = createStore<AppState>()((set, get) => {
         const me = await auth.currentUser(repos, session);
         const today = toIsoDate(now());
         if (!me) {
+          setSoloCopy(false);
           set({ ...EMPTY, me: null, status: "anon", today });
           return;
         }
         const membership = await repos.households.membershipOf(me.id);
         const household = membership ? await repos.households.get(membership.householdId) : null;
         if (!household) {
+          setSoloCopy(false);
           const raw = await repos.recipes.list(null);
           set({ ...EMPTY, me, recipes: raw.map((r) => localizeRecipe(r)), rawRecipes: raw, status: "no-household", today });
           return;
@@ -515,6 +547,7 @@ export const appStore = createStore<AppState>()((set, get) => {
             repos.imports.list(hid),
             repos.cooking.list(hid),
           ]);
+        setSoloCopy(livesAlone(household, people.members));
         const rawById = new Map(recipes.map((r) => [r.id, r]));
         // Planned meals whose recipe no longer exists show "Tarif kaldırıldı" instead of vanishing.
         const removed = removedRecipes(
@@ -782,6 +815,45 @@ export const appStore = createStore<AppState>()((set, get) => {
       await run(() => ctx().repos.households.update(household.id, { alcoholFreeSubstitutes: on }));
     },
 
+    async setHouseholdSize(size) {
+      const { household } = requireCtx();
+      await run(async () => {
+        const members = await ctx().repos.households.listMembers(household.id);
+        await ctx().repos.households.update(household.id, { householdSize: clampHouseholdSize(size, members.length) });
+      });
+    },
+    async setEaters(date, eaters) {
+      const { household } = requireCtx();
+      await run(async () => {
+        const n = Math.min(MAX_EATERS, Math.max(1, Math.round(eaters)));
+        const st = planState();
+        const members = get().members.length;
+        const ops = plan.setEaters(date, n, householdSizeOf(household, members));
+        await applyOps(ops);
+        const session = get().cookingSessions.find((c) => c.key === date && c.finishedAt === null);
+        if (!session) return;
+        const after = { ...st, days: await ctx().repos.plan.listDays(household.id) };
+        const dishes = st.items
+          .filter((i) => i.date === date && i.source !== "leftover" && session.recipeIds.includes(i.recipeId))
+          .map((i) => ({ recipeId: i.recipeId, servings: mealPortions(after, household, i, members).requested, was: mealPortions(st, household, i, members).requested }));
+        await ctx().repos.cooking.update(session.id, { portions: changeSessionServings(session, dishes) });
+      });
+    },
+    async setCookingEaters(sessionId, eaters) {
+      await run(async () => {
+        const session = get().cookingSessions.find((c) => c.id === sessionId);
+        if (!session) return;
+        const n = Math.min(MAX_EATERS, Math.max(1, Math.round(eaters)));
+        const was = session.eaters ?? householdSizeOf(get().household, get().members.length);
+        await ctx().repos.cooking.update(sessionId, { eaters: n, portions: changeSessionServings(session, session.recipeIds.map((recipeId) => ({ recipeId, servings: n, was }))) });
+      });
+    },
+    async keepForTomorrow(itemId, on) {
+      const { me, household } = requireCtx();
+      const portions = householdSizeOf(household, get().members.length);
+      await run(() => planChange(plan.keepForTomorrow(planState(), { itemId, on, portions, by: me.id })));
+    },
+
     // ───────── swipes ─────────
     async swipe(recipeId, date, slot, decision) {
       const { me, household } = requireCtx();
@@ -816,7 +888,8 @@ export const appStore = createStore<AppState>()((set, get) => {
       await run(async () => {
         if (row.checkedBy) await ctx().repos.shopping.uncheck(household.id, row.key);
         else {
-          await ctx().repos.shopping.check({ householdId: household.id, itemKey: row.key, checkedBy: me.id, createdBy: me.id });
+          const amounts = row.amounts && !row.manualItemId ? { amounts: rowNeed({ amounts: row.amounts, bought: row.bought }) } : {};
+          await ctx().repos.shopping.check({ householdId: household.id, itemKey: row.key, ...amounts, checkedBy: me.id, createdBy: me.id });
           await log("shopping.checked", { itemName: row.name });
         }
       });
@@ -994,6 +1067,7 @@ export const appStore = createStore<AppState>()((set, get) => {
           positions: {},
           checked: [],
           timers: [],
+          ...(opts.eaters && parseCookTarget(key).kind === "recipe" ? { eaters: Math.min(MAX_EATERS, Math.max(1, Math.round(opts.eaters))) } : {}),
           finishedAt: null,
           createdBy: me.id,
         });
@@ -1006,28 +1080,16 @@ export const appStore = createStore<AppState>()((set, get) => {
       await run(() => ctx().repos.cooking.update(id, patch));
     },
     async finishCooking(id) {
-      const { me, household } = requireCtx();
+      const { me } = requireCtx();
       await run(async () => {
         const session = get().cookingSessions.find((c) => c.id === id);
         if (!session) return;
         await ctx().repos.cooking.update(id, { phase: "done", finishedAt: nowIso(), timers: session.timers.map((t) => ({ ...t, dismissed: true })) });
         if (/^\d{4}-\d{2}-\d{2}$/.test(session.key)) {
-          const { ops, cooked } = plan.markCooked(planState(), get().cookLog, session.key, me.id, nowIso());
+          const st = planState();
+          const { ops, cooked } = plan.markCooked(st, get().cookLog, session.key, me.id, nowIso());
           await applyOps(ops);
-          let pantry = get().pantry;
-          for (const c of cooked) {
-            const r = recipesMap(get().recipes).get(c.recipeId);
-            if (!r) continue;
-            const { update, remove } = consumePantry(pantry, r);
-            for (const pid of remove) await ctx().repos.shopping.removePantry(pid);
-            pantry = pantry.filter((p) => !remove.includes(p.id)).map((p) => update.find((u) => u.id === p.id) ?? p);
-          }
-          if (pantry !== get().pantry) {
-            await ctx().repos.shopping.replacePantry(
-              household.id,
-              pantry.map((p) => ({ householdId: p.householdId, name: p.name, quantity: p.quantity, unit: p.unit, ...(p.status ? { status: p.status } : {}), ...(p.checkedAt ? { checkedAt: p.checkedAt } : {}), createdBy: p.createdBy })),
-            );
-          }
+          await usePantry(cookedNeeds(st, cooked, session));
         }
         await log("cooking.finished", { key: session.key, date: /^\d{4}-\d{2}-\d{2}$/.test(session.key) ? session.key : null, recipeId: session.recipeIds.length === 1 ? session.recipeIds[0] : null });
       });
@@ -1112,31 +1174,39 @@ export function usersMap(people: User[]): Map<string, User> {
   return new Map(people.map((u) => [u.id, u]));
 }
 
-/** Recipe ids whose ingredients feed this week's list (planned + recently returned matches). */
-export function listSourceRecipes(s: Pick<AppState, "planItems" | "planDays" | "matches" | "recipes" | "today">): Recipe[] {
+type ListSource = Pick<AppState, "planItems" | "planDays" | "matches" | "recipes" | "today"> & Partial<Pick<AppState, "household" | "members">>;
+
+/**
+ * Recipes whose ingredients feed this week's list (planned + recently returned matches), with exact
+ * amounts for the people each one is planned for.
+ */
+export function listSourceRecipes(s: ListSource): Recipe[] {
   const byId = recipesMap(s.recipes);
   const window = new Set(listWindow(s.today));
   const out: Recipe[] = [];
+  const st: plan.PlanState = { items: s.planItems, days: s.planDays, matches: s.matches, recipesById: byId };
+  const household = s.household ?? null;
+  const members = s.members?.length ?? 1;
   // Leftover items are already cooked: nothing to buy for them.
   const items = s.planItems
     .filter((i) => i.source !== "leftover" && window.has(i.date) && s.planDays.find((d) => d.date === i.date)?.status !== "ate-out")
     .sort((a, b) => a.date.localeCompare(b.date) || slotOrder(a.slot) - slotOrder(b.slot));
   for (const i of items) {
-    const r = byId.get(i.recipeId);
+    const r = plannedNeeds(st, household, i, members);
     if (r) out.push(r);
   }
   const weekAgo = addDays(s.today, -7);
   for (const m of s.matches) {
     if (m.status === "returned" && m.returnedFrom && m.returnedFrom >= weekAgo) {
       const r = byId.get(m.recipeId);
-      if (r) out.push(r);
+      if (r) out.push(recipeNeeds(r, householdSizeOf(household, members)));
     }
   }
   return out;
 }
 
 function slotOrder(s: Slot) {
-  return ["corba", "ana", "yaninda", "salata"].indexOf(s);
+  return ["corba", "ana", "yaninda", "salata", "tatli"].indexOf(s);
 }
 
 const listCache = new WeakMap<object, ListRow[]>();
@@ -1162,7 +1232,7 @@ export function selectList(s: AppState): ListRow[] {
   return rows;
 }
 function listDeps(s: AppState): unknown[] {
-  return [s.planItems, s.planDays, s.matches, s.recipes, s.pantry, s.shoppingItems, s.checks, s.today, getLocale(), s.household?.alcoholFreeSubstitutes === true];
+  return [s.planItems, s.planDays, s.matches, s.recipes, s.pantry, s.shoppingItems, s.checks, s.today, getLocale(), s.household, s.members.length];
 }
 
 export function slugForRecipe(name: string) {

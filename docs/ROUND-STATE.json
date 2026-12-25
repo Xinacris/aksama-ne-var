@@ -1,0 +1,14 @@
+{
+  "round": "3.7",
+  "prompt": "docs/prompts/PROMPT-v3.7.md (local only)",
+  "databaseCase": "B",
+  "phases": {
+    "0": { "name": "Recon", "status": "done", "mergeSha": null },
+    "1": { "name": "Portions and living alone", "status": "in-progress", "branch": "round-3.7/phase-1-portions", "mergeSha": null },
+    "2": { "name": "Mobile design check", "status": "pending", "mergeSha": null },
+    "3": { "name": "Admin panel", "status": "pending", "mergeSha": null },
+    "gate": { "status": "closed" },
+    "4": { "name": "Haiku scaling labels", "status": "pending", "mergeSha": null, "batches": [] }
+  },
+  "blocked": []
+}

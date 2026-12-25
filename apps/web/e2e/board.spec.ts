@@ -32,6 +32,8 @@ test.describe("weekly board drag and drop", () => {
     const tile = page.getByRole("button", { name: "Çarşamba · Ana yemek: Menemen" });
     await tile.focus();
     await page.keyboard.press("Space");
+    // Picked up and announced: only then does the board listen for arrows.
+    await expect(page.getByRole("status").filter({ hasText: /Çarşamba · Ana yemek üzerinde/ })).toBeAttached();
     for (const _ of [1, 2]) {
       void _;
       await page.keyboard.press("ArrowRight");

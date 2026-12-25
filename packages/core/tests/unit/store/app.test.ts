@@ -192,4 +192,73 @@ describe("Evde ne var? (Round 3.5)", () => {
     await appStore.getState().dropOnDay({ date: "2026-10-12", recipeId: id("İzmir köfte"), origin: "recipe" });
     expect(selectList(appStore.getState()).map((r) => r.name)).not.toContain("Kıyma");
   });
+
+  describe("portions", () => {
+    const S = () => appStore.getState();
+    const kiyma = () => selectList(S()).find((r) => r.name === "Kıyma")?.amounts[0].amount;
+    const MON = "2026-10-12";
+
+    it("the list follows the household size, guests change one evening only", async () => {
+      await signUpWithHousehold("Ali", "ali@ornek.com");
+      expect(S().household?.householdSize).toBe(2);
+      await S().setHouseholdSize(1);
+      await S().addToPlan({ date: MON, slot: "ana", recipeId: id("İzmir köfte"), source: "manual" });
+      expect(kiyma()).toBe(125);
+      await S().setHouseholdSize(4);
+      expect(kiyma()).toBe(500);
+      await S().setEaters(MON, 6);
+      expect(kiyma()).toBe(750);
+      expect(S().household?.householdSize).toBe(4);
+    });
+
+    it("alone → two → alone: picks and plans stay; matching follows the people here", async () => {
+      await signUpWithHousehold("Ali", "ali@ornek.com");
+      await S().setHouseholdSize(1);
+      const code = S().household!.inviteCode;
+      const aliId = S().me!.id;
+      const pick = await S().swipe(id("Karnıyarık"), "2026-10-13", "ana", "like");
+      expect(pick?.status).toBe("open");
+      await S().addToPlan({ date: MON, slot: "ana", recipeId: id("İzmir köfte"), source: "manual" });
+      S().logOut();
+      await S().signUp({ name: "Zeynep", email: "zeynep@ornek.com", password: "123456" });
+      await S().joinHousehold(code);
+      expect(S().household?.householdSize).toBe(2);
+      expect(S().matches).toHaveLength(1);
+      expect(S().planItems).toHaveLength(1);
+      expect(await S().swipe(id("Menemen"), "2026-10-14", "ana", "like")).toBeNull();
+      await S().setHouseholdSize(1);
+      expect(S().household?.householdSize).toBe(2);
+      await S().leaveHousehold();
+      d.session.set(aliId);
+      await S().refresh();
+      expect(S().household?.householdSize).toBe(1);
+      expect(S().matches).toHaveLength(1);
+      expect(S().planItems).toHaveLength(1);
+    });
+
+    it("cooking uses up what was cooked, for the people who ate", async () => {
+      await signUpWithHousehold("Ali", "ali@ornek.com");
+      await S().setHouseholdSize(1);
+      await S().addPantryItems([{ name: "Kıyma", quantity: 1, unit: "kg" }]);
+      await S().addToPlan({ date: MON, slot: "ana", recipeId: id("İzmir köfte"), source: "manual" });
+      const sess = (await S().startCooking(MON, [id("İzmir köfte")], { skipPrep: true }))!;
+      await S().setEaters(MON, 4);
+      expect(S().cookingSessions[0].portions?.[id("İzmir köfte")]?.at(-1)?.servings).toBe(4);
+      await S().finishCooking(sess.id);
+      expect(S().pantry.find((p) => p.name === "Kıyma")).toMatchObject({ quantity: 500, unit: "g" });
+      expect(S().household?.householdSize).toBe(1);
+    });
+
+    it("'Yarına da kalsın' buys for two portions and plans tomorrow; removing tomorrow undoes it", async () => {
+      await signUpWithHousehold("Ali", "ali@ornek.com");
+      await S().setHouseholdSize(1);
+      await S().addToPlan({ date: MON, slot: "ana", recipeId: id("İzmir köfte"), source: "manual" });
+      await S().keepForTomorrow(S().planItems[0].id, true);
+      expect(kiyma()).toBe(250);
+      const left = S().planItems.find((i) => i.source === "leftover")!;
+      expect(left.date).toBe("2026-10-13");
+      await S().removeFromPlan(left.id);
+      expect(kiyma()).toBe(125);
+    });
+  });
 });

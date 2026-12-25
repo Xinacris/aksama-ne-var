@@ -1,9 +1,10 @@
 "use client";
 
-import { useParams } from "next/navigation";
+import { useParams, useSearchParams } from "next/navigation";
+import { Suspense } from "react";
 import { CookingMode } from "@/components/cooking/CookingMode";
 import { cookingExtras, useWakeLock } from "@/components/cooking/extras";
-import { Guard } from "@/components/Guard";
+import { Guard, Loading } from "@/components/Guard";
 
 /**
  * Cooking mode: `/pisir/<YYYY-MM-DD>` for an evening's menu, `/pisir/<recipe id>`
@@ -11,11 +12,18 @@ import { Guard } from "@/components/Guard";
  * the screen stays on while it is open.
  */
 export default function PisirPage() {
-  const { id } = useParams<{ id: string }>();
   useWakeLock();
   return (
     <Guard need="household">
-      <CookingMode id={id} extras={cookingExtras} />
+      <Suspense fallback={<Loading />}>
+        <Cooking />
+      </Suspense>
     </Guard>
   );
+}
+
+function Cooking() {
+  const { id } = useParams<{ id: string }>();
+  const people = Number(useSearchParams().get("kisi"));
+  return <CookingMode id={id} eaters={Number.isInteger(people) && people > 0 ? people : undefined} extras={cookingExtras} />;
 }

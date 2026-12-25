@@ -13,6 +13,7 @@ import { menuFor } from "@anv/core/domain/plan";
 import { recipeLabel } from "@anv/core/domain/shopping";
 import { searchKey } from "@anv/core/lib/text";
 import { browsableRecipes, recipesMap, useApp } from "@/store/app";
+import { EveningPortions } from "../EveningPortions";
 import { IconSearch } from "../icons";
 import { Dialog } from "../ui/Dialog";
 import { TextField } from "../ui/Field";
@@ -312,6 +313,8 @@ export function DayDialog({
     ateOut: boolean;
     approved: boolean;
     filled: number;
+    /** Not eaten yet: the number of people can still change. */
+    open: boolean;
   } | null;
   onClose: () => void;
 }) {
@@ -337,6 +340,11 @@ export function DayDialog({
             </li>
           ) : (
             <>
+              {target.filled > 0 && target.open && (
+                <li>
+                  <EveningPortions date={target.date} />
+                </li>
+              )}
               {target.filled > 0 && !target.approved && (
                 <li>
                   <button type="button" className={s.option} onClick={run(() => approve(target.date))}>

@@ -11,9 +11,9 @@ import { ingredientLabel } from "./recipeText";
  */
 export type PlanOp =
   | { op: "addItem"; row: Omit<PlanItem, "id" | "createdAt" | "updatedAt" | "householdId"> }
-  | { op: "updateItem"; id: string; patch: Partial<Pick<PlanItem, "date" | "slot" | "recipeId" | "source">> }
+  | { op: "updateItem"; id: string; patch: Partial<Pick<PlanItem, "date" | "slot" | "recipeId" | "source" | "leftoverFrom" | "leftoverPortions">> }
   | { op: "removeItem"; id: string }
-  | { op: "upsertDay"; date: string; patch: Partial<Pick<PlanDay, "status" | "approvals" | "leftoverChoice" | "leftoverChoiceBy" | "returnedRecipeIds" | "cookedAt">> }
+  | { op: "upsertDay"; date: string; patch: Partial<Pick<PlanDay, "status" | "approvals" | "leftoverChoice" | "leftoverChoiceBy" | "returnedRecipeIds" | "cookedAt" | "eaters">> }
   | { op: "addMatch"; row: Omit<Match, "id" | "createdAt" | "updatedAt" | "householdId"> }
   | { op: "updateMatch"; id: string; patch: Partial<Pick<Match, "status" | "placedDate" | "returnedFrom">> }
   | { op: "addCookLog"; row: Omit<CookLog, "id" | "createdAt" | "updatedAt" | "householdId"> };
@@ -92,7 +92,7 @@ function matchFor(state: PlanState, recipeId: string): Match | undefined {
 /** Put a dish into a day's slot (replacing whatever was there). */
 export function addToPlan(
   state: PlanState,
-  args: { date: string; slot: Slot; recipeId: string; source: PlanItem["source"]; by: string; matchId?: string; leftoverFrom?: string },
+  args: { date: string; slot: Slot; recipeId: string; source: PlanItem["source"]; by: string; matchId?: string; leftoverFrom?: string; leftoverPortions?: number },
 ): PlanOp[] {
   const ops: PlanOp[] = [];
   const menu = menuFor(state.items, args.date);
@@ -106,6 +106,7 @@ export function addToPlan(
       recipeId: args.recipeId,
       source: args.source,
       ...(args.leftoverFrom ? { leftoverFrom: args.leftoverFrom } : {}),
+      ...(args.leftoverPortions !== undefined ? { leftoverPortions: args.leftoverPortions } : {}),
       createdBy: args.by,
     },
   });
@@ -133,14 +134,17 @@ export function removeFromPlan(state: PlanState, itemId: string, by: string): Pl
   return ops;
 }
 
+/** A leftover stays a leftover wherever it goes: it is already cooked, so nothing is bought or cooked for it. */
+const movedSource = (i: PlanItem): PlanItem["source"] => (i.source === "leftover" ? "leftover" : "moved");
+
 /** Drag a planned dish to another day/slot; swaps with what's already there. */
 export function moveItem(state: PlanState, itemId: string, toDate: string, toSlot: Slot, by: string): PlanOp[] {
   const item = state.items.find((i) => i.id === itemId);
   if (!item || (item.date === toDate && item.slot === toSlot)) return [];
   const ops: PlanOp[] = [];
   const target = menuFor(state.items, toDate)[toSlot];
-  ops.push({ op: "updateItem", id: item.id, patch: { date: toDate, slot: toSlot, source: "moved" } });
-  if (target) ops.push({ op: "updateItem", id: target.id, patch: { date: item.date, slot: item.slot, source: "moved" } });
+  ops.push({ op: "updateItem", id: item.id, patch: { date: toDate, slot: toSlot, source: movedSource(item) } });
+  if (target) ops.push({ op: "updateItem", id: target.id, patch: { date: item.date, slot: item.slot, source: movedSource(target) } });
   for (const d of new Set([item.date, toDate])) {
     const patch: Extract<PlanOp, { op: "upsertDay" }>["patch"] = { approvals: [by] };
     if (dayFor(state.days, d)?.status === "ate-out") patch.status = "open";
@@ -153,6 +157,9 @@ export function moveItem(state: PlanState, itemId: string, toDate: string, toSlo
   }
   return ops;
 }
+
+/** The evening is off: its guest count goes with it. */
+const noGuests = (state: PlanState, date: string): { eaters?: null } => (dayFor(state.days, date)?.eaters ? { eaters: null } : {});
 
 function returnMainToMatches(state: PlanState, date: string, menu: Menu, by: string): PlanOp[] {
   const ops: PlanOp[] = [];
@@ -181,7 +188,7 @@ export function markAteOut(state: PlanState, date: string, by: string): PlanOp[]
   ops.push({
     op: "upsertDay",
     date,
-    patch: { status: "ate-out", approvals: [], leftoverChoice: null, leftoverChoiceBy: null, returnedRecipeIds: menu.ana ? [menu.ana.recipeId] : [] },
+    patch: { status: "ate-out", approvals: [], ...noGuests(state, date), leftoverChoice: null, leftoverChoiceBy: null, returnedRecipeIds: menu.ana ? [menu.ana.recipeId] : [] },
   });
   return ops;
 }
@@ -199,7 +206,7 @@ export function sendBackToMatches(state: PlanState, date: string, by: string): P
   ops.push({
     op: "upsertDay",
     date,
-    patch: { status: "open", approvals: [], leftoverChoice: null, leftoverChoiceBy: null, returnedRecipeIds: menu.ana ? [menu.ana.recipeId] : [] },
+    patch: { status: "open", approvals: [], ...noGuests(state, date), leftoverChoice: null, leftoverChoiceBy: null, returnedRecipeIds: menu.ana ? [menu.ana.recipeId] : [] },
   });
   return ops;
 }
@@ -210,14 +217,14 @@ export function moveDayToTomorrow(state: PlanState, date: string, by: string): P
   const today = menuItems(menuFor(state.items, date));
   const next = menuItems(menuFor(state.items, tomorrow));
   const ops: PlanOp[] = [];
-  for (const i of today) ops.push({ op: "updateItem", id: i.id, patch: { date: tomorrow, source: "moved" } });
-  for (const i of next) ops.push({ op: "updateItem", id: i.id, patch: { date, source: "moved" } });
+  for (const i of today) ops.push({ op: "updateItem", id: i.id, patch: { date: tomorrow, source: movedSource(i) } });
+  for (const i of next) ops.push({ op: "updateItem", id: i.id, patch: { date, source: movedSource(i) } });
   const dToday = dayFor(state.days, date);
   const dNext = dayFor(state.days, tomorrow);
   ops.push({
     op: "upsertDay",
     date: tomorrow,
-    patch: { status: "open", approvals: [by], leftoverChoice: dToday?.leftoverChoice ?? null, leftoverChoiceBy: dToday?.leftoverChoiceBy ?? null, returnedRecipeIds: [] },
+    patch: { status: "open", approvals: [by], eaters: dToday?.eaters ?? null, leftoverChoice: dToday?.leftoverChoice ?? null, leftoverChoiceBy: dToday?.leftoverChoiceBy ?? null, returnedRecipeIds: [] },
   });
   ops.push({
     op: "upsertDay",
@@ -225,6 +232,7 @@ export function moveDayToTomorrow(state: PlanState, date: string, by: string): P
     patch: {
       status: "open",
       approvals: next.length ? [by] : [],
+      eaters: dNext?.eaters ?? null,
       leftoverChoice: dNext?.leftoverChoice ?? null,
       leftoverChoiceBy: dNext?.leftoverChoiceBy ?? null,
       returnedRecipeIds: [],
@@ -234,6 +242,65 @@ export function moveDayToTomorrow(state: PlanState, date: string, by: string): P
     if (m.status !== "placed") continue;
     if (m.placedDate === date) ops.push({ op: "updateMatch", id: m.id, patch: { placedDate: tomorrow } });
     else if (m.placedDate === tomorrow) ops.push({ op: "updateMatch", id: m.id, patch: { placedDate: date } });
+  }
+  return ops;
+}
+
+/** "Bu yemeği kaç kişi yiyecek?": this evening only; back to everyone at home clears the override. */
+export function setEaters(date: string, eaters: number, householdSize: number): PlanOp[] {
+  return [{ op: "upsertDay", date, patch: { eaters: eaters === householdSize ? null : eaters } }];
+}
+
+/**
+ * "Yarına da kalsın (2 porsiyon)": cook one more meal and put it on tomorrow's plan. When tomorrow's
+ * slot is taken nothing is replaced; the extra goes to the fridge. Off takes both back.
+ */
+export function keepForTomorrow(state: PlanState, args: { itemId: string; on: boolean; portions: number; by: string }): PlanOp[] {
+  const item = state.items.find((i) => i.id === args.itemId);
+  if (!item || item.source === "leftover") return [];
+  const placed = state.items.find((i) => i.source === "leftover" && i.leftoverFrom === item.date && i.recipeId === item.recipeId);
+  if (!args.on) {
+    return [
+      { op: "updateItem", id: item.id, patch: { leftoverPortions: 0 } },
+      ...(placed ? [{ op: "removeItem" as const, id: placed.id }] : []),
+      ...setLeftoverChoice(item.date, null, args.by),
+    ];
+  }
+  const tomorrow = addDays(item.date, 1);
+  const free = !menuFor(state.items, tomorrow)[item.slot] && dayFor(state.days, tomorrow)?.status !== "ate-out";
+  return [
+    { op: "updateItem", id: item.id, patch: { leftoverPortions: args.portions } },
+    ...setLeftoverChoice(item.date, "fridge", args.by),
+    ...(free && !placed ? placeLeftover(state, { fromDate: item.date, recipeId: item.recipeId, toDate: tomorrow, slot: item.slot, by: args.by }) : []),
+  ];
+}
+
+/**
+ * Keeps dishes and their planned leftovers together after any plan change: the leftover of a dish that
+ * left its evening goes too, one whose dish moved moves along when that slot is free, and a dish whose
+ * planned leftover was taken off is no longer cooked double.
+ */
+export function leftoverFollowUps(before: PlanItem[], after: PlanItem[], days: PlanDay[]): PlanOp[] {
+  const ops: PlanOp[] = [];
+  const cooked = (date: string) => dayFor(days, date)?.status === "cooked";
+  const dishOf = (items: PlanItem[], left: PlanItem) => items.find((i) => i.date === left.leftoverFrom && i.recipeId === left.recipeId && i.source !== "leftover");
+  for (const left of after) {
+    if (left.source !== "leftover" || !left.leftoverFrom || cooked(left.leftoverFrom) || dishOf(after, left)) continue;
+    const source = dishOf(before, left);
+    if (!source) continue; // it was already on its own: leave it
+    const now = after.find((i) => i.id === source.id);
+    const next = now ? addDays(now.date, 1) : null;
+    const free = next && !after.some((i) => i.id !== left.id && i.date === next && i.slot === left.slot);
+    if (now && next && free) ops.push({ op: "updateItem", id: left.id, patch: { date: next, leftoverFrom: now.date } });
+    else {
+      ops.push({ op: "removeItem", id: left.id });
+      if (now?.leftoverPortions) ops.push({ op: "updateItem", id: now.id, patch: { leftoverPortions: 0 } });
+    }
+  }
+  for (const left of before) {
+    if (left.source !== "leftover" || !left.leftoverFrom || cooked(left.leftoverFrom) || after.some((i) => i.id === left.id)) continue;
+    const dish = dishOf(after, left);
+    if (dish?.leftoverPortions) ops.push({ op: "updateItem", id: dish.id, patch: { leftoverPortions: 0 } });
   }
   return ops;
 }
@@ -335,13 +402,13 @@ export interface FreezerLine {
 }
 
 /** "Bu hafta buzluktan çıkacaklar": "Kıyma 500 g · Pzt sabah". */
-export function freezerLines(tasks: PrepTask[], dates: string[], recipesById: Map<string, Recipe>, users: Map<string, User>): FreezerLine[] {
+export function freezerLines(tasks: PrepTask[], dates: string[], recipesById: Map<string, Recipe>, users: Map<string, User>, planned?: (date: string, recipeId: string) => Recipe | null): FreezerLine[] {
   return tasks
     .filter((t) => t.freezer && dates.includes(t.date))
     .sort((a, b) => a.dueAt.localeCompare(b.dueAt))
     .map((t) => {
       const recipe = recipesById.get(t.recipeId);
-      const ing = recipe?.ingredients.find((i) => i.name === recipe.freezerItem);
+      const ing = (planned?.(t.date, t.recipeId) ?? recipe)?.ingredients.find((i) => i.name === recipe?.freezerItem);
       const qty = ing ? formatIngredientQuantity(ing) : "";
       const due = new Date(t.dueAt);
       const dueIso = `${due.getFullYear()}-${String(due.getMonth() + 1).padStart(2, "0")}-${String(due.getDate()).padStart(2, "0")}`;
