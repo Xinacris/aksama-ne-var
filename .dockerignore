@@ -11,6 +11,12 @@ apps/web/test-results
 apps/web/screenshots
 apps/web/e2e
 **/*.tsbuildinfo
-docs/prompts
+# Not read by the web build. A push that only changes these reuses the last build.
+docs
+design
+supabase
+*.md
+apps/web/tests
+packages/core/tests
 packages/core/data/recipes/agent
 packages/core/data/scaling/agent
