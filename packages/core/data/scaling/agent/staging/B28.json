@@ -1,128 +1,236 @@
 {
  "yogurtlu-patlican": {
   "steps": {
-   "0": { "time": "fixed" },
-   "2": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "her iki yüzü altın renk alınca", "en": "golden on both sides" } },
-   "3": { "time": "fixed" }
+   "0": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "her iki yüzü altın renk alınca",
+     "en": "golden on both sides"
+    }
+   },
+   "3": {
+    "time": "fixed"
+   }
   }
  },
  "yogurtlu-pazi": {
   "steps": {
-   "0": { "time": "fixed" },
-   "1": { "time": "fixed" },
-   "4": { "time": "fixed" }
+   "0": {
+    "time": "fixed"
+   },
+   "1": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   }
   }
  },
  "yogurtlu-ispanak": {
   "steps": {
-   "1": { "time": "fixed" },
-   "2": { "time": "fixed" }
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   }
   }
  },
  "yogurtlu-kabak": {
   "steps": {
-   "1": { "time": "fixed" },
-   "2": { "time": "fixed" }
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   }
   }
  },
  "yogurtlu-havuc": {
   "steps": {
-   "0": { "time": "fixed" },
-   "4": { "time": "fixed" }
+   "0": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   }
   }
  },
  "yogurtlu-bakla": {
   "steps": {
-   "1": { "time": "fixed" },
-   "2": { "time": "fixed" },
-   "3": { "time": "fixed" }
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   }
   }
  },
  "deniz-borulcesi-salatasi": {
   "steps": {
-   "0": { "time": "fixed" },
-   "1": { "time": "fixed" },
-   "4": { "time": "fixed" }
+   "0": {
+    "time": "fixed"
+   },
+   "1": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   }
   }
  },
  "sevketibostan-salatasi": {
   "steps": {
-   "1": { "time": "fixed" },
-   "4": { "time": "fixed" },
-   "0": { "time": "fixed", "keep": "one-language" }
+   "1": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "0": {
+    "time": "fixed",
+    "keep": "per-piece"
+   }
   }
  },
  "kuskonmaz-salatasi": {
   "steps": {
-   "1": { "time": "fixed" }
+   "1": {
+    "time": "fixed"
+   }
   }
  },
  "enginar-salatasi": {
   "steps": {
-   "0": { "time": "fixed", "keep": "one-language" },
-   "2": { "time": "fixed" },
-   "3": { "time": "fixed" },
-   "4": { "time": "fixed" }
+   "0": {
+    "time": "fixed",
+    "keep": "per-piece"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   }
   }
  },
  "zeytin-salatasi": {
   "steps": {
-   "1": { "time": "fixed" },
-   "4": { "time": "fixed" }
+   "1": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   }
   }
  },
  "domates-salatasi": {
   "steps": {
-   "1": { "time": "fixed" }
+   "1": {
+    "time": "fixed"
+   }
   }
  },
  "salatalik-salatasi": {
   "steps": {
-   "0": { "time": "fixed" }
+   "0": {
+    "time": "fixed"
+   }
   }
  },
  "narli-mor-lahana-salatasi": {
   "steps": {
-   "0": { "time": "fixed" }
+   "0": {
+    "time": "fixed"
+   }
   }
  },
  "ceviz-salatasi": {
   "steps": {
-   "0": { "time": "fixed" },
-   "3": { "time": "fixed" }
+   "0": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   }
   }
  },
  "nar-eksili-patates-salatasi": {
   "steps": {
-   "0": { "time": "fixed" },
-   "2": { "time": "fixed" }
+   "0": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   }
   }
  },
  "kozlenmis-kirmizi-biber-ezmesi": {
   "steps": {
-   "0": { "time": "fixed" },
-   "1": { "time": "fixed" },
-   "2": { "time": "fixed" }
+   "0": {
+    "time": "fixed"
+   },
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   }
   }
  },
  "kirmizi-mercimek-salatasi": {
   "steps": {
-   "0": { "time": "fixed", "amounts": [ { "i": 1, "amount": 600, "unit": "ml", "tr": "600 ml", "en": "600 ml" } ] },
-   "3": { "time": "fixed" },
-   "4": { "time": "fixed" }
+   "0": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 1,
+      "amount": 600,
+      "unit": "ml",
+      "tr": "600 ml",
+      "en": "600 ml"
+     }
+    ]
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   }
   }
  },
  "firik-salatasi": {
   "steps": {
-   "1": { "time": "fixed" },
-   "6": { "time": "fixed" }
+   "1": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "fixed"
+   }
   }
  },
  "pirinc-salatasi": {
   "steps": {
-   "0": { "time": "fixed" },
-   "1": { "time": "fixed" },
-   "6": { "time": "fixed" }
+   "0": {
+    "time": "fixed"
+   },
+   "1": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "fixed"
+   }
   }
  }
 }

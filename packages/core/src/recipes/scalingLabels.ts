@@ -10,7 +10,7 @@ export interface StoredLabels {
 export type LabelFile = Record<string, StoredLabels>;
 
 /**
- * Fingerprint of what the labels depend on: servings, ingredients, step texts. `validate-scaling` and a
+ * Fingerprint of what the labels depend on: servings, ingredients, step texts. `scaling-batch.ts` and a
  * unit test compare it, so a recipe that is edited later can't keep labels written for its old text.
  */
 export function labelHash(c: Pick<CatalogRecipe, "servings" | "ingredients" | "steps">): string {

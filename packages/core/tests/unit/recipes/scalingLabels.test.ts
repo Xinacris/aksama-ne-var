@@ -21,6 +21,15 @@ it("every stored label belongs to a recipe, was written for its current text, an
   expect(problems).toEqual([]);
 });
 
+it("yeast and baking powder follow the flour, not the packet", () => {
+  for (const r of catalogRecipes)
+    r.ingredients.forEach((g, i) => {
+      if (g.unit !== "paket" || !/maya|kabartma/i.test(g.name)) return;
+      const s = scaleRecipe(r, 1);
+      expect(s.ingredients[i].quantity! / g.quantity!, r.name).toBeLessThanOrEqual((s.servings / r.servings) * 1.5);
+    });
+});
+
 it("the app reads the labels, and no recipe changes at its own servings", { timeout: 60_000 }, () => {
   const labelled = catalogRecipes.filter((r) => Object.keys(scalingOf(r)).length);
   expect(labelled.length).toBeGreaterThan(0);

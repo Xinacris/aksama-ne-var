@@ -97,7 +97,16 @@ Spec: PROMPT-v2.2.md. Continue from the first unchecked M-item.
 - [x] Permission question, settings switch, withdrawal, offline outbox (web + phone); privacy page.
 - [x] Suggested recipes, catalog editor (AI draft or by hand), scheduling; `GET /api/catalog` for web and phone.
 - [x] Coolify runtime settings SUPABASE_URL, SUPABASE_ANON_KEY, ADMIN_LOGIN_KEY (also in `.secrets/self-host.env`).
+- [x] Merged `562a85f`, deployed, live site 200; `/admin` 404 for strangers. Checks: core 531, web 244, mobile 87, e2e 118 passed / 18 skipped, expo-doctor 21/21, iOS + Android exports. One real AI draft (Gemini) was valid first time. **Gate open:** phases 1–3 merged.
+
+### Phase 4 — labels for the 1,000 recipes
+
+- [x] Validator first (`recipes/scalingValidate.ts`, complete mode), label files `packages/core/data/scaling/{cuisine}/{category}.json` with a hash of each recipe's text, tool `packages/core/scripts/scaling-batch.ts`, brief `packages/core/data/scaling/agent/BRIEF.md`.
+- [x] Pilot of 20 read in full: 2 corrected (omelette batches, lasagne minimum), brief sharpened.
+- [x] 49 more batches with Haiku subagents, 4 at a time: 1,000 merged, 0 failed, none left on defaults. 4.41 M subagent tokens.
+- [x] Read afterwards: every "per piece" mark, every note-only step where both languages state an amount, every minimum, and 30 random recipes at 1 and 6 people. Corrected by hand: 5 counts that grow with the people, 15 unmarked oil amounts, 20 needless notes, 29 packets of yeast / baking powder, minimums that were too high for about 30 oven dishes.
+- [x] `tests/unit/recipes/scalingLabels.test.ts` keeps labels and recipes in step: changing a recipe's text fails the test until it is labelled again (`scaling-batch.ts retry <NEW> <slug…>`).
 
 ## In progress
 
-- Phase 3 (admin), branch `round-3.7/phase-3-admin`: built and tested; full checks, then merge.
+- Phase 4 (Haiku labels), branch `round-3.7/phase-4-labels`: 1,000 / 1,000 labelled, sample read; full checks, then merge.

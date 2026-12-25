@@ -86,6 +86,7 @@ export function scaleFactor(type: ScaleType, ratio: number): number {
   }
 }
 
+const OPENED: ReadonlySet<string> = new Set<Unit>(["paket", "kutu", "kavanoz"]);
 const toStep = (n: number, step: number) => Math.max(step, Math.round((n + 1e-9) / step) * step);
 const tidy = (n: number) => Math.round(n * 1000) / 1000;
 
@@ -111,13 +112,15 @@ function pieces(n: number, base: number, halvable: boolean): number {
 }
 
 /** Round a scaled amount to something a person can measure. Never zero, never past the original in the wrong direction. */
-export function roundAmount(raw: number, base: number, unit: Unit | null, name: string): { quantity: number; unit: Unit | null } {
+export function roundAmount(raw: number, base: number, unit: Unit | null, name: string, type?: ScaleType): { quantity: number; unit: Unit | null } {
   let out: { quantity: number; unit: Unit | null };
   if (unit === "g") out = metric(raw, "g", "kg");
   else if (unit === "kg") out = metric(raw * 1000, "g", "kg");
   else if (unit === "ml") out = metric(raw, "ml", "l");
   else if (unit === "l") out = metric(raw * 1000, "ml", "l");
   else if (unit && METRIC_ML[unit]) out = spoonful(raw, unit);
+  // Packets and tins stay whole unless the recipe labels them `linear` (yeast: a full packet ruins a small dough).
+  else if (type === "linear" && unit && OPENED.has(unit)) out = { quantity: toStep(raw, raw < 1 ? 0.25 : 0.5), unit };
   else out = { quantity: pieces(raw, base, isHalvable(catalogEntry(name)) || unit === "demet"), unit };
   if (out.unit === unit && ((raw <= base && out.quantity > base) || (raw >= base && out.quantity < base))) return { quantity: base, unit };
   return out;
@@ -132,7 +135,7 @@ function scaleOne(ing: Ingredient, ratio: number, type: ScaleType, rounded: bool
   const q = ing.quantity;
   if (q === null || ratio === 1) return ing;
   const raw = q * scaleFactor(type, ratio);
-  const amount = rounded && raw !== q ? roundAmount(raw, q, ing.unit, ing.name) : { quantity: raw, unit: ing.unit };
+  const amount = rounded && raw !== q ? roundAmount(raw, q, ing.unit, ing.name, type) : { quantity: raw, unit: ing.unit };
   return { ...ing, ...amount, ...(rounded && type === "seasoning" && ratio > 1 ? { tasteHint: true } : {}) };
 }
 

@@ -1,170 +1,549 @@
 {
-  "kabak-musakka": {
-    "ingredients": { "6": "pan" },
-    "steps": {
-      "2": { "time": "fixed", "amounts": [ { "i": 6, "amount": 2, "unit": "yemek kaşığı", "tr": "2 yemek kaşığı", "en": "two tablespoons" } ] },
-      "4": { "time": "fixed" },
-      "6": { "time": "mass", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } },
-      "7": { "time": "fixed" }
-    },
-    "minServings": 4
+ "kabak-musakka": {
+  "ingredients": {
+   "6": "pan"
   },
-  "karnabahar-musakka": {
-    "steps": {
-      "1": { "time": "fixed" },
-      "2": { "time": "fixed" },
-      "3": { "time": "fixed" },
-      "6": { "time": "mass", "cue": { "tr": "ortası katılaşıp üstü kızarınca", "en": "set in the middle and golden on top" } },
-      "7": { "time": "fixed" }
-    },
-    "minServings": 4
-  },
-  "sebze-guvec": {
-    "steps": {
-      "2": { "time": "fixed", "amounts": [ { "i": 9, "amount": 200, "unit": "ml", "tr": "200 ml", "en": "200 ml" } ] },
-      "4": { "time": "mass", "cue": { "tr": "patates çatalla kolayca girince", "en": "potatoes pierce easily with a fork" } },
-      "5": { "time": "fixed" }
+  "steps": {
+   "2": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 6,
+      "amount": 2,
+      "unit": "yemek kaşığı",
+      "tr": "2 yemek kaşığı",
+      "en": "two tablespoons"
+     }
+    ]
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "mass",
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
     }
+   },
+   "7": {
+    "time": "fixed"
+   }
   },
-  "peynirli-menemen": {
-    "steps": {
-      "1": { "time": "fixed" },
-      "2": { "time": "fixed" },
-      "4": { "time": "fixed" },
-      "5": { "time": "fixed", "cue": { "tr": "yumurta akı tamamen katılaşınca", "en": "egg whites fully set" } }
+  "minServings": 2
+ },
+ "karnabahar-musakka": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "mass",
+    "cue": {
+     "tr": "ortası katılaşıp üstü kızarınca",
+     "en": "set in the middle and golden on top"
     }
+   },
+   "7": {
+    "time": "fixed"
+   }
   },
-  "kiymali-pirasa": {
-    "steps": {
-      "1": { "time": "fixed" },
-      "3": { "time": "fixed" },
-      "4": { "time": "fixed", "amounts": [ { "i": 7, "amount": 300, "unit": "ml", "tr": "300 ml", "en": "300 ml" } ], "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } },
-      "5": { "time": "fixed" }
+  "minServings": 2
+ },
+ "sebze-guvec": {
+  "steps": {
+   "2": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 9,
+      "amount": 200,
+      "unit": "ml",
+      "tr": "200 ml",
+      "en": "200 ml"
+     }
+    ]
+   },
+   "4": {
+    "time": "mass",
+    "cue": {
+     "tr": "patates çatalla kolayca girince",
+     "en": "potatoes pierce easily with a fork"
     }
-  },
-  "kiymali-lahana": {
-    "steps": {
-      "1": { "time": "fixed" },
-      "3": { "time": "fixed" },
-      "4": { "amounts": [ { "i": 9, "amount": 250, "unit": "ml", "tr": "250 ml", "en": "250 ml" } ] },
-      "5": { "time": "fixed", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } },
-      "6": { "time": "fixed" }
-    }
-  },
-  "kiymali-karnabahar": {
-    "ingredients": { "5": "pan" },
-    "steps": {
-      "0": { "time": "fixed" },
-      "2": { "time": "fixed" },
-      "4": { "time": "fixed", "amounts": [ { "i": 8, "amount": 150, "unit": "ml", "tr": "150 ml", "en": "150 ml" } ] },
-      "5": { "time": "fixed", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } }
-    }
-  },
-  "kiymali-taze-fasulye": {
-    "steps": {
-      "1": { "time": "fixed" },
-      "3": { "time": "fixed" },
-      "4": { "time": "fixed", "amounts": [ { "i": 8, "amount": 300, "unit": "ml", "tr": "300 ml", "en": "300 ml" } ], "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } },
-      "5": { "time": "fixed" }
-    }
-  },
-  "kiymali-bezelye": {
-    "steps": {
-      "1": { "time": "fixed" },
-      "3": { "time": "fixed" },
-      "4": { "time": "fixed", "amounts": [ { "i": 7, "amount": 200, "unit": "ml", "tr": "200 ml", "en": "200 ml" } ], "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } }
-    }
-  },
-  "kiymali-patlican-yemegi": {
-    "steps": {
-      "1": { "amounts": [ { "i": 7, "amount": 2, "unit": "yemek kaşığı", "tr": "2 yemek kaşığı", "en": "2 tablespoons" } ] },
-      "2": { "time": "fixed" },
-      "3": { "time": "fixed" },
-      "4": { "amounts": [ { "i": 9, "amount": 200, "unit": "ml", "tr": "200 ml", "en": "200 ml" } ] },
-      "5": { "time": "fixed", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } },
-      "6": { "time": "fixed" }
-    }
-  },
-  "kiymali-bamya": {
-    "steps": {
-      "1": { "time": "fixed" },
-      "3": { "time": "fixed" },
-      "4": { "time": "fixed", "amounts": [ { "i": 9, "amount": 300, "unit": "ml", "tr": "300 ml", "en": "300 ml" } ], "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } },
-      "5": { "time": "fixed" }
-    }
-  },
-  "kiymali-kereviz": {
-    "steps": {
-      "1": { "time": "fixed" },
-      "3": { "time": "fixed" },
-      "4": { "time": "fixed", "amounts": [ { "i": 8, "amount": 300, "unit": "ml", "tr": "300 ml", "en": "300 ml" } ], "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } },
-      "5": { "time": "fixed" }
-    }
-  },
-  "kiymali-enginar": {
-    "steps": {
-      "0": { "keep": "one-language" },
-      "1": { "amounts": [ { "i": 3, "amount": 2, "unit": "yemek kaşığı", "tr": "2 yemek kaşığı", "en": "2 tablespoons" } ] },
-      "2": { "time": "fixed" },
-      "4": { "time": "fixed", "amounts": [ { "i": 7, "amount": 300, "unit": "ml", "tr": "300 ml", "en": "300 ml" } ], "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } }
-    }
-  },
-  "ciger-sote": {
-    "steps": {
-      "2": { "time": "fixed" },
-      "5": { "time": "fixed", "cue": { "tr": "dışı kızarıp içi hafif pembe kalınca", "en": "browned outside, slightly pink inside" } }
-    }
-  },
-  "bobrek-sote": {
-    "steps": {
-      "1": { "time": "fixed", "keep": "one-language" },
-      "4": { "amounts": [ { "i": 5, "amount": 2, "unit": "yemek kaşığı", "tr": "2 yemek kaşığı", "en": "2 tablespoons" } ] },
-      "5": { "time": "fixed" },
-      "6": { "time": "fixed" },
-      "7": { "time": "fixed", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } }
-    }
-  },
-  "dana-kavurma": {
-    "steps": {
-      "2": { "time": "fixed" },
-      "3": { "time": "fixed" },
-      "4": { "time": "fixed", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } },
-      "5": { "time": "fixed" }
-    }
-  },
-  "firinda-kuzu-but": {
-    "steps": {
-      "2": { "time": "fixed" },
-      "4": { "time": "fixed" },
-      "5": { "time": "mass", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } },
-      "6": { "time": "fixed" },
-      "7": { "time": "fixed" }
-    },
-    "minServings": 4
-  },
-  "kuzu-yahni": {
-    "steps": {
-      "0": { "amounts": [ { "i": 3, "amount": 2, "unit": "yemek kaşığı", "tr": "2 yemek kaşığı", "en": "2 tablespoons" } ] },
-      "2": { "time": "fixed" },
-      "3": { "time": "fixed" },
-      "4": { "time": "fixed" },
-      "5": { "time": "fixed", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } }
-    }
-  },
-  "patatesli-kuzu-firin": {
-    "steps": {
-      "3": { "time": "fixed" },
-      "4": { "time": "fixed" },
-      "6": { "time": "mass", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } },
-      "7": { "time": "fixed" }
-    },
-    "minServings": 4
-  },
-  "begendili-kofte": {
-    "steps": {
-      "0": { "time": "fixed" },
-      "1": { "time": "fixed" },
-      "5": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } }
-    }
+   },
+   "5": {
+    "time": "fixed"
+   }
   }
+ },
+ "peynirli-menemen": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed",
+    "cue": {
+     "tr": "yumurta akı tamamen katılaşınca",
+     "en": "egg whites fully set"
+    }
+   }
+  }
+ },
+ "kiymali-pirasa": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 7,
+      "amount": 300,
+      "unit": "ml",
+      "tr": "300 ml",
+      "en": "300 ml"
+     }
+    ],
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   },
+   "5": {
+    "time": "fixed"
+   }
+  }
+ },
+ "kiymali-lahana": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "amounts": [
+     {
+      "i": 9,
+      "amount": 250,
+      "unit": "ml",
+      "tr": "250 ml",
+      "en": "250 ml"
+     }
+    ]
+   },
+   "5": {
+    "time": "fixed",
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   },
+   "6": {
+    "time": "fixed"
+   }
+  }
+ },
+ "kiymali-karnabahar": {
+  "ingredients": {
+   "5": "pan"
+  },
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 8,
+      "amount": 150,
+      "unit": "ml",
+      "tr": "150 ml",
+      "en": "150 ml"
+     }
+    ]
+   },
+   "5": {
+    "time": "fixed",
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   }
+  }
+ },
+ "kiymali-taze-fasulye": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 8,
+      "amount": 300,
+      "unit": "ml",
+      "tr": "300 ml",
+      "en": "300 ml"
+     }
+    ],
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   },
+   "5": {
+    "time": "fixed"
+   }
+  }
+ },
+ "kiymali-bezelye": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 7,
+      "amount": 200,
+      "unit": "ml",
+      "tr": "200 ml",
+      "en": "200 ml"
+     }
+    ],
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   }
+  }
+ },
+ "kiymali-patlican-yemegi": {
+  "steps": {
+   "1": {
+    "amounts": [
+     {
+      "i": 7,
+      "amount": 2,
+      "unit": "yemek kaşığı",
+      "tr": "2 yemek kaşığı",
+      "en": "2 tablespoons"
+     }
+    ]
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "amounts": [
+     {
+      "i": 9,
+      "amount": 200,
+      "unit": "ml",
+      "tr": "200 ml",
+      "en": "200 ml"
+     }
+    ]
+   },
+   "5": {
+    "time": "fixed",
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   },
+   "6": {
+    "time": "fixed"
+   }
+  }
+ },
+ "kiymali-bamya": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 9,
+      "amount": 300,
+      "unit": "ml",
+      "tr": "300 ml",
+      "en": "300 ml"
+     }
+    ],
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   },
+   "5": {
+    "time": "fixed"
+   }
+  }
+ },
+ "kiymali-kereviz": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 8,
+      "amount": 300,
+      "unit": "ml",
+      "tr": "300 ml",
+      "en": "300 ml"
+     }
+    ],
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   },
+   "5": {
+    "time": "fixed"
+   }
+  }
+ },
+ "kiymali-enginar": {
+  "steps": {
+   "0": {
+    "keep": "per-piece"
+   },
+   "1": {
+    "amounts": [
+     {
+      "i": 3,
+      "amount": 2,
+      "unit": "yemek kaşığı",
+      "tr": "2 yemek kaşığı",
+      "en": "2 tablespoons"
+     }
+    ]
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 7,
+      "amount": 300,
+      "unit": "ml",
+      "tr": "300 ml",
+      "en": "300 ml"
+     }
+    ],
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   }
+  }
+ },
+ "ciger-sote": {
+  "steps": {
+   "2": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed",
+    "cue": {
+     "tr": "dışı kızarıp içi hafif pembe kalınca",
+     "en": "browned outside, slightly pink inside"
+    }
+   }
+  }
+ },
+ "bobrek-sote": {
+  "steps": {
+   "1": {
+    "time": "fixed",
+    "keep": "one-language"
+   },
+   "4": {
+    "amounts": [
+     {
+      "i": 5,
+      "amount": 2,
+      "unit": "yemek kaşığı",
+      "tr": "2 yemek kaşığı",
+      "en": "2 tablespoons"
+     }
+    ]
+   },
+   "5": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "fixed"
+   },
+   "7": {
+    "time": "fixed",
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   }
+  }
+ },
+ "dana-kavurma": {
+  "steps": {
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed",
+    "cue": {
+     "tr": "et çatalla kolayca dağılınca",
+     "en": "meat falls apart with a fork"
+    }
+   },
+   "5": {
+    "time": "fixed"
+   }
+  }
+ },
+ "firinda-kuzu-but": {
+  "steps": {
+   "2": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "mass",
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   },
+   "6": {
+    "time": "fixed"
+   },
+   "7": {
+    "time": "fixed"
+   }
+  },
+  "minServings": 4
+ },
+ "kuzu-yahni": {
+  "steps": {
+   "0": {
+    "amounts": [
+     {
+      "i": 3,
+      "amount": 2,
+      "unit": "yemek kaşığı",
+      "tr": "2 yemek kaşığı",
+      "en": "2 tablespoons"
+     }
+    ]
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed",
+    "cue": {
+     "tr": "et çatalla kolayca dağılınca",
+     "en": "meat falls apart with a fork"
+    }
+   }
+  }
+ },
+ "patatesli-kuzu-firin": {
+  "steps": {
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "mass",
+    "cue": {
+     "tr": "et çatalla kolayca dağılınca",
+     "en": "meat falls apart with a fork"
+    }
+   },
+   "7": {
+    "time": "fixed"
+   }
+  },
+  "minServings": 2
+ },
+ "begendili-kofte": {
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "1": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   }
+  }
+ }
 }

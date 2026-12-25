@@ -1,152 +1,426 @@
 {
  "chili-con-carne": {
   "steps": {
-   "1": { "time": "fixed", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } },
-   "2": { "time": "fixed" },
-   "3": { "time": "fixed" },
-   "5": { "time": "fixed" }
+   "1": {
+    "time": "fixed",
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   }
   }
  },
  "sebzeli-chili": {
   "steps": {
-   "1": { "time": "fixed" },
-   "2": { "time": "fixed" },
-   "3": { "time": "fixed" },
-   "5": { "time": "fixed" }
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   }
   }
  },
  "sloppy-joe": {
   "steps": {
-   "1": { "time": "fixed" },
-   "2": { "time": "fixed", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } },
-   "4": { "time": "fixed" }
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed",
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   },
+   "4": {
+    "time": "fixed"
+   }
   }
  },
  "kofte-ekmek": {
-  "ingredients": { "8": "pan" },
+  "ingredients": {
+   "8": "pan"
+  },
   "steps": {
-   "2": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } },
-   "3": { "time": "fixed" },
-   "4": { "time": "fixed" },
-   "5": { "time": "fixed" }
+   "2": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   }
   }
  },
  "meatloaf": {
   "minServings": 4,
   "steps": {
-   "1": { "time": "fixed" },
-   "2": { "time": "fixed" },
-   "5": { "time": "mass", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } },
-   "6": { "time": "fixed" }
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "mass",
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   },
+   "6": {
+    "time": "fixed"
+   }
   }
  },
  "dana-kaburga-barbeku": {
   "minServings": 4,
   "steps": {
-   "1": { "time": "fixed" },
-   "2": { "time": "mass", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } },
-   "4": { "time": "fixed" }
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "mass",
+    "cue": {
+     "tr": "et çatalla kolayca dağılınca",
+     "en": "meat falls apart with a fork"
+    }
+   },
+   "4": {
+    "time": "fixed"
+   }
   }
  },
  "pulled-beef-sandvic": {
   "minServings": 4,
   "steps": {
-   "2": { "time": "fixed" },
-   "3": { "time": "mass", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } },
-   "5": { "time": "fixed" }
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "mass",
+    "cue": {
+     "tr": "et çatalla kolayca dağılınca",
+     "en": "meat falls apart with a fork"
+    }
+   },
+   "5": {
+    "time": "fixed"
+   }
   }
  },
  "tavuk-pot-pie": {
   "minServings": 4,
   "steps": {
-   "1": { "time": "fixed", "cue": { "tr": "suyu berrak akınca", "en": "juices run clear" } },
-   "2": { "time": "fixed" },
-   "4": { "time": "fixed" },
-   "6": { "time": "mass", "cue": { "tr": "hamur kabarıp altın renk alınca", "en": "pastry risen and golden" } },
-   "7": { "time": "fixed" }
+   "1": {
+    "time": "fixed",
+    "cue": {
+     "tr": "suyu berrak akınca",
+     "en": "juices run clear"
+    }
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "mass",
+    "cue": {
+     "tr": "hamur kabarıp altın renk alınca",
+     "en": "pastry risen and golden"
+    }
+   },
+   "7": {
+    "time": "fixed"
+   }
   }
  },
  "tavuklu-quesadilla": {
-  "ingredients": { "5": "pan" },
+  "ingredients": {
+   "5": "pan"
+  },
   "steps": {
-   "1": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "suyu berrak akınca", "en": "juices run clear" } },
-   "2": { "time": "fixed" },
-   "5": { "time": "batch", "servingsPerBatch": 1, "cue": { "tr": "peynir eriyip altın renk alınca", "en": "cheese melted and golden" } }
+   "1": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "suyu berrak akınca",
+     "en": "juices run clear"
+    }
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "batch",
+    "servingsPerBatch": 1,
+    "cue": {
+     "tr": "peynir eriyip altın renk alınca",
+     "en": "cheese melted and golden"
+    }
+   }
   }
  },
  "tex-mex-tavuk-fajita": {
   "steps": {
-   "0": { "time": "fixed" },
-   "2": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "suyu berrak akınca", "en": "juices run clear" } },
-   "3": { "time": "fixed" }
+   "0": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "suyu berrak akınca",
+     "en": "juices run clear"
+    }
+   },
+   "3": {
+    "time": "fixed"
+   }
   }
  },
  "dana-taco": {
-  "ingredients": { "8": "pan" },
+  "ingredients": {
+   "8": "pan"
+  },
   "steps": {
-   "1": { "time": "fixed" },
-   "2": { "time": "fixed", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } },
-   "3": { "time": "fixed", "amounts": [ { "i": 0, "amount": 150, "unit": "ml", "tr": "150 ml", "en": "150 ml" } ] },
-   "4": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "hafifçe ısınıp yumuşayınca", "en": "warm and pliable" } }
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed",
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   },
+   "3": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 0,
+      "amount": 150,
+      "unit": "ml",
+      "tr": "150 ml",
+      "en": "150 ml"
+     }
+    ]
+   },
+   "4": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "hafifçe ısınıp yumuşayınca",
+     "en": "warm and pliable"
+    }
+   }
   }
  },
  "balik-taco": {
   "steps": {
-   "1": { "amounts": [ { "i": 11, "amount": 1, "unit": "tutam", "tr": "bir tutam", "en": "a pinch" } ], "keep": "one-language" },
-   "2": { "time": "fixed" },
-   "3": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "çatalla kolayca ayrılınca", "en": "flakes easily with a fork" } },
-   "4": { "time": "fixed" }
+   "1": {
+    "amounts": [
+     {
+      "i": 11,
+      "amount": 1,
+      "unit": "tutam",
+      "tr": "bir tutam",
+      "en": "a pinch"
+     }
+    ],
+    "keep": "one-language"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "çatalla kolayca ayrılınca",
+     "en": "flakes easily with a fork"
+    }
+   },
+   "4": {
+    "time": "fixed"
+   }
   }
  },
  "jambalaya": {
   "steps": {
-   "2": { "time": "fixed" },
-   "4": { "time": "fixed" },
-   "5": { "time": "fixed", "cue": { "tr": "karidesler pembeleşip kıvrılınca", "en": "prawns turn pink and curl" } }
+   "2": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed",
+    "cue": {
+     "tr": "karidesler pembeleşip kıvrılınca",
+     "en": "prawns turn pink and curl"
+    }
+   }
   }
  },
  "dolgulu-hindi": {
   "minServings": 4,
   "steps": {
-   "4": { "time": "mass", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } },
-   "5": { "time": "mass", "cue": { "tr": "derisi altın rengi alınca", "en": "skin turns golden" } },
-   "6": { "time": "fixed" },
-   "7": { "time": "fixed" }
+   "4": {
+    "time": "mass",
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   },
+   "5": {
+    "time": "mass",
+    "cue": {
+     "tr": "derisi altın rengi alınca",
+     "en": "skin turns golden"
+    }
+   },
+   "6": {
+    "time": "fixed"
+   },
+   "7": {
+    "time": "fixed"
+   }
   }
  },
  "somon-teriyaki": {
   "steps": {
-   "0": { "time": "fixed", "keep": "one-language" },
-   "4": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "çatalla kolayca ayrılınca", "en": "flakes easily with a fork" } },
-   "5": { "time": "fixed" }
+   "0": {
+    "time": "fixed",
+    "keep": "per-piece"
+   },
+   "4": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "çatalla kolayca ayrılınca",
+     "en": "flakes easily with a fork"
+    }
+   },
+   "5": {
+    "time": "fixed"
+   }
   }
  },
  "karides-scampi": {
   "steps": {
-   "3": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "karidesler pembeleşip kıvrılınca", "en": "prawns turn pink and curl" } },
-   "4": { "time": "fixed" }
+   "3": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "karidesler pembeleşip kıvrılınca",
+     "en": "prawns turn pink and curl"
+    }
+   },
+   "4": {
+    "time": "fixed"
+   }
   }
  },
  "pancake": {
   "steps": {
-   "3": { "time": "fixed" },
-   "4": { "time": "batch", "servingsPerBatch": 1, "cue": { "tr": "üstü kuruyup altı altın renk alınca", "en": "top dry and bottom golden" } }
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "batch",
+    "servingsPerBatch": 1,
+    "cue": {
+     "tr": "üstü kuruyup altı altın renk alınca",
+     "en": "top dry and bottom golden"
+    }
+   }
   }
  },
  "fransiz-tostu": {
-  "ingredients": { "6": "pan" }
+  "ingredients": {
+   "6": "pan"
+  }
  },
  "eggs-benedict": {
   "steps": {
-   "2": { "amounts": [ { "i": 2, "amount": 2, "unit": null, "tr": "2", "en": "2" } ], "keep": "one-language" },
-   "4": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "akı tamamen katılaşınca", "en": "white fully set" } }
+   "2": {
+    "amounts": [
+     {
+      "i": 2,
+      "amount": 2,
+      "unit": null,
+      "tr": "2",
+      "en": "2"
+     }
+    ],
+    "keep": "one-language"
+   },
+   "4": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "akı tamamen katılaşınca",
+     "en": "white fully set"
+    }
+   }
   }
  },
  "hash-brown-ve-yumurta": {
-  "ingredients": { "4": "pan" },
+  "ingredients": {
+   "4": "pan"
+  },
   "steps": {
-   "3": { "time": "batch", "servingsPerBatch": 4, "cue": { "tr": "altı altın renk alınca", "en": "underside golden" } },
-   "4": { "time": "fixed", "cue": { "tr": "akı tamamen katılaşınca", "en": "white fully set" }, "amounts": [ { "i": 2, "amount": 4, "unit": null, "tr": "dört", "en": "four" } ] }
+   "3": {
+    "time": "batch",
+    "servingsPerBatch": 4,
+    "cue": {
+     "tr": "altı altın renk alınca",
+     "en": "underside golden"
+    }
+   },
+   "4": {
+    "time": "fixed",
+    "cue": {
+     "tr": "akı tamamen katılaşınca",
+     "en": "white fully set"
+    },
+    "amounts": [
+     {
+      "i": 2,
+      "amount": 4,
+      "unit": null,
+      "tr": "dört",
+      "en": "four"
+     }
+    ]
+   }
   }
  }
 }

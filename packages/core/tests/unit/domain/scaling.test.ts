@@ -72,6 +72,10 @@ describe("amounts", () => {
     expect(roundAmount(0.25, 1, "yemek kaşığı", "Un")).toEqual({ quantity: 0.75, unit: "çay kaşığı" });
     expect(roundAmount(1000, 500, "g", "Un")).toEqual({ quantity: 1, unit: "kg" });
     expect(roundAmount(67, 200, "g", "Un")).toEqual({ quantity: 65, unit: "g" });
+    // A packet stays whole, unless the recipe labels it `linear` (yeast).
+    expect(roundAmount(0.25, 1, "paket", "Instant maya")).toEqual({ quantity: 1, unit: "paket" });
+    expect(roundAmount(0.25, 1, "paket", "Instant maya", "linear")).toEqual({ quantity: 0.25, unit: "paket" });
+    expect(roundAmount(1.5, 1, "paket", "Instant maya", "linear")).toEqual({ quantity: 1.5, unit: "paket" });
   });
   it("no catalog amount is ever zero, negative, or moves the wrong way", () => {
     for (const r of catalogRecipes)

@@ -1,160 +1,477 @@
 {
  "sebzeli-pilav": {
-  "ingredients": { "5": "linear" },
+  "ingredients": {
+   "5": "linear"
+  },
   "steps": {
-   "1": { "time": "fixed" },
-   "2": { "time": "fixed" },
-   "3": { "time": "fixed" },
-   "4": { "time": "fixed" },
-   "5": { "time": "fixed" }
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   }
   }
  },
  "firik-pilavi": {
   "steps": {
-   "1": { "time": "fixed" },
-   "2": { "time": "fixed" },
-   "3": { "time": "fixed" },
-   "4": { "time": "fixed" },
-   "5": { "time": "fixed" }
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   }
   }
  },
  "arpa-sehriye-pilavi": {
-  "ingredients": { "2": "linear" },
+  "ingredients": {
+   "2": "linear"
+  },
   "steps": {
-   "0": { "time": "fixed" },
-   "2": { "time": "fixed" },
-   "3": { "time": "fixed" }
+   "0": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   }
   }
  },
  "sutlac": {
   "steps": {
-   "0": { "amounts": [ { "i": 0, "amount": 1, "unit": "su bardağı", "tr": "bir su bardağı", "en": "a cup" } ] },
-   "2": { "amounts": [ { "i": 0, "amount": 0.5, "unit": "su bardağı", "tr": "yarım su bardağı", "en": "half a cup" } ] },
-   "3": { "time": "fixed" }
+   "0": {
+    "amounts": [
+     {
+      "i": 0,
+      "amount": 1,
+      "unit": "su bardağı",
+      "tr": "bir su bardağı",
+      "en": "a cup"
+     }
+    ]
+   },
+   "2": {
+    "amounts": [
+     {
+      "i": 0,
+      "amount": 0.5,
+      "unit": "su bardağı",
+      "tr": "yarım su bardağı",
+      "en": "half a cup"
+     }
+    ]
+   },
+   "3": {
+    "time": "fixed"
+   }
+  },
+  "ingredients": {
+   "4": "linear"
   }
  },
  "irmik-helvasi": {
   "steps": {
-   "0": { "amounts": [ { "i": 0, "amount": 1, "unit": "su bardağı", "tr": "bir su bardağı", "en": "a cup" } ] },
-   "3": { "time": "fixed" }
+   "0": {
+    "amounts": [
+     {
+      "i": 0,
+      "amount": 1,
+      "unit": "su bardağı",
+      "tr": "bir su bardağı",
+      "en": "a cup"
+     }
+    ]
+   },
+   "3": {
+    "time": "fixed"
+   }
   }
  },
  "revani": {
-  "ingredients": { "5": "linear", "7": "linear" },
+  "ingredients": {
+   "5": "linear",
+   "7": "linear"
+  },
   "steps": {
-   "0": { "amounts": [
-     { "i": 1, "amount": 2.5, "unit": "su bardağı", "tr": "2,5 su bardağı", "en": "2.5 cups" }
-   ], "keep": "one-language" },
-   "3": { "time": "mass", "cue": { "tr": "batırılan kürdan temiz çıkınca", "en": "a skewer comes out clean" } }
+   "0": {
+    "amounts": [
+     {
+      "i": 1,
+      "amount": 2.5,
+      "unit": "su bardağı",
+      "tr": "2,5 su bardağı",
+      "en": "2.5 cups"
+     }
+    ],
+    "keep": "one-language"
+   },
+   "3": {
+    "time": "mass",
+    "cue": {
+     "tr": "batırılan kürdan temiz çıkınca",
+     "en": "a skewer comes out clean"
+    }
+   }
   },
   "minServings": 4
  },
  "kabak-tatlisi": {
   "steps": {
-   "2": { "time": "fixed" }
+   "2": {
+    "time": "fixed"
+   }
   }
  },
- "muhallebi": {},
+ "muhallebi": {
+  "ingredients": {
+   "4": "linear"
+  }
+ },
  "kadayif": {
   "steps": {
-   "0": { "time": "fixed" },
-   "5": { "time": "mass", "cue": { "tr": "üstü altın sarısı olunca", "en": "golden on top" } },
-   "6": { "time": "fixed" }
+   "0": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "mass",
+    "cue": {
+     "tr": "üstü altın sarısı olunca",
+     "en": "golden on top"
+    }
+   },
+   "6": {
+    "time": "fixed"
+   }
   },
   "minServings": 4
  },
  "kunefe": {
   "steps": {
-   "0": { "time": "fixed" },
-   "3": { "time": "batch", "servingsPerBatch": 4, "cue": { "tr": "alt yüzü altın kahverengi olunca", "en": "base turns golden brown" } },
-   "4": { "time": "batch", "servingsPerBatch": 4, "cue": { "tr": "üst yüzü altın kahverengi olunca", "en": "other side turns golden brown" } }
+   "0": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "batch",
+    "servingsPerBatch": 4,
+    "cue": {
+     "tr": "alt yüzü altın kahverengi olunca",
+     "en": "base turns golden brown"
+    }
+   },
+   "4": {
+    "time": "batch",
+    "servingsPerBatch": 4,
+    "cue": {
+     "tr": "üst yüzü altın kahverengi olunca",
+     "en": "other side turns golden brown"
+    }
+   }
   }
  },
  "sekerpare": {
   "steps": {
-   "0": { "time": "fixed" },
-   "1": { "time": "fixed" },
-   "3": { "time": "fixed" },
-   "5": { "time": "fixed", "cue": { "tr": "kenarları altın sarısı olunca", "en": "golden around the edges" } },
-   "6": { "time": "fixed" }
+   "0": {
+    "time": "fixed"
+   },
+   "1": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed",
+    "cue": {
+     "tr": "kenarları altın sarısı olunca",
+     "en": "golden around the edges"
+    }
+   },
+   "6": {
+    "time": "fixed"
+   }
   }
  },
  "tulumba-tatlisi": {
   "steps": {
-   "0": { "time": "fixed", "amounts": [ { "i": 7, "amount": 500, "unit": "ml", "tr": "500 ml", "en": "500 ml" } ] },
-   "1": { "keep": "one-language" },
-   "4": { "time": "batch", "servingsPerBatch": 4, "cue": { "tr": "iki yüzü de altın kahverengi olunca", "en": "golden brown on both sides" } },
-   "5": { "time": "fixed" }
+   "0": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 7,
+      "amount": 500,
+      "unit": "ml",
+      "tr": "500 ml",
+      "en": "500 ml"
+     }
+    ]
+   },
+   "1": {
+    "keep": "one-language"
+   },
+   "4": {
+    "time": "batch",
+    "servingsPerBatch": 4,
+    "cue": {
+     "tr": "iki yüzü de altın kahverengi olunca",
+     "en": "golden brown on both sides"
+    }
+   },
+   "5": {
+    "time": "fixed"
+   }
   }
  },
  "lokma": {
   "steps": {
-   "1": { "time": "fixed" },
-   "2": { "time": "fixed" },
-   "4": { "time": "batch", "servingsPerBatch": 4, "cue": { "tr": "yüzeye çıkıp altın sarısı olunca", "en": "floats up and turns golden" } },
-   "5": { "time": "fixed" }
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "batch",
+    "servingsPerBatch": 4,
+    "cue": {
+     "tr": "yüzeye çıkıp altın sarısı olunca",
+     "en": "floats up and turns golden"
+    }
+   },
+   "5": {
+    "time": "fixed"
+   }
+  },
+  "ingredients": {
+   "1": "linear"
   }
  },
  "kazandibi": {
   "steps": {
-   "0": { "amounts": [ { "i": 0, "amount": 150, "unit": "ml", "tr": "150 ml", "en": "150 ml" } ] },
-   "1": { "time": "fixed", "amounts": [ { "i": 1, "amount": 100, "unit": "g", "tr": "100 g", "en": "100 g" } ] },
-   "3": { "amounts": [
-     { "i": 1, "amount": 100, "unit": "g", "tr": "100 g", "en": "100 g" },
-     { "i": 5, "amount": 50, "unit": "ml", "tr": "50 ml", "en": "50 ml" }
-   ] },
-   "4": { "time": "fixed" },
-   "5": { "time": "fixed" }
+   "0": {
+    "amounts": [
+     {
+      "i": 0,
+      "amount": 150,
+      "unit": "ml",
+      "tr": "150 ml",
+      "en": "150 ml"
+     }
+    ]
+   },
+   "1": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 1,
+      "amount": 100,
+      "unit": "g",
+      "tr": "100 g",
+      "en": "100 g"
+     }
+    ]
+   },
+   "3": {
+    "amounts": [
+     {
+      "i": 1,
+      "amount": 100,
+      "unit": "g",
+      "tr": "100 g",
+      "en": "100 g"
+     },
+     {
+      "i": 5,
+      "amount": 50,
+      "unit": "ml",
+      "tr": "50 ml",
+      "en": "50 ml"
+     }
+    ]
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   }
+  },
+  "ingredients": {
+   "4": "linear"
   }
  },
  "keskul": {
   "steps": {
-   "0": { "time": "fixed" },
-   "1": { "amounts": [ { "i": 0, "amount": 150, "unit": "ml", "tr": "150 ml", "en": "150 ml" } ] },
-   "2": { "amounts": [ { "i": 0, "amount": 850, "unit": "ml", "tr": "850 ml", "en": "850 ml" } ] },
-   "3": { "time": "fixed" },
-   "5": { "time": "fixed" }
+   "0": {
+    "time": "fixed"
+   },
+   "1": {
+    "amounts": [
+     {
+      "i": 0,
+      "amount": 150,
+      "unit": "ml",
+      "tr": "150 ml",
+      "en": "150 ml"
+     }
+    ]
+   },
+   "2": {
+    "amounts": [
+     {
+      "i": 0,
+      "amount": 850,
+      "unit": "ml",
+      "tr": "850 ml",
+      "en": "850 ml"
+     }
+    ]
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   }
   }
  },
  "supangle": {
   "steps": {
-   "0": { "amounts": [ { "i": 0, "amount": 150, "unit": "ml", "tr": "150 ml", "en": "150 ml" } ] },
-   "2": { "time": "fixed" },
-   "4": { "time": "fixed" }
+   "0": {
+    "amounts": [
+     {
+      "i": 0,
+      "amount": 150,
+      "unit": "ml",
+      "tr": "150 ml",
+      "en": "150 ml"
+     }
+    ]
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   }
+  },
+  "ingredients": {
+   "5": "linear"
   }
  },
  "asure": {
   "steps": {
-   "0": { "time": "fixed" },
-   "1": { "time": "fixed" },
-   "2": { "time": "fixed" },
-   "3": { "time": "fixed" },
-   "4": { "time": "fixed" }
+   "0": {
+    "time": "fixed"
+   },
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   }
   }
  },
  "gullac": {
   "steps": {
-   "0": { "amounts": [ { "i": 1, "amount": 150, "unit": "ml", "tr": "150 ml", "en": "150 ml" } ] },
-   "1": { "time": "fixed" },
-   "5": { "time": "fixed" }
+   "0": {
+    "amounts": [
+     {
+      "i": 1,
+      "amount": 150,
+      "unit": "ml",
+      "tr": "150 ml",
+      "en": "150 ml"
+     }
+    ]
+   },
+   "1": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   }
   }
  },
  "zerde": {
   "steps": {
-   "1": { "keep": "one-language" },
-   "2": { "time": "fixed" },
-   "3": { "time": "fixed" },
-   "6": { "time": "fixed" }
+   "1": {
+    "keep": "per-piece"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "fixed"
+   }
   }
  },
  "firin-sutlac": {
   "steps": {
-   "0": { "time": "fixed", "amounts": [ { "i": 1, "amount": 300, "unit": "ml", "tr": "300 ml", "en": "300 ml" } ] },
-   "1": { "amounts": [ { "i": 2, "amount": 100, "unit": "ml", "tr": "100 ml", "en": "100 ml" } ] },
-   "2": { "time": "fixed" },
-   "5": { "time": "mass", "cue": { "tr": "üstü altın kahverengi olunca", "en": "golden brown on top" } },
-   "6": { "time": "fixed" }
+   "0": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 1,
+      "amount": 300,
+      "unit": "ml",
+      "tr": "300 ml",
+      "en": "300 ml"
+     }
+    ]
+   },
+   "1": {
+    "amounts": [
+     {
+      "i": 2,
+      "amount": 100,
+      "unit": "ml",
+      "tr": "100 ml",
+      "en": "100 ml"
+     }
+    ]
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "mass",
+    "cue": {
+     "tr": "üstü altın kahverengi olunca",
+     "en": "golden brown on top"
+    }
+   },
+   "6": {
+    "time": "fixed"
+   }
   },
-  "minServings": 4
+  "minServings": 2
  }
 }

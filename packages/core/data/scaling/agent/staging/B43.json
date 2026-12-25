@@ -1,150 +1,414 @@
 {
  "samosa": {
   "steps": {
-   "0": { "time": "fixed", "amounts": [ { "i": 2, "amount": 3, "unit": "yemek kaşığı", "tr": "3 yemek kaşığı", "en": "3 tablespoons" } ] },
-   "2": { "time": "fixed" },
-   "3": { "time": "fixed" },
-   "5": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "iki yüzü de altın rengi olunca", "en": "golden on both sides" } }
+   "0": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 2,
+      "amount": 3,
+      "unit": "yemek kaşığı",
+      "tr": "3 yemek kaşığı",
+      "en": "3 tablespoons"
+     }
+    ]
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "iki yüzü de altın rengi olunca",
+     "en": "golden on both sides"
+    }
+   }
   }
  },
  "pakora": {
   "steps": {
-   "1": { "time": "fixed" },
-   "5": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "altın rengi olunca", "en": "golden and crisp" } }
+   "1": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "altın rengi olunca",
+     "en": "golden and crisp"
+    }
+   }
   }
  },
  "sogan-bhaji": {
   "steps": {
-   "0": { "time": "fixed" },
-   "4": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "altın rengi ve çıtır olunca", "en": "golden and crisp" } }
+   "0": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "altın rengi ve çıtır olunca",
+     "en": "golden and crisp"
+    }
+   }
   }
  },
  "naan": {
-  "ingredients": { "6": "linear" },
+  "ingredients": {
+   "6": "linear"
+  },
   "steps": {
-   "1": { "time": "fixed" },
-   "2": { "time": "fixed" },
-   "5": { "time": "batch", "servingsPerBatch": 1, "cue": { "tr": "kabarcıklar çıkıp altları kızarınca", "en": "bubbles form and bases brown" } }
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "batch",
+    "servingsPerBatch": 1,
+    "cue": {
+     "tr": "kabarcıklar çıkıp altları kızarınca",
+     "en": "bubbles form and bases brown"
+    }
+   }
   }
  },
  "sarimsakli-naan": {
-  "ingredients": { "6": "linear" },
+  "ingredients": {
+   "6": "linear"
+  },
   "steps": {
-   "1": { "time": "fixed" },
-   "2": { "time": "fixed" },
-   "5": { "time": "batch", "servingsPerBatch": 1, "cue": { "tr": "kabarcıklar çıkıp altları kızarınca", "en": "bubbles form and bases brown" } }
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "batch",
+    "servingsPerBatch": 1,
+    "cue": {
+     "tr": "kabarcıklar çıkıp altları kızarınca",
+     "en": "bubbles form and bases brown"
+    }
+   }
   }
  },
  "paratha": {
   "steps": {
-   "0": { "time": "fixed", "amounts": [ { "i": 2, "amount": 2, "unit": "yemek kaşığı", "tr": "iki yemek kaşığı", "en": "two tablespoons" } ] },
-   "1": { "time": "fixed" },
-   "4": { "time": "batch", "servingsPerBatch": 1, "cue": { "tr": "yüzeyinde kabarcıklar oluşunca", "en": "bubbles appear on the surface" } },
-   "5": { "time": "batch", "servingsPerBatch": 1, "cue": { "tr": "altları ve kenarları kızarınca", "en": "bases and edges golden" } }
+   "0": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 2,
+      "amount": 2,
+      "unit": "yemek kaşığı",
+      "tr": "iki yemek kaşığı",
+      "en": "two tablespoons"
+     }
+    ]
+   },
+   "1": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "batch",
+    "servingsPerBatch": 1,
+    "cue": {
+     "tr": "yüzeyinde kabarcıklar oluşunca",
+     "en": "bubbles appear on the surface"
+    }
+   },
+   "5": {
+    "time": "batch",
+    "servingsPerBatch": 1,
+    "cue": {
+     "tr": "altları ve kenarları kızarınca",
+     "en": "bases and edges golden"
+    }
+   }
   }
  },
  "aloo-paratha": {
   "steps": {
-   "0": { "time": "fixed", "amounts": [ { "i": 2, "amount": 2, "unit": "yemek kaşığı", "tr": "iki yemek kaşığı", "en": "two tablespoons" } ] },
-   "2": { "time": "fixed" },
-   "6": { "time": "batch", "servingsPerBatch": 1, "cue": { "tr": "iki yüzü de altın rengi olunca", "en": "golden on both sides" }, "keep": "one-language" }
+   "0": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 2,
+      "amount": 2,
+      "unit": "yemek kaşığı",
+      "tr": "iki yemek kaşığı",
+      "en": "two tablespoons"
+     }
+    ]
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "batch",
+    "servingsPerBatch": 1,
+    "cue": {
+     "tr": "iki yüzü de altın rengi olunca",
+     "en": "golden on both sides"
+    },
+    "keep": "per-piece"
+   }
   }
  },
  "jeera-rice": {
   "steps": {
-   "0": { "time": "fixed" },
-   "2": { "time": "fixed", "amounts": [ { "i": 7, "amount": 550, "unit": "ml", "tr": "550 ml", "en": "550 ml" } ] },
-   "3": { "time": "fixed" },
-   "4": { "time": "fixed" }
+   "0": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 7,
+      "amount": 550,
+      "unit": "ml",
+      "tr": "550 ml",
+      "en": "550 ml"
+     }
+    ]
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   }
   }
  },
  "raita": {
   "steps": {
-   "4": { "time": "fixed" }
+   "4": {
+    "time": "fixed"
+   }
   }
  },
  "bhindi-masala": {
   "steps": {
-   "1": { "time": "fixed" },
-   "2": { "time": "fixed" },
-   "3": { "time": "fixed" },
-   "4": { "time": "fixed" },
-   "5": { "time": "fixed" }
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   }
   }
  },
  "gulab-jamun": {
   "steps": {
-   "2": { "time": "fixed" },
-   "3": { "time": "fixed" },
-   "4": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "altın kahverengi olunca", "en": "golden brown all over" } },
-   "6": { "time": "fixed" }
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "altın kahverengi olunca",
+     "en": "golden brown all over"
+    }
+   },
+   "6": {
+    "time": "fixed"
+   }
   }
  },
  "kheer": {
   "steps": {
-   "0": { "time": "fixed" },
-   "2": { "time": "fixed" },
-   "3": { "time": "fixed" },
-   "4": { "time": "fixed" }
+   "0": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   }
   }
  },
  "gajar-halwa": {
   "steps": {
-   "1": { "time": "fixed" },
-   "2": { "time": "fixed" },
-   "3": { "time": "fixed" }
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   }
   }
  },
  "kulfi": {
   "steps": {
-   "1": { "time": "fixed" },
-   "2": { "time": "fixed" },
-   "3": { "time": "fixed" },
-   "5": { "time": "fixed" },
-   "6": { "time": "fixed" }
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "fixed"
+   }
   }
  },
  "klasik-hamburger": {
   "steps": {
-   "0": { "time": "fixed", "amounts": [ { "i": 1, "amount": 1, "unit": "çay kaşığı", "tr": "1 çay kaşığı", "en": "a teaspoon" } ], "keep": "one-language" },
-   "1": { "time": "fixed" },
-   "2": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } },
-   "3": { "time": "fixed", "keep": "per-piece" }
+   "0": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 1,
+      "amount": 1,
+      "unit": "çay kaşığı",
+      "tr": "1 çay kaşığı",
+      "en": "a teaspoon"
+     }
+    ],
+    "keep": "one-language"
+   },
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   },
+   "3": {
+    "time": "fixed",
+    "keep": "per-piece"
+   }
   }
  },
  "tavuk-burger": {
-  "ingredients": { "7": "pan" },
+  "ingredients": {
+   "7": "pan"
+  },
   "steps": {
-   "1": { "time": "fixed" },
-   "3": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } }
+   "1": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   }
   }
  },
  "barbeku-soslu-tavuk-kanat": {
-  "ingredients": { "5": "linear" },
+  "ingredients": {
+   "5": "linear"
+  },
   "steps": {
-   "2": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } },
-   "3": { "time": "fixed" },
-   "4": { "time": "fixed" }
+   "2": {
+    "time": "fixed",
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   }
   }
  },
  "buffalo-kanat": {
   "steps": {
-   "2": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } },
-   "3": { "time": "fixed" }
+   "2": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   },
+   "3": {
+    "time": "fixed"
+   }
   }
  },
  "kizarmis-tavuk": {
   "steps": {
-   "0": { "time": "fixed", "amounts": [ { "i": 3, "amount": 1, "unit": "çay kaşığı", "tr": "1 çay kaşığı", "en": "one teaspoon" } ] },
-   "2": { "time": "fixed" },
-   "3": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } }
+   "0": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 3,
+      "amount": 1,
+      "unit": "çay kaşığı",
+      "tr": "1 çay kaşığı",
+      "en": "one teaspoon"
+     }
+    ]
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   }
   }
  },
  "mac-and-cheese": {
-  "minServings": 4,
+  "minServings": 2,
   "steps": {
-   "1": { "time": "fixed" },
-   "5": { "time": "mass", "cue": { "tr": "üstü altın rengi olunca", "en": "golden on top" } }
+   "1": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "mass",
+    "cue": {
+     "tr": "üstü altın rengi olunca",
+     "en": "golden on top"
+    }
+   }
   }
  }
 }

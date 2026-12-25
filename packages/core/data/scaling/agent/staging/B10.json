@@ -10,6 +10,9 @@
    "5": {
     "time": "fixed"
    }
+  },
+  "ingredients": {
+   "2": "linear"
   }
  },
  "kayseri-mantisi": {
@@ -103,7 +106,7 @@
     }
    }
   },
-  "minServings": 4
+  "minServings": 2
  },
  "kiymali-gozleme": {
   "ingredients": {
@@ -148,7 +151,7 @@
     "time": "fixed"
    },
    "3": {
-    "keep": "one-language"
+    "keep": "per-piece"
    }
   }
  },

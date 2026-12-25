@@ -59,4 +59,6 @@ Use `"keep"` instead when nothing can be pointed at:
 - `"one-language"`: only one of the two texts states the amount, or it is not an amount of a listed ingredient.
 
 ## 5. minServings: only when a smaller one makes no sense
-One cake, tart, lasagne, moussaka or gratin, tray of börek, baklava, loaf, whole chicken or joint, a pudding baked in one dish: 4 (or the recipe's servings if fewer). Never more than the recipe serves. Soups, stews, pasta, köfte, salads, fried things: leave out.
+
+Oven dishes that work in a smaller dish (karnıyarık, musakka, güveç, gratin, cottage pie): 2, not 4. Yeast or baking powder in packets: ingredient type `linear`.
+One cake, tart, lasagne, tray of börek, baklava, loaf, whole chicken or joint, a pudding baked in one dish: 4 (or the recipe's servings if fewer). Never more than the recipe serves. Soups, stews, pasta, köfte, salads, fried things: leave out.
