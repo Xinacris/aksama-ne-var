@@ -1,0 +1,123 @@
+{
+ "semizotu-salatasi": {
+  "steps": {
+   "3": { "time": "fixed" }
+  }
+ },
+ "mor-lahana-salatasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "beyaz-lahana-salatasi": {
+  "steps": {
+   "4": { "time": "fixed" }
+  }
+ },
+ "havuc-salatasi": {
+  "steps": {
+   "4": { "time": "fixed" }
+  }
+ },
+ "pancar-salatasi": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "3": { "time": "fixed" }
+  }
+ },
+ "kereviz-salatasi": {
+  "steps": {
+   "1": { "time": "fixed" }
+  }
+ },
+ "kozlenmis-biber-salatasi": {
+  "steps": {
+   "4": { "time": "fixed" }
+  }
+ },
+ "koz-patlican-ve-biber-salatasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" }
+  }
+ },
+ "babagannus": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "humus": {
+  "steps": {
+   "2": { "time": "fixed", "keep": "one-language" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "fava": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": {
+    "time": "fixed",
+    "amounts": [ { "i": 4, "amount": 800, "unit": "ml", "tr": "800 ml", "en": "800 ml" } ]
+   }
+  }
+ },
+ "muhammara": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "5": { "time": "fixed" }
+  }
+ },
+ "atom": {
+  "steps": {
+   "2": { "time": "fixed" }
+  }
+ },
+ "tarator": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "amounts": [ { "i": 5, "amount": 150, "unit": "ml", "tr": "150 ml", "en": "150 ml" } ] },
+   "4": { "time": "fixed" }
+  }
+ },
+ "borulce-salatasi": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "5": { "time": "fixed" }
+  }
+ },
+ "nohut-salatasi": {
+  "steps": {
+   "2": { "time": "fixed" },
+   "5": { "time": "fixed" }
+  }
+ },
+ "yesil-mercimek-salatasi": {
+  "steps": {
+   "0": { "amounts": [ { "i": 1, "amount": 750, "unit": "ml", "tr": "750 ml", "en": "750 ml" } ] },
+   "1": { "time": "fixed" },
+   "5": { "time": "fixed" }
+  }
+ },
+ "barbunya-salatasi": {
+  "steps": {
+   "1": { "amounts": [ { "i": 1, "amount": 1, "unit": "l", "tr": "1 litre", "en": "1 litre" } ] },
+   "2": { "time": "fixed" },
+   "5": { "time": "fixed" }
+  }
+ },
+ "bulgur-salatasi": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "6": { "time": "fixed" }
+  }
+ },
+ "kuskus-salatasi": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "6": { "time": "fixed" }
+  }
+ }
+}
