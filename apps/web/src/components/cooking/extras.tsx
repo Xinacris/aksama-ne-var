@@ -1,7 +1,7 @@
 "use client";
 
 import { listJoin, t as tr } from "@anv/core/i18n";
-import { useEffect, useRef, useState, type FormEvent } from "react";
+import { useEffect, useLayoutEffect, useRef, useState, type FormEvent } from "react";
 import type { CookingSession, CookingTimer, Recipe } from "@anv/core/data/models";
 import { addTimerTime, isPaused, newTimer, otherTimers, pauseTimer, remainingSeconds, restartTimer, resumeTimer, stepTimerSlots, timerStepLabel, type CookTarget, type TimerSlot } from "@anv/core/domain/cooking";
 import { dismissDue, dueTimers, initialAlarm, silenceAlarm, stepAlarm, type AlarmState } from "@anv/core/domain/timerAlarm";
@@ -263,7 +263,7 @@ function FinishScreen({ session, target }: { session: CookingSession; target: Co
   const [item, setItem] = useState("");
   const [added, setAdded] = useState<string[]>([]);
   const headRef = useRef<HTMLHeadingElement>(null);
-  useEffect(() => headRef.current?.focus(), []);
+  useLayoutEffect(() => headRef.current?.focus(), []);
   const byId = new Map(recipes.map((r) => [r.id, r]));
   const ev =
     target.kind === "menu" && household

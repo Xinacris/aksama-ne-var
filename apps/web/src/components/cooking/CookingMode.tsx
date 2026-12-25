@@ -2,7 +2,7 @@
 
 import { t as tr } from "@anv/core/i18n";
 import Link from "next/link";
-import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import type { CookingSession, Recipe } from "@anv/core/data/models";
 import { dishesToCook, mergedIngredients, missingForCooking, moveStep, overallProgress, parseCookTarget, stepOf, type CookTarget } from "@anv/core/domain/cooking";
 import { beforeCooking, cookingPortions } from "@anv/core/domain/cookingView";
@@ -146,7 +146,8 @@ function PrepScreen({ session, target }: { session: CookingSession; target: Cook
   const missing = beforeCooking(missingForCooking({ recipes, rows, pantry: state.pantry, tasks: state.prepTasks, target, today: state.today }), extra, rows, state.pantry);
   const [headsUp] = useState(missing.count > 0);
   const headRef = useRef<HTMLHeadingElement>(null);
-  useEffect(() => headRef.current?.focus(), []);
+  // Layout effect: the heading has the focus as soon as it is on the screen, not a moment later.
+  useLayoutEffect(() => headRef.current?.focus(), []);
   const question = tr("portions.ask");
 
   return (
