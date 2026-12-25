@@ -119,47 +119,57 @@ Spec: PROMPT-v3.8.md (local only). How it works: `docs/VIDEO-IMPORT.md`. Everyth
 - [x] Phase 2 `video-import`: order, cache, credits, limits, budget, cost, switches, callbacks, panel.
   Merged `449b4a7`, live, `/api/import/options` answers all false. Migration applied after the backup `pre-video-20261226.dump`; `video_import_scenarios.sql` 32/32 on the live database. Two requests at once checked on a real Postgres 17.12: 20 at once with one credit give one.
 - [x] Phase 3 `video-import-screens`: phone flow and web note, behind the switches. Looked at on the Android emulator with temporary stand-ins (never committed). Two tests that had nothing to do with this fell once and not again: the board's keyboard test (now waits for each announcement) and `cooking.test.tsx` › Başlamadan önce (once in 9 full runs, cause not found).
-- [ ] Phase 4 `monetization/native`: AdMob and purchases. Pushed, **not merged**.
-- [ ] Phase 5 quality test: needs a paid Gemini key.
+  Merged `942adc4`, live, switches off.
+- [x] Phase 4 `monetization/native` (`6c12dc4`): AdMob 17.6.1 and RevenueCat 11.1.1. All checks green, pushed, **not merged**. Android debug build made with both libraries; Google's test ad played in the emulator, the reward arrived, and after a stand-in server confirmed it the recipe opened. Never built for iOS. Set-up guide: `docs/MONETIZATION.md` on that branch.
+- [x] Phase 5 quality test: **skipped**, there is no paid Gemini key. Two single calls were made with the local free key: an invented caption with hidden orders in it (ignored by the model), and one public YouTube video to see that the request is accepted (14,555 tokens in, 104 out, $0.0038 at list price, no recipe in the video).
 
 ## In progress
 
-- Round 3.8, see the plan above.
+- Nothing. Round 3.8 is finished; `monetization/native` waits for the owner (below).
 
 ## Sabah notu
 
-Dört iş de bitti, `main`'e birleşti ve yayında.
+Videodan tarif özelliği hazır ve `main`'de, ama kapalı. Üç anahtar da kapalı olduğu için kullanıcılar açısından hiçbir şey değişmedi. Reklam ve abonelik kitaplıkları ayrı dalda bekliyor.
 
-**Şu an çalışanlar**
+**Neler hazır**
 
-| İş | Merge |
+| İş | Nerede |
 |---|---|
-| 1. Kişi sayısına göre tarif, ev büyüklüğü, misafir, yalnız yaşayan | `6abbb67` |
-| 2. Mobil tasarım kontrolü (#11–#23 kapandı), `docs/APP-STORE.md` | `c410b80` |
-| 3. Sadece sana açık yönetim paneli | `562a85f` |
-| 4. 1.000 tarifin etiketleri | `81bec6c` |
+| Sunucu: önce hazır tarif, sonra açıklama, en son video. Haklar, sınırlar, günlük bütçe, maliyet kaydı, panel | `main`, `449b4a7`, yayında |
+| Telefon ekranları ve web'deki kısa not | `main`, `942adc4`, yayında |
+| Gerçek reklam (AdMob) ve abonelik (RevenueCat), yeni gizlilik metni, kullanım koşulları | `monetization/native`, `6c12dc4`, bütün kontroller yeşil, birleştirilmedi |
 
-**Veritabanı: B durumu.** Kendi Supabase'in yayında, ama uygulama verileri hâlâ cihazda duruyor. Panel için bunun anlamı: gelir-gider, tarif önerileri ve kataloğa eklediklerin veritabanında ve çalışıyor. Öneriler sadece izin veren kullanıcılardan gelir; eskiden kaydedilmiş tarifler kendiliğinden panele düşmez. App Store ve Google Play gelirleri bağlı değil, elle girilir. Bekleyen migration yok.
+Canlı veritabanına yeni tablolar eklendi. Öncesinde yedek alındı: sunucuda `/var/backups/aksama-ne-var/pre-video-20261226.dump`. Coolify'a `IMPORT_DB_TOKEN` eklendi, kopyası `.secrets/self-host.env` içinde.
 
-**Etiketler:** 1.000 etiketli, varsayılanda kalan 0. 50 grup, Haiku alt ajanları toplam 4,41 milyon token kullandı. Pilot 20 tarifi ve rastgele 30 tarifi (1 ve 6 kişilik) okudum. Hepsini tek tek okumadım; kuralları denetleyici 1, 2, 4, 6, 8 ve 12 kişi için kontrol ediyor.
+**Maliyet ve başabaş noktası**
 
-**Gerçekten denenenler**
-- Web: tarayıcıda telefon ve masaüstü genişliğinde. Canlı sitede iki tarif açılıp kişi sayısı değiştirildi.
-- Android: emülatörde üç ekran boyutu, açık/koyu, Türkçe/İngilizce.
-- Panel: yerelde, sahte veritabanıyla baştan sona. Canlıda erişim kuralları denendi (27/27) ve yabancıya 404 döndüğü görüldü.
+Kalite testi yapılmadı, çünkü ücretli Gemini anahtarı yok. Bu yüzden gerçek bir ortalama maliyet de yok. Eldeki tek ölçüm, içinde tarif olmayan tek bir YouTube videosu: liste fiyatıyla 0,0038 dolar. Tam bir tarif yazdırınca bunun yaklaşık 0,005 dolar olmasını bekliyorum.
+
+50 TL'den %20 KDV ve %15 mağaza payı çıkınca sana yaklaşık 35,4 TL kalır (25 Aralık kuruyla 0,69 dolar).
+
+| Video başına | Abone ayda kaç videoda zarara geçer |
+|---|---|
+| 0,005 dolar (tahmin) | yaklaşık 135 |
+| 0,0134 dolar (3 dakikalık videoda en fazla) | yaklaşık 51 |
+
+Yani 100 videoluk sınırda beklenen durumda kâr kalır, en kötü durumda kalmaz. Açmadan önce kalite testini yapıp sınırı panelden ayarla. Mağaza payı %30 olursa sana kalan 29,2 TL'ye iner.
 
 **Denenmeyenler**
-- iOS hiç ekranda görülmedi, sadece paket çıktısı alındı. Gerçek telefonda da deneme yok.
-- Canlı panele gerçek hesapla giriş: hesabı sen oluşturacaksın.
-- Telefondaki öneri izni penceresi ve ayarı: sadece otomatik testte.
+- iOS'ta hiç derlenmedi ve görülmedi.
+- Gerçek satın alma, iade ve geri yükleme: mağaza hesabı ister. Sunucu tarafı örnek mesajlarla denendi.
+- AdMob'un gerçek onay mesajı: Google'ın test reklamları bu mesajı göndermiyor. Kendi reklam birimin gerekiyor.
+- Videodan çıkan tariflerin doğruluğu.
+- `cooking.test.tsx` içindeki bir test bir kez düştü, sonraki koşuların hiçbirinde tekrarlamadı. Nedenini bulamadım.
+
+**Hesapsız kullanımın sınırları:** Uygulamada giriş olmadığı için haklar, telefondaki rastgele bir numaraya bağlı. Uygulama silinirse kullanılmamış reklam hakları kaybolur. Abonelik "Satın alımları geri yükle" ile geri gelir ve aynı anda tek telefonda çalışır.
 
 **Senin yapman gerekenler**
-1. Panel hesabını oluştur: proje klasöründe `node scripts/create-owner.mjs`. E-posta ve en az 12 karakterlik şifre sorar.
-2. Panele gir: gizli giriş adresi `.secrets/self-host.env` içinde, `ADMIN_LOGIN_URL` satırında. Adresi kimseyle paylaşma.
-3. ~~Ciğer kavurma tarifi~~: düzeltildi (25 Aralık). Kararsız kalınan tarifler `docs/DECISIONS.md` › "Food safety" altında.
-4. Apple Developer üyeliği (yıllık ücretli): https://developer.apple.com/programs/enroll/ ve Google Play Console (tek seferlik ücret): https://play.google.com/console/signup
-5. Uygulama kimliğini onayla: iOS ve Android'de `tr.mustafalieren.aksamanevar`. İlk mağaza yüklemesinden sonra değişmez. Eski APK'nın yanına ayrı uygulama olarak kurulur, eski uygulamadaki veriler taşınmaz.
-6. EAS girişi ve ilk derleme:
+
+Ocak çıkışı için (video özelliğinden bağımsız):
+1. Panel hesabını oluştur: `node scripts/create-owner.mjs`. Giriş adresi `.secrets/self-host.env` içinde, `ADMIN_LOGIN_URL` satırında. Anahtarları açmak için de bu hesap gerekli.
+2. Apple Developer üyeliği (yıllık ücretli): https://developer.apple.com/programs/enroll/ ve Google Play Console (tek seferlik ücret): https://play.google.com/console/signup
+3. Uygulama kimliğini onayla: `tr.mustafalieren.aksamanevar`. İlk mağaza yüklemesinden sonra değişmez.
+4. EAS girişi ve ilk derleme:
    ```bash
    cd apps/mobile
    npx eas-cli@latest login
@@ -168,9 +178,26 @@ Dört iş de bitti, `main`'e birleşti ve yayında.
    npx eas-cli@latest build -p ios --profile production
    ```
    `init` proje kimliğini `app.json`'a yazar; onu commit'le.
-7. Coolify'da derleme değişkeni olarak `NEXT_PUBLIC_SUPPORT_EMAIL` ekle. O zamana kadar destek sayfası GitHub'a yönlendiriyor.
-8. Gizlilik metnini oku, sorumlu kişi ya da şirket adını ekle (KVKK). Metni avukat yazmadı.
-9. Gerçek iPhone'da `docs/APP-STORE.md` listesini dene, sonra TestFlight.
-10. Mağaza sayfası: ad, açıklama, anahtar kelimeler, yaş sınırı, gizlilik yanıtları, 6,9" iPhone ekran görüntüleri.
+5. Coolify'da derleme değişkeni olarak `NEXT_PUBLIC_SUPPORT_EMAIL` ekle.
+6. Gizlilik metnini oku, sorumlu kişi ya da şirket adını ekle (KVKK). Metni avukat yazmadı.
+7. `docs/DECISIONS.md` › "Food safety" altındaki kararsız kalınan tariflere bak.
+8. Gerçek iPhone'da `docs/APP-STORE.md` listesini dene, TestFlight'a yükle, mağaza sayfasını hazırla.
 
-**Bilgin olsun:** Sunucudaki 23 ve 24 Aralık veritabanı yedekleri boş, çünkü o günlerde veritabanı kapalıydı. 25 Aralık yedeği sorunsuz alındı. Boş `.tmp` dosyalarına dokunmadım. Disk %62 dolu.
+Videodan tarifi açmak için, bu sırayla. Ayrıntılar `monetization/native` dalında `docs/MONETIZATION.md` içinde:
+
+9. YouTube anahtarı al: https://console.cloud.google.com/apis/library/youtube.googleapis.com. Faturalı bir projeden Gemini anahtarı al: https://aistudio.google.com/apikey. Coolify'a `YOUTUBE_API_KEY` ve `GEMINI_PAID_API_KEY` olarak ekle. `YOUTUBE_API_KEY` bugünkü ücretsiz içe aktarmayı da iyileştirir: şu an YouTube'dan yalnızca başlık geliyor.
+10. Kalite testini iste: ücretli anahtar gelince 10 videoyla ölçerim (en fazla 0,50 dolar).
+11. AdMob hesabı aç (https://admob.google.com), iki uygulama ve iki ödüllü reklam birimi oluştur. "IDFA message" oluşturma.
+12. App Store Connect'te ücretli uygulama sözleşmesini, banka ve vergi formlarını tamamla. İki mağazada da aylık abonelik ürününü oluştur. %15 pay için başvur: https://developer.apple.com/app-store/small-business-program/
+13. RevenueCat hesabı aç (https://app.revenuecat.com), ürünleri ve webhook'u bağla. Kalan üç değişkeni Coolify'a ekle: `ADMOB_REWARDED_AD_UNITS`, `REVENUECAT_WEBHOOK_SECRET`, `SUBSCRIPTION_PRODUCT_IDS`.
+14. Yeni gizlilik metnini ve kullanım koşullarını oku, sonra dalı birleştir:
+    ```bash
+    git checkout main && git pull
+    git merge --no-ff monetization/native
+    npm install && npm run lint && npm run typecheck && npm test && npm run build && npm run test:e2e
+    git push origin main
+    ```
+15. AdMob ve RevenueCat kimliklerini EAS'a ekle, yeni derleme al, sandbox listesini dene (`docs/MONETIZATION.md`, 6. ve 7. adım).
+16. Panel › Videodan tarif: "Kurulum" satırlarının hepsi "Hazır" olunca anahtarları aç. Kapatmak da aynı yerden, saniyeler içinde geçerli olur.
+
+**Bilgin olsun:** Sunucu diski %72 dolu (dün %62'ydi). %80'i geçerse yeni sürüm göndermeden önce yer açmak gerekir. 23 ve 24 Aralık veritabanı yedekleri boş, 25 Aralık yedeği sağlam.
