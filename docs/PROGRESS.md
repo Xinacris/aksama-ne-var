@@ -353,3 +353,23 @@ Secrets: Coolify env of the service, plus local `.secrets/self-host.env` (gitign
 - `packages/core/scripts/seed-supabase.ts`: map `builtinRecipes` into `aksama.recipes` / `recipe_translations` (the existing `export-supabase-seed.ts` writes a different, flat layout into `public`, so it can't be loaded as is). The row shape belongs to the adapter's snake↔camel mapper, so write both together.
 - SMTP (`SMTP_*` on the service) before e-mail sign-up; until then `ENABLE_EMAIL_AUTOCONFIRM` stays false. `ENABLE_PHONE_SIGNUP` is the template default (on) with no SMS provider; turn it off when auth ships.
 - Then phase 4: Coolify app from GitHub, `apps/web`, domain `aksama-ne-var.mustafalieren.tr`, GitHub webhook for auto-deploy; and phase 5.
+
+## Round 3.7 — portions · mobile design check · admin panel · scaling labels (2026-12-25)
+
+Spec: `docs/prompts/PROMPT-v3.7.md` (local only). Machine-readable state: `docs/ROUND-STATE.json`.
+
+### Phase 0 — recon
+
+- **Database case: B.** The app's own Supabase is up (schema `aksama`, 0 users, 0 rows in every table, checked 2026-12-25) and nothing in `apps/` talks to it; all data is in localStorage / AsyncStorage. So this round builds only owner login, ledger, catalog additions and the anonymous recipe-suggestion endpoint. No user login, no household sync.
+- **Fetch-cache that filled the disk: whattowatch, not this app.** `/app/apps/web/.next/cache` in this app's container is 8 KB after 9 days of uptime; whattowatch's web container had grown to 2 GB again since its deploy on 24 Dec and has the cleanup cron. Nothing to fix here.
+- Server disk 53 % used (limit for pushing: 80 %). Live site 200.
+- **DB backups stopped on 23 Dec:** the last good dump is `aksama-ne-var-2026-12-22_0415.dump`; 23 and 24 Dec left 0-byte `.tmp` files (disk full, Postgres down). A fresh dump is taken before the phase 3 migration.
+- Baseline on `55ddbfb`: lint, typecheck, build green; core 454, web 201 pass; mobile 76/77: `placement.test.tsx` "puts a dessert…" hits Jest's 5 s limit. e2e: see below.
+- This machine: no Docker, Podman, psql or Supabase CLI (RLS tests need an in-process Postgres); Android SDK with an `anv35` emulator and KVM is present; not a Mac; `eas` is not installed.
+- Uncommitted files from earlier sessions (`CLAUDE.md`, `HANDOFF.md`, `.claude/`, `.gitattributes`, `graphify-out/`) are left alone: the owner hasn't decided whether they belong in git.
+
+**Plan:** 1 core scaling module → servings model → both apps → living alone. 2 emulator pass with issues. 3 additive migration, `/admin`, suggestions, catalog additions. Gate. 4 labels.
+
+## In progress
+
+- Phase 1, branch `round-3.7/phase-1-portions`.
