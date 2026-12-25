@@ -50,7 +50,7 @@ The step text repeats an ingredient amount. Point at it:
 - `i`: ingredient number (I5 → 5). `amount` and `unit`: what the words say. `tr` / `en`: the EXACT words copied from the text, number and unit only ("200 ml", "2 yemek kaşığı", "2 tablespoons", "yarım su bardağı", "half a cup"), only real amounts.
 - unit is one of: g, kg, ml, l, adet, demet, diş, dilim, paket, kavanoz, kutu, yemek kaşığı, tatlı kaşığı, çay kaşığı, su bardağı, çay bardağı, tutam. For a bare counted number ("2 yumurtayı", "two eggs") use `"unit": null` and copy ONLY the number word: "2" / "two".
 - The words must stand only once in that text ("2" inside "20" doesn't count). If a bare number stands there twice, use keep "one-language".
-- Several amounts in one step: several entries.
+- Mark EVERY amount in the step: several amounts, several entries. If one of them can't be marked (per piece, or stated in one language only), mark the others and add `"keep"` for the rest.
 - Water (or another liquid) that is not in the list but grows with the dish: use the `i` of the main `linear` ingredient (e.g. the lentils in a soup).
 - Never point at times, temperatures, sizes (2 cm), numbers of pieces to cut or shape ("8 parçaya böl"), or how often.
 Use `"keep"` instead when nothing can be pointed at:

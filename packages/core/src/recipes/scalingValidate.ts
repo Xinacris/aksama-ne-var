@@ -1,6 +1,6 @@
 import type { Recipe } from "../data/models";
 import { findDurations } from "../domain/durations";
-import { mentionsAmount, placeholders, recipeScalingSchema, scaleRecipe, templateBase, type RecipeScaling } from "../domain/scaling";
+import { mentionsAmount, placeholders, recipeScalingSchema, scaleRecipe, templateBase, templateRest, type RecipeScaling } from "../domain/scaling";
 import { catalogToRecipe } from "./load";
 import type { CatalogRecipe } from "./schema";
 
@@ -46,6 +46,8 @@ export function scalingProblems(c: CatalogRecipe, raw: unknown, opts: { complete
       if (findDurations(st.text.tr).length > 0 && !s.steps?.[String(i)]?.time) out.push(`steps.${i}: timed step without a type`);
       const label = s.steps?.[String(i)];
       if (!label?.text && label?.keep === undefined && repeatsAmount(c, i)) out.push(`steps.${i}: repeats an amount but has neither placeholders nor "keep"`);
+      if (label?.text && label.keep === undefined)
+        for (const l of ["tr", "en"] as const) if (mentionsAmount(templateRest(label.text[l]), names(c, l))) out.push(`steps.${i}: the ${l} text has another amount that isn't marked ("${templateRest(label.text[l]).trim()}")`);
     });
     if (wantsCue(c) && !Object.values(s.steps ?? {}).some((x) => x.cue)) out.push("meat, fish or egg is cooked, but no step says how to tell it is done");
   }
@@ -71,9 +73,11 @@ export function amountProblems(r: Recipe): string[] {
   return out;
 }
 
+const names = (c: CatalogRecipe, l: "tr" | "en") => c.ingredients.map((x) => ({ name: x.name[l] }));
+
 /** Does step `i` repeat an ingredient amount, in either language? */
 export function repeatsAmount(c: CatalogRecipe, i: number): boolean {
-  return (["tr", "en"] as const).some((l) => mentionsAmount(c.steps[i].text[l], c.ingredients.map((x) => ({ name: x.name[l] }))));
+  return (["tr", "en"] as const).some((l) => mentionsAmount(c.steps[i].text[l], names(c, l)));
 }
 
 const ANIMAL = /^(?!.*(stock|noodle|bone))(minced|diced|beef|lamb|veal|chicken|turkey|duck|quail|whole-chicken|goose|rabbit|liver|egg$|anchovy|sea-|salmon|trout|mackerel|bonito|bluefish|whiting|red-mullet|horse-mackerel|sardine|turbot|cod|white-fish|tuna|shrimp|squid|octopus|mussel|clam)/;

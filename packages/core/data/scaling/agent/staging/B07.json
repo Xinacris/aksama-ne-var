@@ -1,149 +1,344 @@
 {
  "etli-patlican-dolmasi": {
   "steps": {
-   "1": { "time": "fixed" },
-   "4": { "time": "fixed", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } }
+   "1": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed",
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   }
   }
  },
  "etli-domates-dolmasi": {
   "steps": {
-   "3": { "time": "fixed", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } },
-   "4": { "time": "fixed" }
+   "3": {
+    "time": "fixed",
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   },
+   "4": {
+    "time": "fixed"
+   }
   }
  },
  "etli-yaprak-sarma": {
   "steps": {
-   "0": { "time": "fixed" },
-   "2": { "time": "fixed", "keep": "per-piece" },
-   "4": { "time": "fixed", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } }
+   "0": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed",
+    "keep": "per-piece"
+   },
+   "4": {
+    "time": "fixed",
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   }
   }
  },
  "etli-pazi-sarmasi": {
   "steps": {
-   "0": { "time": "fixed" },
-   "3": { "time": "fixed", "keep": "per-piece" },
-   "5": { "time": "fixed", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } },
-   "6": { "time": "fixed" }
+   "0": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed",
+    "keep": "per-piece"
+   },
+   "5": {
+    "time": "fixed",
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   },
+   "6": {
+    "time": "fixed"
+   }
   }
  },
  "kuru-dolma": {
   "steps": {
-   "4": { "time": "fixed", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } },
-   "5": { "time": "fixed" }
+   "4": {
+    "time": "fixed",
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   },
+   "5": {
+    "time": "fixed"
+   }
   }
  },
  "mumbar-dolmasi": {
   "steps": {
-   "4": { "time": "fixed", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } }
+   "4": {
+    "time": "fixed",
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   }
   }
  },
  "sogan-dolmasi": {
   "steps": {
-   "4": { "time": "fixed", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } }
+   "4": {
+    "time": "fixed",
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   }
   }
  },
  "ayva-dolmasi": {
   "steps": {
-   "4": { "time": "fixed", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } }
+   "4": {
+    "time": "fixed",
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   }
   }
  },
  "kabak-cicegi-dolmasi": {
   "steps": {
-   "1": { "time": "fixed", "keep": "one-language" },
-   "2": { "time": "fixed" },
-   "5": { "time": "fixed" },
-   "6": { "time": "fixed" }
+   "1": {
+    "time": "fixed",
+    "keep": "one-language"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "fixed"
+   }
   }
  },
  "kereviz-dolmasi": {
   "steps": {
-   "1": { "time": "fixed" },
-   "4": { "time": "fixed" }
+   "1": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   }
   }
  },
  "havuc-dolmasi": {
   "steps": {
-   "4": { "time": "fixed", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } }
+   "4": {
+    "time": "fixed",
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   }
   }
  },
  "lahana-dolmasi": {
   "steps": {
-   "0": { "time": "fixed" },
-   "1": { "time": "fixed", "keep": "one-language" },
-   "2": { "time": "fixed" },
-   "3": { "time": "fixed", "keep": "per-piece" },
-   "5": { "time": "fixed" }
+   "0": {
+    "time": "fixed"
+   },
+   "1": {
+    "time": "fixed",
+    "keep": "one-language"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed",
+    "keep": "per-piece"
+   },
+   "5": {
+    "time": "fixed"
+   }
   }
  },
  "zeytinyagli-patlican-dolmasi": {
   "steps": {
-   "0": { "time": "fixed" },
-   "1": { "time": "fixed", "keep": "one-language" },
-   "2": { "time": "fixed" },
-   "4": { "time": "fixed" }
+   "0": {
+    "time": "fixed"
+   },
+   "1": {
+    "time": "fixed",
+    "keep": "one-language"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   }
   }
  },
  "zeytinyagli-domates-dolmasi": {
   "steps": {
-   "1": { "time": "fixed", "keep": "one-language" },
-   "2": { "time": "fixed" },
+   "1": {
+    "time": "fixed",
+    "keep": "one-language"
+   },
+   "2": {
+    "time": "fixed"
+   },
    "4": {
     "time": "fixed",
-    "amounts": [ { "i": 11, "amount": 200, "unit": "ml", "tr": "200 ml", "en": "200 ml" } ]
+    "amounts": [
+     {
+      "i": 11,
+      "amount": 200,
+      "unit": "ml",
+      "tr": "200 ml",
+      "en": "200 ml"
+     },
+     {
+      "i": 3,
+      "amount": 4,
+      "unit": "yemek kaşığı",
+      "tr": "4 yemek kaşığı",
+      "en": "4 tablespoons"
+     }
+    ]
    }
   }
  },
  "zeytinyagli-barbunya": {
   "steps": {
-   "2": { "time": "fixed", "keep": "one-language" },
-   "3": { "time": "fixed" },
-   "4": { "time": "fixed" },
-   "5": { "time": "fixed", "keep": "one-language" },
-   "6": { "time": "fixed" }
+   "2": {
+    "time": "fixed",
+    "keep": "one-language"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed",
+    "keep": "one-language"
+   },
+   "6": {
+    "time": "fixed"
+   }
   }
  },
  "zeytinyagli-bakla": {
   "steps": {
-   "2": { "time": "fixed", "keep": "one-language" },
-   "3": { "time": "fixed" },
-   "4": { "time": "fixed" },
-   "6": { "time": "fixed" }
+   "2": {
+    "time": "fixed",
+    "keep": "one-language"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "fixed"
+   }
   }
  },
  "zeytinyagli-kereviz": {
   "steps": {
-   "2": { "time": "fixed", "keep": "one-language" },
-   "3": { "time": "fixed" },
-   "4": { "time": "fixed" },
-   "5": { "time": "fixed", "keep": "one-language" }
+   "2": {
+    "time": "fixed",
+    "keep": "one-language"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed",
+    "keep": "one-language"
+   }
   }
  },
  "zeytinyagli-lahana": {
   "steps": {
-   "2": { "time": "fixed", "keep": "one-language" },
-   "3": { "time": "fixed" },
-   "5": { "time": "fixed" },
-   "6": { "time": "fixed", "keep": "one-language" }
+   "2": {
+    "time": "fixed",
+    "keep": "one-language"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "fixed",
+    "keep": "one-language"
+   }
   }
  },
  "zeytinyagli-bamya": {
   "steps": {
    "0": {
     "time": "fixed",
-    "amounts": [ { "i": 4, "amount": 1, "unit": "yemek kaşığı", "tr": "1 yemek kaşığı", "en": "1 tablespoon" } ]
+    "amounts": [
+     {
+      "i": 4,
+      "amount": 1,
+      "unit": "yemek kaşığı",
+      "tr": "1 yemek kaşığı",
+      "en": "1 tablespoon"
+     }
+    ]
    },
-   "2": { "time": "fixed", "keep": "one-language" },
-   "3": { "time": "fixed" },
-   "5": { "time": "fixed" },
-   "6": { "time": "fixed", "keep": "one-language" }
+   "2": {
+    "time": "fixed",
+    "keep": "one-language"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "fixed",
+    "keep": "one-language"
+   }
   }
  },
  "zeytinyagli-ayse-kadin": {
   "steps": {
-   "2": { "time": "fixed", "keep": "one-language" },
-   "3": { "time": "fixed" },
-   "5": { "time": "fixed" },
-   "6": { "time": "fixed", "keep": "one-language" }
+   "2": {
+    "time": "fixed",
+    "keep": "one-language"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "fixed",
+    "keep": "one-language"
+   }
   }
  }
 }

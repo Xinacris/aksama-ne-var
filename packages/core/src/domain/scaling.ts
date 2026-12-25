@@ -202,6 +202,11 @@ export function templateBase(template: string): string {
   return template.replace(PLACEHOLDER, (_m, _i, _a, _u, literal: string) => literal);
 }
 
+/** What a template leaves as written: used to find amounts nobody marked. */
+export function templateRest(template: string): string {
+  return template.replace(PLACEHOLDER, " … ");
+}
+
 export function renderTemplate(template: string, r: Recipe, ratio: number): string {
   if (ratio === 1) return templateBase(template);
   const labels = scalingOf(r).ingredients ?? {};
@@ -291,7 +296,8 @@ function stepView(r: Recipe, i: number, cook: number, locale: Locale): { view: S
   // An outdated template (the step was rewritten since) is ignored: the written text always wins.
   const usable = template !== null && templateBase(template) === written;
   let text = usable ? renderTemplate(template, r, ratio) : written;
-  const baseAmounts = ratio !== 1 && !usable && !label?.keep && mentionsAmount(written, r.ingredients);
+  // `keep: false` next to a template: something in the step couldn't be scaled with the rest.
+  const baseAmounts = ratio !== 1 && (usable ? label?.keep === false : !label?.keep) && mentionsAmount(written, r.ingredients);
   const cue = pick(label?.cue, locale);
   let durations = findDurations(text);
   const main = mainDuration(durations);

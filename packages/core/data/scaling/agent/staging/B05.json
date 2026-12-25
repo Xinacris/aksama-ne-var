@@ -1,0 +1,169 @@
+{
+ "kremali-mantarli-tavuk": {
+  "ingredients": { "5": "pan" },
+  "steps": {
+   "6": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } }
+  }
+ },
+ "cerkez-tavugu": {
+  "steps": {
+   "1": { "time": "mass", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } },
+   "2": { "amounts": [ { "i": 1, "amount": 500, "unit": "ml", "tr": "500 ml", "en": "500 ml" } ] },
+   "5": { "amounts": [ { "i": 1, "amount": 500, "unit": "ml", "tr": "500 ml", "en": "500 ml" } ] }
+  },
+  "minServings": 4
+ },
+ "tavuk-kavurma": {
+  "steps": {
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } },
+   "6": { "time": "fixed" }
+  }
+ },
+ "tavuk-ciger-sote": {
+  "ingredients": { "1": "pan", "2": "pan" },
+  "steps": {
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed", "cue": { "tr": "ortası pembe kalmayınca", "en": "no pink left in the middle" } },
+   "6": { "time": "fixed" }
+  }
+ },
+ "tavuklu-kabak": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } },
+   "5": { "time": "fixed" }
+  }
+ },
+ "susamli-tavuk": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } }
+  }
+ },
+ "balli-hardalli-tavuk": {
+  "steps": {
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } },
+   "4": { "time": "fixed" }
+  }
+ },
+ "hindi-rosto": {
+  "steps": {
+   "2": { "time": "fixed" },
+   "4": { "time": "mass", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } },
+   "5": { "time": "fixed" },
+   "6": { "time": "fixed" }
+  },
+  "minServings": 4
+ },
+ "hindi-sote": {
+  "ingredients": { "5": "pan" },
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } }
+  }
+ },
+ "hindi-kapama": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "ordek-kapama": {
+  "steps": {
+   "1": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "derisi kızarıp yağını salınca", "en": "skin browned and its fat rendered" } },
+   "2": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed" },
+   "6": { "time": "fixed" }
+  }
+ },
+ "bildircin-kizartmasi": {
+  "ingredients": { "2": "pan" },
+  "steps": {
+   "2": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "dana-rosto": {
+  "ingredients": { "3": "pan" },
+  "steps": {
+   "0": { "time": "fixed" },
+   "3": { "time": "mass", "cue": { "tr": "ortası termometrede hedef dereceye gelince", "en": "centre reaches the target temperature on a thermometer" } },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed" },
+   "6": { "time": "fixed" }
+  },
+  "minServings": 4
+ },
+ "dana-haslama": {
+  "steps": {
+   "2": { "time": "fixed", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } },
+   "3": { "time": "fixed" }
+  }
+ },
+ "dana-yahni": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } },
+   "5": { "time": "fixed" }
+  }
+ },
+ "dana-incik": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } },
+   "5": { "time": "fixed" }
+  }
+ },
+ "dana-dil": {
+  "steps": {
+   "0": { "time": "mass", "cue": { "tr": "çatal kolayca girip çıkınca", "en": "a fork slides in and out easily" }, "amounts": [ { "i": 1, "amount": 2, "unit": "l", "tr": "2 litre", "en": "2 litres" } ] },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  },
+  "minServings": 4
+ },
+ "dana-ciger-tava": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "ortası pembe kalmayınca", "en": "no pink left in the middle" } }
+  }
+ },
+ "kuzu-ciger-tava": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "ortası pembe kalmayınca", "en": "no pink left in the middle" } }
+  }
+ },
+ "ciger-sarma": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "time": "fixed" },
+   "4": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "ortası pembe kalmayınca", "en": "no pink left in the middle" } }
+  }
+ }
+}

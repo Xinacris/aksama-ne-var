@@ -112,7 +112,8 @@ function build(c: CatalogRecipe, raw: unknown): { labels: RecipeScaling | null; 
         tr: template(text.tr, amounts.map((a) => ({ ...a, literal: a.tr })), `steps.${i} tr`, problems),
         en: template(text.en, amounts.map((a) => ({ ...a, literal: a.en })), `steps.${i} en`, problems),
       };
-    } else if (keep) step.keep = keep === "per-piece";
+    }
+    if (keep) step.keep = keep === "per-piece";
     steps[i] = step;
   }
   const labels: RecipeScaling = { ...(Object.keys(ingredients).length ? { ingredients } : {}), ...(Object.keys(steps).length ? { steps } : {}), ...(p.data.minServings && p.data.minServings > 1 ? { minServings: p.data.minServings } : {}) };
