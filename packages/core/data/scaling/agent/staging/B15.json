@@ -1,0 +1,537 @@
+{
+ "yogurtlu-kebap": {
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed",
+    "cue": {
+     "tr": "suyunu çekip rengi kızarınca",
+     "en": "juices gone and meat browned"
+    }
+   },
+   "3": {
+    "time": "fixed"
+   }
+  }
+ },
+ "yogurtlu-kofte": {
+  "steps": {
+   "2": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 9,
+      "amount": 500,
+      "unit": "ml",
+      "tr": "500 ml",
+      "en": "500 ml"
+     }
+    ],
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   }
+  }
+ },
+ "etli-durum": {
+  "steps": {
+   "2": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "yüzeyi kızarıp suyu çekilince",
+     "en": "surface browned and juices evaporated"
+    }
+   },
+   "3": {
+    "time": "fixed"
+   }
+  }
+ },
+ "cokertme-kebabi": {
+  "steps": {
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed",
+    "cue": {
+     "tr": "et çatalla kolayca dağılınca",
+     "en": "meat falls apart with a fork"
+    }
+   }
+  }
+ },
+ "tavuk-sinitzel": {
+  "steps": {
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   }
+  }
+ },
+ "tavuk-gogsu-izgara": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   },
+   "3": {
+    "time": "fixed"
+   }
+  }
+ },
+ "tavuk-sarma": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed",
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   },
+   "5": {
+    "time": "fixed"
+   }
+  }
+ },
+ "tavuklu-pide": {
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed",
+    "cue": {
+     "tr": "tavuk parçalarının içi beyazlaşınca",
+     "en": "chicken pieces turn white inside"
+    }
+   },
+   "5": {
+    "time": "fixed"
+   }
+  },
+  "ingredients": {
+   "1": "linear"
+  }
+ },
+ "tavuklu-borek": {
+  "steps": {
+   "0": {
+    "time": "fixed",
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   },
+   "1": {
+    "time": "fixed"
+   },
+   "4": {
+    "amounts": [
+     {
+      "i": 0,
+      "amount": 4,
+      "unit": null,
+      "tr": "4",
+      "en": "4"
+     }
+    ],
+    "keep": "per-piece"
+   },
+   "6": {
+    "time": "mass",
+    "cue": {
+     "tr": "üstü altın rengi alıp ortası sertleşince",
+     "en": "top golden and centre set firm"
+    }
+   }
+  },
+  "minServings": 4
+ },
+ "mantar-dolmasi": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   }
+  }
+ },
+ "bulgurlu-biber-dolmasi": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 6,
+      "amount": 2,
+      "unit": "yemek kaşığı",
+      "tr": "2 yemek kaşığı",
+      "en": "2 tablespoons"
+     }
+    ]
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   }
+  }
+ },
+ "bulgurlu-lahana-sarmasi": {
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "1": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 9,
+      "amount": 300,
+      "unit": "ml",
+      "tr": "300 ml",
+      "en": "300 ml"
+     }
+    ]
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "4": {
+    "keep": "per-piece"
+   },
+   "5": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 9,
+      "amount": 200,
+      "unit": "ml",
+      "tr": "200 ml",
+      "en": "200 ml"
+     }
+    ]
+   }
+  }
+ },
+ "fellah-koftesi": {
+  "steps": {
+   "0": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 11,
+      "amount": 200,
+      "unit": "ml",
+      "tr": "200 ml",
+      "en": "200 ml"
+     }
+    ]
+   },
+   "2": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 4,
+      "amount": 2,
+      "unit": "yemek kaşığı",
+      "tr": "2 yemek kaşığı",
+      "en": "2 tablespoons"
+     }
+    ]
+   },
+   "4": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 4,
+      "amount": 2,
+      "unit": "yemek kaşığı",
+      "tr": "2 yemek kaşığı",
+      "en": "2 tablespoons"
+     }
+    ]
+   },
+   "5": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 11,
+      "amount": 500,
+      "unit": "ml",
+      "tr": "500 ml",
+      "en": "500 ml"
+     }
+    ]
+   },
+   "6": {
+    "time": "fixed"
+   }
+  }
+ },
+ "bulgur-pilavli-tavuk": {
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 6,
+      "amount": 300,
+      "unit": "ml",
+      "tr": "300 ml",
+      "en": "300 ml"
+     }
+    ],
+    "cue": {
+     "tr": "tavuk çatalla kolayca dağılınca",
+     "en": "chicken falls apart with a fork"
+    }
+   },
+   "5": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 6,
+      "amount": 500,
+      "unit": "ml",
+      "tr": "500 ml",
+      "en": "500 ml"
+     }
+    ]
+   },
+   "6": {
+    "time": "fixed"
+   }
+  }
+ },
+ "domatesli-tavuk": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed",
+    "cue": {
+     "tr": "tavuk çatalla kolayca dağılınca",
+     "en": "chicken falls apart with a fork"
+    }
+   },
+   "5": {
+    "time": "fixed"
+   }
+  }
+ },
+ "firinda-patlicanli-tavuk": {
+  "ingredients": {
+   "8": "pan"
+  },
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "3": {
+    "amounts": [
+     {
+      "i": 8,
+      "amount": 2,
+      "unit": "yemek kaşığı",
+      "tr": "2 yemek kaşığı",
+      "en": "2 tablespoons"
+     }
+    ]
+   },
+   "4": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 8,
+      "amount": 2,
+      "unit": "yemek kaşığı",
+      "tr": "2 yemek kaşığı",
+      "en": "2 tablespoons"
+     }
+    ]
+   },
+   "5": {
+    "time": "fixed"
+   },
+   "6": {
+    "amounts": [
+     {
+      "i": 13,
+      "amount": 100,
+      "unit": "ml",
+      "tr": "100 ml",
+      "en": "100 ml"
+     }
+    ]
+   },
+   "7": {
+    "time": "mass",
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   }
+  },
+  "minServings": 2
+ },
+ "tavuk-kapama": {
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "mass",
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   },
+   "6": {
+    "time": "fixed"
+   }
+  },
+  "minServings": 2
+ },
+ "tavuklu-tirit": {
+  "steps": {
+   "0": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 2,
+      "amount": 500,
+      "unit": "ml",
+      "tr": "500 ml",
+      "en": "500 ml"
+     }
+    ],
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   },
+   "2": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 2,
+      "amount": 300,
+      "unit": "ml",
+      "tr": "300 ml",
+      "en": "300 ml"
+     }
+    ]
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "amounts": [
+     {
+      "i": 2,
+      "amount": 200,
+      "unit": "ml",
+      "tr": "200 ml",
+      "en": "200 ml"
+     }
+    ]
+   }
+  }
+ },
+ "mantar-kavurma": {
+  "steps": {
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   }
+  }
+ },
+ "patlican-kavurma": {
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "2": {
+    "amounts": [
+     {
+      "i": 6,
+      "amount": 3,
+      "unit": "yemek kaşığı",
+      "tr": "3 yemek kaşığı",
+      "en": "3 tablespoons"
+     }
+    ]
+   },
+   "3": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 6,
+      "amount": 2,
+      "unit": "yemek kaşığı",
+      "tr": "2 yemek kaşığı",
+      "en": "2 tablespoons"
+     }
+    ]
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   }
+  }
+ }
+}

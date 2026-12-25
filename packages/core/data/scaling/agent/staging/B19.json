@@ -1,0 +1,385 @@
+{
+ "dovme-corbasi": {
+  "steps": {
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed",
+    "cue": {
+     "tr": "et çatalla kolayca dağılınca",
+     "en": "meat falls apart with a fork"
+    }
+   }
+  }
+ },
+ "firik-corbasi": {
+  "steps": {
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed",
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   },
+   "6": {
+    "time": "fixed"
+   }
+  }
+ },
+ "etli-sebze-corbasi": {
+  "steps": {
+   "3": {
+    "time": "fixed",
+    "cue": {
+     "tr": "et çatalla kolayca dağılınca",
+     "en": "meat falls apart with a fork"
+    }
+   },
+   "4": {
+    "time": "fixed"
+   }
+  }
+ },
+ "kemik-suyu-corbasi": {
+  "steps": {
+   "0": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 7,
+      "amount": 2.5,
+      "unit": "l",
+      "tr": "2,5 litre",
+      "en": "2.5 litres"
+     }
+    ]
+   },
+   "2": {
+    "time": "fixed",
+    "cue": {
+     "tr": "kemikten et kolayca ayrılınca",
+     "en": "meat comes off the bone easily"
+    }
+   },
+   "4": {
+    "time": "fixed"
+   }
+  }
+ },
+ "balik-corbasi": {
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed",
+    "cue": {
+     "tr": "çatalla kolayca ayrılınca",
+     "en": "flakes easily with a fork"
+    }
+   },
+   "5": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 8,
+      "amount": 1,
+      "unit": null,
+      "tr": "1",
+      "en": "one"
+     }
+    ],
+    "keep": "per-piece"
+   }
+  }
+ },
+ "midye-corbasi": {
+  "steps": {
+   "1": {
+    "time": "fixed",
+    "cue": {
+     "tr": "kabukları tamamen açılınca",
+     "en": "shells have fully opened"
+    }
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   }
+  }
+ },
+ "karides-corbasi": {
+  "steps": {
+   "1": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 7,
+      "amount": 1.2,
+      "unit": "l",
+      "tr": "1,2 litre",
+      "en": "1.2 litres"
+     }
+    ]
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed",
+    "cue": {
+     "tr": "karidesler kıvrılıp pembeleşince",
+     "en": "prawns curl up and turn pink"
+    }
+   }
+  }
+ },
+ "kestane-corbasi": {
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "1": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 1,
+      "amount": 2,
+      "unit": "yemek kaşığı",
+      "tr": "2 yemek kaşığı",
+      "en": "2 tablespoons"
+     }
+    ]
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "batch",
+    "servingsPerBatch": 4,
+    "cue": {
+     "tr": "altın renk alınca",
+     "en": "until golden brown"
+    }
+   }
+  }
+ },
+ "yer-elmasi-corbasi": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   }
+  }
+ },
+ "arpa-corbasi": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   }
+  }
+ },
+ "yulaf-corbasi": {
+  "steps": {
+   "0": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 1,
+      "amount": 2,
+      "unit": "yemek kaşığı",
+      "tr": "2 yemek kaşığı",
+      "en": "2 tablespoons"
+     }
+    ]
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   }
+  }
+ },
+ "sarimsak-corbasi": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   }
+  }
+ },
+ "beyaz-lahana-corbasi": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed",
+    "cue": {
+     "tr": "yumurta pütürsüz kıvam alınca",
+     "en": "egg thickens with no lumps"
+    }
+   }
+  }
+ },
+ "manti-corbasi": {
+  "steps": {
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   }
+  }
+ },
+ "yuksuk-corbasi": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed",
+    "cue": {
+     "tr": "yüksükler yüzeye çıkınca",
+     "en": "dumplings rise to the surface"
+    }
+   },
+   "5": {
+    "time": "fixed"
+   }
+  }
+ },
+ "borulce-corbasi": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   }
+  }
+ },
+ "barbunya-corbasi": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed",
+    "keep": "one-language"
+   },
+   "4": {
+    "time": "fixed"
+   }
+  }
+ },
+ "bakla-corbasi": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed",
+    "keep": "one-language"
+   },
+   "4": {
+    "time": "fixed"
+   }
+  }
+ },
+ "mas-fasulyesi-corbasi": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   }
+  }
+ },
+ "hindi-corbasi": {
+  "steps": {
+   "1": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 10,
+      "amount": 2,
+      "unit": "l",
+      "tr": "2 litre",
+      "en": "2 litres"
+     }
+    ]
+   },
+   "2": {
+    "time": "fixed",
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   },
+   "4": {
+    "time": "fixed"
+   }
+  }
+ }
+}

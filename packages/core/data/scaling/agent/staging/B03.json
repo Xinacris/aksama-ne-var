@@ -1,0 +1,377 @@
+{
+ "kiymali-yumurta": {},
+ "ispanakli-yumurta": {},
+ "peynirli-omlet": {
+  "ingredients": {
+   "3": "pan"
+  },
+  "steps": {
+   "3": {
+    "time": "fixed",
+    "cue": {
+     "tr": "üstünde akışkan yumurta kalmayınca",
+     "en": "no runny egg left on top"
+    }
+   }
+  }
+ },
+ "adana-kebap": {
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "1": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   }
+  }
+ },
+ "urfa-kebap": {
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "1": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   }
+  }
+ },
+ "iskender-kebap": {
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "batch",
+    "servingsPerBatch": 4,
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   },
+   "4": {
+    "time": "fixed"
+   }
+  }
+ },
+ "beyti-kebap": {
+  "steps": {
+   "2": {
+    "time": "fixed",
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   }
+  }
+ },
+ "ali-nazik-kebabi": {
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "batch",
+    "servingsPerBatch": 4,
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   }
+  }
+ },
+ "testi-kebabi": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "mass",
+    "cue": {
+     "tr": "et çatalla kolayca dağılınca",
+     "en": "meat falls apart with a fork"
+    }
+   }
+  },
+  "minServings": 2
+ },
+ "kuzu-tandir": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "3": {
+    "amounts": [
+     {
+      "i": 10,
+      "amount": 500,
+      "unit": "ml",
+      "tr": "500 ml",
+      "en": "500 ml"
+     }
+    ]
+   },
+   "4": {
+    "time": "mass",
+    "cue": {
+     "tr": "et kemikten kolayca ayrılınca",
+     "en": "meat pulls away from the bone"
+    }
+   },
+   "5": {
+    "time": "fixed"
+   }
+  },
+  "minServings": 4
+ },
+ "kuzu-incik": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed",
+    "cue": {
+     "tr": "et çatalla kolayca dağılınca",
+     "en": "meat falls apart with a fork"
+    }
+   },
+   "5": {
+    "time": "fixed"
+   }
+  }
+ },
+ "kuzu-kapama": {
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed",
+    "cue": {
+     "tr": "et çatalla kolayca dağılınca",
+     "en": "meat falls apart with a fork"
+    }
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   }
+  }
+ },
+ "kuzu-guvec": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "mass",
+    "cue": {
+     "tr": "et çatalla kolayca dağılınca",
+     "en": "meat falls apart with a fork"
+    }
+   },
+   "6": {
+    "time": "fixed"
+   }
+  },
+  "minServings": 2
+ },
+ "kuzu-pirzola": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   }
+  }
+ },
+ "kuzu-kol-firin": {
+  "steps": {
+   "3": {
+    "time": "mass",
+    "cue": {
+     "tr": "et kemikten kolayca ayrılınca",
+     "en": "meat pulls away from the bone"
+    }
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   }
+  },
+  "minServings": 4
+ },
+ "kuzu-kaburga-dolmasi": {
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "amounts": [
+     {
+      "i": 10,
+      "amount": 300,
+      "unit": "ml",
+      "tr": "300 ml",
+      "en": "300 ml"
+     }
+    ]
+   },
+   "6": {
+    "time": "mass",
+    "amounts": [
+     {
+      "i": 10,
+      "amount": 200,
+      "unit": "ml",
+      "tr": "200 ml",
+      "en": "200 ml"
+     }
+    ],
+    "cue": {
+     "tr": "et çatalla kolayca dağılınca",
+     "en": "meat falls apart with a fork"
+    }
+   },
+   "7": {
+    "time": "fixed"
+   }
+  }
+ },
+ "cop-sis": {
+  "steps": {
+   "2": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "batch",
+    "servingsPerBatch": 4,
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   }
+  }
+ },
+ "kuzu-sis": {
+  "steps": {
+   "2": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   }
+  }
+ },
+ "patlicanli-kebap": {
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "mass",
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   }
+  },
+  "minServings": 2
+ },
+ "simit-kebabi": {
+  "ingredients": {
+   "6": "pan"
+  },
+  "steps": {
+   "0": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 7,
+      "amount": 150,
+      "unit": "ml",
+      "tr": "150 ml",
+      "en": "150 ml"
+     }
+    ]
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed",
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   }
+  }
+ }
+}

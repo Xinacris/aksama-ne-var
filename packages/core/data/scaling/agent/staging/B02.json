@@ -1,0 +1,312 @@
+{
+ "et-sote": {
+  "steps": {
+   "1": {
+    "time": "fixed",
+    "cue": {
+     "tr": "et çatalla kolayca dağılınca",
+     "en": "meat falls apart with a fork"
+    }
+   },
+   "2": {
+    "time": "fixed"
+   }
+  }
+ },
+ "kiymali-patates-yemegi": {
+  "steps": {
+   "3": {
+    "time": "fixed",
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   }
+  }
+ },
+ "etli-bamya": {
+  "steps": {
+   "2": {
+    "time": "fixed",
+    "cue": {
+     "tr": "et çatalla kolayca dağılınca",
+     "en": "meat falls apart with a fork"
+    },
+    "amounts": [
+     {
+      "i": 0,
+      "amount": 1,
+      "unit": "su bardağı",
+      "tr": "bir su bardağı",
+      "en": "a cup"
+     }
+    ]
+   },
+   "4": {
+    "time": "fixed"
+   }
+  }
+ },
+ "zeytinyagli-enginar": {
+  "steps": {
+   "3": {
+    "amounts": [
+     {
+      "i": 3,
+      "amount": 1,
+      "unit": "su bardağı",
+      "tr": "bir su bardağı",
+      "en": "a cup"
+     }
+    ]
+   },
+   "4": {
+    "time": "fixed"
+   }
+  }
+ },
+ "izgara-kofte": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   }
+  }
+ },
+ "tavuk-sis": {
+  "steps": {
+   "3": {
+    "time": "fixed",
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   }
+  }
+ },
+ "kabak-yemegi": {
+  "steps": {
+   "2": {
+    "amounts": [
+     {
+      "i": 1,
+      "amount": 0.5,
+      "unit": "su bardağı",
+      "tr": "yarım su bardağı",
+      "en": "half a cup"
+     }
+    ]
+   },
+   "3": {
+    "time": "fixed",
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   }
+  }
+ },
+ "mantar-sote": {},
+ "tavuklu-pilav": {
+  "steps": {
+   "0": {
+    "time": "fixed",
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    },
+    "amounts": [
+     {
+      "i": 1,
+      "amount": 5,
+      "unit": "su bardağı",
+      "tr": "5 su bardağı",
+      "en": "5 cups"
+     }
+    ]
+   },
+   "2": {
+    "amounts": [
+     {
+      "i": 1,
+      "amount": 3,
+      "unit": "su bardağı",
+      "tr": "3 su bardağı",
+      "en": "3 cups"
+     }
+    ]
+   },
+   "3": {
+    "time": "fixed"
+   }
+  }
+ },
+ "kori-soslu-tavuk": {
+  "steps": {
+   "0": {
+    "time": "fixed",
+    "cue": {
+     "tr": "tavuk tamamen beyazlaşınca",
+     "en": "chicken turns white all through"
+    }
+   },
+   "1": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   }
+  }
+ },
+ "orman-kebabi": {
+  "steps": {
+   "1": {
+    "time": "fixed",
+    "cue": {
+     "tr": "et çatalla kolayca dağılınca",
+     "en": "meat falls apart with a fork"
+    }
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   }
+  }
+ },
+ "patlican-kebabi": {
+  "minServings": 2,
+  "steps": {
+   "4": {
+    "time": "mass",
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   }
+  }
+ },
+ "kapuska": {
+  "steps": {
+   "3": {
+    "amounts": [
+     {
+      "i": 1,
+      "amount": 1,
+      "unit": "su bardağı",
+      "tr": "bir su bardağı",
+      "en": "a cup"
+     }
+    ]
+   },
+   "4": {
+    "time": "fixed",
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   }
+  }
+ },
+ "sebzeli-tavuk-guvec": {
+  "minServings": 2,
+  "steps": {
+   "1": {
+    "amounts": [
+     {
+      "i": 0,
+      "amount": 1,
+      "unit": "su bardağı",
+      "tr": "bir su bardağı",
+      "en": "a cup"
+     }
+    ]
+   },
+   "3": {
+    "time": "mass",
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   },
+   "4": {
+    "time": "fixed"
+   }
+  }
+ },
+ "menemen": {
+  "steps": {
+   "3": {
+    "time": "fixed",
+    "cue": {
+     "tr": "yumurtalar istediğin kıvama gelince",
+     "en": "eggs set to your liking"
+    }
+   }
+  }
+ },
+ "sucuklu-yumurta": {
+  "steps": {
+   "2": {
+    "time": "fixed",
+    "cue": {
+     "tr": "beyazları katılaşınca",
+     "en": "whites are set"
+    }
+   }
+  }
+ },
+ "cilbir": {
+  "steps": {
+   "1": {
+    "time": "batch",
+    "servingsPerBatch": 1,
+    "cue": {
+     "tr": "akı tamamen katılaşınca",
+     "en": "white fully set"
+    }
+   }
+  }
+ },
+ "gozleme": {
+  "steps": {
+   "3": {
+    "keep": "per-piece"
+   }
+  }
+ },
+ "patatesli-yumurta": {
+  "steps": {
+   "3": {
+    "time": "fixed",
+    "cue": {
+     "tr": "akı tamamen katılaşınca",
+     "en": "white fully set"
+    }
+   }
+  }
+ },
+ "mihlama": {
+  "steps": {
+   "1": {
+    "amounts": [
+     {
+      "i": 0,
+      "amount": 1,
+      "unit": "su bardağı",
+      "tr": "Bir su bardağı",
+      "en": "a cup"
+     }
+    ]
+   }
+  }
+ }
+}

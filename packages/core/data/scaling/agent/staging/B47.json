@@ -1,0 +1,425 @@
+{
+ "bouillabaisse": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed",
+    "cue": {
+     "tr": "çatalla kolayca ayrılınca",
+     "en": "flakes easily with a fork"
+    }
+   }
+  }
+ },
+ "veloute-de-champignons": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   }
+  }
+ },
+ "potage-parmentier": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   }
+  }
+ },
+ "creme-du-barry": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "amounts": [
+     {
+      "i": 5,
+      "amount": 100,
+      "unit": "ml",
+      "tr": "100 ml",
+      "en": "100 ml"
+     }
+    ]
+   }
+  }
+ },
+ "salade-nicoise": {
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "1": {
+    "time": "fixed",
+    "cue": {
+     "tr": "sarısı tamamen katılaşınca",
+     "en": "yolk is firm all the way through"
+    }
+   },
+   "2": {
+    "time": "fixed"
+   }
+  }
+ },
+ "salade-de-chevre-chaud": {
+  "steps": {
+   "0": {
+    "time": "fixed",
+    "keep": "per-piece"
+   },
+   "1": {
+    "time": "fixed",
+    "cue": {
+     "tr": "peynir yumuşayıp şekli kalınca",
+     "en": "cheese softens but keeps its shape"
+    }
+   },
+   "3": {
+    "time": "fixed"
+   }
+  }
+ },
+ "gratin-dauphinois": {
+  "ingredients": {
+   "2": "pan"
+  },
+  "steps": {
+   "5": {
+    "time": "mass",
+    "cue": {
+     "tr": "bıçak patatese kolayca girince",
+     "en": "a knife slides easily into the potatoes"
+    }
+   },
+   "6": {
+    "time": "fixed"
+   },
+   "7": {
+    "time": "fixed"
+   }
+  },
+  "minServings": 2
+ },
+ "creme-br-lee": {
+  "steps": {
+   "4": {
+    "time": "fixed",
+    "cue": {
+     "tr": "ortası hafif titrerken",
+     "en": "just a slight wobble in the middle"
+    }
+   },
+   "5": {
+    "time": "fixed"
+   },
+   "6": {
+    "amounts": [
+     {
+      "i": 6,
+      "amount": 4,
+      "unit": "tatlı kaşığı",
+      "tr": "4 tatlı kaşık",
+      "en": "4 teaspoons"
+     }
+    ]
+   }
+  }
+ },
+ "cikolatali-mousse": {
+  "steps": {
+   "5": {
+    "time": "fixed",
+    "cue": {
+     "tr": "kaşıkla alınca şekli bozulmayınca",
+     "en": "holds its shape when a spoon is drawn"
+    }
+   }
+  }
+ },
+ "tarte-tatin": {
+  "steps": {
+   "3": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "mass",
+    "cue": {
+     "tr": "hamur kabarıp altın rengi alınca",
+     "en": "pastry puffed and golden on top"
+    }
+   },
+   "6": {
+    "time": "fixed"
+   }
+  },
+  "minServings": 4
+ },
+ "clafoutis": {
+  "ingredients": {
+   "1": "pan"
+  },
+  "steps": {
+   "5": {
+    "time": "mass",
+    "cue": {
+     "tr": "ortası sıkılaşıp üstü altın rengi olunca",
+     "en": "centre is set and top is golden"
+    }
+   }
+  },
+  "minServings": 4
+ },
+ "madeleine": {
+  "steps": {
+   "5": {
+    "time": "fixed",
+    "cue": {
+     "tr": "hafifçe dokununca geri dönünce",
+     "en": "springs back when lightly touched"
+    }
+   }
+  }
+ },
+ "crepes-suzette": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "batch",
+    "servingsPerBatch": 1,
+    "cue": {
+     "tr": "iki yüzü de kızarınca",
+     "en": "browned on both sides"
+    }
+   },
+   "4": {
+    "time": "fixed"
+   }
+  }
+ },
+ "ile-flottante": {
+  "steps": {
+   "1": {
+    "amounts": [
+     {
+      "i": 2,
+      "amount": 60,
+      "unit": "g",
+      "tr": "60 gram",
+      "en": "60 g"
+     }
+    ]
+   },
+   "2": {
+    "time": "fixed",
+    "cue": {
+     "tr": "bezeler kabarıp sertleşince",
+     "en": "meringues puff up and firm up"
+    }
+   },
+   "3": {
+    "amounts": [
+     {
+      "i": 2,
+      "amount": 50,
+      "unit": "g",
+      "tr": "50 gram",
+      "en": "50 g"
+     }
+    ]
+   },
+   "6": {
+    "amounts": [
+     {
+      "i": 2,
+      "amount": 40,
+      "unit": "g",
+      "tr": "40 gram",
+      "en": "40 g"
+     }
+    ]
+   }
+  }
+ },
+ "tarte-au-citron": {
+  "ingredients": {
+   "8": "fixed"
+  },
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "mass",
+    "cue": {
+     "tr": "ortası hafif titrerken",
+     "en": "just a slight wobble in the middle"
+    }
+   },
+   "7": {
+    "time": "fixed"
+   }
+  },
+  "minServings": 4
+ },
+ "nasi-goreng": {
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed",
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   },
+   "3": {
+    "time": "fixed"
+   }
+  }
+ },
+ "mie-goreng": {
+  "steps": {
+   "1": {
+    "time": "fixed",
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    },
+    "amounts": [
+     {
+      "i": 11,
+      "amount": 1,
+      "unit": "yemek kaşığı",
+      "tr": "1 yemek kaşığı",
+      "en": "1 tablespoon"
+     }
+    ]
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   }
+  }
+ },
+ "tavuk-satay": {
+  "ingredients": {
+   "10": "linear"
+  },
+  "steps": {
+   "0": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 10,
+      "amount": 1,
+      "unit": "yemek kaşığı",
+      "tr": "1 yemek kaşığı",
+      "en": "1 tablespoon"
+     }
+    ],
+    "keep": "one-language"
+   },
+   "1": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 9,
+      "amount": 150,
+      "unit": "ml",
+      "tr": "150 ml",
+      "en": "150 ml"
+     }
+    ]
+   },
+   "3": {
+    "time": "fixed",
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   }
+  }
+ },
+ "kuzu-satay": {
+  "ingredients": {
+   "7": "linear"
+  },
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 10,
+      "amount": 150,
+      "unit": "ml",
+      "tr": "150 ml",
+      "en": "150 ml"
+     }
+    ]
+   },
+   "4": {
+    "time": "fixed",
+    "cue": {
+     "tr": "kesince iç kısmı istediğin pişmişlikte olunca",
+     "en": "cut open, centre done to your liking"
+    }
+   }
+  }
+ },
+ "beef-rendang": {
+  "ingredients": {
+   "10": "linear"
+  },
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed",
+    "cue": {
+     "tr": "et çatalla kolayca dağılınca",
+     "en": "meat falls apart with a fork"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,381 @@
+{
+ "karidesli-linguine": {
+  "steps": {
+   "2": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "karidesler kıvrılıp opak olunca",
+     "en": "prawns curl up and turn opaque"
+    }
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   }
+  }
+ },
+ "pesto-soslu-trofie": {
+  "steps": {
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   }
+  }
+ },
+ "penne-alla-vodka": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   }
+  }
+ },
+ "spagetti-alla-puttanesca": {
+  "steps": {
+   "1": {
+    "time": "fixed",
+    "cue": {
+     "tr": "ançüezler tamamen eriyince",
+     "en": "anchovies melt away completely"
+    }
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   }
+  }
+ },
+ "dana-fume-etli-carbonara": {
+  "ingredients": {
+   "4": "pan"
+  },
+  "steps": {
+   "2": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed",
+    "cue": {
+     "tr": "yumurtalar kremalaşıp makarnaya yapışınca",
+     "en": "eggs turn creamy and coat the pasta"
+    }
+   }
+  }
+ },
+ "tavuklu-kremali-fettuccine": {
+  "steps": {
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed",
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   }
+  }
+ },
+ "ton-balikli-penne": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed",
+    "cue": {
+     "tr": "ton balığı çatalla kolayca ayrılınca",
+     "en": "tuna flakes easily with a fork"
+    }
+   },
+   "5": {
+    "time": "fixed"
+   }
+  }
+ },
+ "gnocchi-domates-soslu": {
+  "steps": {
+   "3": {
+    "time": "fixed",
+    "cue": {
+     "tr": "gnocchiler yüzeye çıkıp dolgunlaşınca",
+     "en": "gnocchi float and feel firm inside"
+    }
+   },
+   "5": {
+    "time": "fixed"
+   }
+  }
+ },
+ "gnocchi-sorrentina": {
+  "ingredients": {
+   "11": "pan"
+  },
+  "steps": {
+   "3": {
+    "time": "fixed",
+    "cue": {
+     "tr": "gnocchiler yüzeye çıkıp dolgunlaşınca",
+     "en": "gnocchi float and feel firm inside"
+    }
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "mass",
+    "cue": {
+     "tr": "üstü kızarıp kabarınca",
+     "en": "golden and bubbling on top"
+    }
+   }
+  },
+  "minServings": 2
+ },
+ "ricotta-gnudi": {
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed",
+    "cue": {
+     "tr": "gnudiler yüzeye çıkıp ortası dolgunlaşınca",
+     "en": "gnudi float and feel firm inside"
+    }
+   }
+  }
+ },
+ "pizza-margherita": {
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   }
+  },
+  "ingredients": {
+   "1": "linear"
+  }
+ },
+ "sucuklu-pizza": {
+  "steps": {
+   "1": {
+    "time": "fixed",
+    "cue": {
+     "tr": "sucuk yağını salıp kenarları kıvrılınca",
+     "en": "sucuk has rendered its fat and curled"
+    }
+   },
+   "4": {
+    "time": "fixed"
+   }
+  }
+ },
+ "sebzeli-pizza": {
+  "steps": {
+   "1": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 7,
+      "amount": 0.5,
+      "unit": "yemek kaşığı",
+      "tr": "yarım yemek kaşığı",
+      "en": "half a tablespoon"
+     }
+    ]
+   },
+   "4": {
+    "time": "fixed"
+   }
+  }
+ },
+ "dort-peynirli-pizza": {
+  "steps": {
+   "3": {
+    "time": "fixed"
+   }
+  }
+ },
+ "calzone": {
+  "steps": {
+   "4": {
+    "time": "fixed",
+    "cue": {
+     "tr": "salam ve peynir iyice ısınıp eriyince",
+     "en": "salami and cheese hot and melted through"
+    }
+   }
+  }
+ },
+ "focaccia": {
+  "steps": {
+   "0": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 5,
+      "amount": 2,
+      "unit": "yemek kaşığı",
+      "tr": "2 yemek kaşığı",
+      "en": "2 tablespoons"
+     }
+    ]
+   },
+   "1": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "mass",
+    "cue": {
+     "tr": "üstü altın, tabana vurunca boş ses verince",
+     "en": "golden on top, hollow sound when tapped"
+    }
+   }
+  },
+  "minServings": 4,
+  "ingredients": {
+   "1": "linear"
+  }
+ },
+ "parmigiana-di-melanzane": {
+  "steps": {
+   "0": {
+    "time": "fixed",
+    "keep": "per-piece"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "mass",
+    "cue": {
+     "tr": "üstü kızarıp sos kabarınca",
+     "en": "top golden with bubbling sauce"
+    }
+   },
+   "5": {
+    "time": "fixed"
+   }
+  },
+  "minServings": 4
+ },
+ "tavuk-cacciatore": {
+  "steps": {
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed",
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   }
+  }
+ },
+ "tavuk-piccata": {
+  "steps": {
+   "1": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    },
+    "amounts": [
+     {
+      "i": 4,
+      "amount": 20,
+      "unit": "g",
+      "tr": "20 gram",
+      "en": "20 g"
+     }
+    ]
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   }
+  }
+ },
+ "tavuk-saltimbocca": {
+  "steps": {
+   "0": {
+    "time": "fixed",
+    "keep": "per-piece"
+   },
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed",
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   }
+  }
+ }
+}

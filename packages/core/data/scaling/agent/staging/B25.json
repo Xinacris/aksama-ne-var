@@ -1,0 +1,81 @@
+{
+ "mercimekli-bulgur-kofteli-corba": {
+  "steps": {
+   "1": { "amounts": [ { "i": 5, "amount": 2, "unit": "yemek kaşığı", "tr": "2 yemek kaşığı", "en": "2 tablespoons" } ] },
+   "2": { "time": "fixed", "amounts": [ { "i": 6, "amount": 300, "unit": "ml", "tr": "300 ml", "en": "300 ml" } ] },
+   "3": { "time": "fixed", "amounts": [ { "i": 5, "amount": 1, "unit": "yemek kaşığı", "tr": "1 yemek kaşığı", "en": "1 tablespoon" } ] },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed" },
+   "6": { "time": "fixed" }
+  }
+ },
+ "tavuklu-domates-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } },
+   "6": { "time": "fixed" }
+  }
+ },
+ "kuskuslu-tavuk-corbasi": {
+  "steps": {
+   "1": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "cacik": {
+  "steps": {
+   "1": { "amounts": [ { "i": 0, "amount": 0.5, "unit": "su bardağı", "tr": "yarım su bardağı", "en": "half a cup" } ] }
+  }
+ },
+ "piyaz": {
+  "ingredients": { "0": "linear" }
+ },
+ "gavurdagi": {},
+ "haydari": {
+  "steps": {
+   "3": { "time": "fixed" }
+  }
+ },
+ "tursu": {},
+ "mevsim-salata": {},
+ "kisir": {
+  "steps": {
+   "0": { "time": "fixed", "amounts": [ { "i": 0, "amount": 1.5, "unit": "su bardağı", "tr": "1,5 su bardağı", "en": "1.5 cups" } ] }
+  }
+ },
+ "patlican-salatasi": {},
+ "rus-salatasi": {},
+ "acili-ezme": {},
+ "yogurtlu-semizotu": {},
+ "havuc-tarator": {
+  "steps": {
+   "1": { "time": "fixed" }
+  }
+ },
+ "saksuka": {},
+ "gavurdagi-usulu-nar-eksili-salata": {
+  "steps": {
+   "1": { "time": "fixed" }
+  }
+ },
+ "patlican-piyazi": {
+  "ingredients": { "1": "linear" },
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed", "cue": { "tr": "sarısı tamamen katılaşınca", "en": "yolk fully set" } },
+   "3": { "time": "fixed" },
+   "6": { "time": "fixed" }
+  }
+ },
+ "antep-usulu-yesil-salata": {},
+ "roka-salatasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "3": { "time": "fixed" }
+  }
+ }
+}

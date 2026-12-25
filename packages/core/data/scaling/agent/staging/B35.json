@@ -1,0 +1,365 @@
+{
+ "cikolatali-sufle": {
+  "steps": {
+   "2": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "mass",
+    "cue": {
+     "tr": "kenarları oturup ortası hafif titreyince",
+     "en": "edges set, centre just wobbling"
+    }
+   },
+   "6": {
+    "time": "fixed"
+   }
+  },
+  "minServings": 2
+ },
+ "profiterol": {
+  "steps": {
+   "2": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed",
+    "cue": {
+     "tr": "kabuklar sararıp sertleşince",
+     "en": "shells golden and firm"
+    }
+   },
+   "6": {
+    "amounts": [
+     {
+      "i": 5,
+      "amount": 300,
+      "unit": "ml",
+      "tr": "300 ml",
+      "en": "300 ml"
+     }
+    ]
+   },
+   "7": {
+    "amounts": [
+     {
+      "i": 5,
+      "amount": 150,
+      "unit": "ml",
+      "tr": "150 ml",
+      "en": "150 ml"
+     }
+    ]
+   }
+  }
+ },
+ "trilece": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "mass",
+    "cue": {
+     "tr": "batırılan kürdan temiz çıkınca",
+     "en": "a skewer comes out clean"
+    }
+   },
+   "5": {
+    "time": "fixed",
+    "keep": "one-language"
+   },
+   "7": {
+    "time": "fixed"
+   }
+  },
+  "minServings": 4
+ },
+ "lor-tatlisi": {
+  "steps": {
+   "1": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 2,
+      "amount": 300,
+      "unit": "g",
+      "tr": "300 g",
+      "en": "300 g"
+     }
+    ]
+   },
+   "2": {
+    "amounts": [
+     {
+      "i": 2,
+      "amount": 150,
+      "unit": "g",
+      "tr": "150 g",
+      "en": "150 g"
+     }
+    ]
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "mass",
+    "cue": {
+     "tr": "batırılan kürdan temiz çıkınca",
+     "en": "a skewer comes out clean"
+    }
+   },
+   "5": {
+    "time": "fixed"
+   },
+   "6": {
+    "keep": "per-piece"
+   }
+  },
+  "minServings": 4
+ },
+ "cezerye": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   }
+  }
+ },
+ "tel-kadayif-muhallebili": {
+  "steps": {
+   "1": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 4,
+      "amount": 300,
+      "unit": "g",
+      "tr": "300 g",
+      "en": "300 g"
+     }
+    ]
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 4,
+      "amount": 150,
+      "unit": "g",
+      "tr": "150 g",
+      "en": "150 g"
+     }
+    ]
+   },
+   "5": {
+    "time": "fixed"
+   }
+  }
+ },
+ "misir-unlu-helva": {
+  "steps": {
+   "0": {
+    "time": "fixed",
+    "keep": "one-language"
+   },
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   }
+  }
+ },
+ "acibadem-kurabiyesi": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed",
+    "cue": {
+     "tr": "kenarları hafif altın rengi alınca",
+     "en": "edges lightly golden"
+    }
+   }
+  }
+ },
+ "spagetti-napoliten": {
+  "steps": {
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   }
+  }
+ },
+ "spagetti-aglio-e-olio": {},
+ "fettuccine-alfredo": {
+  "steps": {
+   "2": {
+    "time": "fixed"
+   }
+  }
+ },
+ "penne-arrabbiata": {
+  "steps": {
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   }
+  }
+ },
+ "sebzeli-lazanya": {
+  "ingredients": {
+   "6": "pan"
+  },
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "mass",
+    "cue": {
+     "tr": "üstü altın rengi alıp kabarınca",
+     "en": "top golden and bubbling"
+    }
+   },
+   "7": {
+    "time": "fixed"
+   }
+  },
+  "minServings": 4
+ },
+ "ispanakli-ricotta-cannelloni": {
+  "steps": {
+   "2": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "mass",
+    "cue": {
+     "tr": "peyniri eriyip hafif kızarınca",
+     "en": "cheese melted and lightly browned"
+    }
+   }
+  },
+  "minServings": 2
+ },
+ "mantarli-risotto": {
+  "steps": {
+   "3": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "fixed"
+   }
+  }
+ },
+ "safranli-risotto": {
+  "steps": {
+   "2": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "fixed"
+   }
+  }
+ },
+ "bezelyeli-risotto": {
+  "steps": {
+   "3": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   }
+  }
+ },
+ "kabakli-risotto": {
+  "steps": {
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "fixed"
+   },
+   "7": {
+    "time": "fixed"
+   }
+  }
+ },
+ "deniz-urunlu-risotto": {
+  "steps": {
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "fixed",
+    "cue": {
+     "tr": "karidesler kıvrılıp tamamen beyazlaşınca",
+     "en": "prawns curled and turned fully white"
+    }
+   },
+   "7": {
+    "time": "fixed"
+   }
+  }
+ },
+ "linguine-alle-vongole": {
+  "steps": {
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed",
+    "cue": {
+     "tr": "kabukları tamamen açılınca",
+     "en": "shells fully open"
+    }
+   },
+   "5": {
+    "time": "fixed"
+   }
+  }
+ }
+}

@@ -1,0 +1,456 @@
+{
+ "affogato": {
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "2": {
+    "amounts": [
+     {
+      "i": 2,
+      "amount": 240,
+      "unit": "ml",
+      "tr": "240 ml",
+      "en": "240 ml"
+     }
+    ]
+   }
+  }
+ },
+ "zabaione": {
+  "steps": {
+   "2": {
+    "time": "fixed",
+    "cue": {
+     "tr": "krema köpüklenip kıvam alınca",
+     "en": "once frothy and thickened"
+    }
+   }
+  }
+ },
+ "ricotta-cheesecake": {
+  "steps": {
+   "2": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "mass",
+    "cue": {
+     "tr": "ortası hafifçe titreyince",
+     "en": "when the centre just wobbles"
+    }
+   },
+   "6": {
+    "time": "fixed"
+   },
+   "7": {
+    "time": "fixed"
+   }
+  },
+  "minServings": 4
+ },
+ "torta-della-nonna": {
+  "steps": {
+   "0": {
+    "amounts": [
+     {
+      "i": 3,
+      "amount": 1,
+      "unit": null,
+      "tr": "1",
+      "en": "one"
+     }
+    ]
+   },
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "amounts": [
+     {
+      "i": 3,
+      "amount": 3,
+      "unit": null,
+      "tr": "3",
+      "en": "three"
+     }
+    ]
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "mass",
+    "cue": {
+     "tr": "ortası hafifçe titreyince",
+     "en": "when the centre just wobbles"
+    }
+   },
+   "6": {
+    "time": "fixed"
+   }
+  },
+  "minServings": 4
+ },
+ "biscotti": {
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed",
+    "cue": {
+     "tr": "ortasına bastırınca geri dönünce",
+     "en": "springs back when pressed in the middle"
+    }
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   }
+  }
+ },
+ "semifreddo": {
+  "steps": {
+   "1": {
+    "time": "fixed",
+    "cue": {
+     "tr": "koyu sarı ve kıvamlı olunca",
+     "en": "thick and pale yellow"
+    }
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   }
+  },
+  "minServings": 4
+ },
+ "tavuklu-paella": {
+  "steps": {
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed",
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   },
+   "6": {
+    "time": "fixed"
+   }
+  }
+ },
+ "deniz-urunlu-paella": {
+  "steps": {
+   "3": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "fixed",
+    "cue": {
+     "tr": "midyeler açılıp karidesler kıvrılınca",
+     "en": "mussels open and prawns curl"
+    }
+   },
+   "7": {
+    "time": "fixed"
+   }
+  }
+ },
+ "sebzeli-paella": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "fixed"
+   }
+  }
+ },
+ "pollo-al-ajillo": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed",
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   }
+  }
+ },
+ "pollo-a-la-cerveza": {
+  "steps": {
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "fixed",
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   }
+  }
+ },
+ "alb-ndigas": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "fixed",
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   }
+  }
+ },
+ "fideua": {
+  "steps": {
+   "3": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "fixed",
+    "cue": {
+     "tr": "karidesler kıvrılıp beyazlaşınca",
+     "en": "prawns curl and turn opaque"
+    }
+   },
+   "7": {
+    "time": "fixed"
+   }
+  }
+ },
+ "arroz-con-pollo": {
+  "steps": {
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed",
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   },
+   "6": {
+    "time": "fixed"
+   }
+  }
+ },
+ "dana-estofado": {
+  "steps": {
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "fixed",
+    "cue": {
+     "tr": "et çatalla kolayca dağılınca",
+     "en": "meat falls apart with a fork"
+    }
+   }
+  }
+ },
+ "kuzu-caldereta": {
+  "steps": {
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed",
+    "cue": {
+     "tr": "et çatalla kolayca dağılınca",
+     "en": "meat falls apart with a fork"
+    }
+   }
+  }
+ },
+ "merluza-en-salsa-verde": {
+  "steps": {
+   "2": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "derisi gevrekleşip kenarı beyazlaşınca",
+     "en": "skin crisp and edges turned white"
+    },
+    "amounts": [
+     {
+      "i": 1,
+      "amount": 3,
+      "unit": "yemek kaşığı",
+      "tr": "3 yemek kaşığı",
+      "en": "3 tbsp"
+     }
+    ]
+   },
+   "3": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "çatalla kolayca ayrılınca",
+     "en": "flakes easily with a fork"
+    }
+   },
+   "4": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 1,
+      "amount": 2,
+      "unit": "yemek kaşığı",
+      "tr": "2 yemek kaşığı",
+      "en": "2 tbsp"
+     }
+    ]
+   },
+   "5": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "fixed"
+   }
+  }
+ },
+ "bacalao-a-la-vizca-na": {
+  "steps": {
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "fixed",
+    "cue": {
+     "tr": "çatalla kolayca ayrılınca",
+     "en": "flakes easily with a fork"
+    }
+   },
+   "7": {
+    "time": "fixed"
+   }
+  }
+ },
+ "pisto-manchego": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed",
+    "cue": {
+     "tr": "akı tamamen katılaşınca",
+     "en": "whites fully set"
+    },
+    "keep": "one-language"
+   }
+  }
+ },
+ "huevos-rotos": {
+  "ingredients": {
+   "1": "pan"
+  },
+  "steps": {
+   "1": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "kenarları altın rengi alınca",
+     "en": "edges turn golden"
+    }
+   },
+   "2": {
+    "amounts": [
+     {
+      "i": 1,
+      "amount": 2,
+      "unit": "yemek kaşığı",
+      "tr": "2 yemek kaşığı",
+      "en": "2 tbsp"
+     }
+    ]
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed",
+    "cue": {
+     "tr": "akı tamamen katılaşınca",
+     "en": "whites fully set"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "firinda-kuzu-kaburga": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "4": { "time": "mass", "cue": { "tr": "et kemikten kolayca ayrılınca", "en": "meat pulls easily from the bone" }, "amounts": [ { "i": 11, "amount": 300, "unit": "ml", "tr": "300 ml", "en": "300 ml" } ] },
+   "5": { "time": "fixed" }
+  },
+  "minServings": 4
+ },
+ "sebzeli-dana-sote": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } },
+   "5": { "time": "fixed" }
+  }
+ },
+ "biberli-dana-sote": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "5": { "time": "fixed", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } }
+  }
+ },
+ "sahanda-yumurta": {
+  "ingredients": { "1": "pan" },
+  "steps": {
+   "2": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "akı tamamen katılaşınca", "en": "white fully set" } }
+  }
+ },
+ "patatesli-omlet": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "4": { "time": "batch", "servingsPerBatch": 4, "cue": { "tr": "üstü katılaşınca", "en": "top has set" } },
+   "5": { "time": "fixed" }
+  }
+ },
+ "mantarli-omlet": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "4": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "üstü katılaşınca", "en": "top has set" } },
+   "5": { "time": "fixed" }
+  }
+ },
+ "otlu-omlet": {
+  "steps": {
+   "4": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "sulu kısmı kalmayınca", "en": "no runny egg left" } },
+   "5": { "time": "fixed" }
+  }
+ },
+ "yumurtali-ekmek": {
+  "ingredients": { "5": "pan" },
+  "steps": {
+   "3": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "iki yüzü de altın rengi olunca", "en": "golden on both sides" } }
+  }
+ },
+ "tost": {
+  "steps": {
+   "3": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "ekmek kızarıp kaşar eriyince", "en": "bread golden and cheese melted" } }
+  }
+ },
+ "karisik-tost": {
+  "steps": {
+   "0": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "sucuklar yağını salınca", "en": "sausage has released its fat" } },
+   "4": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "ekmek kızarıp kaşar eriyince", "en": "bread golden and cheese melted" } }
+  }
+ },
+ "ezogelin-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed", "amounts": [ { "i": 0, "amount": 7, "unit": "su bardağı", "tr": "7 su bardağı", "en": "7 cups" } ] },
+   "3": { "time": "fixed" }
+  }
+ },
+ "tarhana-corbasi": {
+  "steps": {
+   "0": { "time": "fixed", "amounts": [ { "i": 0, "amount": 1, "unit": "su bardağı", "tr": "bir su bardağı", "en": "a cup" } ] },
+   "2": { "time": "fixed", "amounts": [ { "i": 0, "amount": 5, "unit": "su bardağı", "tr": "5 su bardağı", "en": "5 cups" } ] },
+   "3": { "time": "fixed" }
+  }
+ },
+ "yayla-corbasi": {
+  "steps": {
+   "0": { "time": "fixed", "amounts": [ { "i": 0, "amount": 5, "unit": "su bardağı", "tr": "5 su bardağı", "en": "5 cups" } ] },
+   "3": { "time": "fixed", "cue": { "tr": "yumurta pişip kıvam alınca", "en": "egg cooked and the soup thickened" } }
+  }
+ },
+ "domates-corbasi": {
+  "steps": {
+   "2": { "time": "fixed", "amounts": [ { "i": 3, "amount": 4, "unit": "su bardağı", "tr": "4 su bardağı", "en": "4 cups" } ] },
+   "3": { "time": "fixed" }
+  }
+ },
+ "tavuk-suyu-corba": {
+  "steps": {
+   "0": { "time": "fixed", "cue": { "tr": "tavuk lifleri kolayca didiklenince", "en": "chicken shreds easily with a fork" }, "amounts": [ { "i": 0, "amount": 7, "unit": "su bardağı", "tr": "7 su bardağı", "en": "7 cups" } ] },
+   "2": { "time": "fixed" }
+  }
+ },
+ "sehriye-corbasi": {
+  "steps": {
+   "1": { "time": "fixed", "amounts": [ { "i": 0, "amount": 5, "unit": "su bardağı", "tr": "5 su bardağı", "en": "5 cups" } ] },
+   "2": { "time": "fixed" }
+  }
+ },
+ "dugun-corbasi": {
+  "steps": {
+   "0": { "time": "fixed", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" }, "amounts": [ { "i": 0, "amount": 6, "unit": "su bardağı", "tr": "6 su bardağı", "en": "6 cups" } ] }
+  }
+ },
+ "sebze-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed", "amounts": [ { "i": 4, "amount": 5, "unit": "su bardağı", "tr": "5 su bardağı", "en": "5 cups" } ] }
+  }
+ },
+ "mantar-corbasi": {
+  "steps": {
+   "2": { "time": "fixed", "amounts": [ { "i": 0, "amount": 3, "unit": "su bardağı", "tr": "3 su bardağı", "en": "3 cups" } ] },
+   "3": { "time": "fixed" }
+  }
+ },
+ "yesil-mercimek-corbasi": {
+  "steps": {
+   "0": { "time": "fixed", "amounts": [ { "i": 0, "amount": 6, "unit": "su bardağı", "tr": "6 su bardağı", "en": "6 cups" } ] },
+   "2": { "time": "fixed" }
+  }
+ }
+}

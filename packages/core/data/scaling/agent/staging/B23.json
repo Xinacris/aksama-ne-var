@@ -1,0 +1,161 @@
+{
+ "ekmek-asi-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "kesme-makarnali-tavuk-corbasi": {
+  "steps": {
+   "0": { "time": "fixed", "amounts": [ { "i": 4, "amount": 2, "unit": "l", "tr": "2 litre", "en": "2 litres" } ] },
+   "1": { "time": "mass", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } },
+   "3": { "time": "fixed", "amounts": [ { "i": 7, "amount": 60, "unit": "ml", "tr": "60 ml", "en": "60 ml" } ] },
+   "5": { "time": "fixed" }
+  },
+  "minServings": 4
+ },
+ "yayla-usulu-yogurtlu-kesme-corbasi": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed", "cue": { "tr": "hamur parçaları yüzüp yumuşayınca", "en": "dough pieces float up and turn soft" } },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed" }
+  }
+ },
+ "antep-yuvalama-corbasi": {
+  "steps": {
+   "0": { "time": "fixed", "keep": "one-language" },
+   "2": { "time": "fixed", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed" }
+  }
+ },
+ "misirli-karalahana-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed" }
+  }
+ },
+ "misir-unlu-pirasa-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" }
+  }
+ },
+ "kestaneli-tavuk-corbasi": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "time": "fixed", "amounts": [ { "i": 4, "amount": 1.5, "unit": "l", "tr": "1.5 litre", "en": "1.5 litres" } ], "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed" }
+  }
+ },
+ "taze-bakla-corbasi": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "yumurta lifler gibi kıvam alınca", "en": "egg sets in thin strands" } }
+  }
+ },
+ "icli-kofte-corbasi": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } },
+   "5": { "time": "fixed" }
+  }
+ },
+ "lahana-tursulu-corba": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "2": { "time": "fixed", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "keledos": {
+  "steps": {
+   "0": { "time": "fixed", "amounts": [ { "i": 8, "amount": 1.5, "unit": "l", "tr": "1,5 litre", "en": "1.5 litres" } ] },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "sutlu-pirinc-corbasi": {
+  "steps": {
+   "0": { "time": "fixed", "amounts": [ { "i": 2, "amount": 500, "unit": "ml", "tr": "500 ml", "en": "500 ml" } ] },
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" }
+  }
+ },
+ "etli-nohut-corbasi": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "time": "fixed" },
+   "3": { "time": "fixed", "amounts": [ { "i": 6, "amount": 2, "unit": "l", "tr": "2 litre", "en": "2 litres" } ] },
+   "4": { "time": "fixed", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } },
+   "5": { "time": "fixed" }
+  }
+ },
+ "bulgurlu-pazi-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "3": { "time": "fixed" }
+  }
+ },
+ "kofteli-domates-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } }
+  }
+ },
+ "patlicanli-yogurt-corbasi": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" }
+  }
+ },
+ "ordekli-bulgur-corbasi": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "time": "fixed" },
+   "3": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } },
+   "4": { "time": "fixed" }
+  }
+ },
+ "dil-corbasi": {
+  "steps": {
+   "1": { "time": "fixed", "cue": { "tr": "dil çatalla kolayca batınca", "en": "a fork slides in easily" } },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "nohutlu-ispanak-corbasi": {
+  "steps": {
+   "0": { "time": "fixed", "amounts": [ { "i": 6, "amount": 1.2, "unit": "l", "tr": "1,2 litre", "en": "1.2 litres" } ] },
+   "1": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "yogurtlu-arpa-corbasi": {
+  "steps": {
+   "0": { "time": "fixed", "amounts": [ { "i": 1, "amount": 1, "unit": "yemek kaşığı", "tr": "1 yemek kaşığı", "en": "1 tablespoon" } ] },
+   "1": { "time": "fixed" },
+   "3": { "time": "fixed", "cue": { "tr": "yumurtalı karışım kremsi kıvam alınca", "en": "the egg mixture thickens and turns creamy" } },
+   "4": { "time": "fixed" }
+  }
+ }
+}

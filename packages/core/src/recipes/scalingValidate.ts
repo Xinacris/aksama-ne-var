@@ -1,6 +1,6 @@
 import type { Recipe } from "../data/models";
 import { findDurations } from "../domain/durations";
-import { mentionsAmount, placeholders, recipeScalingSchema, scaleRecipe, templateBase, type RecipeScaling } from "../domain/scaling";
+import { mentionsAmount, placeholders, recipeScalingSchema, scaleRecipe, templateBase, templateRest, type RecipeScaling } from "../domain/scaling";
 import { catalogToRecipe } from "./load";
 import type { CatalogRecipe } from "./schema";
 
@@ -44,9 +44,12 @@ export function scalingProblems(c: CatalogRecipe, raw: unknown, opts: { complete
   if (opts.complete) {
     c.steps.forEach((st, i) => {
       if (findDurations(st.text.tr).length > 0 && !s.steps?.[String(i)]?.time) out.push(`steps.${i}: timed step without a type`);
-      const text = s.steps?.[String(i)]?.text;
-      if (!text && mentionsAmount(st.text.tr, c.ingredients.map((x) => ({ name: x.name.tr })))) out.push(`steps.${i}: repeats an amount but has no text with placeholders`);
+      const label = s.steps?.[String(i)];
+      if (!label?.text && label?.keep === undefined && repeatsAmount(c, i)) out.push(`steps.${i}: repeats an amount but has neither placeholders nor "keep"`);
+      if (label?.text && label.keep === undefined)
+        for (const l of ["tr", "en"] as const) if (mentionsAmount(templateRest(label.text[l]), names(c, l))) out.push(`steps.${i}: the ${l} text has another amount that isn't marked ("${templateRest(label.text[l]).trim()}")`);
     });
+    if (wantsCue(c) && !Object.values(s.steps ?? {}).some((x) => x.cue)) out.push("meat, fish or egg is cooked, but no step says how to tell it is done");
   }
   if (out.length) return out;
   return amountProblems({ ...catalogToRecipe(c), scaling: s });
@@ -68,4 +71,17 @@ export function amountProblems(r: Recipe): string[] {
     if (scaled.cookMinutes > Math.max(60, r.cookMinutes * 12)) out.push(`cooking takes ${scaled.cookMinutes} min for ${n}`);
   }
   return out;
+}
+
+const names = (c: CatalogRecipe, l: "tr" | "en") => c.ingredients.map((x) => ({ name: x.name[l] }));
+
+/** Does step `i` repeat an ingredient amount, in either language? */
+export function repeatsAmount(c: CatalogRecipe, i: number): boolean {
+  return (["tr", "en"] as const).some((l) => mentionsAmount(c.steps[i].text[l], names(c, l)));
+}
+
+const ANIMAL = /^(?!.*(stock|noodle|bone))(minced|diced|beef|lamb|veal|chicken|turkey|duck|quail|whole-chicken|goose|rabbit|liver|egg$|anchovy|sea-|salmon|trout|mackerel|bonito|bluefish|whiting|red-mullet|horse-mackerel|sardine|turbot|cod|white-fish|tuna|shrimp|squid|octopus|mussel|clam)/;
+/** Meat, poultry, fish or egg that goes on the heat for a stated time. */
+export function wantsCue(c: CatalogRecipe): boolean {
+  return c.cookMinutes > 0 && c.steps.some((s) => findDurations(s.text.tr).length > 0) && c.ingredients.some((i) => ANIMAL.test(i.pantryKey));
 }

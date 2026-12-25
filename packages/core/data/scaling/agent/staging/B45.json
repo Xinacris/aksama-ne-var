@@ -1,0 +1,385 @@
+{
+ "biftek": {
+  "ingredients": {
+   "2": "pan"
+  },
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "1": {
+    "keep": "per-piece"
+   },
+   "3": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "dış yüzü koyu kahve renk alınca",
+     "en": "a dark brown crust has formed"
+    }
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   }
+  }
+ },
+ "clam-chowder": {
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed",
+    "cue": {
+     "tr": "kabukları tamamen açılınca",
+     "en": "shells fully open"
+    }
+   },
+   "5": {
+    "time": "fixed"
+   }
+  }
+ },
+ "cobb-salata": {
+  "steps": {
+   "0": {
+    "time": "fixed",
+    "cue": {
+     "tr": "sarısı tamamen katılaşınca",
+     "en": "yolk fully set"
+    }
+   }
+  }
+ },
+ "coleslaw": {
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   }
+  }
+ },
+ "waldorf-salatasi": {
+  "steps": {
+   "0": {
+    "time": "fixed"
+   }
+  }
+ },
+ "firinda-patates": {
+  "steps": {
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed",
+    "cue": {
+     "tr": "gevrekleşip kenarları kıvrılınca",
+     "en": "crisp and curled at the edges"
+    }
+   },
+   "5": {
+    "time": "fixed"
+   }
+  }
+ },
+ "sogan-halkasi": {
+  "steps": {
+   "5": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "kenarları altın sarısı olunca",
+     "en": "golden at the edges"
+    }
+   }
+  }
+ },
+ "firinda-fasulye": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 9,
+      "amount": 150,
+      "unit": "ml",
+      "tr": "150 ml",
+      "en": "150 ml"
+     }
+    ]
+   },
+   "5": {
+    "time": "mass",
+    "cue": {
+     "tr": "sos koyulaşıp kenarları kabarınca",
+     "en": "sauce thickened and bubbling at the edges"
+    }
+   },
+   "6": {
+    "time": "fixed"
+   }
+  }
+ },
+ "firinda-misir": {
+  "steps": {
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   }
+  }
+ },
+ "deviled-eggs": {
+  "steps": {
+   "0": {
+    "time": "fixed",
+    "cue": {
+     "tr": "sarısı tamamen katılaşınca",
+     "en": "yolk fully set"
+    }
+   },
+   "6": {
+    "time": "fixed"
+   }
+  }
+ },
+ "cheesecake": {
+  "minServings": 4,
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "mass",
+    "cue": {
+     "tr": "ortası hafif titrerken",
+     "en": "just a slight wobble in the middle"
+    }
+   },
+   "5": {
+    "time": "fixed"
+   },
+   "7": {
+    "time": "fixed"
+   }
+  }
+ },
+ "brownie": {
+  "minServings": 4,
+  "steps": {
+   "5": {
+    "time": "mass",
+    "cue": {
+     "tr": "kürdan birkaç nemli kırıntıyla çıkınca",
+     "en": "a skewer comes out with a few moist crumbs"
+    }
+   },
+   "6": {
+    "time": "fixed"
+   }
+  }
+ },
+ "elmali-turta": {
+  "minServings": 4,
+  "steps": {
+   "0": {
+    "keep": "one-language"
+   },
+   "1": {
+    "time": "fixed",
+    "keep": "per-piece"
+   },
+   "3": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 8,
+      "amount": 120,
+      "unit": "g",
+      "tr": "120 g",
+      "en": "120 g"
+     }
+    ]
+   },
+   "6": {
+    "time": "mass",
+    "cue": {
+     "tr": "kabuğu altın kahverengi olunca",
+     "en": "crust golden brown"
+    }
+   },
+   "7": {
+    "time": "fixed"
+   }
+  }
+ },
+ "cikolatali-kurabiye": {
+  "steps": {
+   "1": {
+    "keep": "per-piece"
+   },
+   "5": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "fixed",
+    "cue": {
+     "tr": "kenarları hafif altın rengi olunca",
+     "en": "edges light golden"
+    }
+   },
+   "7": {
+    "time": "fixed"
+   }
+  }
+ },
+ "balkabagi-turtasi": {
+  "minServings": 4,
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "mass",
+    "cue": {
+     "tr": "ortası hafif titrerken",
+     "en": "just a slight wobble in the middle"
+    }
+   },
+   "6": {
+    "time": "fixed"
+   },
+   "7": {
+    "time": "fixed"
+   }
+  }
+ },
+ "coq-au-vin": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed",
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   }
+  }
+ },
+ "boeuf-bourguignon": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed",
+    "cue": {
+     "tr": "et çatalla kolayca dağılınca",
+     "en": "meat falls apart with a fork"
+    }
+   }
+  }
+ },
+ "ratatouille": {
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "kenarları hafif renk alınca",
+     "en": "lightly coloured at the edges"
+    }
+   },
+   "5": {
+    "time": "fixed"
+   }
+  }
+ },
+ "quiche-lorraine": {
+  "minServings": 4,
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "1": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "mass",
+    "cue": {
+     "tr": "ortası hafif titrerken",
+     "en": "just a slight wobble in the middle"
+    }
+   },
+   "6": {
+    "time": "fixed"
+   }
+  }
+ },
+ "ispanakli-kis": {
+  "minServings": 4,
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "mass",
+    "cue": {
+     "tr": "ortası hafif titrerken",
+     "en": "just a slight wobble in the middle"
+    }
+   },
+   "7": {
+    "time": "fixed"
+   }
+  }
+ }
+}

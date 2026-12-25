@@ -496,3 +496,11 @@ Data-model plan (each change ships with a versioned migration in `src/data/migra
 - **Taking a published recipe down is possible, deleting it isn't:** it goes back to being a draft.
 - **Ledger amounts are positive; the type gives the direction.** Net is what counts in the result. An amount like "1.234" is refused rather than guessed.
 - **Admin texts are in the shared catalogs** (`admin.*`, TR and EN) like all others. Validator messages stay in English.
+
+### Labels for the 1,000 recipes (phase 4)
+- **Agents never write step text.** They name the exact words that are an amount; the script builds the template from the original sentence, so the text can't change.
+- **Labels live next to the recipes with a hash of the text.** If a recipe changes, the test suite fails until it is labelled again, and the app falls back to the original text and the defaults, never to an error.
+- **`keep` on a step:** true = the amounts hold for any number of people ("a spoonful on each leaf"); false = checked, but it can't be scaled (often stated in one language only), so the cook sees whose amounts they are.
+- **Packets, tins and jars stay whole by default** (as specified). Yeast, baking powder and vanilla packets are labelled `linear` and may be ¼ or ½: a whole packet of yeast in a dough for one ruins it.
+- **Minimum servings:** 4 for cakes, börek, whole birds and joints; 2 for oven dishes that work in a smaller dish (karnıyarık, musakka, güveç, cottage pie), otherwise a household of two could never cook them for two.
+- **No doneness cue calls pink liver, mince, poultry or fish ready.** `ciger-kavurma` says so in its own step 5; the recipe text was not changed (out of scope for labels), it is listed for the owner.

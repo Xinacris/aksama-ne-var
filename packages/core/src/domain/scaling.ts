@@ -32,6 +32,8 @@ export const stepScalingSchema = z
     cue: bilingualText.optional(),
     /** The step with its amounts as placeholders (see `renderTemplate`). */
     text: bilingualText.optional(),
+    /** true: the amounts in the text hold for any number of people ("a spoonful on each leaf"). false: checked, they don't and can't be scaled. */
+    keep: z.boolean().optional(),
   })
   .strict();
 export type StepScaling = z.infer<typeof stepScalingSchema>;
@@ -50,11 +52,11 @@ export const recipeScalingSchema = z
 export type RecipeScaling = z.infer<typeof recipeScalingSchema>;
 
 /** The catalog's labels are looked up lazily (recipes/scalingLabels); recipes may also carry their own. */
-let lookup: (r: Pick<Recipe, "id" | "householdId">) => RecipeScaling | null = () => null;
+let lookup: (r: Pick<Recipe, "id" | "householdId" | "catalogId">) => RecipeScaling | null = () => null;
 export function registerScalingLabels(fn: typeof lookup): void {
   lookup = fn;
 }
-export function scalingOf(r: Pick<Recipe, "id" | "householdId" | "scaling">): RecipeScaling {
+export function scalingOf(r: Pick<Recipe, "id" | "householdId" | "scaling" | "catalogId">): RecipeScaling {
   return r.scaling ?? (r.householdId === null ? lookup(r) : null) ?? {};
 }
 
@@ -84,6 +86,7 @@ export function scaleFactor(type: ScaleType, ratio: number): number {
   }
 }
 
+const OPENED: ReadonlySet<string> = new Set<Unit>(["paket", "kutu", "kavanoz"]);
 const toStep = (n: number, step: number) => Math.max(step, Math.round((n + 1e-9) / step) * step);
 const tidy = (n: number) => Math.round(n * 1000) / 1000;
 
@@ -109,13 +112,15 @@ function pieces(n: number, base: number, halvable: boolean): number {
 }
 
 /** Round a scaled amount to something a person can measure. Never zero, never past the original in the wrong direction. */
-export function roundAmount(raw: number, base: number, unit: Unit | null, name: string): { quantity: number; unit: Unit | null } {
+export function roundAmount(raw: number, base: number, unit: Unit | null, name: string, type?: ScaleType): { quantity: number; unit: Unit | null } {
   let out: { quantity: number; unit: Unit | null };
   if (unit === "g") out = metric(raw, "g", "kg");
   else if (unit === "kg") out = metric(raw * 1000, "g", "kg");
   else if (unit === "ml") out = metric(raw, "ml", "l");
   else if (unit === "l") out = metric(raw * 1000, "ml", "l");
   else if (unit && METRIC_ML[unit]) out = spoonful(raw, unit);
+  // Packets and tins stay whole unless the recipe labels them `linear` (yeast: a full packet ruins a small dough).
+  else if (type === "linear" && unit && OPENED.has(unit)) out = { quantity: toStep(raw, raw < 1 ? 0.25 : 0.5), unit };
   else out = { quantity: pieces(raw, base, isHalvable(catalogEntry(name)) || unit === "demet"), unit };
   if (out.unit === unit && ((raw <= base && out.quantity > base) || (raw >= base && out.quantity < base))) return { quantity: base, unit };
   return out;
@@ -130,7 +135,7 @@ function scaleOne(ing: Ingredient, ratio: number, type: ScaleType, rounded: bool
   const q = ing.quantity;
   if (q === null || ratio === 1) return ing;
   const raw = q * scaleFactor(type, ratio);
-  const amount = rounded && raw !== q ? roundAmount(raw, q, ing.unit, ing.name) : { quantity: raw, unit: ing.unit };
+  const amount = rounded && raw !== q ? roundAmount(raw, q, ing.unit, ing.name, type) : { quantity: raw, unit: ing.unit };
   return { ...ing, ...amount, ...(rounded && type === "seasoning" && ratio > 1 ? { tasteHint: true } : {}) };
 }
 
@@ -160,7 +165,7 @@ export interface CookServings {
   min: number | null;
 }
 
-export function cookServings(r: Pick<Recipe, "id" | "householdId" | "scaling" | "servings">, requested: number): CookServings {
+export function cookServings(r: Pick<Recipe, "id" | "householdId" | "scaling" | "servings" | "catalogId">, requested: number): CookServings {
   const want = Math.max(1, Math.round(requested));
   const min = scalingOf(r).minServings ?? 1;
   return { base: r.servings, requested: want, servings: Math.max(want, min), min: want < min ? min : null };
@@ -200,6 +205,11 @@ export function templateBase(template: string): string {
   return template.replace(PLACEHOLDER, (_m, _i, _a, _u, literal: string) => literal);
 }
 
+/** What a template leaves as written: used to find amounts nobody marked. */
+export function templateRest(template: string): string {
+  return template.replace(PLACEHOLDER, " … ");
+}
+
 export function renderTemplate(template: string, r: Recipe, ratio: number): string {
   if (ratio === 1) return templateBase(template);
   const labels = scalingOf(r).ingredients ?? {};
@@ -219,6 +229,8 @@ export function renderTemplate(template: string, r: Recipe, ratio: number): stri
 
 const NUMBER = String.raw`(?:\d+(?:[.,/]\d+)?|[¼½¾]|yarım|çeyrek|bir|iki|üç|dört|beş|altı|half an?|one|two|three|four|five|six)`;
 const MEASURE = String.raw`(?:g|gr|gram|grams|kg|kilo|ml|cl|l|lt|litre|litres|liter|liters|(?:su|çay)\s+bardağı|bardak|(?:yemek|tatlı|çay)\s+kaşığı|kaşık|adet|diş|demet|dilim|paket|kutu|cups?|tbsp|tsp|tablespoons?|teaspoons?|spoonfuls?|cloves?|bunch(?:es)?|slices?|packs?|packets?|tins?|cans?)`;
+/** Words after a number that make it a time, a temperature, a size or a count of actions. */
+const NOT_AMOUNT = String.raw`(?:dakika|dk|saat|sa|saniye|sn|gün|gece|derece|santim|cm|mm|kez|kere|defa|kat|parça|eşit|minutes?|mins?|hours?|hrs?|seconds?|secs?|days?|nights?|degrees?|times|layers?|pieces?|equal|more|parts?)(?!\p{L})`;
 const MEASURED = new RegExp(String.raw`(?<![\p{L}\d])${NUMBER}\s*${MEASURE}(?!\p{L})`, "iu");
 
 /** Does the step repeat an ingredient amount ("200 ml suyu ekle", "2 yumurtayı kır")? Times and temperatures don't count. */
@@ -228,9 +240,13 @@ export function mentionsAmount(text: string, ingredients: readonly Pick<Ingredie
     .flatMap((i) => [i.name, i.label ?? ""])
     .flatMap((n) => n.toLocaleLowerCase("tr").split(/[^\p{L}]+/u))
     .filter((w) => w.length >= 3)
-    .map((w) => w.slice(0, Math.max(3, w.length - 1)));
+    // Longer words lose their last letter to suffixes (ekmek → ekmeği); short ones must match whole ("mint" isn't "min").
+    .map((w) => (w.length >= 5 ? w.slice(0, -1) : w));
   if (!stems.length) return false;
-  return new RegExp(String.raw`(?<![\p{L}\d])${NUMBER}\s+(?:\p{L}+\s+)?(?:${[...new Set(stems)].join("|")})`, "iu").test(text.toLocaleLowerCase("tr"));
+  const word = `(?:${[...new Set(stems)].join("|")})`;
+  // "2 large eggs", but not "5 minutes, fry the onion" or "bir kapta yoğurdu": one/bir counts only right before the ingredient.
+  const counted = String.raw`(?:\d+(?:[.,/]\d+)?|[¼½¾]|yarım|çeyrek|iki|üç|dört|beş|altı|half an?|two|three|four|five|six)\s+(?!${NOT_AMOUNT})(?:\p{L}+\s+)?${word}`;
+  return new RegExp(String.raw`(?<![\p{L}\d])(?:${counted}|(?:bir|one)\s+${word})`, "iu").test(text.toLocaleLowerCase("tr"));
 }
 
 // ───────────────────────── times ─────────────────────────
@@ -283,7 +299,8 @@ function stepView(r: Recipe, i: number, cook: number, locale: Locale): { view: S
   // An outdated template (the step was rewritten since) is ignored: the written text always wins.
   const usable = template !== null && templateBase(template) === written;
   let text = usable ? renderTemplate(template, r, ratio) : written;
-  const baseAmounts = ratio !== 1 && !usable && mentionsAmount(written, r.ingredients);
+  // `keep: false` next to a template: something in the step couldn't be scaled with the rest.
+  const baseAmounts = ratio !== 1 && (usable ? label?.keep === false : !label?.keep) && mentionsAmount(written, r.ingredients);
   const cue = pick(label?.cue, locale);
   let durations = findDurations(text);
   const main = mainDuration(durations);

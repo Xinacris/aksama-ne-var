@@ -1,0 +1,457 @@
+{
+ "ayam-goreng": {
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   },
+   "5": {
+    "time": "fixed"
+   }
+  }
+ },
+ "ayam-bakar": {
+  "ingredients": {
+   "9": "linear"
+  },
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed",
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   },
+   "4": {
+    "time": "fixed",
+    "keep": "per-piece"
+   }
+  }
+ },
+ "opor-ayam": {
+  "ingredients": {
+   "10": "linear"
+  },
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed",
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   },
+   "4": {
+    "time": "fixed"
+   }
+  }
+ },
+ "tavuk-kecap": {
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed",
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   }
+  }
+ },
+ "ikan-bakar": {
+  "steps": {
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed",
+    "cue": {
+     "tr": "çatalla kolayca ayrılınca",
+     "en": "flakes easily with a fork"
+    }
+   }
+  }
+ },
+ "udang-balado": {
+  "ingredients": {
+   "6": "linear"
+  },
+  "steps": {
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed",
+    "cue": {
+     "tr": "karidesler pembeleşip kıvrılınca",
+     "en": "prawns turn pink and curl"
+    }
+   }
+  }
+ },
+ "telur-balado": {
+  "ingredients": {
+   "6": "linear"
+  },
+  "steps": {
+   "0": {
+    "time": "fixed",
+    "cue": {
+     "tr": "sarısı tamamen katılaşınca",
+     "en": "yolk fully set"
+    }
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   }
+  }
+ },
+ "ayam-rica-rica": {
+  "ingredients": {
+   "8": "linear"
+  },
+  "steps": {
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed",
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   },
+   "6": {
+    "time": "fixed"
+   }
+  }
+ },
+ "tahu-goreng": {
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "iki yüzü de altın renk alınca",
+     "en": "golden on both sides"
+    }
+   },
+   "4": {
+    "time": "fixed"
+   }
+  }
+ },
+ "nasi-kuning": {
+  "ingredients": {
+   "10": "linear"
+  },
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed",
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "fixed"
+   }
+  }
+ },
+ "nasi-uduk": {
+  "ingredients": {
+   "10": "linear"
+  },
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed",
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   }
+  }
+ },
+ "ayam-penyet": {
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   },
+   "4": {
+    "time": "fixed"
+   }
+  }
+ },
+ "bakmi-ayam": {
+  "steps": {
+   "0": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 4,
+      "amount": 1,
+      "unit": "yemek kaşığı",
+      "tr": "1 yemek kaşığı",
+      "en": "1 tablespoon"
+     }
+    ]
+   },
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed",
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   }
+  }
+ },
+ "kari-ayam": {
+  "ingredients": {
+   "11": "linear"
+  },
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed",
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   }
+  }
+ },
+ "perkedel-ve-tavuk": {
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "1": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   },
+   "6": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "iki yüzü de altın renk alınca",
+     "en": "golden on both sides"
+    }
+   }
+  }
+ },
+ "semur-daging": {
+  "ingredients": {
+   "11": "linear"
+  },
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "1": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "suyu çekip yüzeyi kızarınca",
+     "en": "juices evaporated and surface browned"
+    }
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed",
+    "cue": {
+     "tr": "et çatalla kolayca dağılınca",
+     "en": "meat falls apart with a fork"
+    }
+   },
+   "5": {
+    "time": "fixed"
+   }
+  }
+ },
+ "soto-ayam": {
+  "ingredients": {
+   "8": "linear"
+  },
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed",
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   },
+   "5": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "fixed"
+   }
+  },
+  "minServings": 4
+ },
+ "sayur-asem": {
+  "ingredients": {
+   "12": "linear"
+  },
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   }
+  }
+ },
+ "sop-buntut": {
+  "ingredients": {
+   "10": "linear"
+  },
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "1": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed",
+    "cue": {
+     "tr": "et çatalla kolayca dağılınca",
+     "en": "meat falls apart with a fork"
+    }
+   },
+   "4": {
+    "time": "fixed"
+   }
+  }
+ },
+ "gado-gado": {
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "1": {
+    "time": "fixed",
+    "cue": {
+     "tr": "sarısı tamamen katılaşınca",
+     "en": "yolk fully set"
+    }
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed",
+    "keep": "one-language"
+   },
+   "5": {
+    "time": "fixed"
+   }
+  }
+ }
+}

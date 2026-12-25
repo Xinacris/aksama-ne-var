@@ -1,0 +1,486 @@
+{
+ "fish-and-chips": {
+  "ingredients": {},
+  "steps": {
+   "1": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "patatesler altın rengi ve çıtır olunca",
+     "en": "chips golden and crisp"
+    }
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "çatalla kolayca ayrılınca",
+     "en": "flakes easily with a fork"
+    }
+   },
+   "4": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": {
+     "tr": "patatesler çıtırlaşınca",
+     "en": "chips turn crisp"
+    }
+   },
+   "5": {
+    "time": "fixed"
+   }
+  }
+ },
+ "coban-turtasi": {
+  "ingredients": {},
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   },
+   "8": {
+    "time": "mass",
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   }
+  },
+  "minServings": 2
+ },
+ "cottage-pie": {
+  "ingredients": {},
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "fixed"
+   },
+   "8": {
+    "time": "mass",
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   }
+  },
+  "minServings": 2
+ },
+ "dana-ve-mantarli-turta": {
+  "ingredients": {},
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed",
+    "cue": {
+     "tr": "et çatalla kolayca dağılınca",
+     "en": "meat falls apart with a fork"
+    }
+   },
+   "7": {
+    "time": "mass",
+    "cue": {
+     "tr": "hamur altın rengi, içi kaynayınca",
+     "en": "pastry golden, filling bubbling"
+    }
+   }
+  },
+  "minServings": 4
+ },
+ "sunday-roast": {
+  "ingredients": {},
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "1": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "mass",
+    "cue": {
+     "tr": "ortası istediğin kıvamda olunca",
+     "en": "centre done to your liking"
+    }
+   },
+   "5": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "fixed"
+   },
+   "7": {
+    "time": "fixed"
+   }
+  },
+  "minServings": 4
+ },
+ "roast-chicken": {
+  "ingredients": {},
+  "steps": {
+   "2": {
+    "time": "fixed",
+    "keep": "per-piece"
+   },
+   "4": {
+    "time": "mass",
+    "cue": {
+     "tr": "en kalın yerinden berrak su çıkınca",
+     "en": "juices run clear at the thickest part"
+    }
+   },
+   "5": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "fixed"
+   }
+  },
+  "minServings": 4
+ },
+ "bangers-and-mash": {
+  "ingredients": {},
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "batch",
+    "servingsPerBatch": 4,
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   }
+  }
+ },
+ "toad-in-the-hole": {
+  "ingredients": {},
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "mass",
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   }
+  },
+  "minServings": 2
+ },
+ "beef-wellington": {
+  "ingredients": {
+   "7": "pan"
+  },
+  "steps": {
+   "2": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed"
+   },
+   "7": {
+    "time": "mass",
+    "cue": {
+     "tr": "ortası istediğin pişmişlikte olunca",
+     "en": "centre cooked to your liking"
+    }
+   },
+   "8": {
+    "time": "fixed"
+   }
+  },
+  "minServings": 4
+ },
+ "lancashire-hotpot": {
+  "ingredients": {},
+  "steps": {
+   "5": {
+    "time": "mass",
+    "cue": {
+     "tr": "et çatalla kolayca dağılınca",
+     "en": "meat falls apart with a fork"
+    }
+   },
+   "6": {
+    "time": "fixed"
+   }
+  },
+  "minServings": 2
+ },
+ "kedgeree": {
+  "ingredients": {},
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "1": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 7,
+      "amount": 500,
+      "unit": "ml",
+      "tr": "500 ml",
+      "en": "500 ml"
+     }
+    ],
+    "cue": {
+     "tr": "çatalla kolayca ayrılınca",
+     "en": "flakes easily with a fork"
+    }
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   }
+  }
+ },
+ "fish-pie": {
+  "ingredients": {},
+  "steps": {
+   "0": {
+    "time": "fixed",
+    "amounts": [
+     {
+      "i": 4,
+      "amount": 40,
+      "unit": "g",
+      "tr": "40 gram",
+      "en": "40 g"
+     },
+     {
+      "i": 5,
+      "amount": 100,
+      "unit": "ml",
+      "tr": "100 ml",
+      "en": "100 ml"
+     }
+    ]
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "4": {
+    "time": "fixed"
+   },
+   "6": {
+    "time": "mass",
+    "cue": {
+     "tr": "çatalla kolayca ayrılınca",
+     "en": "flakes easily with a fork"
+    }
+   },
+   "7": {
+    "time": "fixed"
+   }
+  },
+  "minServings": 2
+ },
+ "full-english": {
+  "ingredients": {
+   "7": "pan"
+  },
+  "steps": {
+   "1": {
+    "time": "fixed",
+    "cue": {
+     "tr": "içinde pembelik kalmayınca",
+     "en": "no pink left inside"
+    }
+   },
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "batch",
+    "servingsPerBatch": 4,
+    "cue": {
+     "tr": "kenarları çıtır ve kızarınca",
+     "en": "edges crisp and browned"
+    }
+   },
+   "4": {
+    "time": "fixed"
+   }
+  }
+ },
+ "welsh-rarebit": {
+  "ingredients": {},
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "1": {
+    "time": "fixed",
+    "keep": "per-piece"
+   },
+   "5": {
+    "time": "fixed",
+    "cue": {
+     "tr": "sos kabarıp üstü kızarınca",
+     "en": "sauce bubbling and browned in spots"
+    }
+   }
+  }
+ },
+ "cornish-pasty": {
+  "ingredients": {},
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed",
+    "cue": {
+     "tr": "et pişip içi kaynayınca",
+     "en": "beef cooked and filling hot"
+    }
+   },
+   "6": {
+    "time": "fixed"
+   }
+  }
+ },
+ "yorkshire-pudding": {
+  "ingredients": {},
+  "steps": {
+   "2": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "fixed"
+   },
+   "5": {
+    "time": "fixed",
+    "cue": {
+     "tr": "ortası kuru ve sağlam olunca",
+     "en": "set and dry in the middle"
+    }
+   }
+  }
+ },
+ "mushy-peas": {
+  "ingredients": {},
+  "steps": {
+   "1": {
+    "time": "fixed"
+   }
+  }
+ },
+ "sticky-toffee-pudding": {
+  "ingredients": {},
+  "steps": {
+   "0": {
+    "time": "fixed"
+   },
+   "3": {
+    "time": "mass",
+    "cue": {
+     "tr": "batırılan kürdan temiz çıkınca",
+     "en": "a skewer comes out clean"
+    }
+   },
+   "4": {
+    "time": "fixed"
+   }
+  },
+  "minServings": 4
+ },
+ "scone": {
+  "ingredients": {},
+  "steps": {
+   "4": {
+    "time": "fixed",
+    "cue": {
+     "tr": "üstü altın rengi ve kabarınca",
+     "en": "golden on top and risen"
+    }
+   },
+   "5": {
+    "time": "fixed"
+   }
+  }
+ },
+ "trifle": {
+  "ingredients": {},
+  "steps": {
+   "1": {
+    "time": "fixed"
+   },
+   "2": {
+    "time": "fixed",
+    "cue": {
+     "tr": "kaşığın arkasını kaplayınca",
+     "en": "coats the back of a spoon"
+    }
+   },
+   "3": {
+    "time": "fixed"
+   }
+  }
+ }
+}

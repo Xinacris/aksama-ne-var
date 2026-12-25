@@ -72,6 +72,10 @@ describe("amounts", () => {
     expect(roundAmount(0.25, 1, "yemek kaşığı", "Un")).toEqual({ quantity: 0.75, unit: "çay kaşığı" });
     expect(roundAmount(1000, 500, "g", "Un")).toEqual({ quantity: 1, unit: "kg" });
     expect(roundAmount(67, 200, "g", "Un")).toEqual({ quantity: 65, unit: "g" });
+    // A packet stays whole, unless the recipe labels it `linear` (yeast).
+    expect(roundAmount(0.25, 1, "paket", "Instant maya")).toEqual({ quantity: 1, unit: "paket" });
+    expect(roundAmount(0.25, 1, "paket", "Instant maya", "linear")).toEqual({ quantity: 0.25, unit: "paket" });
+    expect(roundAmount(1.5, 1, "paket", "Instant maya", "linear")).toEqual({ quantity: 1.5, unit: "paket" });
   });
   it("no catalog amount is ever zero, negative, or moves the wrong way", () => {
     for (const r of catalogRecipes)
@@ -133,6 +137,9 @@ describe("step text", () => {
     const list = [{ name: "Yumurta" }, { name: "Su" }];
     expect(mentionsAmount("200 derece fırında 25 dakika pişir.", list)).toBe(false);
     expect(mentionsAmount("İki yumurtayı kır.", list)).toBe(true);
+    // Times, places and counts of actions near an ingredient are not amounts.
+    const mint = [{ name: "Kuru nane", label: "Dried mint" }, { name: "Yoğurt", label: "Yoghurt" }] as Ingredient[];
+    for (const x of ["Stir for 5 minutes.", "Cook the mint for 2 minutes, then serve.", "Bir kapta yoğurdu çırp.", "Hamuru 8 eşit parçaya böl."]) expect(mentionsAmount(x, mint), x).toBe(false);
     expect(mentionsAmount("Bir yemek kaşığı yağ ekle.", list)).toBe(true);
     expect(mentionsAmount("Add two eggs.", [{ name: "Yumurta", label: "Egg" } as Ingredient])).toBe(true);
   });
