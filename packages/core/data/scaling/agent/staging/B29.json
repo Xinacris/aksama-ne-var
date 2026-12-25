@@ -1,0 +1,108 @@
+{
+ "tavuklu-sezar-salatasi": {
+  "steps": {
+   "0": { "time": "fixed", "amounts": [ { "i": 8, "amount": 1, "unit": "yemek kaşığı", "tr": "1 yemek kaşığı", "en": "1 tablespoon" } ] },
+   "1": { "amounts": [ { "i": 8, "amount": 2, "unit": "yemek kaşığı", "tr": "2 yemek kaşığı", "en": "2 tablespoons" } ] },
+   "4": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } }
+  }
+ },
+ "elmali-kereviz-salatasi": {
+  "steps": {
+   "5": { "time": "fixed" }
+  }
+ },
+ "portakalli-rezene-salatasi": {
+  "steps": {
+   "0": { "time": "fixed" }
+  }
+ },
+ "mantar-salatasi": {
+  "steps": {
+   "1": { "amounts": [ { "i": 1, "amount": 2, "unit": "yemek kaşığı", "tr": "2 yemek kaşığı", "en": "2 tablespoons" } ] },
+   "2": { "time": "fixed" },
+   "3": { "keep": "one-language" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "misirli-salata": {
+  "steps": {
+   "0": { "time": "fixed" }
+  }
+ },
+ "fasulye-piyazi-antalya-usulu": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "time": "fixed", "cue": { "tr": "sarısı tamamen katılaşınca", "en": "yolk fully set" } },
+   "6": { "time": "fixed" }
+  }
+ },
+ "tereyagli-pirinc-pilavi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "amounts": [ { "i": 0, "amount": 3, "unit": "su bardağı", "tr": "3 su bardağı", "en": "3 cups" } ] },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "bulgur-pilavi": {
+  "steps": {
+   "2": { "amounts": [ { "i": 0, "amount": 3, "unit": "su bardağı", "tr": "3 su bardağı", "en": "3 cups" } ] },
+   "3": { "time": "fixed" }
+  }
+ },
+ "sehriyeli-pilav": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "amounts": [ { "i": 0, "amount": 3, "unit": "su bardağı", "tr": "3 su bardağı", "en": "3 cups" } ] },
+   "3": { "time": "fixed" }
+  }
+ },
+ "makarna": {},
+ "patates-kizartmasi": {
+  "steps": {
+   "0": { "time": "fixed" }
+  }
+ },
+ "nohutlu-pilav": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "amounts": [ { "i": 0, "amount": 3, "unit": "su bardağı", "tr": "3 su bardağı", "en": "3 cups" } ] }
+  }
+ },
+ "ic-pilav": {
+  "steps": {
+   "2": { "amounts": [ { "i": 0, "amount": 3, "unit": "su bardağı", "tr": "3 su bardağı", "en": "3 cups" } ] }
+  }
+ },
+ "sebzeli-bulgur-pilavi": {
+  "steps": {
+   "2": { "amounts": [ { "i": 0, "amount": 3, "unit": "su bardağı", "tr": "3 su bardağı", "en": "3 cups" } ] }
+  }
+ },
+ "su-boregi": {
+  "minServings": 4,
+  "steps": {
+   "4": { "time": "mass", "cue": { "tr": "ortası kabarıp üstü altın rengi olunca", "en": "golden on top and set in the middle" } }
+  }
+ },
+ "sigara-boregi": {},
+ "patatesli-rulo-borek": {
+  "ingredients": { "5": "linear" },
+  "steps": {
+   "4": { "time": "fixed", "cue": { "tr": "üstü altın rengi olunca", "en": "golden on top" } }
+  }
+ },
+ "ispanakli-borek": {
+  "ingredients": { "6": "linear" },
+  "minServings": 4,
+  "steps": {
+   "4": { "time": "mass", "cue": { "tr": "ortası kabarıp üstü altın rengi olunca", "en": "golden on top and set in the middle" } }
+  }
+ },
+ "patates-puresi": {},
+ "eriste": {
+  "steps": {
+   "0": { "time": "fixed" }
+  }
+ }
+}
