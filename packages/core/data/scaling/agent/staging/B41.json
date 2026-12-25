@@ -1,0 +1,173 @@
+{
+ "espinacas-con-garbanzos": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "boquerones-en-vinagre": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "3": { "time": "fixed" }
+  }
+ },
+ "calamares-a-la-romana": {
+  "steps": {
+   "3": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "tamamen beyazlaşıp altın sarısı olunca", "en": "turns opaque and golden all over" } }
+  }
+ },
+ "empanadillas-de-at-n": {
+  "steps": {
+   "0": { "amounts": [ { "i": 1, "amount": 60, "unit": "ml", "tr": "60 ml", "en": "60 ml" }, { "i": 3, "amount": 1, "unit": "tutam", "tr": "bir tutam", "en": "a pinch" } ] },
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed", "amounts": [ { "i": 1, "amount": 20, "unit": "ml", "tr": "20 ml", "en": "20 ml" } ] },
+   "3": { "time": "fixed" },
+   "5": { "keep": "per-piece" },
+   "6": { "time": "fixed", "cue": { "tr": "yumurtalı üstü altın renk alınca", "en": "egg-glazed tops golden brown" } }
+  }
+ },
+ "pulpo-a-la-gallega": {
+  "steps": {
+   "0": { "amounts": [ { "i": 6, "amount": 3, "unit": "l", "tr": "3 litre", "en": "3 litres" } ], "keep": "one-language" },
+   "2": { "time": "fixed", "cue": { "tr": "çatal rahatça girince", "en": "a fork goes in easily" } },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "escalivada": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "crema-catalana": {
+  "steps": {
+   "1": { "amounts": [ { "i": 2, "amount": 50, "unit": "g", "tr": "50 g", "en": "50 g" } ] },
+   "3": { "time": "fixed", "cue": { "tr": "kaşığın arkasını kaplayınca", "en": "coats the back of a spoon" } },
+   "4": { "time": "fixed" }
+  }
+ },
+ "churros": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "4": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "yüzeyi altın rengi olunca", "en": "golden brown on the outside" } },
+   "6": { "time": "fixed" }
+  }
+ },
+ "flan": {
+  "steps": {
+   "1": { "amounts": [ { "i": 2, "amount": 100, "unit": "g", "tr": "100 g", "en": "100 g" }, { "i": 3, "amount": 3, "unit": "yemek kaşığı", "tr": "3 yemek kaşığı", "en": "3 tablespoons" } ] },
+   "2": { "amounts": [ { "i": 2, "amount": 50, "unit": "g", "tr": "50 g", "en": "50 g" } ] },
+   "5": { "time": "fixed", "cue": { "tr": "ortası hafif titrerken", "en": "just a slight wobble in the middle" } },
+   "6": { "time": "fixed" }
+  }
+ },
+ "arroz-con-leche": {
+  "steps": {
+   "1": { "time": "fixed", "amounts": [ { "i": 1, "amount": 250, "unit": "ml", "tr": "250 ml", "en": "250 ml" } ] },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "5": { "time": "fixed" }
+  }
+ },
+ "butter-chicken": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "5": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } }
+  }
+ },
+ "tavuk-korma": {
+  "steps": {
+   "0": { "time": "fixed", "keep": "one-language" },
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } },
+   "5": { "time": "fixed" }
+  }
+ },
+ "tavuk-biryani": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "6": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } },
+   "7": { "time": "fixed" }
+  }
+ },
+ "kuzu-biryani": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } },
+   "4": { "time": "fixed" },
+   "6": { "time": "fixed" },
+   "7": { "time": "fixed" }
+  }
+ },
+ "kuzu-rogan-josh": {
+  "steps": {
+   "0": { "time": "fixed", "amounts": [ { "i": 12, "amount": 0.5, "unit": "tatlı kaşığı", "tr": "yarım tatlı kaşığı", "en": "half a teaspoon" } ], "keep": "one-language" },
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } }
+  }
+ },
+ "kuzu-korma": {
+  "steps": {
+   "0": { "time": "fixed", "keep": "one-language" },
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } },
+   "5": { "time": "fixed" }
+  }
+ },
+ "keema-matar": {
+  "ingredients": { "3": "linear" },
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } }
+  }
+ },
+ "dal-tadka": {
+  "steps": {
+   "0": { "time": "fixed", "keep": "one-language" },
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" }
+  }
+ },
+ "dal-makhani": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "chana-masala": {
+  "ingredients": { "3": "linear" },
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ }
+}
