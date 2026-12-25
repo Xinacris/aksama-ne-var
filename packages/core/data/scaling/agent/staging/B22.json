@@ -1,0 +1,151 @@
+{
+ "mercimekli-pazi-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "nohutlu-tarhana-corbasi": {
+  "ingredients": {},
+  "steps": {
+   "0": { "time": "fixed", "amounts": [ { "i": 3, "amount": 2, "unit": "yemek kaşığı", "tr": "2 yemek kaşığı", "en": "2 tablespoons" } ] },
+   "1": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "kiymali-tarhana-corbasi": {
+  "steps": {
+   "0": { "time": "fixed", "amounts": [ { "i": 6, "amount": 2, "unit": "yemek kaşığı", "tr": "2 yemek kaşığı", "en": "2 tablespoons" } ] },
+   "1": { "time": "fixed", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } },
+   "2": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "kara-bugday-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" }
+  }
+ },
+ "eksili-pancar-corbasi": {
+  "steps": {
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" }
+  }
+ },
+ "lahanali-kuru-fasulye-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" }
+  }
+ },
+ "tavuklu-sebze-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "4": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } }
+  }
+ },
+ "tavuklu-misir-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } },
+   "4": { "time": "fixed" }
+  }
+ },
+ "tavuklu-pirinc-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } }
+  }
+ },
+ "terbiyeli-kuzu-corbasi": {
+  "steps": {
+   "1": { "time": "fixed", "cue": { "tr": "et çatalla kolayca dağılınca", "en": "meat falls apart with a fork" } },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "terbiyeli-sebze-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "5": { "time": "fixed", "cue": { "tr": "yumurtalar kıvam alınca", "en": "once the eggs have thickened" } }
+  }
+ },
+ "sutlu-misir-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "sutlu-kabak-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "kremali-brokoli-ve-karnabahar-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "kremali-bezelye-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "kremali-havuc-zencefil-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" }
+  }
+ },
+ "kremali-kestane-mantar-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed" }
+  }
+ },
+ "kremali-kabak-cicegi-corbasi": {
+  "steps": {
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed" }
+  }
+ },
+ "kozlenmis-domates-corbasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" }
+  }
+ },
+ "firinda-kok-sebze-corbasi": {
+  "steps": {
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" }
+  }
+ }
+}
