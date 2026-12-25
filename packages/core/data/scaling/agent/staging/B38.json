@@ -1,0 +1,133 @@
+{
+ "zuppa-di-lenticchie": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "time": "fixed" },
+   "3": { "time": "fixed" }
+  }
+ },
+ "caprese-salatasi": {
+  "steps": {
+   "4": { "time": "fixed" }
+  }
+ },
+ "panzanella": {
+  "steps": {
+   "0": { "time": "fixed", "amounts": [ { "i": 5, "amount": 2, "unit": "yemek kaşığı", "tr": "2 yemek kaşığı", "en": "2 tablespoons" } ] },
+   "1": { "time": "fixed" },
+   "3": { "time": "fixed" }
+  }
+ },
+ "roka-parmesan-salatasi": {},
+ "italyan-makarna-salatasi": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "fasulyeli-ton-baligi-salatasi": {
+  "steps": {
+   "0": { "time": "fixed" }
+  }
+ },
+ "antipasto-salatasi": {},
+ "bruschetta": {
+  "steps": {
+   "0": { "time": "fixed", "amounts": [ { "i": 4, "amount": 2, "unit": "yemek kaşığı", "tr": "2 yemek kaşığı", "en": "2 tablespoons" } ] }
+  }
+ },
+ "sarimsakli-ekmek": {
+  "steps": {
+   "4": { "time": "fixed" }
+  }
+ },
+ "caponata": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "amounts": [ { "i": 4, "amount": 3, "unit": "yemek kaşığı", "tr": "3 yemek kaşığı", "en": "3 tablespoons" } ] },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed" },
+   "6": { "time": "fixed" }
+  }
+ },
+ "firinda-kizarmis-sebze": {
+  "steps": {
+   "3": { "time": "fixed" }
+  }
+ },
+ "fritto-misto-sebze": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "4": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": { "tr": "hamuru altın sarısı olunca", "en": "batter golden and crisp" }
+   }
+  }
+ },
+ "polenta-kizartmasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "6": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": { "tr": "her iki yüzü altın rengi olunca", "en": "golden on both sides" }
+   }
+  }
+ },
+ "firinda-patates-rozmarin": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "doldurulmus-kabak-cicegi": {
+  "steps": {
+   "1": { "keep": "per-piece" }
+  }
+ },
+ "mantar-trifolati": {
+  "ingredients": { "1": "pan" },
+  "steps": {
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "suppl": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "6": {
+    "time": "batch",
+    "servingsPerBatch": 4,
+    "cue": { "tr": "kabuğu altın rengi olunca", "en": "crust golden brown" }
+   }
+  }
+ },
+ "tiramisu": {
+  "minServings": 4,
+  "steps": {
+   "5": { "time": "fixed" }
+  }
+ },
+ "panna-cotta": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "cannoli": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "3": {
+    "time": "batch",
+    "servingsPerBatch": 2,
+    "cue": { "tr": "kabarıp altın renk alınca", "en": "puffed and golden" }
+   }
+  }
+ }
+}
