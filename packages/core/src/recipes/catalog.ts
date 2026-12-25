@@ -1,3 +1,4 @@
+import "./scalingLabels";
 import { CATALOG_FILES } from "../../data/recipes/index";
 import type { Recipe } from "../data/models";
 import { loadCatalog } from "./load";
