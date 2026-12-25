@@ -1,0 +1,133 @@
+{
+ "makarna-salatasi": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed" }
+  }
+ },
+ "patates-salatasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed", "cue": { "tr": "yumurta sarısı tamamen katılaşınca", "en": "yolk fully set" } },
+   "7": { "time": "fixed" }
+  }
+ },
+ "yumurta-salatasi": {
+  "steps": {
+   "0": { "time": "fixed", "cue": { "tr": "yumurta sarısı tamamen katılaşınca", "en": "yolk fully set" } },
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed" },
+   "6": { "time": "fixed" }
+  }
+ },
+ "ton-balikli-salata": {
+  "steps": {
+   "0": { "time": "fixed" }
+  }
+ },
+ "tavuklu-salata": {
+  "steps": {
+   "0": { "time": "fixed", "amounts": [ { "i": 1, "amount": 1, "unit": "yemek kaşığı", "tr": "1 yemek kaşığı", "en": "1 tablespoon" } ] },
+   "1": { "time": "fixed", "amounts": [ { "i": 1, "amount": 1, "unit": "yemek kaşığı", "tr": "1 yemek kaşığı", "en": "1 tablespoon" } ] },
+   "2": { "time": "fixed", "cue": { "tr": "en kalın yerinden berrak su çıkınca", "en": "juices run clear at the thickest part" } },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed", "amounts": [ { "i": 2, "amount": 1, "unit": "tutam", "tr": "bir tutam", "en": "a pinch" } ], "keep": "one-language" }
+  }
+ },
+ "ahtapot-salatasi": {
+  "steps": {
+   "1": { "time": "fixed", "cue": { "tr": "bıçak kolayca girince", "en": "a knife slides in easily" } },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed" }
+  }
+ },
+ "kalamar-salatasi": {
+  "steps": {
+   "1": { "amounts": [ { "i": 1, "amount": 2, "unit": "yemek kaşığı", "tr": "2 yemek kaşığı", "en": "2 tablespoons" } ] },
+   "2": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "kalamarlar beyazlaşıp kıvrılınca", "en": "squid turns opaque and curls" }, "amounts": [ { "i": 1, "amount": 2, "unit": "yemek kaşığı", "tr": "2 yemek kaşığı", "en": "2 tablespoons" } ] }
+  }
+ },
+ "karides-salatasi": {
+  "steps": {
+   "1": { "time": "fixed", "keep": "one-language" },
+   "2": { "time": "batch", "servingsPerBatch": 2, "cue": { "tr": "karidesler beyazlaşıp kıvrılınca", "en": "prawns turn opaque and curl" } }
+  }
+ },
+ "hamsi-salatasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" }
+  }
+ },
+ "lakerda-salatasi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "6": { "time": "fixed" }
+  }
+ },
+ "gavurdagi-peynirli-salata": {
+  "steps": {
+   "1": { "time": "fixed" }
+  }
+ },
+ "sogus-salata": {
+  "steps": {
+   "2": { "time": "fixed" }
+  }
+ },
+ "mevsim-yesillik-salatasi": {
+  "steps": {
+   "3": { "time": "fixed" }
+  }
+ },
+ "kivircik-salatasi": {},
+ "hindiba-salatasi": {
+  "steps": {
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" }
+  }
+ },
+ "turp-salatasi": {
+  "steps": {
+   "1": { "time": "fixed" }
+  }
+ },
+ "ispanak-salatasi": {
+  "steps": {
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" }
+  }
+ },
+ "ezme-salatasi": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed" },
+   "6": { "time": "fixed" }
+  }
+ },
+ "kabak-salatasi": {
+  "steps": {
+   "0": { "time": "fixed" }
+  }
+ },
+ "kabak-tarator": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "1": { "time": "fixed" }
+  }
+ }
+}
