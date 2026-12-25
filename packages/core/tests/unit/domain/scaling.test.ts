@@ -133,6 +133,9 @@ describe("step text", () => {
     const list = [{ name: "Yumurta" }, { name: "Su" }];
     expect(mentionsAmount("200 derece fırında 25 dakika pişir.", list)).toBe(false);
     expect(mentionsAmount("İki yumurtayı kır.", list)).toBe(true);
+    // Times, places and counts of actions near an ingredient are not amounts.
+    const mint = [{ name: "Kuru nane", label: "Dried mint" }, { name: "Yoğurt", label: "Yoghurt" }] as Ingredient[];
+    for (const x of ["Stir for 5 minutes.", "Cook the mint for 2 minutes, then serve.", "Bir kapta yoğurdu çırp.", "Hamuru 8 eşit parçaya böl."]) expect(mentionsAmount(x, mint), x).toBe(false);
     expect(mentionsAmount("Bir yemek kaşığı yağ ekle.", list)).toBe(true);
     expect(mentionsAmount("Add two eggs.", [{ name: "Yumurta", label: "Egg" } as Ingredient])).toBe(true);
   });

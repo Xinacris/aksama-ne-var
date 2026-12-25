@@ -22,18 +22,23 @@
     },
     "3": {
       "name": "Admin panel",
-      "status": "in-progress",
-      "mergeSha": null,
+      "status": "done",
+      "mergeSha": "562a85f7cedb1a616d78a686d9bfa7486e479d6a",
       "branch": "round-3.7/phase-3-admin"
     },
     "gate": {
-      "status": "closed"
+      "status": "open",
+      "checkedCommit": "50e7965 (same tree as 562a85f)"
     },
     "4": {
       "name": "Haiku scaling labels",
-      "status": "pending",
+      "status": "in-progress",
       "mergeSha": null,
-      "batches": []
+      "batches": [
+        { "batch": "P1", "merged": 20, "failed": 0 }
+      ],
+      "branch": "round-3.7/phase-4-labels",
+      "subagentTokens": 107575
     }
   },
   "blocked": []

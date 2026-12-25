@@ -35,12 +35,13 @@ The default is in brackets. Most recipes need 0 or 1 change. Types: `linear` (gr
 Ask: with twice the food, does the MAIN (longest) time in this step change?
 - `fixed` — no. This is most steps: sautéing onions, boiling pasta/rice/eggs/vegetables, simmering soup, stew, beans or sauce, resting, marinating, soaking, chilling, rising, kneading, blending, frying spices, melting, soaking bulgur, baking single pieces side by side (köfte, cookies, chicken pieces, börek rolls) in one tray.
 - `mass` — yes, one big thick mass heats through more slowly: a whole chicken, a joint or roast, a whole big fish, meat loaf, a deep tray (güveç in the oven, lasagne, moussaka, tray börek, gratin), a cake, a big pudding baked in one dish. Only the step where it cooks through, not a pre-heating or resting step.
-- `batch` — the pan or grill holds only part of it, so you repeat: frying or grilling köfte, cutlets, fish fillets, pancakes, gözleme, crêpes, mücver, falafel, deep-frying. Needs `servingsPerBatch`: how many PEOPLE's portions fit in one ordinary large pan (usually 2; small pieces or deep-frying 2-4; one crêpe/gözleme/omelette at a time 1). Never more than the recipe serves.
+- `batch` — the pan or grill holds only part of it, so you repeat: frying or grilling köfte, cutlets, fish fillets, pancakes, gözleme, crêpes, mücver, falafel, deep-frying. Needs `servingsPerBatch`: how many PEOPLE's portions fit in one ordinary large pan (usually 2; small pieces or deep-frying 2-4; one crêpe/gözleme/omelette at a time 1). Never more than the recipe serves. If the recipe cooks everything in ONE go (one big omelette, one pan for all), servingsPerBatch is the recipe's own number of servings, not 1.
 - A cooking time written per side or per piece in a pan is `batch`; browning meat pieces at the start of a stew is `fixed`.
 
 ## 3. cue: how to tell it is done
 Needed with every `mass` and `batch`. Also needed at least once when the recipe cooks meat, poultry, fish or egg: put it on the step where that is cooked through (that step may be `fixed`).
 - Short: 2 to 8 words, no full stop, lowercase start, no time and no amount. TR and EN say the same.
+- Match the food in THAT step: a stewed bean dish with some meat still needs a meat cue, but a step that only fries onions needs none. Copy the examples only when they fit.
 - What you see, touch or check. Safe for the food: chicken/turkey → "en kalın yerinden berrak su çıkınca" / "juices run clear at the thickest part"; minced meat → "içinde pembelik kalmayınca" / "no pink left inside"; fish → "çatalla kolayca ayrılınca" / "flakes easily with a fork"; stewed meat → "et çatalla kolayca dağılınca" / "meat falls apart with a fork"; cake → "batırılan kürdan temiz çıkınca" / "a skewer comes out clean"; egg custard → "ortası hafif titrerken" / "just a slight wobble in the middle".
 - It must fit THIS step. Good Turkish: "-ınca/-ince" or "-ken" forms.
 
@@ -57,4 +58,4 @@ Use `"keep"` instead when nothing can be pointed at:
 - `"one-language"`: only one of the two texts states the amount, or it is not an amount of a listed ingredient.
 
 ## 5. minServings: only when a smaller one makes no sense
-One cake, tart, tray of börek, baklava, loaf, whole chicken or joint, a pudding baked in one dish: 4 (or the recipe's servings if fewer). Never more than the recipe serves. Soups, stews, pasta, köfte, salads, fried things: leave out.
+One cake, tart, lasagne, moussaka or gratin, tray of börek, baklava, loaf, whole chicken or joint, a pudding baked in one dish: 4 (or the recipe's servings if fewer). Never more than the recipe serves. Soups, stews, pasta, köfte, salads, fried things: leave out.
