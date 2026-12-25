@@ -1,4 +1,4 @@
-# 5-minute demo (on https://aksama-ne-var.vercel.app)
+# 5-minute demo (on https://aksama-ne-var.mustafalieren.tr)
 
 Use a desktop browser for the board; a phone (or devtools at 390 px) for the mobile screens.
 

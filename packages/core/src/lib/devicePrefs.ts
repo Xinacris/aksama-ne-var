@@ -121,3 +121,29 @@ export function addToIdSet(store: Pick<KeyValueStore, "getItem" | "setItem"> | n
   }
   return next;
 }
+
+/**
+ * May recipe text go to an AI service? Asked before the first time (null = not asked yet);
+ * changeable in Ayarlar. Without it, imports use the rule parser only.
+ */
+export const AI_CONSENT_KEY = "anv.aiConsent";
+/** Named in the question and the privacy page. Keep in step with the server's providers (apps/web/src/server/llm). */
+export const AI_PROVIDER_NAMES = "Google (Gemini), Anthropic (Claude)";
+export type AiConsent = "yes" | "no" | null;
+
+export function readAiConsent(store: Pick<KeyValueStore, "getItem"> | null | undefined): AiConsent {
+  try {
+    const v = store?.getItem(AI_CONSENT_KEY);
+    return v === "yes" || v === "no" ? v : null;
+  } catch {
+    return null;
+  }
+}
+
+export function writeAiConsent(store: Pick<KeyValueStore, "setItem"> | null | undefined, allowed: boolean): void {
+  try {
+    store?.setItem(AI_CONSENT_KEY, allowed ? "yes" : "no");
+  } catch {
+    // storage unavailable: asked again next time
+  }
+}

@@ -4,7 +4,7 @@ import { t } from "@anv/core/i18n";
 import { AUTH_PROVIDERS, authProvidersUi, type AuthProvider } from "@anv/core/lib/flags";
 import s from "./AuthProviders.module.css";
 
-/** Read once at build time (NEXT_PUBLIC_AUTH_PROVIDERS_UI=0 hides the buttons). */
+/** Read once at build time; hidden unless NEXT_PUBLIC_AUTH_PROVIDERS_UI=1 (nothing is connected yet). */
 export const SHOW_AUTH_PROVIDERS = authProvidersUi(process.env.NEXT_PUBLIC_AUTH_PROVIDERS_UI);
 
 /** Generic marks (no brand logos): a person for the account providers, an envelope for e-posta. */

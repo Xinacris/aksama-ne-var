@@ -4,6 +4,7 @@ import { getLocale, t } from "@anv/core/i18n";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { Suspense, useEffect, useRef, useState, type FormEvent } from "react";
+import { AiConsentDialog, useAiConsent } from "@/components/AiConsent";
 import { Loading } from "@/components/Guard";
 import { ImportSourceCard } from "@/components/ImportSourceCard";
 import { RecipeForm } from "@/components/RecipeForm";
@@ -14,6 +15,8 @@ import { extractUrl } from "@anv/core/domain/import/detect";
 import type { ImportProvider, ImportResult } from "@anv/core/domain/import/types";
 import type { SourcePlatform } from "@anv/core/data/models";
 import { keepSource, toRecipeDraft } from "@anv/core/services/importDraft";
+import type { AiConsent } from "@anv/core/lib/devicePrefs";
+import { translateAvailable, type FetchLike } from "@anv/core/services/translate";
 import type { RecipeDraft } from "@anv/core/services/recipeForm";
 import { useApp } from "@/store/app";
 import s from "./page.module.css";
@@ -38,6 +41,8 @@ function Ice() {
   const [draft, setDraft] = useState<RecipeDraft | null>(null);
   const [attempt, setAttempt] = useState(0);
   const pasteRef = useRef<HTMLTextAreaElement>(null);
+  const [consent, setConsent] = useAiConsent();
+  const [ask, setAsk] = useState(false);
   const auto = useRef(false);
   const [focusPaste, setFocusPaste] = useState(0);
   // Tags of the draft being replaced ("Açıklamayı yeniden yapıştır"): kept, new ones merged in.
@@ -48,18 +53,24 @@ function Ice() {
     if (focusPaste) pasteRef.current?.focus();
   }, [focusPaste]);
 
-  async function run() {
+  async function run(allowed: AiConsent = consent) {
     if (!url.trim() && !text.trim()) {
       setError(t("import.needLink"));
       return;
     }
     setBusy(true);
     setError(null);
+    // Before the first text goes to an AI service: ask, naming who gets it (only when the server has one).
+    if (allowed === null && (await translateAvailable(fetch as unknown as FetchLike))) {
+      setBusy(false);
+      setAsk(true);
+      return;
+    }
     try {
       const res = await fetch("/api/import", {
         method: "POST",
         headers: { "content-type": "application/json" },
-        body: JSON.stringify({ url: url.trim(), text: text.trim(), householdId: household?.id ?? "", locale: getLocale() }),
+        body: JSON.stringify({ url: url.trim(), text: text.trim(), householdId: household?.id ?? "", locale: getLocale(), ai: allowed === "yes" }),
       });
       const body = (await res.json()) as ApiResponse;
       if (!res.ok || body.error) {
@@ -217,6 +228,15 @@ function Ice() {
         )}
       </form>
       <p className={s.note}>{t("import.note")}</p>
+      <AiConsentDialog
+        open={ask}
+        onClose={() => setAsk(false)}
+        onAnswer={(allowed) => {
+          setAsk(false);
+          setConsent(allowed);
+          void run(allowed ? "yes" : "no");
+        }}
+      />
     </main>
   );
 }

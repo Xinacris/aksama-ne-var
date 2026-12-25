@@ -1,0 +1,38 @@
+{
+  "cli": {
+    "version": ">=18.0.0",
+    "appVersionSource": "local"
+  },
+  "build": {
+    "base": {
+      "node": "24.11.0",
+      "ios": {
+        "image": "sdk-57"
+      },
+      "android": {
+        "image": "sdk-57"
+      },
+      "env": {
+        "EXPO_PUBLIC_API_URL": "https://aksama-ne-var.mustafalieren.tr"
+      }
+    },
+    "simulator": {
+      "extends": "base",
+      "distribution": "internal",
+      "ios": {
+        "simulator": true
+      }
+    },
+    "preview": {
+      "extends": "base",
+      "distribution": "internal"
+    },
+    "production": {
+      "extends": "base",
+      "distribution": "store"
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}

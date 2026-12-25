@@ -26,7 +26,7 @@ repositories, migrations, store and copy as the web (`packages/core`); data live
 4. In the app: **Örnek evle dene · Ali ve Zeynep** (sample household), or create a local account.
 
 Import and translation call the web app's API (`EXPO_PUBLIC_API_URL`, default
-`https://aksama-ne-var.vercel.app`). When the server has no LLM key, `/api/translate` reports
+`https://aksama-ne-var.mustafalieren.tr`). When the server has no LLM key, `/api/translate` reports
 itself unavailable and the phone hides "Çevir / Translate".
 To use a local web server instead: `EXPO_PUBLIC_API_URL=http://<computer-ip>:3000 npm run mobile`
 (with `npm run dev` running).

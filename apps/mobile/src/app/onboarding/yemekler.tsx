@@ -11,7 +11,7 @@ import { ServingsStepper } from "@/components/Portions";
 import { usePeople } from "@/hooks/usePeople";
 import { useApp } from "@/store";
 import { useTheme } from "@/theme";
-import { Button, Chip, Field, Row, Screen, Text } from "@/ui";
+import { BottomBar, Button, Chip, Field, Row, Screen, Text } from "@/ui";
 
 /** Step 1: the dishes you make most (favourites seed the deck and the first week). */
 export default function PickDishes() {
@@ -78,7 +78,7 @@ export default function PickDishes() {
 
   return (
     <View style={{ flex: 1, backgroundColor: colors.bg }}>
-      <Screen header>
+      <Screen header tab>
         <Text variant="meta" weight="semibold">
           {t(short ? "onb1.step11" : "onb1.step12")}
         </Text>
@@ -115,15 +115,14 @@ export default function PickDishes() {
             <Button title={t("onb1.addAs", { name: query.trim() })} variant="soft" onPress={addUnknown} />
           </View>
         ) : null}
-        <View style={{ height: 90 }} />
       </Screen>
-      <View style={{ position: "absolute", left: 0, right: 0, bottom: 0, padding: 16, paddingBottom: 32, backgroundColor: colors.surface, borderTopWidth: 1, borderTopColor: colors.line, gap: 8 }}>
+      <BottomBar>
         <Text variant="meta" accessibilityLiveRegion="polite">
           {t("onb1.chosen", { count: chosen.size })}
           {t("onb1.chosenTail")}
         </Text>
         <Button title={t("onb1.continue")} icon="arrowRight" busy={busy} onPress={next} />
-      </View>
+      </BottomBar>
     </View>
   );
 }

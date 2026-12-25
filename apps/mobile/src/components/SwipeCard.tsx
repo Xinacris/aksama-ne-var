@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { AccessibilityInfo, View } from "react-native";
+import { AccessibilityInfo, useWindowDimensions, View } from "react-native";
 import { Gesture, GestureDetector } from "react-native-gesture-handler";
 import Animated, { interpolate, useAnimatedStyle, useSharedValue, withSpring, withTiming } from "react-native-reanimated";
 import { scheduleOnRN } from "react-native-worklets";
@@ -26,6 +26,9 @@ export interface DeckCardView {
 export function SwipeCard({ card, onDecide, disabled }: { card: DeckCardView; onDecide: (d: "like" | "pass") => void; disabled?: boolean }) {
   const { t } = useTranslation();
   const { colors } = useTheme();
+  // On a short phone the name and the two buttons must fit without scrolling.
+  const { height } = useWindowDimensions();
+  const pictureHeight = height < 700 ? 0 : Math.min(240, height - 640);
   const x = useSharedValue(0);
   const y = useSharedValue(0);
   const reduceMotion = useSharedValue(false);
@@ -38,6 +41,9 @@ export function SwipeCard({ card, onDecide, disabled }: { card: DeckCardView; on
 
   const pan = Gesture.Pan()
     .enabled(!disabled)
+    // Sideways is a decision; up and down stays the page's scroll.
+    .activeOffsetX([-12, 12])
+    .failOffsetY([-14, 14])
     .onUpdate((e) => {
       x.value = e.translationX;
       y.value = e.translationY;
@@ -69,7 +75,11 @@ export function SwipeCard({ card, onDecide, disabled }: { card: DeckCardView; on
         accessibilityHint={t("swipe.hint")}
         style={[{ backgroundColor: colors.surface, borderRadius: radius.card, borderWidth: 1, borderColor: colors.line, overflow: "hidden" }, cardStyle]}
       >
-        <View style={{ height: 240, backgroundColor: colors.sandSoft }} />
+        {pictureHeight > 0 && (
+          <View style={{ height: pictureHeight, backgroundColor: colors.sandSoft, alignItems: "center", justifyContent: "center" }}>
+            <Icon name="cutlery" size={pictureHeight > 120 ? 44 : 28} color={colors.sand} />
+          </View>
+        )}
         <View style={{ padding: 18, gap: 8 }}>
           <Text variant="h2">{card.recipe.name}</Text>
           <Row>

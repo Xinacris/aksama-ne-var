@@ -14,7 +14,6 @@ import {
   moveStep,
   newTimer,
   otherTimers,
-  overallProgress,
   parseCookTarget,
   pauseTimer,
   restartTimer,
@@ -46,7 +45,7 @@ import { ServingsStepper, StepNotes } from "@/components/Portions";
 import { LeftoverChoices } from "@/components/LeftoverChoices";
 import { recipesMap, selectList, useApp } from "@/store";
 import { useTheme } from "@/theme";
-import { Button, Card, EmptyState, Field, Row, Screen, Sheet, Text } from "@/ui";
+import { BottomBar, Button, Card, EmptyState, Field, Row, Screen, Sheet, Text } from "@/ui";
 
 /** Re-render every second while something counts down. */
 function useTick(active: boolean): Date {
@@ -92,12 +91,11 @@ export default function Cooking() {
   const session = sessions.find((c) => c.id === sessionId) ?? null;
   const title = target.kind === "menu" ? menuTitle(menuFor(planItems, target.date), byId) : (byId.get(target.recipeId)?.name ?? t("cook.recipe"));
   const cooked = session ? cookingPortions(state, target, session).dishes : [];
-  const progress = session ? overallProgress(session, cooked) : null;
   const back = () => (router.canGoBack() ? router.back() : router.replace(target.kind === "menu" && target.date === today ? "/bugun" : "/tarifler"));
 
   return (
     <>
-      <Stack.Screen options={{ title: progress && session?.phase === "steps" ? `${title} · ${t("cook.progress", { step: progress.step, total: progress.total })}` : title }} />
+      <Stack.Screen options={{ title }} />
       {!dishes.length ? (
         <Screen>
           <EmptyState title={t("cook.noSteps")} text={target.kind === "menu" ? t("cook.noStepsMenu") : t("cook.noStepsRecipe")}>
@@ -148,63 +146,67 @@ function PrepScreen({ session, target }: { session: CookingSession; target: Cook
   const [headsUp] = useState(missing.count > 0);
   const question = t("portions.ask");
   return (
-    <Screen>
-      <Row style={{ justifyContent: "space-between" }}>
-        <Text variant="title" accessibilityRole="header">{headsUp ? t("cook.before") : question}</Text>
-        <Text variant="meta" accessibilityLiveRegion="polite">
-          {missing.count ? t("cook.missingCount", { count: missing.count }) : t("cook.allSet")}
-        </Text>
-      </Row>
-      <Card>
-        {headsUp && <Text variant="h3">{question}</Text>}
-        <PeopleQuestion session={session} target={target} eaters={eaters} />
-        <Text variant="small">{t("portions.onlyThis")}</Text>
-      </Card>
-      {missing.extra.length > 0 && (
+    <View style={{ flex: 1, backgroundColor: colors.bg }}>
+      <Screen tab>
+        <Row style={{ justifyContent: "space-between" }}>
+          <Text variant="title" accessibilityRole="header" style={{ flexShrink: 1 }}>{headsUp ? t("cook.before") : question}</Text>
+          <Text variant="meta" accessibilityLiveRegion="polite">
+            {missing.count ? t("cook.missingCount", { count: missing.count }) : t("cook.allSet")}
+          </Text>
+        </Row>
         <Card>
-          <Text variant="h3">{t("portions.extraTitle")}</Text>
-          <Text variant="meta">{t("portions.extraSub", { count: plannedFor })}</Text>
-          {missing.extra.map((e) => (
-            <Text key={e.name}>
-              <Text weight="bold">{e.text} </Text>
-              {e.label}
-            </Text>
-          ))}
+          {headsUp && <Text variant="h3">{question}</Text>}
+          <PeopleQuestion session={session} target={target} eaters={eaters} />
+          <Text variant="small">{t("portions.onlyThis")}</Text>
         </Card>
-      )}
-      {missing.prep.length > 0 && (
-        <Card>
-          <Text variant="h3">{t("cook.prepAhead")}</Text>
-          {missing.prep.map((task) => (
-            <Row key={task.id} style={{ flexWrap: "nowrap", justifyContent: "space-between" }}>
-              <View style={{ flex: 1 }}>
-                <Text weight="semibold">{task.label}</Text>
-                <Text variant="meta">{offsetLabel(task.offset)}</Text>
-              </View>
-              <Button
-                title={t(task.freezer ? "reminder.tookOut" : "reminder.done")}
-                size="sm"
-                variant="soft"
-                onPress={() => {
-                  void Haptics.selectionAsync().catch(() => {});
-                  void st.completeTask(task.id);
-                }}
-              />
-            </Row>
-          ))}
-        </Card>
-      )}
-      {missing.ingredients.length > 0 && (
-        <Card>
-          <Text variant="h3">{t("cook.missingIngredients")}</Text>
-          {missing.ingredients.map((r) => (
-            <View key={r.key} style={{ gap: 6, borderTopWidth: 1, borderTopColor: colors.line, paddingTop: 8 }}>
-              <Text>
-                {r.amount ? <Text weight="bold">{r.amount} </Text> : null}
-                {r.label}
+        {missing.extra.length > 0 && (
+          <Card>
+            <Text variant="h3">{t("portions.extraTitle")}</Text>
+            <Text variant="meta">{t("portions.extraSub", { count: plannedFor })}</Text>
+            {missing.extra.map((e) => (
+              <Text key={e.name}>
+                <Text weight="bold">{e.text} </Text>
+                {e.label}
               </Text>
-              <Text variant="meta">{[recipes.length > 1 ? r.forDishes.join(", ") : null, r.onList ? t("cook.onList") : null].filter(Boolean).join(" · ")}</Text>
-              <Row>
+            ))}
+          </Card>
+        )}
+        {missing.prep.length > 0 && (
+          <Card>
+            <Text variant="h3">{t("cook.prepAhead")}</Text>
+            {missing.prep.map((task) => (
+              <Row key={task.id} style={{ flexWrap: "nowrap", justifyContent: "space-between" }}>
+                <View style={{ flex: 1 }}>
+                  <Text weight="semibold">{task.label}</Text>
+                  <Text variant="meta">{offsetLabel(task.offset)}</Text>
+                </View>
+                <Button
+                  title={t(task.freezer ? "reminder.tookOut" : "reminder.done")}
+                  size="sm"
+                  variant="soft"
+                  onPress={() => {
+                    void Haptics.selectionAsync().catch(() => {});
+                    void st.completeTask(task.id);
+                  }}
+                />
+              </Row>
+            ))}
+          </Card>
+        )}
+        {missing.ingredients.length > 0 && (
+          <Card>
+            <Text variant="h3">{t("cook.missingIngredients")}</Text>
+            {missing.ingredients.map((r) => (
+              <Row key={r.key} style={{ justifyContent: "flex-end", borderTopWidth: 1, borderTopColor: colors.line, paddingTop: 8 }}>
+                <View style={{ flexGrow: 1, flexShrink: 1, flexBasis: 130 }}>
+                  <Text>
+                    {r.amount ? <Text weight="bold">{r.amount} </Text> : null}
+                    {r.label}
+                  </Text>
+                  {recipes.length > 1 || r.onList ? (
+                    <Text variant="meta">{[recipes.length > 1 ? r.forDishes.join(", ") : null, r.onList ? t("cook.onList") : null].filter(Boolean).join(" · ")}</Text>
+                  ) : null}
+                </View>
                 <Button title={t("cook.have")} size="sm" variant="soft" accessibilityLabel={t("cook.haveIt", { name: r.label })} onPress={() => st.markHave(r.name)} />
                 {!r.onList && (
                   <Button
@@ -216,13 +218,15 @@ function PrepScreen({ session, target }: { session: CookingSession; target: Cook
                   />
                 )}
               </Row>
-            </View>
-          ))}
-        </Card>
-      )}
-      {missing.count === 0 && <Text color={colors.ink2}>{t("cook.nothingMissing")}</Text>}
-      <Button title={missing.count ? t("cook.startAnyway") : t("cook.start")} size="lg" onPress={() => st.updateCooking(session.id, { phase: "steps" })} />
-    </Screen>
+            ))}
+          </Card>
+        )}
+        {missing.count === 0 && <Text color={colors.ink2}>{t("cook.nothingMissing")}</Text>}
+      </Screen>
+      <BottomBar>
+        <Button title={missing.count ? t("cook.startAnyway") : t("cook.start")} size="lg" onPress={() => st.updateCooking(session.id, { phase: "steps" })} />
+      </BottomBar>
+    </View>
   );
 }
 
@@ -321,7 +325,7 @@ function StepsScreen({ session, recipes, target }: { session: CookingSession; re
         <StepTimers slots={slots} label={timerStepLabel({ recipeId: recipe.id, step }, recipe, recipes.length > 1)} now={tick} actions={actions} handedOff={handedOff} />
         <OtherTimersStrip timers={others} byId={byId} withDish={recipes.length > 1} now={tick} onOpen={openTimerStep} onClose={dismiss} />
       </ScrollView>
-      <View style={{ flexDirection: "row", gap: 10, padding: 16, paddingBottom: 28, borderTopWidth: 1, borderTopColor: colors.line, backgroundColor: colors.surface }}>
+      <BottomBar style={{ flexDirection: "row", gap: 10 }}>
         <View style={{ flex: 1 }}>
           <Button title={t("cook.prev")} icon="chevronLeft" variant="secondary" size="lg" disabled={step === 0} onPress={() => go(-1)} />
         </View>
@@ -342,7 +346,7 @@ function StepsScreen({ session, recipes, target }: { session: CookingSession; re
             />
           )}
         </View>
-      </View>
+      </BottomBar>
       <Sheet visible={sheet} onClose={() => setSheet(false)} title={t("cook.ingredients")} closeLabel={t("common.close")}>
         <Text variant="meta">{recipes.length > 1 ? t("cook.wholeMenu") : recipeLabel(recipes[0])}</Text>
         <PeopleQuestion session={session} target={target} eaters={cookingPortions(st, target, session).eaters} />

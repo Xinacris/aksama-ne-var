@@ -92,12 +92,12 @@ export async function handleImport(req: Request, deps: HandlerDeps): Promise<Res
   const parsed = importRequestSchema.safeParse(body);
   const tr = i18n.getFixedT(parsed.success ? parsed.data.locale : requestLocale(req));
   if (!parsed.success) return jsonResponse({ error: tr("import.msg.tooLong") }, 400);
-  const { url, text, householdId, locale, textOrigin } = parsed.data;
+  const { url, text, householdId, locale, textOrigin, ai } = parsed.data;
   if (!url.trim() && !text.trim()) return jsonResponse({ error: tr("import.msg.needInput") }, 400);
 
   const deadline = Date.now() + IMPORT_TIMEOUT_MS;
   const signal = AbortSignal.timeout(IMPORT_TIMEOUT_MS);
-  const providers = providersFromEnv(deps.env, deps);
+  const providers = ai ? providersFromEnv(deps.env, deps) : [];
   // The household id is only the quota key; it never reaches a provider.
   const quotaKey = householdId || req.headers.get("x-forwarded-for")?.split(",")[0].trim() || "anon";
   let limited = false;

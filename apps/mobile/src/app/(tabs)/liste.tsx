@@ -38,13 +38,13 @@ export default function ShoppingList() {
 
   return (
     <View style={{ flex: 1, backgroundColor: colors.bg }}>
-      <Screen header>
+      <Screen header tab>
         <TabHeader
           eyebrow={t("liste.eyebrow")}
           title={t("liste.title")}
           right={<IconButton icon="plus" label={t("liste.addItem")} filled onPress={() => setAdding(true)} />}
         />
-        <PressableRow onPress={() => router.push("/evde")} accessibilityRole="link" testID="pantry-link" style={{ backgroundColor: colors.sandSoft, borderRadius: 16, paddingHorizontal: 14, justifyContent: "space-between" }}>
+        <PressableRow onPress={() => router.push("/evde")} accessibilityRole="link" testID="pantry-link" style={{ backgroundColor: colors.sandSoft, borderRadius: 16, paddingHorizontal: 14, paddingVertical: 8, justifyContent: "space-between" }}>
           <Text weight="bold">{t("pantry.link")}</Text>
           <Text variant="meta" weight="semibold" color={colors.sandText}>
             {t("pantry.linkNote", { count: st.pantry.length })}

@@ -1,4 +1,11 @@
 {
-  "ios": { "CFBundleDisplayName": "What’s for dinner?", "CFBundleName": "What’s for dinner?", "NSAlarmKitUsageDescription": "So your cooking timers ring like the phone’s own alarm when time is up, also in silent mode and on the lock screen." },
-  "android": { "app_name": "What’s for dinner?" }
+  "ios": {
+    "CFBundleDisplayName": "What’s for dinner?",
+    "CFBundleName": "What’s for dinner?",
+    "NSAlarmKitUsageDescription": "So your cooking timers ring like the phone’s own alarm when time is up, also in silent mode and on the lock screen.",
+    "NSPhotoLibraryUsageDescription": "The recipe text in the screenshots you pick is read on your phone; the pictures are not sent anywhere."
+  },
+  "android": {
+    "app_name": "What’s for dinner?"
+  }
 }

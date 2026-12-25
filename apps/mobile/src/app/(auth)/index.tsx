@@ -16,10 +16,11 @@ export default function SignIn() {
   const { colors } = useTheme();
   const logIn = useApp((s) => s.logIn);
   const loadDemo = useApp((s) => s.loadDemo);
+  const startAsGuest = useApp((s) => s.startAsGuest);
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [error, setError] = useState<string | null>(null);
-  const [busy, setBusy] = useState<"login" | "demo" | null>(null);
+  const [busy, setBusy] = useState<"login" | "demo" | "guest" | null>(null);
 
   async function submit() {
     setBusy("login");
@@ -32,17 +33,27 @@ export default function SignIn() {
     }
   }
 
+  async function guest() {
+    setBusy("guest");
+    try {
+      await startAsGuest();
+    } catch (e) {
+      setError(messageOf(e));
+      setBusy(null);
+    }
+  }
+
   return (
     <Screen header>
       <View style={{ gap: 10, marginTop: 12 }}>
         <Text variant="eyebrow">{t("app.name")}</Text>
-        <Text variant="display">{t("giris.title")}</Text>
-        <Text color={colors.ink2}>{t("giris.lead")}</Text>
+        <Text variant="display">{t("mobile.welcome.title")}</Text>
+        <Text color={colors.ink2}>{t("mobile.welcome.lead")}</Text>
       </View>
       <AuthProviders />
-      <Button title={t("auth.continueLocal")} size="lg" onPress={() => router.push("/kayit")} testID="continue-local" />
+      <Button title={t("auth.guestStart")} size="lg" busy={busy === "guest"} onPress={guest} testID="continue-local" />
       <Text variant="small" style={{ textAlign: "center" }}>
-        {t("auth.continueLocalNote")}
+        {t("auth.guestNote")}
       </Text>
       <Text variant="label" style={{ textAlign: "center" }}>
         {t("auth.thisDevice")}

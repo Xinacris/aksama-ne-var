@@ -104,6 +104,8 @@ export const importRequestSchema = z.object({
   locale: z.enum(["tr", "en"]).optional().default("tr"),
   /** "ocr": the text was read from screenshots on the phone and may have lost Turkish letters. */
   textOrigin: z.enum(["paste", "ocr"]).optional().default("paste"),
+  /** The person allowed sending the text to an AI service. Without it: the rule parser only. */
+  ai: z.boolean().optional().default(false),
 });
 
 export { sourcePlatformSchema };

@@ -5,7 +5,7 @@ import { touchTarget } from "@anv/core/design/tokens";
 import { useTheme } from "@/theme";
 import { Icon, Text } from "@/ui";
 
-/** Read at build time (EXPO_PUBLIC_AUTH_PROVIDERS_UI=0 hides the buttons). */
+/** Read at build time; hidden unless EXPO_PUBLIC_AUTH_PROVIDERS_UI=1 (nothing is connected yet). */
 export const SHOW_AUTH_PROVIDERS = authProvidersUi(process.env.EXPO_PUBLIC_AUTH_PROVIDERS_UI);
 
 /**

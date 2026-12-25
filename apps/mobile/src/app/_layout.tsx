@@ -19,6 +19,9 @@ import { NoticeHost } from "@/ui/more";
 
 void SplashScreen.preventAutoHideAsync().catch(() => {});
 
+/** A screen opened from a notification or a shared link still has the tabs behind it, so "back" always leads somewhere. */
+export const unstable_settings = { anchor: "(tabs)" };
+
 export default function RootLayout() {
   const [fontsLoaded, fontError] = useFonts({
     YoungSerif_400Regular,

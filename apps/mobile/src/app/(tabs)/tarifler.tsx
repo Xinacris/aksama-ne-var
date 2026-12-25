@@ -18,7 +18,7 @@ import { DayPicker } from "@/components/DayPicker";
 import { QuickAddSheet, useQuickAdd } from "@/components/QuickAdd";
 import { browsableRecipes, useApp } from "@/store";
 import { useTheme } from "@/theme";
-import { Button, Chip, EmptyState, Field, IconButton, Row, Sheet, Text } from "@/ui";
+import { Button, Chip, EmptyState, Field, Icon, IconButton, Row, Sheet, Text } from "@/ui";
 import { TabHeader } from "@/ui/more";
 
 const COURSE_SHORT = labelRecord<Course>("courseShort", COURSES);
@@ -103,11 +103,11 @@ export default function Recipes() {
   );
 
   return (
-    <View style={{ flex: 1, backgroundColor: colors.bg }}>
+    <View style={{ flex: 1, backgroundColor: colors.bg, paddingTop: insets.top }}>
       <FlatList
         data={list}
         keyExtractor={(r) => r.id}
-        contentContainerStyle={{ padding: space.lg, paddingTop: insets.top + space.lg, paddingBottom: space.xxxl, gap: 10 }}
+        contentContainerStyle={{ padding: space.lg, paddingBottom: space.xxxl, gap: 10 }}
         keyboardShouldPersistTaps="handled"
         ListHeaderComponent={header}
         renderItem={({ item }) => (
@@ -193,7 +193,9 @@ function RecipeRow({
         onAccessibilityAction={(e) => e.nativeEvent.actionName === "addToDay" && onAddToDay()}
         style={{ flex: 1, flexDirection: "row", alignItems: "center", gap: 12, minHeight: touchTarget }}
       >
-        <View style={{ width: 52, height: 52, borderRadius: 14, backgroundColor: colors.sandSoft }} />
+        <View style={{ width: 52, height: 52, borderRadius: 14, backgroundColor: colors.sandSoft, alignItems: "center", justifyContent: "center" }}>
+          <Icon name="cutlery" size={22} color={colors.sand} />
+        </View>
         <View style={{ flex: 1, gap: 2 }}>
           <Text weight="bold">{r.name}</Text>
           <Text variant="meta" numberOfLines={2}>

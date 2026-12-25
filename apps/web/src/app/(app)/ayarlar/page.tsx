@@ -2,6 +2,7 @@
 
 import { listJoin, t } from "@anv/core/i18n";
 import { weekdayName } from "@anv/core/domain/dates";
+import { AiConsentSetting } from "@/components/AiConsent";
 import { LanguageSetting } from "@/components/LanguageSetting";
 import { TimerSoundSetting } from "@/components/TimerSoundSetting";
 import { PantryReminderSetting } from "@/components/PantryReminderSetting";
@@ -16,7 +17,7 @@ import { TextField } from "@/components/ui/Field";
 import { useInviteLink } from "@/hooks/useInviteLink";
 import { usePeople } from "@/hooks/usePeople";
 import { useTheme } from "@/hooks/useTheme";
-import { initialOf } from "@anv/core/services/auth";
+import { initialOf, isGuest } from "@anv/core/services/auth";
 import { whatsappShareUrl } from "@anv/core/services/household";
 import { householdSizeOf, livesAlone, MAX_HOUSEHOLD_SIZE } from "@anv/core/domain/portions";
 import { ServingsStepper } from "@/components/ui/ServingsStepper";
@@ -144,18 +145,20 @@ export default function AyarlarPage() {
   const setDinnerTime = useApp((x) => x.setDinnerTime);
   const leaveHousehold = useApp((x) => x.leaveHousehold);
   const loadDemo = useApp((x) => x.loadDemo);
+  const deleteAccount = useApp((x) => x.deleteAccount);
   const exportJson = useApp((x) => x.exportJson);
   const resetAll = useApp((x) => x.resetAll);
   const importLog = useApp((x) => x.importLog);
   const setNotice = useApp((x) => x.setNotice);
   const { people } = usePeople();
+  const guest = isGuest(me);
   const { theme, setTheme } = useTheme();
   const link = useInviteLink(household?.inviteCode);
   const [name, setName] = useState(me?.name ?? "");
   const [initial, setInitial] = useState(me?.avatarInitial ?? "");
   const [dinner, setDinner] = useState(household?.dinnerTime ?? "19:30");
   const [copied, setCopied] = useState(false);
-  const [confirm, setConfirm] = useState<"leave" | "reset" | null>(null);
+  const [confirm, setConfirm] = useState<"leave" | "reset" | "account" | null>(null);
 
   async function saveProfile(e: FormEvent) {
     e.preventDefault();
@@ -208,16 +211,39 @@ export default function AyarlarPage() {
             <Button type="submit" size="sm">
               {t("ayarlar.save")}
             </Button>
-            <Button
-              variant="secondary"
-              size="sm"
-              onClick={() => router.replace("/giris?cikis=1")}
-            >
-              {t("ayarlar.logOut")}
-            </Button>
+            {/* Without an account there is no way back in, so nothing to log out of. */}
+            {!guest && (
+              <Button variant="secondary" size="sm" onClick={() => router.replace("/giris?cikis=1")}>
+                {t("ayarlar.logOut")}
+              </Button>
+            )}
           </div>
         </form>
-        <p className={s.note}>{me?.email}</p>
+        <p className={s.note}>{guest ? t("ayarlar.guest") : me?.email}</p>
+        {confirm === "account" ? (
+          <div className={s.confirm} role="alert">
+            <p>{t("ayarlar.deleteAccountText")}</p>
+            <div className={s.buttons}>
+              <Button
+                size="sm"
+                onClick={async () => {
+                  await deleteAccount();
+                  setNotice({ kind: "info", text: t("ayarlar.accountDeleted") });
+                  router.replace("/giris");
+                }}
+              >
+                {t("ayarlar.deleteAccountYes")}
+              </Button>
+              <Button size="sm" variant="secondary" onClick={() => setConfirm(null)}>
+                {t("form.bulk.cancel")}
+              </Button>
+            </div>
+          </div>
+        ) : (
+          <Button variant="link" size="sm" className={s.danger} onClick={() => setConfirm("account")} style={{ alignSelf: "flex-start" }}>
+            {t(guest ? "ayarlar.deleteAccountGuest" : "ayarlar.deleteAccount")}
+          </Button>
+        )}
       </section>
 
       <section className={s.card} aria-labelledby="a-ev">
@@ -329,6 +355,7 @@ export default function AyarlarPage() {
           {t("ayarlar.import")}
         </h2>
         <ImportUsage log={importLog} />
+        <AiConsentSetting />
         <Link href="/tarifler/ice-aktar" className={buttonClass({ size: "sm", variant: "soft" })} style={{ alignSelf: "flex-start" }}>
           {t("tarifler.fromLink")}
         </Link>
@@ -383,6 +410,20 @@ export default function AyarlarPage() {
             {t("ayarlar.reset")}
           </Button>
         )}
+      </section>
+
+      <section className={s.card} aria-labelledby="a-hakkinda">
+        <h2 id="a-hakkinda" className={s.cardTitle}>
+          {t("ayarlar.about")}
+        </h2>
+        <div className={s.buttons}>
+          <Link href="/gizlilik" className={buttonClass({ size: "sm", variant: "soft" })}>
+            {t("ayarlar.privacy")}
+          </Link>
+          <Link href="/destek" className={buttonClass({ size: "sm", variant: "soft" })}>
+            {t("ayarlar.support")}
+          </Link>
+        </div>
       </section>
     </main>
   );

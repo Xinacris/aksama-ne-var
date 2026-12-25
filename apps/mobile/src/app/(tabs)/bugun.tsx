@@ -36,7 +36,7 @@ export default function Today() {
   const pill = model.tonight ? (model.tonight.cooked ? { tone: "ok" as const, label: t("bugun.cookedPill") } : approvalPill(model.tonight.approval)) : null;
 
   return (
-    <Screen header>
+    <Screen header tab>
       <TabHeader eyebrow={model.dateLabel} title={t("app.name")} />
       <PantryBanner />
 
@@ -133,15 +133,18 @@ export default function Today() {
           {!model.tonight.cooked && !model.tonight.cooking && (
             <Button title={t("bugun.startCooking")} size="lg" onPress={() => router.push(`/pisir/${model.today}`)} />
           )}
-          {!model.tonight.cooked &&
-            (model.tonight.cooking ? (
-              <Text variant="bodySmall" weight="semibold" color={colors.olive} onPress={() => router.push(`/pisir/${model.today}`)} accessibilityRole="link">
-                {model.tonight.cooking.userId === state.me?.id || !personById.get(model.tonight.cooking.userId)
+          {!model.tonight.cooked && model.tonight.cooking && (
+            <Button
+              title={`${
+                model.tonight.cooking.userId === state.me?.id || !personById.get(model.tonight.cooking.userId)
                   ? t("bugun.cooking")
-                  : t("bugun.whoCooking", { name: personById.get(model.tonight.cooking.userId)!.name })}{" "}
-                · {model.tonight.cooking.step === 0 ? t("bugun.prepPhase") : t("cook.progress", { step: model.tonight.cooking.step, total: model.tonight.cooking.total })}
-              </Text>
-            ) : null)}
+                  : t("bugun.whoCooking", { name: personById.get(model.tonight.cooking.userId)!.name })
+              } · ${model.tonight.cooking.step === 0 ? t("bugun.prepPhase") : t("cook.progress", { step: model.tonight.cooking.step, total: model.tonight.cooking.total })}`}
+              icon="arrowRight"
+              size="lg"
+              onPress={() => router.push(`/pisir/${model.today}`)}
+            />
+          )}
           {model.tonight.mainId && (
             <Link href={`/tarif/${model.tonight.mainId}?gun=${model.today}`} asChild>
               <Pressable accessibilityRole="link" style={{ minHeight: touchTarget, flexDirection: "row", alignItems: "center", justifyContent: "center", gap: 6 }}>
@@ -180,22 +183,20 @@ export default function Today() {
 
       {model.tonight && (
         <View style={{ gap: 10 }}>
-          <Row style={{ flexWrap: "nowrap" }}>
-            <View style={{ flex: 1 }}>
-              <Button
-                title={t("bugun.ateOutToday")}
-                icon="cutlery"
-                variant="secondary"
-                size="sm"
-                onPress={async () => {
-                  await ateOut(model.today);
-                  setNotice({ kind: "info", text: t("bugun.ateOutNotice") });
-                }}
-              />
-            </View>
-            <View style={{ flex: 1 }}>
-              <Button title={t("bugun.planChanged")} icon="swap" variant="secondary" size="sm" onPress={() => setChangeOpen((v) => !v)} />
-            </View>
+          {/* Side by side when both fit on one line, else one under the other. */}
+          <Row>
+            <Button
+              title={t("bugun.ateOutToday")}
+              icon="cutlery"
+              variant="secondary"
+              size="sm"
+              style={{ flexGrow: 1 }}
+              onPress={async () => {
+                await ateOut(model.today);
+                setNotice({ kind: "info", text: t("bugun.ateOutNotice") });
+              }}
+            />
+            <Button title={t("bugun.planChanged")} icon="swap" variant="secondary" size="sm" style={{ flexGrow: 1 }} onPress={() => setChangeOpen((v) => !v)} />
           </Row>
           {changeOpen && (
             <Card tone="soft" style={{ borderWidth: 0 }}>

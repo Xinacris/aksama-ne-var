@@ -12,7 +12,7 @@ evening) and a real **cooking mode** (one step per screen, several timers at onc
 Round 3 turned the repo into a monorepo with an **iOS + Android app (Expo)** on the same local-first
 data, and made both apps **Turkish + English**.
 
-**Live:** https://aksama-ne-var.vercel.app · **Morning demo script:** [DEMO.md](docs/DEMO.md)
+**Live:** https://aksama-ne-var.mustafalieren.tr · **Morning demo script:** [DEMO.md](docs/DEMO.md)
 
 ## Layout (npm workspaces)
 
@@ -167,7 +167,7 @@ sample week. Demo accounts: `ali@demo.ev` / `zeynep@demo.ev`, password `demo1234
   and the tab is in the background; there is no server push yet (the scheduler in
   `packages/core/src/domain/pantryReminders.ts` is delivery-free, so a push sender can reuse it).
 - The Google / Apple / e-posta sign-in buttons are UI only ("Yakında"), behind
-  `NEXT_PUBLIC_AUTH_PROVIDERS_UI` / `EXPO_PUBLIC_AUTH_PROVIDERS_UI` (on unless `0`); the local
+  `NEXT_PUBLIC_AUTH_PROVIDERS_UI` / `EXPO_PUBLIC_AUTH_PROVIDERS_UI` (hidden unless `1`); the local
   profile ("Giriş yapmadan devam et") is the only way in.
 - Households are capped at two people (the product's copy is built around "ikiniz").
 - Clearing site data, private windows, or a full storage quota lose or block data; the app says so
