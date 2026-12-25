@@ -1,99 +1,46 @@
 {
-  "round": "3.7",
-  "prompt": "docs/prompts/PROMPT-v3.7.md (local only)",
+  "round": "3.8",
+  "prompt": "docs/prompts/PROMPT-v3.8.md (local only)",
   "databaseCase": "B",
   "phases": {
-    "0": {
-      "name": "Recon",
-      "status": "done",
-      "mergeSha": null
-    },
     "1": {
-      "name": "Portions and living alone",
-      "status": "done",
-      "branch": "round-3.7/phase-1-portions",
-      "mergeSha": "6abbb677d77aeb1417cb556ed9f43d2ad1698031"
+      "name": "Recon",
+      "status": "done"
     },
     "2": {
-      "name": "Mobile design check",
+      "name": "Core and server",
       "status": "done",
-      "mergeSha": "c410b8091b57ac20535571d9924db894726908f6",
-      "branch": "round-3.7/phase-2-mobile-design"
+      "branch": "video-import",
+      "mergeSha": "449b4a7"
     },
     "3": {
-      "name": "Admin panel",
+      "name": "Screens",
       "status": "done",
-      "mergeSha": "562a85f7cedb1a616d78a686d9bfa7486e479d6a",
-      "branch": "round-3.7/phase-3-admin"
-    },
-    "gate": {
-      "status": "open",
-      "checkedCommit": "50e7965 (same tree as 562a85f)"
+      "branch": "video-import-screens",
+      "mergeSha": "942adc4"
     },
     "4": {
-      "name": "Haiku scaling labels",
-      "status": "done",
-      "mergeSha": "81bec6c868f8bcdb1b2a638dab70d6d5d3dda2bf",
-      "batches": [
-        { "batch": "P1", "merged": 20, "failed": 0 },
-        { "batch": "B01", "merged": 20, "failed": 0 },
-        { "batch": "B04", "merged": 20, "failed": 0 },
-        { "batch": "B02", "merged": 20, "failed": 0 },
-        { "batch": "B03", "merged": 20, "failed": 0 },
-        { "batch": "B06", "merged": 20, "failed": 0 },
-        { "batch": "B07", "merged": 20, "failed": 0 },
-        { "batch": "B05", "merged": 20, "failed": 0 },
-        { "batch": "B08", "merged": 20, "failed": 0 },
-        { "batch": "B09", "merged": 20, "failed": 0 },
-        { "batch": "B10", "merged": 20, "failed": 0 },
-        { "batch": "B13", "merged": 20, "failed": 0 },
-        { "batch": "B12", "merged": 20, "failed": 0 },
-        { "batch": "B11", "merged": 20, "failed": 0 },
-        { "batch": "B14", "merged": 20, "failed": 0 },
-        { "batch": "B16", "merged": 20, "failed": 0 },
-        { "batch": "B15", "merged": 20, "failed": 0 },
-        { "batch": "B17", "merged": 20, "failed": 0 },
-        { "batch": "B18", "merged": 20, "failed": 0 },
-        { "batch": "B21", "merged": 20, "failed": 0 },
-        { "batch": "B19", "merged": 20, "failed": 0 },
-        { "batch": "B20", "merged": 20, "failed": 0 },
-        { "batch": "B22", "merged": 20, "failed": 0 },
-        { "batch": "B26", "merged": 20, "failed": 0 },
-        { "batch": "B25", "merged": 20, "failed": 0 },
-        { "batch": "B24", "merged": 20, "failed": 0 },
-        { "batch": "B23", "merged": 20, "failed": 0 },
-        { "batch": "B28", "merged": 20, "failed": 0 },
-        { "batch": "B29", "merged": 20, "failed": 0 },
-        { "batch": "B27", "merged": 20, "failed": 0 },
-        { "batch": "B30", "merged": 20, "failed": 0 },
-        { "batch": "B33", "merged": 20, "failed": 0 },
-        { "batch": "B31", "merged": 20, "failed": 0 },
-        { "batch": "B32", "merged": 20, "failed": 0 },
-        { "batch": "B35", "merged": 20, "failed": 0 },
-        { "batch": "B34", "merged": 20, "failed": 0 },
-        { "batch": "B36", "merged": 20, "failed": 0 },
-        { "batch": "B37", "merged": 20, "failed": 0 },
-        { "batch": "B38", "merged": 20, "failed": 0 },
-        { "batch": "B39", "merged": 20, "failed": 0 },
-        { "batch": "B40", "merged": 20, "failed": 0 },
-        { "batch": "B42", "merged": 20, "failed": 0 },
-        { "batch": "B41", "merged": 20, "failed": 0 },
-        { "batch": "B43", "merged": 20, "failed": 0 },
-        { "batch": "B45", "merged": 20, "failed": 0 },
-        { "batch": "B44", "merged": 20, "failed": 0 },
-        { "batch": "B46", "merged": 20, "failed": 0 },
-        { "batch": "B47", "merged": 20, "failed": 0 },
-        { "batch": "B48", "merged": 20, "failed": 0 },
-        { "batch": "B49", "merged": 20, "failed": 0 }
-      ],
-      "branch": "round-3.7/phase-4-labels",
-      "subagentTokens": 4410934,
-      "ownerReview": [
-        "ciger-kavurma: recipe step 5 tells the cook to leave the liver slightly pink (food safety); recipe text not changed"
-      ],
-      "labelled": 1000,
-      "defaulted": 0
+      "name": "Ads and purchases",
+      "status": "done, not merged on purpose",
+      "branch": "monetization/native",
+      "commit": "6c12dc4",
+      "mergeSha": null
+    },
+    "5": {
+      "name": "Quality test",
+      "status": "skipped: no paid Gemini key"
     }
   },
-  "blocked": []
+  "switches": "all off",
+  "blocked": [],
+  "previous": {
+    "round": "3.7",
+    "status": "done",
+    "mergeShas": [
+      "6abbb677d77aeb1417cb556ed9f43d2ad1698031",
+      "c410b8091b57ac20535571d9924db894726908f6",
+      "562a85f7cedb1a616d78a686d9bfa7486e479d6a",
+      "81bec6c868f8bcdb1b2a638dab70d6d5d3dda2bf"
+    ]
+  }
 }
