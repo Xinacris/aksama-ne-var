@@ -56,7 +56,7 @@ export const kahvaltilar = [
     ],
     steps: [
       "Yoğurdu ezilmiş sarımsak ve tuzla çırpıp tabaklara yay.",
-      "Sirkeli suyu kaynamanın hemen altında tut, yumurtaları birer birer kırıp 3 dakika poşe et.",
+      "Sirkeli suyu kaynamanın hemen altında tut, yumurtaları birer birer kırıp 3 dakika poşe et. Hamileler, küçük çocuklar, yaşlılar ve bağışıklığı zayıf olanlar için sarısı da katılaşana kadar pişir.",
       "Yumurtaları kevgirle alıp yoğurdun üzerine koy.",
       "Tereyağında pul biberi köpürtüp üzerine gezdir.",
     ],

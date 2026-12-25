@@ -1,7 +1,8 @@
-import type { CookingSession, CookingTimer, Ingredient, PantryItem, PlanItem, PrepTask, Recipe, Slot, Unit } from "../data/models";
+import type { CookingSession, CookingTimer, Ingredient, PantryItem, PlanItem, PrepItem, PrepTask, Recipe, Slot, Unit } from "../data/models";
 import { findDurations, formatTimerLength, type FoundDuration } from "./durations";
 import { scaleRecipe, stepViewOf, type ScaledRecipe } from "./scaling";
 import { formatIngredientQuantity, ingredientStatus, recipeLabel, type ListRow } from "./shopping";
+import { leadDays } from "./prep";
 import { METRIC_ML } from "./units";
 import { t } from "../i18n";
 
@@ -98,6 +99,11 @@ export interface MissingIngredient extends PrepListRow {
 export interface MissingForCooking {
   /** Prep-ahead tasks for this evening not marked done. */
   prep: PrepTask[];
+  /**
+   * What takes days and has no reminder because the dish wasn't planned for this evening
+   * ("8 gün önceden: hamsileri … buzluğa koy"): said before the first step, not in the middle of cooking.
+   */
+  ahead: { recipeId: string; label: string; offset: PrepItem["offset"] }[];
   /** Ingredients neither bought (ticked in Liste) nor "evde var"; staples count as at hand. */
   ingredients: MissingIngredient[];
   count: number;
@@ -132,7 +138,13 @@ export function missingForCooking(args: {
     if (status === "evde") continue;
     ingredients.push({ ...row, onList: status === "listede", ingredient: use.ing, recipeId: use.recipeId });
   }
-  return { prep, ingredients, count: prep.length + ingredients.length };
+  const date = args.target.kind === "menu" ? args.target.date : args.today;
+  const ahead = args.recipes.flatMap((r) =>
+    r.prepItems
+      .filter((p) => leadDays(p.offset) > 0 && !args.tasks.some((x) => x.date === date && x.recipeId === r.id && x.offset === p.offset))
+      .map((p) => ({ recipeId: r.id, label: p.label, offset: p.offset })),
+  );
+  return { prep, ahead, ingredients, count: prep.length + ahead.length + ingredients.length };
 }
 
 // ───────────────────────── steps ─────────────────────────

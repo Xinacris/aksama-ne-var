@@ -191,6 +191,7 @@ export const MORE_INGREDIENTS: CatalogEntry[] = [
   meat("trout", "Alabalık", "Trout", "adet", { perPiece: 300, pack: { size: 1, unit: "adet" } }),
   meat("mackerel", "Uskumru", "Mackerel", "adet", { perPiece: 300, pack: { size: 1, unit: "adet" } }),
   meat("bonito", "Palamut", "Atlantic bonito", "adet", { perPiece: 800, pack: { size: 1, unit: "adet" } }),
+  meat("lakerda", "Lakerda", "Lakerda (cured bonito)", "g", { pack: { size: 300, unit: "g" } }),
   meat("bluefish", "Lüfer", "Bluefish", "adet", { perPiece: 600, pack: { size: 1, unit: "adet" } }),
   meat("whiting", "Mezgit", "Whiting"),
   meat("red-mullet", "Barbunya balığı", "Red mullet"),

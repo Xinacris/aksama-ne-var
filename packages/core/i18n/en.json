@@ -121,6 +121,7 @@
     "offset": {
       "morning": "Morning",
       "nightBefore": "Night before",
+      "days": "{{d}} days ahead",
       "hours": "{{h}} h before cooking",
       "hoursMins": "{{h}} h {{m}} min before cooking",
       "mins": "{{m}} min before cooking"
@@ -134,7 +135,8 @@
     "reminder": {
       "tonight": "{{Dish}} tonight — don’t forget: {{todo}}.",
       "tomorrow": "{{Dish}} tomorrow night — don’t forget: {{todo}}.",
-      "soon": "{{Dish}} coming up — don’t forget: {{todo}}."
+      "soon": "{{Dish}} coming up — don’t forget: {{todo}}.",
+      "late": "{{Dish}} needs this {{days}} days ahead: {{todo}}. If there isn’t time, move it to a later day."
     },
     "meta": "{{due}} · {{who}}’s job"
   },

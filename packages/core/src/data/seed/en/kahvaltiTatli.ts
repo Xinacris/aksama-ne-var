@@ -27,7 +27,7 @@ export const kahvaltiTatliEn: Record<string, EnRecipe> = {
     shortName: "Çılbır",
     steps: [
       "Whisk the yoghurt with crushed garlic and salt and spread it on plates.",
-      "Keep vinegared water just below the boil and poach the eggs one at a time for 3 minutes.",
+      "Keep vinegared water just below the boil and poach the eggs one at a time for 3 minutes. For pregnant women, young children, older people and anyone with a weak immune system, cook until the yolk is set too.",
       "Lift the eggs out with a slotted spoon onto the yoghurt.",
       "Foam chilli flakes in butter and drizzle it over.",
     ],

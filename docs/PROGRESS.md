@@ -179,7 +179,7 @@ Ocak çıkışı için (video özelliğinden bağımsız):
    `init` proje kimliğini `app.json`'a yazar; onu commit'le.
 5. Coolify'da derleme değişkeni olarak `NEXT_PUBLIC_SUPPORT_EMAIL` ekle.
 6. Gizlilik metnini oku, sorumlu kişi ya da şirket adını ekle (KVKK). Metni avukat yazmadı.
-7. `docs/DECISIONS.md` › "Food safety" altındaki kararsız kalınan tariflere bak.
+7. ~~Kararsız kalınan tarifler~~: 24'ü de onayınla düzeltildi (`docs/DECISIONS.md` › "Food safety").
 8. Gerçek iPhone'da `docs/APP-STORE.md` listesini dene, TestFlight'a yükle, mağaza sayfasını hazırla.
 
 Videodan tarifi açmak için, bu sırayla. Ayrıntılar `monetization/native` dalında `docs/MONETIZATION.md` içinde:

@@ -188,12 +188,20 @@ function PrepScreen({ session, target }: { session: CookingSession; target: Cook
         </section>
       )}
 
-      {missing.prep.length > 0 && (
+      {missing.prep.length + missing.ahead.length > 0 && (
         <section className={s.reminders} aria-labelledby="pisir-hatirlat">
           <h2 id="pisir-hatirlat" className={s.smallTitle}>
             {tr("cook.prepAhead")}
           </h2>
           <ul className={s.reminderList}>
+            {missing.ahead.map((p) => (
+              <li key={`${p.recipeId}|${p.offset}`} className={s.reminder}>
+                <span>
+                  <strong>{p.label}</strong>
+                  <span className={s.muted}> · {offsetLabel(p.offset)}</span>
+                </span>
+              </li>
+            ))}
             {missing.prep.map((t) => (
               <li key={t.id} className={s.reminder}>
                 <span>

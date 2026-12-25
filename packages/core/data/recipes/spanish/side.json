@@ -1855,7 +1855,10 @@
   "prepMinutes": 20,
   "cookMinutes": 0,
   "waitMinutes": 135,
-  "timeNote": null,
+  "timeNote": {
+   "tr": "20 dk · 7 gün önceden dondurulur",
+   "en": "20 min · freeze 7 days ahead"
+  },
   "difficulty": 1,
   "ingredients": [
    {
@@ -1962,8 +1965,8 @@
   "steps": [
    {
     "text": {
-     "tr": "Hamsileri akan suyun altında yıkayıp kurula.",
-     "en": "Rinse the anchovies under running water and pat them dry."
+     "tr": "Hamsileri akan suyun altında yıkayıp kurula. Temizlenmiş hamsiyi -20°C'de en az 7 gün dondur, sonra buzdolabında çöz; sirke paraziti öldürmez.",
+     "en": "Rinse the anchovies under running water and pat them dry. Freeze the cleaned anchovies at -20°C for at least 7 days, then thaw them in the fridge; vinegar does not kill parasites."
     },
     "timerSeconds": null
    },
@@ -2001,6 +2004,23 @@
      "en": "Drizzle with olive oil and serve cold."
     },
     "timerSeconds": null
+   }
+  ],
+  "prepAhead": [
+   {
+    "text": {
+     "tr": "Hamsileri temizleyip en az 7 gün donması için buzluğa (-20°C) koy",
+     "en": "Clean the anchovies and freeze them (-20°C) for at least 7 days"
+    },
+    "when": "-11520min"
+   },
+   {
+    "text": {
+     "tr": "Hamsileri buzluktan buzdolabına al",
+     "en": "Move the anchovies from the freezer to the fridge"
+    },
+    "when": "night-before",
+    "freezer": true
    }
   ],
   "freezerItem": null,

@@ -70,6 +70,14 @@ describe("cooking mode", () => {
     expect(within(missing).getByRole("button", { name: `${name} evde var` })).toBeInTheDocument();
   });
 
+  it("a dish that needs days ahead says so before the first step, planned or not", async () => {
+    await freshStore({ demo: true });
+    render(<CookingMode id="hamsi-salatasi" />);
+    await screen.findByRole("heading", { level: 1, name: "Başlamadan önce" });
+    const prep = screen.getByRole("region", { name: "Önceden yapılacaklar" });
+    expect(prep).toHaveTextContent("en az 7 gün donması için buzluğa (-20°C) koy · 8 gün önceden");
+  });
+
   it("nothing missing: only asks how many will eat, then step 1", async () => {
     await freshStore({ demo: true });
     for (const i of R("Menemen").ingredients) if (!i.staple) await useApp.getState().markHave(i.name);

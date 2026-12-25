@@ -121,6 +121,7 @@
     "offset": {
       "morning": "Sabah",
       "nightBefore": "Akşamdan",
+      "days": "{{d}} gün önceden",
       "hours": "Pişirmeden {{h}} sa önce",
       "hoursMins": "Pişirmeden {{h}} sa {{m}} dk önce",
       "mins": "Pişirmeden {{m}} dk önce"
@@ -134,7 +135,8 @@
     "reminder": {
       "tonight": "Akşama {{dish}} var, {{todoTr}}.",
       "tomorrow": "Yarın akşama {{dish}} var, {{todoTr}}.",
-      "soon": "Yakında {{dish}} var, {{todoTr}}."
+      "soon": "Yakında {{dish}} var, {{todoTr}}.",
+      "late": "{{Dish}} için bu iş {{days}} gün önceden yapılmalı: {{todo}}. Yetişmezse yemeği ileri bir güne al."
     },
     "meta": "{{due}} · {{whoGen}} işi"
   },
