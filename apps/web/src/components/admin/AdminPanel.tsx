@@ -9,11 +9,13 @@ import { Catalog } from "./Catalog";
 import { Ledger } from "./Ledger";
 import { a } from "./strings";
 import { Suggestions } from "./Suggestions";
+import { Video } from "./Video";
 
 const TABS = [
   ["ledger", "tabLedger"],
   ["suggestions", "tabSuggestions"],
   ["catalog", "tabCatalog"],
+  ["video", "tabVideo"],
 ] as const;
 
 export function AdminPanel() {
@@ -43,6 +45,7 @@ export function AdminPanel() {
       {tab === "ledger" && <Ledger />}
       {tab === "suggestions" && <Suggestions />}
       {tab === "catalog" && <Catalog />}
+      {tab === "video" && <Video />}
     </main>
   );
 }

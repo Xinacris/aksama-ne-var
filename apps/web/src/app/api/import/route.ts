@@ -2,6 +2,7 @@ import Anthropic from "@anthropic-ai/sdk";
 import { guardedFetch } from "@/server/import/guardedFetch";
 import { handleImport } from "@/server/import/handler";
 import { DailyLimiter } from "@/server/import/rateLimit";
+import { usageRecorder } from "@/server/video/db";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -27,6 +28,7 @@ export async function POST(req: Request) {
       YOUTUBE_API_KEY: process.env.YOUTUBE_API_KEY,
     },
     anthropic: (apiKey) => new Anthropic({ apiKey }),
+    onUsage: usageRecorder("caption"),
     limiter,
   });
 }

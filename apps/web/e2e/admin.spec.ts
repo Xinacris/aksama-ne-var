@@ -16,6 +16,8 @@ type Row = Record<string, unknown>;
 let app: ChildProcess;
 let db: Server;
 let base: string;
+let settings: Row;
+let report: Row;
 let rows: { ledger_entries: Row[]; recipe_suggestions: Row[]; catalog_additions: Row[] };
 
 const dish = (JSON.parse(readFileSync(path.join(__dirname, "../../../packages/core/data/recipes/turkish/main-4.json"), "utf8")) as CatalogRecipe[]).at(-1)!;
@@ -25,6 +27,8 @@ test.describe.configure({ mode: "serial" });
 test.beforeAll(async ({}, info) => {
   const port = info.project.name === "mobile" ? 3190 : 3192;
   rows = { ledger_entries: [], recipe_suggestions: [], catalog_additions: [] };
+  settings = { video_analysis: false, rewarded_ads: false, subscription: false, monthly_video_limit: 100, daily_ai_budget_usd: 1 };
+  report = { activeSubscribers: 0, testSubscribers: 0, spentToday: 0, months: [] };
   db = createServer(async (req, res) => {
     let text = "";
     for await (const c of req) text += c;
@@ -46,6 +50,8 @@ test.beforeAll(async ({}, info) => {
       return send(1);
     }
     if (token !== "owner") return send({}, 401);
+    if (name === "import_report") return send(report);
+    if (name === "import_settings") return send([Object.assign(settings, body)]);
     const table = name as keyof typeof rows;
     const eq = (k: string) => url.searchParams.get(k)?.replace("eq.", "");
     if (req.method === "GET") return send(rows[table].filter((r) => !eq("content_hash") || r.content_hash === eq("content_hash")));
@@ -106,7 +112,8 @@ test("the owner signs in, keeps the books, turns a suggestion into a recipe, and
 
   // Books: honest when empty, currencies apart.
   await expect(page.getByText("Henüz kayıt yok.", { exact: false })).toBeVisible();
-  await expect(page.getByText("Bağlı değil")).toHaveCount(2);
+  // App Store Connect, Google Play and AdMob.
+  await expect(page.getByText("Bağlı değil")).toHaveCount(3);
   await page.getByLabel("Kalem").fill("Apple geliştirici ücreti");
   await page.getByLabel("Brüt").fill("99");
   await page.getByLabel("Para birimi").fill("usd");
@@ -166,6 +173,43 @@ test("the owner signs in, keeps the books, turns a suggestion into a recipe, and
   await page.getByRole("button", { name: "Çıkış yap" }).click();
   await expect(page).toHaveURL(`${base}/`);
   expect((await page.request.get(`${base}/admin`)).status()).toBe(404);
+});
+
+test("recipe from video: everything starts off, the owner changes it, numbers are honest", async ({ page }) => {
+  await page.goto(`${base}/admin/giris/${KEY}`);
+  await page.getByLabel("E-posta").fill("owner@example.test");
+  await page.getByLabel("Parola").fill("right-password");
+  await page.getByRole("button", { name: "Giriş yap" }).click();
+  await page.getByRole("button", { name: "Videodan tarif" }).click();
+  for (const name of ["Ödüllü reklam", "Abonelik", "Video okuma"]) await expect(page.getByRole("switch", { name })).not.toBeChecked();
+  await expect(page.getByText("Henüz sayı yok.", { exact: false })).toBeVisible();
+  await expect(page.getByText("Eksik")).toHaveCount(5);
+  await page.getByRole("switch", { name: "Ödüllü reklam" }).check();
+  await page.getByLabel("Günlük yapay zekâ bütçesi (USD)").fill("abc");
+  await page.getByRole("button", { name: "Ayarları kaydet" }).click();
+  await expect(page.getByText("Şu alanlara bak: Günlük yapay zekâ bütçesi (USD)")).toBeVisible();
+  expect(settings.rewarded_ads).toBe(false);
+  await page.getByLabel("Günlük yapay zekâ bütçesi (USD)").fill("0,5");
+  report = { activeSubscribers: 3, testSubscribers: 1, spentToday: 0.0123, months: [{ month: "2026-12", stats: { ads_completed: 7, route_cache: 2, route_caption: 4, route_video: 3, failed_no_recipe: 1, failed_error: 1, video_started: 4 }, aiCost: 0.03, videoCost: 0.02 }] };
+  await page.getByRole("button", { name: "Ayarları kaydet" }).click();
+  await expect(page.getByText("Aktif abone: 3")).toBeVisible();
+  expect(settings).toMatchObject({ rewarded_ads: true, video_analysis: false, daily_ai_budget_usd: 0.5 });
+  await expect(page.getByRole("row", { name: /Aralık 2026/ }).getByRole("cell")).toHaveText(["7", "2", "4", "3", "2", /0,03/, /0,005/]);
+  await page.screenshot({ path: test.info().outputPath("video.png"), fullPage: true });
+
+  // The month's AI cost stands beside the books, marked as an estimate and outside the totals.
+  await page.getByRole("button", { name: "Gelir ve gider" }).click();
+  await expect(page.getByText("Yapay zekâ gideri (tahmini)")).toBeVisible();
+  await expect(page.getByRole("region", { name: "Gelir türüne göre" })).toContainText("Kayıt yok");
+  await page.getByLabel("Tür", { exact: true }).selectOption({ label: "Satış" });
+  await page.getByLabel("Gelir türü", { exact: true }).selectOption({ label: "Reklam" });
+  await page.getByLabel("Kalem").fill("AdMob aralık");
+  await page.getByLabel("Brüt").fill("12,50");
+  await page.getByLabel("Net", { exact: true }).fill("12,50");
+  await page.getByRole("button", { name: "Kaydı ekle" }).click();
+  await expect(page.getByRole("region", { name: "Gelir türüne göre" })).toContainText("12,50");
+  await page.screenshot({ path: test.info().outputPath("income.png"), fullPage: true });
+  expect((await page.request.get(`${base}/api/import/options`)).ok()).toBe(true);
 });
 
 test("the question comes once, after the first own recipe; no means nothing is sent", async ({ page }) => {

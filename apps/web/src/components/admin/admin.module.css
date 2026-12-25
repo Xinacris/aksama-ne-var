@@ -28,3 +28,9 @@
 .tags { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 14px; }
 .tags label { display: inline-flex; gap: 6px; align-items: center; min-height: 32px; }
 .stores { display: flex; justify-content: space-between; gap: 12px; font-size: 15px; }
+
+.switch {
+  width: 24px;
+  height: 24px;
+  accent-color: var(--olive);
+}

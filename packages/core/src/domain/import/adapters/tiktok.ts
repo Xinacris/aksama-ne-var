@@ -15,6 +15,7 @@ export const tiktokAdapter: SourceAdapter = {
       author: handle ? `@${handle.replace(/^@/, "")}` : s(data.author_name),
       thumbnailUrl: s(data.thumbnail_url),
       needsPaste: !caption,
+      videoId: s(data.html)?.match(/data-video-id="(\d{5,30})"/)?.[1] ?? null,
     };
   },
 };

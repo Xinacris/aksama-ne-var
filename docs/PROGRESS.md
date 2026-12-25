@@ -108,9 +108,22 @@ Spec: PROMPT-v2.2.md. Continue from the first unchecked M-item.
 - [x] `tests/unit/recipes/scalingLabels.test.ts` keeps labels and recipes in step: changing a recipe's text fails the test until it is labelled again (`scaling-batch.ts retry <NEW> <slug…>`).
 - [x] Merged `81bec6c`, deployed, live site 200; two labelled recipes opened and scaled on the live site. Checks: core 534, web 244, mobile 87, e2e 118 passed / 18 skipped, expo-doctor 21/21, iOS + Android exports.
 
+## Round 3.8 — recipe from a video, paid by an ad or a subscription
+
+Spec: PROMPT-v3.8.md (local only). How it works: `docs/VIDEO-IMPORT.md`. Everything stays switched off.
+
+**Recon (2026-12-25).** Round 3.7 is merged (all phases done, nothing blocked). Database case B: own Supabase live, app data on the device. Import: `/api/import` with platform adapters and Gemini → Claude → rules. Keys in production: `GEMINI_API_KEY` (free tier) only; no `YOUTUBE_API_KEY`, so YouTube gives only titles there. Expo SDK 57, React Native 0.86.3; no ad or purchase library.
+
+**Plan**
+
+- [x] Phase 2 `video-import`: order, cache, credits, limits, budget, cost, switches, callbacks, panel.
+- [ ] Phase 3 `video-import-screens`: phone flow and web note, behind the switches.
+- [ ] Phase 4 `monetization/native`: AdMob and purchases. Pushed, **not merged**.
+- [ ] Phase 5 quality test: needs a paid Gemini key.
+
 ## In progress
 
-- Nothing. Round 3.7 is finished; what is left needs the owner (below).
+- Round 3.8, see the plan above.
 
 ## Sabah notu
 

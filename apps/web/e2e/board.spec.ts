@@ -34,12 +34,11 @@ test.describe("weekly board drag and drop", () => {
     await page.keyboard.press("Space");
     // Picked up and announced: only then does the board listen for arrows.
     await expect(page.getByRole("status").filter({ hasText: /Çarşamba · Ana yemek üzerinde/ })).toBeAttached();
-    for (const _ of [1, 2]) {
-      void _;
+    // One day at a time: an arrow pressed before the last move was announced is lost.
+    for (const day of ["Perşembe", "Cuma"]) {
       await page.keyboard.press("ArrowRight");
-      await page.waitForTimeout(250);
+      await expect(page.getByRole("status").filter({ hasText: `${day} · Ana yemek üzerinde` })).toBeAttached();
     }
-    await expect(page.getByRole("status").filter({ hasText: "Cuma · Ana yemek üzerinde" })).toBeAttached();
     await page.keyboard.press("Space");
     await expect(page.getByRole("button", { name: "Cuma · Ana yemek: Menemen" })).toBeVisible();
   });

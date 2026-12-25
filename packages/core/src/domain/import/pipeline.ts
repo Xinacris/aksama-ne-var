@@ -36,6 +36,8 @@ export interface ImportOutcome {
   result: ImportResult;
   /** Set when a draft was produced (for the usage counter). */
   counted: { platform: SourcePlatform | null; provider: ImportProvider } | null;
+  /** The source's own id for the video, when the platform gave one. */
+  videoId?: string | null;
 }
 
 type Translate = (key: string, options?: Record<string, unknown>) => string;
@@ -242,5 +244,6 @@ export async function runImport(input: ImportInput, deps: ImportDeps): Promise<I
       sourceText: rawText ? rawText.slice(0, MAX_INPUT_CHARS) : null,
     },
     counted: draft && provider ? { platform: source?.platform ?? null, provider } : null,
+    ...(source?.videoId ? { videoId: source.videoId } : {}),
   };
 }

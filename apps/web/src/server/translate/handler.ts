@@ -6,7 +6,7 @@ import { translateRecipe, translationRequestSchema } from "@/server/llm/translat
 /** One recipe's text is small; Gemini/Claude answer well within this. */
 export const TRANSLATE_TIMEOUT_MS = 25_000;
 
-export type TranslateDeps = Pick<HandlerDeps, "env" | "anthropic" | "geminiFetch" | "fetch" | "limiter">;
+export type TranslateDeps = Pick<HandlerDeps, "env" | "anthropic" | "geminiFetch" | "fetch" | "limiter" | "onUsage">;
 
 const json = (body: unknown, status = 200) =>
   new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" } });

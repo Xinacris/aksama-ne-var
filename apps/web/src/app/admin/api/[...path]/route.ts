@@ -3,6 +3,7 @@ import { dbEnv } from "@/server/admin/db";
 import { handleAdmin } from "@/server/admin/handler";
 import { providersFromEnv } from "@/server/import/handler";
 import { DailyLimiter } from "@/server/import/rateLimit";
+import { usageRecorder } from "@/server/video/db";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -17,10 +18,17 @@ async function handle(req: Request, ctx: RouteContext<"/admin/api/[...path]">) {
   return handleAdmin(req, path, {
     env: dbEnv(),
     fetch,
-    providers: providersFromEnv(env, { fetch, anthropic: (apiKey) => new Anthropic({ apiKey }) }),
+    providers: providersFromEnv(env, { fetch, anthropic: (apiKey) => new Anthropic({ apiKey }), onUsage: usageRecorder("draft") }),
     attempts,
     now: () => new Date(),
     uuid: () => crypto.randomUUID(),
+    setup: {
+      importDb: !!process.env.IMPORT_DB_TOKEN,
+      youtubeKey: !!process.env.YOUTUBE_API_KEY,
+      paidGemini: !!process.env.GEMINI_PAID_API_KEY,
+      ads: !!process.env.ADMOB_REWARDED_AD_UNITS,
+      purchases: !!process.env.REVENUECAT_WEBHOOK_SECRET && !!process.env.SUBSCRIPTION_PRODUCT_IDS,
+    },
   });
 }
 
