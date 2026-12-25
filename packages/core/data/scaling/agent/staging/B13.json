@@ -1,0 +1,164 @@
+{
+ "kaygana": {
+  "ingredients": { "6": "pan" },
+  "steps": {
+   "1": { "time": "fixed" },
+   "3": { "time": "batch", "servingsPerBatch": 1, "cue": { "tr": "yüzeyi katılaşıp kenarları kuruyunca", "en": "surface set and edges dried" } }
+  }
+ },
+ "kuymak": {
+  "steps": {
+   "2": { "time": "fixed" }
+  }
+ },
+ "pazi-kavurma": {
+  "steps": {
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed" },
+   "6": { "time": "fixed" }
+  }
+ },
+ "karalahana-kavurma": {
+  "steps": {
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed" }
+  }
+ },
+ "kara-lahana-sarmasi": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "3": { "keep": "per-piece" },
+   "5": { "time": "fixed", "cue": { "tr": "içinde pembelik kalmayınca", "en": "no pink left inside" } },
+   "6": { "time": "fixed" }
+  }
+ },
+ "taze-fasulye-kavurma": {
+  "steps": {
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed" },
+   "6": { "time": "fixed" }
+  }
+ },
+ "kabak-oturtma": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "6": { "time": "mass", "cue": { "tr": "kaşar altın renk alıp içinde pembelik kalmayınca", "en": "cheese golden and no pink left inside" } },
+   "7": { "time": "fixed" }
+  },
+  "minServings": 4
+ },
+ "patlicanli-pilav": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed" },
+   "7": { "time": "fixed" },
+   "8": { "time": "fixed" }
+  }
+ },
+ "patlican-mihlama": {
+  "steps": {
+   "0": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "5": { "time": "fixed", "cue": { "tr": "yumurtalar tamamen katılaşınca", "en": "eggs fully set" } }
+  }
+ },
+ "yesil-mercimekli-bulgur": {
+  "steps": {
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "5": { "time": "fixed" },
+   "6": { "time": "fixed" }
+  }
+ },
+ "kuru-borulce-yemegi": {
+  "steps": {
+   "1": { "time": "fixed", "amounts": [ { "i": 8, "amount": 1, "unit": "l", "tr": "1 litre", "en": "1 litre" } ] },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed" },
+   "6": { "time": "fixed" }
+  }
+ },
+ "nohut-yemegi": {
+  "ingredients": { "2": "linear" },
+  "steps": {
+   "1": { "time": "fixed", "amounts": [ { "i": 7, "amount": 1.5, "unit": "l", "tr": "1,5 litre", "en": "1.5 litres" } ] },
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed" },
+   "6": { "time": "fixed" }
+  }
+ },
+ "kuru-fasulye-pilaki": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "nohut-pilaki": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "bakla-yemegi": {
+  "steps": {
+   "1": { "time": "fixed" },
+   "2": { "time": "fixed" },
+   "4": { "time": "fixed" },
+   "5": { "time": "fixed" }
+  }
+ },
+ "mercimek-yemegi": {
+  "ingredients": { "4": "linear" },
+  "steps": {
+   "1": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "ispanak-yemegi": {
+  "steps": {
+   "2": { "time": "fixed" },
+   "5": { "time": "fixed" },
+   "6": { "time": "fixed" }
+  }
+ },
+ "pirasa-yemegi": {
+  "steps": {
+   "2": { "time": "fixed" },
+   "4": { "time": "fixed" }
+  }
+ },
+ "patates-yemegi": {
+  "steps": {
+   "2": { "time": "fixed" },
+   "5": { "time": "fixed" },
+   "6": { "time": "fixed" }
+  }
+ },
+ "patates-musakka": {
+  "steps": {
+   "2": { "time": "fixed" },
+   "3": { "time": "fixed" },
+   "5": { "time": "mass", "cue": { "tr": "üstü kızarıp içinde pembelik kalmayınca", "en": "top browned and no pink inside" } },
+   "6": { "time": "fixed" }
+  },
+  "minServings": 4
+ }
+}
