@@ -524,3 +524,18 @@ Doubtful, not changed, for the owner:
 
 ### Android package name
 - **`tr.mustafalieren.aksamanevar`, the same as iOS** (owner's request). Valid: three segments, lower-case letters only, no Java or Kotlin keyword. This replaces the earlier "Android package left alone": an older APK stays as a separate app and its data doesn't move.
+
+## Round 3.8 — recipe from a video (2026-12-25)
+
+- **Model: `gemini-3.1-flash-lite`.** Google's docs of that day: 2.5 Flash-Lite is cheaper but closed to new projects, 3.5 Flash-Lite is dearer. `GEMINI_VIDEO_MODEL` changes it.
+- **A separate `GEMINI_PAID_API_KEY`.** The key in production is a free-tier one, whose content Google may use. A video is read only with the paid key; the free import keeps its key and stays as it is.
+- **No video without `YOUTUBE_API_KEY`.** Only the Data API says how long and how public a video is. Guessing would mean ads watched for nothing.
+- **Own database role instead of the service key.** The web server had only the public key, which must not be able to grant credits. `aksama_import` can run the import functions and read no table.
+- **The entitlement check is one SQL function**, not TypeScript: only the database can lock. Core holds the order and the rules around it.
+- **Ad unit is checked, not only the signature.** Google signs every publisher's callbacks with the same keys.
+- **A hash of the installation number is the account.** Ad network and purchase service never see the number that acts as the key.
+- **A video without a recipe is remembered for 30 days**, so one credit can't have it read again and again.
+- **Existing subscribers keep what they paid for** when the subscription switch goes off while the ad stays on; with all switches off the free import is back for everyone.
+- **AI cost of every route is recorded** (free import, translation, drafts too), because the budget is a total. It shows as a separate line next to the ledger and is not added to the totals: the provider's invoice will be entered as a real expense.
+- **Web keeps the free import** also when switched on. Ads and purchases exist only on the phone.
+- **RevenueCat for purchases** (compared in phase 4): the server side expects its signed webhook.

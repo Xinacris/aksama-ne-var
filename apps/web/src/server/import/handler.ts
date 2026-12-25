@@ -2,7 +2,7 @@ import { runImport, type Structurer } from "@anv/core/domain/import/pipeline";
 import { importRequestSchema } from "@anv/core/domain/import/types";
 import { claudeProvider, type MessagesClient } from "@/server/llm/claude";
 import { geminiProvider, type GeminiFetch } from "@/server/llm/gemini";
-import { structureRecipe, type LlmProvider, type ProviderFallback } from "@/server/llm";
+import { structureRecipe, type LlmProvider, type OnUsage, type ProviderFallback } from "@/server/llm";
 import { DailyLimiter } from "./rateLimit";
 import { detectLocale, i18n } from "@anv/core/i18n";
 
@@ -31,6 +31,8 @@ export interface HandlerDeps {
   anthropic: (apiKey: string) => MessagesClient;
   /** HTTP for the Gemini REST API; defaults to `fetch`. */
   geminiFetch?: GeminiFetch;
+  /** Tokens of every answered AI call, for the owner's cost overview. */
+  onUsage?: OnUsage;
   limiter: DailyLimiter;
 }
 
@@ -51,11 +53,11 @@ export function aiProvider(env: Pick<ImportEnv, "AI_PROVIDER">): AiProvider | nu
  * Unset → every configured one, Gemini (free tier) → Claude (today's production setup).
  * A chosen provider without its key gives rules, with a warning.
  */
-export function providersFromEnv(env: ImportEnv, deps: Pick<HandlerDeps, "anthropic" | "geminiFetch" | "fetch">): LlmProvider[] {
+export function providersFromEnv(env: ImportEnv, deps: Pick<HandlerDeps, "anthropic" | "geminiFetch" | "fetch" | "onUsage">): LlmProvider[] {
   const choice = aiProvider(env);
   if (choice === "none") return [];
-  const gemini = () => geminiProvider({ apiKey: env.GEMINI_API_KEY!, model: env.GEMINI_MODEL, fetch: deps.geminiFetch ?? deps.fetch });
-  const claude = () => claudeProvider(deps.anthropic(env.ANTHROPIC_API_KEY!));
+  const gemini = () => geminiProvider({ apiKey: env.GEMINI_API_KEY!, model: env.GEMINI_MODEL, fetch: deps.geminiFetch ?? deps.fetch, onUsage: deps.onUsage });
+  const claude = () => claudeProvider(deps.anthropic(env.ANTHROPIC_API_KEY!), deps.onUsage);
   if (choice === "anthropic") {
     if (env.ANTHROPIC_API_KEY) return [claude()];
     console.warn("[import] AI_PROVIDER=anthropic but ANTHROPIC_API_KEY is not set; using the rule parser");
@@ -76,6 +78,14 @@ export function providersFromEnv(env: ImportEnv, deps: Pick<HandlerDeps, "anthro
 export function requestLocale(req: Request): "tr" | "en" {
   const h = req.headers.get("accept-language");
   return h ? detectLocale(h.split(",").map((x) => x.split(";")[0].trim())) : "tr";
+}
+
+/** Platform adapters use plain fetch; the web adapter's arbitrary hosts use the guarded one. */
+export function importFetch(deps: Pick<HandlerDeps, "fetch" | "webFetch">): typeof fetch {
+  return (async (input: RequestInfo | URL, init?: RequestInit) => {
+    const platformHost = /^https:\/\/(www\.tiktok\.com\/oembed|www\.youtube\.com\/oembed|www\.googleapis\.com\/youtube\/)/.test(String(input));
+    return (platformHost ? deps.fetch : deps.webFetch)(input, init);
+  }) as typeof fetch;
 }
 
 const jsonResponse = (body: unknown, status = 200) =>
@@ -110,12 +120,7 @@ export async function handleImport(req: Request, deps: HandlerDeps): Promise<Res
       }
     : undefined;
 
-  // Platform adapters use plain fetch; the web adapter's arbitrary hosts use the guarded one.
-  const routedFetch = (async (input: RequestInfo | URL, init?: RequestInit) => {
-    const u = String(input);
-    const platformHost = /^https:\/\/(www\.tiktok\.com\/oembed|www\.youtube\.com\/oembed|www\.googleapis\.com\/youtube\/)/.test(u);
-    return (platformHost ? deps.fetch : deps.webFetch)(input, init);
-  }) as typeof fetch;
+  const routedFetch = importFetch(deps);
 
   try {
     const { result, counted } = await runImport({ url, text, textOrigin }, { fetch: routedFetch, env: { YOUTUBE_API_KEY: deps.env.YOUTUBE_API_KEY }, signal, structure, t: tr });

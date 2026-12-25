@@ -20,6 +20,8 @@ export interface ImportSource {
   /** Web pages: og:site_name or the host ("Yemek.com"), for the Kaynak field. */
   siteName?: string | null;
   recipe?: ImportedRecipe | null;
+  /** The platform's own id, where the link doesn't carry it (vm.tiktok.com). Not part of the answer. */
+  videoId?: string | null;
 }
 
 export const IMPORT_ROLES = ["corba", "ana", "yaninda", "salata"] as const;
@@ -79,7 +81,7 @@ export type ImportProvider = (typeof IMPORT_PROVIDERS)[number];
 /** Response of POST /api/import. */
 export interface ImportResult {
   /** Null when only text was pasted (no link). */
-  source: (Omit<ImportSource, "recipe" | "text"> & { hasText: boolean }) | null;
+  source: (Omit<ImportSource, "recipe" | "text" | "videoId"> & { hasText: boolean }) | null;
   draft: ImportedRecipe | null;
   /** "llm" when an LLM provider answered, else "rules" (the UI's wording depends on it). */
   path: ImportPath | null;

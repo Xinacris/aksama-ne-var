@@ -88,3 +88,19 @@ export function normalizeUrl(raw: string): string | null {
   const s = u.toString();
   return s.endsWith("?") ? s.slice(0, -1) : s;
 }
+
+/** The platform's id of the video in a social link; null when the link doesn't carry one (vm.tiktok.com). */
+export function videoIdOf(raw: string): string | null {
+  const u = parseUrl(raw);
+  if (!u) return null;
+  switch (detectPlatform(raw)) {
+    case "youtube":
+      return youtubeId(raw);
+    case "instagram":
+      return u.pathname.match(/^\/(?:[\w.]+\/)?(?:reels?|p|tv)\/([\w-]{3,64})/)?.[1] ?? null;
+    case "tiktok":
+      return u.pathname.match(/\/(?:video|photo|v)\/(\d{5,30})/)?.[1] ?? null;
+    default:
+      return null;
+  }
+}

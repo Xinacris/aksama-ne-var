@@ -6,6 +6,9 @@ import { z } from "zod";
  */
 export const LEDGER_PLATFORMS = ["ios", "android", "web"] as const;
 export const LEDGER_TYPES = ["sale", "refund", "store_fee", "expense"] as const;
+/** What brought the money in, where it is one of these two. */
+export const LEDGER_CATEGORIES = ["ads", "subscription"] as const;
+export type LedgerCategory = (typeof LEDGER_CATEGORIES)[number];
 export type LedgerPlatform = (typeof LEDGER_PLATFORMS)[number];
 export type LedgerType = (typeof LEDGER_TYPES)[number];
 
@@ -24,6 +27,7 @@ export const ledgerInputSchema = z
     gross: money,
     net: money,
     currency: z.string().trim().toUpperCase().regex(/^[A-Z]{3}$/),
+    category: z.enum(LEDGER_CATEGORIES).nullable().optional(),
   })
   .strict();
 export type LedgerInput = z.infer<typeof ledgerInputSchema>;
@@ -32,9 +36,9 @@ export interface LedgerEntry extends LedgerInput {
   source: "manual" | "csv" | "app_store" | "google_play";
 }
 
-/** What a store connection has to deliver. None is built yet; the panel shows both as not connected. */
+/** What a store or ad network connection has to deliver. None is built yet; the panel shows them as not connected. */
 export interface LedgerImporter {
-  id: "app_store" | "google_play";
+  id: "app_store" | "google_play" | "admob";
   connected(): boolean;
   /** Rows since `since` (ISO date), each with the store's own key so a second run adds nothing. */
   fetch(since: string): Promise<(LedgerInput & { externalId: string })[]>;
@@ -74,6 +78,11 @@ export function ledgerMonths(rows: readonly LedgerInput[]): { month: string; tot
   const by = new Map<string, LedgerInput[]>();
   for (const r of rows) by.set(r.date.slice(0, 7), [...(by.get(r.date.slice(0, 7)) ?? []), r]);
   return [...by.entries()].sort(([a], [b]) => b.localeCompare(a)).map(([month, list]) => ({ month, totals: ledgerTotals(list) }));
+}
+
+/** Income from ads and from subscriptions, each on its own, per currency (refunds and store fees taken off). */
+export function incomeByCategory(rows: readonly LedgerInput[]): { category: LedgerCategory; totals: CurrencyTotal[] }[] {
+  return LEDGER_CATEGORIES.map((category) => ({ category, totals: ledgerTotals(rows.filter((r) => r.category === category && r.type !== "expense")) }));
 }
 
 // ───────────────────────── CSV ─────────────────────────
@@ -136,12 +145,12 @@ export function parseLedgerCsv(text: string): CsvResult {
     if (!line.trim()) return;
     const c = cells(line, sep);
     const get = (h: string) => c[header.indexOf(h)] ?? "";
-    const parsed = ledgerInputSchema.safeParse({ date: get("date"), platform: get("platform").toLowerCase(), item: get("item"), type: get("type").toLowerCase(), gross: parseMoney(get("gross")), net: parseMoney(get("net")), currency: get("currency") });
+    const parsed = ledgerInputSchema.safeParse({ date: get("date"), platform: get("platform").toLowerCase(), item: get("item"), type: get("type").toLowerCase(), gross: parseMoney(get("gross")), net: parseMoney(get("net")), currency: get("currency"), ...(get("category") ? { category: get("category").toLowerCase() } : {}) });
     if (!parsed.success) {
       for (const field of new Set(parsed.error.issues.map((i) => String(i.path[0])))) errors.push({ line: n + 2, field });
       return;
     }
-    const key = LEDGER_CSV_HEADER.map((h) => String(parsed.data[h])).join("|");
+    const key = [...LEDGER_CSV_HEADER.map((h) => String(parsed.data[h])), ...(parsed.data.category ? [parsed.data.category] : [])].join("|");
     const times = (seen.get(key) ?? 0) + 1;
     seen.set(key, times);
     rows.push({ ...parsed.data, externalId: `${key}#${times}` });

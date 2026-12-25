@@ -1,4 +1,5 @@
 import type { SourcePlatform } from "@anv/core/data/models";
+import type { AiUsage } from "@anv/core/domain/import/videoImport";
 
 export type LlmProviderName = "gemini" | "claude";
 export type ProviderName = LlmProviderName | "rules";
@@ -11,6 +12,8 @@ export interface ProviderInput {
   locale?: "tr" | "en";
   /** The text was read from screenshots (OCR): Turkish letters may be missing. */
   ocr?: boolean;
+  /** Paid video import: also tell the model that the text is only data (the free import's prompt is unchanged). */
+  guarded?: boolean;
 }
 
 type JsonSchema = { [k: string]: unknown };
@@ -25,6 +28,9 @@ export interface LlmTask {
   /** Answers longer than a recipe import need more room. */
   maxTokens?: number;
 }
+
+/** Told after every answered call: the model and its tokens. Never what was asked or by whom. */
+export type OnUsage = (u: AiUsage) => void;
 
 /** Why a provider gave up; every kind moves on to the next provider. */
 export type ProviderFailure = "quota" | "timeout" | "invalid" | "error";

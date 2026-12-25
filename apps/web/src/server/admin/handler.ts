@@ -18,6 +18,7 @@ export interface AdminDeps {
   attempts: DailyLimiter;
   now: () => Date;
   uuid: () => string;
+  setup?: VideoSetup;
 }
 
 /** One recipe people suggested, however many did. Nothing here says who. */
@@ -90,9 +91,31 @@ export function groupSuggestions(rows: Row[]): AdminSuggestion[] {
 }
 
 const addition = (r: Row): AdminAddition => ({ id: String(r.id), recipe: r.recipe as CatalogRecipe, scaling: r.scaling ?? null, status: r.status as AdminAddition["status"], publishAt: (r.publish_at as string | null) ?? null, sourceUrl: (r.source_url as string | null) ?? null, suggestionHash: (r.suggestion_hash as string | null) ?? null });
-const ledgerRow = (r: Row) => ({ id: r.id, date: r.date, platform: r.platform, item: r.item, type: r.type, gross: Number(r.gross), net: Number(r.net), currency: r.currency, source: r.source });
+const ledgerRow = (r: Row) => ({ id: r.id, date: r.date, platform: r.platform, item: r.item, type: r.type, gross: Number(r.gross), net: Number(r.net), currency: r.currency, source: r.source, category: r.category ?? null });
 
-const LEDGER = "id,date,platform,item,type,gross,net,currency,source";
+const LEDGER = "id,date,platform,item,type,gross,net,currency,source,category";
+const SETTINGS = "video_analysis,rewarded_ads,subscription,monthly_video_limit,daily_ai_budget_usd";
+const settingsSchema = z
+  .object({ videoAnalysis: z.boolean(), rewardedAds: z.boolean(), subscription: z.boolean(), monthlyVideoLimit: z.number().int().min(0).max(10_000), dailyAiBudgetUsd: z.number().min(0).max(1000) })
+  .strict();
+export type VideoSettings = z.infer<typeof settingsSchema>;
+const settingsRow = (r: Row): VideoSettings => ({ videoAnalysis: r.video_analysis === true, rewardedAds: r.rewarded_ads === true, subscription: r.subscription === true, monthlyVideoLimit: Number(r.monthly_video_limit), dailyAiBudgetUsd: Number(r.daily_ai_budget_usd) });
+
+/** Totals from aksama.import_report(). Nothing in it says who. */
+export interface VideoReport {
+  activeSubscribers: number;
+  testSubscribers: number;
+  spentToday: number;
+  months: { month: string; stats: Record<string, number>; aiCost: number; videoCost: number }[];
+}
+/** What has to be set up on the server before a switch can do anything. Names of settings, never values. */
+export interface VideoSetup {
+  importDb: boolean;
+  youtubeKey: boolean;
+  paidGemini: boolean;
+  ads: boolean;
+  purchases: boolean;
+}
 const ADDITION = "id,recipe,scaling,status,publish_at,source_url,suggestion_hash";
 
 /**
@@ -162,6 +185,19 @@ export async function handleAdmin(req: Request, path: string[], deps: AdminDeps)
     if (req.method === "DELETE" && path.length === 2 && path[0] === "ledger" && uuid.safeParse(path[1]).success) {
       await db.rest("DELETE", `ledger_entries?id=eq.${path[1]}`, token);
       return json({ ok: true });
+    }
+
+    // ── recipe from video: switches, limits, what it costs
+    if (route === "GET video") {
+      const [rows, report] = await Promise.all([db.rest("GET", `import_settings?select=${SETTINGS}`, token) as Promise<Row[]>, db.rpc("import_report", {}, token) as Promise<VideoReport>]);
+      return json({ settings: settingsRow(rows[0]), report, setup: deps.setup ?? null });
+    }
+    if (route === "POST video") {
+      const p = settingsSchema.safeParse(await body());
+      if (!p.success) return json({ error: "invalid", fields: p.error.issues.map((i) => i.path.join(".")) }, 400);
+      const s = p.data;
+      const rows = (await db.rest("PATCH", `import_settings?id=is.true&select=${SETTINGS}`, token, { video_analysis: s.videoAnalysis, rewarded_ads: s.rewardedAds, subscription: s.subscription, monthly_video_limit: s.monthlyVideoLimit, daily_ai_budget_usd: s.dailyAiBudgetUsd }, "return=representation")) as Row[];
+      return rows.length ? json({ settings: settingsRow(rows[0]) }) : notFound();
     }
 
     // ── suggestions

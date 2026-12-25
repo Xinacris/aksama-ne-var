@@ -1,5 +1,6 @@
 import Anthropic from "@anthropic-ai/sdk";
 import { DailyLimiter } from "@/server/import/rateLimit";
+import { usageRecorder } from "@/server/video/db";
 import { handleTranslate, handleTranslateInfo, type TranslateDeps } from "@/server/translate/handler";
 
 export const runtime = "nodejs";
@@ -14,6 +15,7 @@ function deps(): TranslateDeps {
     fetch,
     env: { AI_PROVIDER: process.env.AI_PROVIDER, GEMINI_API_KEY: process.env.GEMINI_API_KEY, GEMINI_MODEL: process.env.GEMINI_MODEL, ANTHROPIC_API_KEY: process.env.ANTHROPIC_API_KEY },
     anthropic: (apiKey) => new Anthropic({ apiKey }),
+    onUsage: usageRecorder("translate"),
     limiter,
   };
 }

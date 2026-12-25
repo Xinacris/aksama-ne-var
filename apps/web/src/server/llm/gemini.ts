@@ -1,5 +1,6 @@
-import { RECIPE_JSON_SCHEMA, recipeTask } from "./prompt";
-import { ProviderError, type LlmProvider, type LlmTask } from "./types";
+import { MAX_VIDEO_SECONDS } from "@anv/core/domain/import/videoImport";
+import { RECIPE_JSON_SCHEMA, recipeTask, videoTask } from "./prompt";
+import { ProviderError, type LlmProvider, type LlmTask, type OnUsage } from "./types";
 
 export const GEMINI_DEFAULT_MODEL = "gemini-3.1-flash-lite";
 /** Thinking tokens count toward the output limit; a 24-ingredient draft is ~1.5k tokens of JSON. */
@@ -55,12 +56,17 @@ export function geminiTaskBody(
   task: LlmTask,
   model = GEMINI_DEFAULT_MODEL,
   level: ThinkingLevel = "minimal",
+  videoUrl?: string,
 ) {
   const thinking = thinkingFor(model, level);
+  // A public YouTube address, read by Google itself: nothing is downloaded here. Low resolution, and
+  // never past the longest video allowed, whatever the length check said.
+  const video = videoUrl ? [{ fileData: { fileUri: videoUrl, mimeType: "video/*" }, videoMetadata: { endOffset: `${MAX_VIDEO_SECONDS}s` } }] : [];
   return {
     systemInstruction: { parts: [{ text: task.system }] },
-    contents: [{ role: "user", parts: [{ text: task.user }] }],
+    contents: [{ role: "user", parts: [...video, { text: task.user }] }],
     generationConfig: {
+      ...(videoUrl ? { mediaResolution: "MEDIA_RESOLUTION_LOW" } : {}),
       responseMimeType: "application/json",
       responseSchema: task.schema === RECIPE_JSON_SCHEMA ? RESPONSE_SCHEMA : toGeminiSchema(task.schema),
       temperature: 0.2,
@@ -80,6 +86,18 @@ export function geminiRequestBody(
   return geminiTaskBody(recipeTask(input, retry), model, level);
 }
 
+interface GeminiUsage {
+  promptTokenCount?: number;
+  candidatesTokenCount?: number;
+  thoughtsTokenCount?: number;
+  promptTokensDetails?: { modality?: string; tokenCount?: number }[];
+}
+/** Sound has its own price; thinking is billed as output. */
+export function geminiTokens(u: GeminiUsage | undefined) {
+  const audioTokens = u?.promptTokensDetails?.filter((d) => d.modality === "AUDIO").reduce((n, d) => n + (d.tokenCount ?? 0), 0) ?? 0;
+  return { inputTokens: Math.max(0, (u?.promptTokenCount ?? 0) - audioTokens), audioTokens, outputTokens: (u?.candidatesTokenCount ?? 0) + (u?.thoughtsTokenCount ?? 0) };
+}
+
 /**
  * Gemini over its REST API with structured JSON output. Free tier by default
  * (`GEMINI_API_KEY` from Google AI Studio); 429 / RESOURCE_EXHAUSTED is a
@@ -90,15 +108,16 @@ export function geminiProvider(opts: {
   model?: string;
   fetch: GeminiFetch;
   retryDelayMs?: number;
-}): LlmProvider {
+  onUsage?: OnUsage;
+}): LlmProvider & { video(url: string, locale: "tr" | "en", signal: AbortSignal): Promise<unknown> } {
   const model = opts.model?.trim() || GEMINI_DEFAULT_MODEL;
-  async function run(task: LlmTask, signal: AbortSignal): Promise<unknown> {
+  async function run(task: LlmTask, signal: AbortSignal, videoUrl?: string): Promise<unknown> {
     const send = async (level: ThinkingLevel) => {
       try {
         return await opts.fetch(`${ENDPOINT}/${encodeURIComponent(model)}:generateContent`, {
           method: "POST",
           headers: { "content-type": "application/json", "x-goog-api-key": opts.apiKey },
-          body: JSON.stringify(geminiTaskBody(task, model, level)),
+          body: JSON.stringify(geminiTaskBody(task, model, level, videoUrl)),
           signal,
         });
       } catch (e) {
@@ -145,12 +164,14 @@ export function geminiProvider(opts: {
     let data: {
       candidates?: { content?: { parts?: { text?: string; thought?: boolean }[] }; finishReason?: string }[];
       promptFeedback?: { blockReason?: string };
+      usageMetadata?: GeminiUsage;
     };
     try {
       data = await res.json();
     } catch {
       throw new ProviderError(signal.aborted ? "timeout" : "invalid", res.status, "BODY");
     }
+    opts.onUsage?.({ model, ...geminiTokens(data.usageMetadata) });
     const cand = data.candidates?.[0];
     // Thinking models may return thought parts first; only the answer parts are JSON.
     const text =
@@ -172,5 +193,7 @@ export function geminiProvider(opts: {
     name: "gemini",
     call: (input, { signal, retry }) => run(recipeTask(input, retry), signal),
     run: (task, { signal }) => run(task, signal),
+    /** One public YouTube video, one attempt. */
+    video: (url, locale, signal) => run(videoTask(locale), signal, url),
   };
 }

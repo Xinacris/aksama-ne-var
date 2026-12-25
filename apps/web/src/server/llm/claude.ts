@@ -1,6 +1,6 @@
 import type Anthropic from "@anthropic-ai/sdk";
 import { recipeTask } from "./prompt";
-import { ProviderError, type LlmProvider, type LlmTask } from "./types";
+import { ProviderError, type LlmProvider, type LlmTask, type OnUsage } from "./types";
 
 export const CLAUDE_MODEL = "claude-haiku-5-5";
 export const CLAUDE_MAX_TOKENS = 1500;
@@ -20,7 +20,7 @@ function failure(e: unknown, signal: AbortSignal): ProviderError {
 }
 
 /** Claude Haiku with forced tool use; returns the tool input (validated by the caller). */
-export function claudeProvider(client: MessagesClient): LlmProvider {
+export function claudeProvider(client: MessagesClient, onUsage?: OnUsage): LlmProvider {
   async function run(task: LlmTask, signal: AbortSignal): Promise<unknown> {
     let msg: Anthropic.Message;
     try {
@@ -38,6 +38,7 @@ export function claudeProvider(client: MessagesClient): LlmProvider {
     } catch (e) {
       throw failure(e, signal);
     }
+    onUsage?.({ model: CLAUDE_MODEL, inputTokens: msg.usage?.input_tokens ?? 0, audioTokens: 0, outputTokens: msg.usage?.output_tokens ?? 0 });
     const block = msg.content.find((b) => b.type === "tool_use" && b.name === task.tool.name);
     if (!block || block.type !== "tool_use") throw new ProviderError("invalid", 200, msg.stop_reason ?? "NO_TOOL_USE");
     return block.input;

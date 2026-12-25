@@ -20,6 +20,7 @@ export interface StructureMeta {
   locale?: "tr" | "en";
   /** Text read from screenshots: the prompt asks to restore Turkish letters. */
   ocr?: boolean;
+  guarded?: boolean;
 }
 
 export interface StructureOptions {
@@ -42,6 +43,7 @@ export function providerInput(text: string, meta: StructureMeta): ProviderInput 
     platform: meta.platform,
     ...(meta.locale && meta.locale !== "tr" ? { locale: meta.locale } : {}),
     ...(meta.ocr ? { ocr: true } : {}),
+    ...(meta.guarded ? { guarded: true } : {}),
   };
 }
 
