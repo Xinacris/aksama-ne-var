@@ -10,6 +10,7 @@ import { TranslateAction } from "@/components/TranslateAction";
 import { IconCheck, IconChevronLeft, IconImport, IconMore } from "@/components/icons";
 import { Button, ButtonLink } from "@/components/ui/Button";
 import { StatusPill } from "@/components/ui/Chip";
+import { NutritionLine } from "@/components/Nutrition";
 import { StepNotes } from "@/components/StepNotes";
 import { ServingsStepper } from "@/components/ui/ServingsStepper";
 import { KeepForTomorrow } from "@/components/EveningPortions";
@@ -342,6 +343,7 @@ function TarifInner() {
               </li>
             )}
           </ul>
+          <NutritionLine recipe={rawRecipe ?? plain} shown={plain} />
         </section>
       )}
 

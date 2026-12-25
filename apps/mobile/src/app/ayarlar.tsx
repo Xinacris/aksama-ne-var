@@ -19,6 +19,7 @@ import { useReminderSettings } from "@/reminders/prefs";
 import { useMobileData } from "@/boot";
 import { useAiConsent } from "@/import/aiConsent";
 import { PRIVACY_URL, SUPPORT_URL } from "@/links";
+import { useShowNutrition } from "@/components/Nutrition";
 import { VideoSettings } from "@/components/VideoSettings";
 import { ServingsStepper } from "@/components/Portions";
 import { usePeople } from "@/hooks/usePeople";
@@ -42,6 +43,7 @@ export default function Settings() {
   const [timerSound, setTimerSound] = useTimerSound();
   // Only a choice where the phone has its own alarm for apps (iOS 26+ with AlarmKit in the build).
   const [timerKind, setTimerKind, timerKindChoice] = useTimerKind();
+  const [nutrition, setNutrition] = useShowNutrition();
   const [reminders, setReminders] = useReminderSettings();
   const { me, household, members, importLog } = st;
   const { people } = usePeople();
@@ -231,6 +233,12 @@ export default function Settings() {
             <Text variant="small">{t("ayarlar.timerKindNote")}</Text>
           </>
         )}
+      </Card>
+
+      <Card>
+        <Text variant="h3">{t("nutrition.title")}</Text>
+        <OnOff label={t("nutrition.setting")} on={nutrition} onChange={setNutrition} />
+        <Text variant="small">{t("nutrition.settingNote")}</Text>
       </Card>
 
       <Card>

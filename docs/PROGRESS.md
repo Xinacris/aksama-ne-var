@@ -123,9 +123,22 @@ Spec: PROMPT-v3.8.md (local only). How it works: `docs/VIDEO-IMPORT.md`. Everyth
 - [x] Phase 4 `monetization/native` (`6c12dc4`): AdMob 17.6.1 and RevenueCat 11.1.1. All checks green, pushed, **not merged**. Android debug build made with both libraries; Google's test ad played in the emulator, the reward arrived, and after a stand-in server confirmed it the recipe opened. Never built for iOS. Set-up guide: `docs/MONETIZATION.md` on that branch.
 - [x] Phase 5 quality test: **skipped**, there is no paid Gemini key. Two single calls were made with the local free key: an invented caption with hidden orders in it (ignored by the model), and one public YouTube video to see that the request is accepted (14,555 tokens in, 104 out, $0.0038 at list price, no recipe in the video).
 
+## Round 3.9 — nutrition values · recipes a first-time cook can follow
+
+Spec: PROMPT-v3.9.md (local only). Start commit `74bd281`.
+
+**Recon (2026-12-26).** All checks green on the start commit (core 556, web 306, mobile 113, Playwright 120 passed / 18 skipped, expo-doctor 21/21, both exports). 1,000 recipes use 390 of the 503 pantry keys, in 17 units; the only ingredients without an amount are salt, spices, water and ice. The catalog is bundled: on the web as one 4.10 MB chunk, on the phone inside the 10.6 MB (iOS) / 10.8 MB (Android) bundle. Scaling labels sit next to it with a hash of the recipe text; recipes published from the admin panel arrive through `/api/catalog` and are kept on the device.
+
+**Plan**
+
+- [ ] Phase 1 `nutrition`: USDA extract, a map for every pantry key, the calculation, recipe screen, setting, admin editor, checks of the results.
+- [ ] Phase 2 `guidance-foundation`: schema, per-file loading, cooking mode, glossary, heat guide, safety notes, validator, 3 recipes by hand.
+- [ ] Gate: both merged, full checks green on that main commit.
+- [ ] Phase 3 `guidance-content`: Haiku subagents, batch by batch.
+
 ## In progress
 
-- Nothing. Round 3.8 is finished; `monetization/native` waits for the owner (below).
+- Phase 1 on branch `nutrition`.
 
 ## Sabah notu
 

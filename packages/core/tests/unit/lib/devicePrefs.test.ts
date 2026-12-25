@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { memoryStore } from "@/data/storage";
-import { readHandoffs, readTimerKind, TIMER_HANDOFF_KEY, writeHandoffs, writeTimerKind } from "@/lib/devicePrefs";
+import { readHandoffs, readShowNutrition, readTimerKind, TIMER_HANDOFF_KEY, writeHandoffs, writeShowNutrition, writeTimerKind } from "@/lib/devicePrefs";
 
 describe("timer kind", () => {
   it("defaults to the phone clock where there is one, and is only ever the notification where there isn't", () => {
@@ -11,6 +11,18 @@ describe("timer kind", () => {
     expect(readTimerKind(store, true)).toBe("notification");
     writeTimerKind(store, "phoneClock");
     expect(readTimerKind(store, false)).toBe("notification");
+  });
+});
+
+describe("nutrition values", () => {
+  it("are shown unless turned off, also without storage", () => {
+    const store = memoryStore();
+    expect(readShowNutrition(store)).toBe(true);
+    expect(readShowNutrition(null)).toBe(true);
+    writeShowNutrition(store, false);
+    expect(readShowNutrition(store)).toBe(false);
+    writeShowNutrition(store, true);
+    expect(readShowNutrition(store)).toBe(true);
   });
 });
 

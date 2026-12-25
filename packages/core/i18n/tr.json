@@ -1865,7 +1865,11 @@
     "cat_ads": "Reklam",
     "cat_subscription": "Abonelik",
     "income": "Gelir türüne göre",
-    "noIncome": "Kayıt yok"
+    "noIncome": "Kayıt yok",
+    "nutrition": "Besin değerleri (1 porsiyon)",
+    "nutritionKeys": "Eşleşmeyen malzemeler: {{x}}",
+    "nutritionAmounts": "Miktarı eksik ya da tartıya çevrilemeyen: {{x}}",
+    "nutritionServings": "Porsiyon sayısı ve malzemeler girilince hesaplanır."
   },
   "video": {
     "noAmount": "miktar belirtilmemiş",
@@ -1931,5 +1935,26 @@
       "long": "Bu video {{n}} dakikadan uzun, o yüzden okuyamıyoruz. Açıklamadaki tarifi aşağıya yapıştırabilirsin.",
       "rate": "Bugün çok fazla bağlantı denendi. Yarın yeniden deneyebilir ya da tarifi aşağıya yapıştırabilirsin."
     }
+  },
+  "nutrition": {
+    "title": "Besin değerleri",
+    "line": "1 porsiyon: yaklaşık {{kcal}} kcal",
+    "protein": "Protein",
+    "carbs": "Karbonhidrat",
+    "sugar": "Şeker",
+    "fiber": "Lif",
+    "fat": "Yağ",
+    "saturated": "Doymuş yağ",
+    "alcohol": "Alkol",
+    "grams": "{{n}} g",
+    "about": "Malzemelerden hesaplanan yaklaşık değerlerdir, tıbbi tavsiye değildir. İsteğe bağlı malzemeler ve yanında servis edilenler sayılmaz.",
+    "notCounted": "Bu tarifte sayılmayanlar: {{names}}.",
+    "oilLeft": "Kızartma yağının yalnızca yemeğin çektiği kadarı sayıldı.",
+    "approx": "En yakın gıdanın değeriyle hesaplananlar: {{names}}.",
+    "source": "Kaynak: {{name}}",
+    "missing": "Besin değerleri: Miktarlar eksik olduğu için hesaplanamadı.",
+    "unknown": "Besin değerleri: Değeri bilinmeyen malzeme olduğu için hesaplanamadı ({{names}}).",
+    "setting": "Besin değerlerini göster",
+    "settingNote": "Tarif sayfasında, malzemelerin altında bir porsiyonun yaklaşık değerleri. Kapalıyken hiçbir yerde görünmez."
   }
 }

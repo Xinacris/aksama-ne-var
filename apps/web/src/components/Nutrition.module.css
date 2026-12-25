@@ -1,0 +1,14 @@
+.nutrition { display: flex; flex-direction: column; }
+.line { display: inline-flex; align-items: center; gap: 6px; align-self: flex-start; min-height: 44px; padding: 0; border: 0; background: none; font: inherit; font-size: 14px; color: var(--ink2); cursor: pointer; text-align: left; }
+.up, .down { flex: none; transform: rotate(90deg); transition: transform 0.2s ease; }
+.up { transform: rotate(-90deg); }
+.fold { display: grid; grid-template-rows: 0fr; opacity: 0; visibility: hidden; transition: grid-template-rows 0.2s ease, opacity 0.2s ease, visibility 0.2s; }
+.open { grid-template-rows: 1fr; opacity: 1; visibility: visible; }
+.inner { overflow: hidden; min-height: 0; display: flex; flex-direction: column; gap: 8px; }
+.rows { margin: 0; max-width: 340px; font-size: 14.5px; font-variant-numeric: tabular-nums; }
+.row { display: flex; justify-content: space-between; gap: 16px; padding: 5px 0; }
+.row dd { margin: 0; }
+.part { padding-left: 16px; color: var(--ink2); }
+.note, .quiet { margin: 0; font-size: 13.5px; line-height: 1.45; color: var(--ink2); }
+.quiet { font-size: 14px; }
+.source { align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; font-size: 13.5px; color: var(--ink2); text-decoration: underline; }

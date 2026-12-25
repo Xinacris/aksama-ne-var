@@ -18,6 +18,7 @@ import { intlTag, t as tr } from "@anv/core/i18n";
 import { dative, lowerFirst as lowerFirstIn } from "@anv/core/lib/text";
 import { touchTarget } from "@anv/core/design/tokens";
 import { DayPicker, type DayTarget } from "@/components/DayPicker";
+import { NutritionLine } from "@/components/Nutrition";
 import { KeepForTomorrow, ServingsStepper, StepNotes } from "@/components/Portions";
 import { TranslateAction } from "@/components/TranslateAction";
 import { usePeople } from "@/hooks/usePeople";
@@ -286,6 +287,7 @@ export default function RecipePage() {
               </Row>
             </View>
           )}
+          <NutritionLine recipe={st.rawRecipes.find((r) => r.id === plain.id) ?? plain} shown={plain} />
         </Card>
       )}
 

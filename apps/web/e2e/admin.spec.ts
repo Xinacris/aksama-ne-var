@@ -133,6 +133,7 @@ test("the owner signs in, keeps the books, turns a suggestion into a recipe, and
   await page.getByRole("button", { name: "Kataloğa ekle", exact: true }).click();
   await expect(page.getByText("Sunucuda yapay zekâ anahtarı yok", { exact: false })).toBeVisible();
   await expect(page.getByLabel("Miktar").first()).toHaveValue("500");
+  await expect(page.getByRole("region", { name: "Besin değerleri (1 porsiyon)" })).toContainText(/kcal|Eşleşmeyen malzemeler/);
   await page.getByRole("button", { name: "Bu gün yayımla" }).click();
   await expect(page.getByText("Yayımlanmadı. Düzeltilecekler:")).toBeVisible();
   await page.getByRole("button", { name: "Taslak olarak kaydet" }).click();

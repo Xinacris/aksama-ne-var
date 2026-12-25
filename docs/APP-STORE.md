@@ -14,6 +14,7 @@ State on 2026-12-25 (Round 3.7). Nothing has been submitted to a store.
 | Privacy policy, support | `https://aksama-ne-var.mustafalieren.tr/gizlilik` and `/destek`, linked on the first screen and in Ayarlar |
 | AI | Asked once before the first text is sent, naming Google (Gemini) and Anthropic (Claude); works without it; can be withdrawn in Ayarlar; the server enforces it |
 | Video | Only a page's public text is read; no video is downloaded |
+| Nutrition values (Guideline 1.4.1) | Approximate, "tıbbi tavsiye değildir" next to them, with a link to the source (USDA FoodData Central); method in `docs/NUTRITION.md`. No targets, tracking or health claims |
 | Ads, purchases, tracking | None |
 | iPad | Off (`supportsTablet: false`) |
 | Screen awake while cooking | `expo-keep-awake` on the cooking screen |

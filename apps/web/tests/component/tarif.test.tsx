@@ -67,6 +67,44 @@ describe("Tarif detail", () => {
     expect(selectList(useApp.getState()).some((r) => r.name === "Hamsi" && r.forLabel === "Hamsi tava")).toBe(true);
   });
 
+  it("nutrition: a quiet line that opens, the same for any number of people, and gone when turned off", async () => {
+    await freshStore({ demo: true });
+    nav.params = { id: "hamsi-tava" };
+    const { unmount } = render(<TarifPage />);
+    const line = await screen.findByRole("button", { name: /^1 porsiyon: yaklaşık \d+ kcal$/ });
+    const text = line.textContent;
+    expect(line).toHaveAttribute("aria-expanded", "false");
+    await userEvent.click(line);
+    expect(line).toHaveAttribute("aria-expanded", "true");
+    expect(screen.getByText("Karbonhidrat")).toBeInTheDocument();
+    expect(screen.getByText(/tıbbi tavsiye değildir/)).toBeInTheDocument();
+    expect(screen.getByText(/yemeğin çektiği kadarı/)).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "Kaynak: USDA FoodData Central" })).toHaveAttribute("href", "https://fdc.nal.usda.gov/");
+    await userEvent.click(screen.getByRole("button", { name: "Bir kişi artır" }));
+    expect(line).toHaveTextContent(text!);
+    unmount();
+    localStorage.setItem("anv.nutrition", "off");
+    render(<TarifPage />);
+    await screen.findByRole("region", { name: "Malzemeler" });
+    expect(screen.queryByText(/kcal/)).toBeNull();
+    localStorage.removeItem("anv.nutrition");
+  });
+
+  it("nutrition of an own recipe: calculated, or it says what is missing", async () => {
+    await freshStore({ demo: true });
+    const base = useApp.getState().rawRecipes.find((r) => r.id === "menemen")!;
+    const mine = { ...base, id: "benim", catalogId: undefined, householdId: useApp.getState().household!.id };
+    const only = (r: typeof mine) => useApp.setState((x) => ({ rawRecipes: [...x.rawRecipes.filter((y) => y.id !== "benim"), r], recipes: [...x.recipes.filter((y) => y.id !== "benim"), r] }) as never);
+    only(mine);
+    nav.params = { id: "benim" };
+    const { unmount } = render(<TarifPage />);
+    expect(await screen.findByText(/yaklaşık \d+ kcal/)).toBeInTheDocument();
+    unmount();
+    only({ ...mine, ingredients: mine.ingredients.map((i) => (i.name === "Yumurta" ? { ...i, quantity: null, unit: null } : i)) });
+    render(<TarifPage />);
+    expect(await screen.findByText(/Miktarlar eksik olduğu için hesaplanamadı/)).toBeInTheDocument();
+  });
+
   it("unknown recipe shows a calm empty state", async () => {
     await freshStore({ demo: true });
     nav.params = { id: "yok" };

@@ -1,4 +1,4 @@
-import { fireEvent, render, screen } from "@testing-library/react-native";
+import { fireEvent, render, screen, within } from "@testing-library/react-native";
 import { appStore } from "@anv/core/store/app";
 import Today from "@/app/(tabs)/bugun";
 import Match from "@/app/(tabs)/eslesme";
@@ -99,5 +99,29 @@ describe("living alone (phone)", () => {
     await render(<Today />);
     await fireEvent.press(screen.getByText("Yarına da kalsın (2 porsiyon)"));
     expect(S().planItems.map((i) => i.source).sort()).toEqual(["leftover", "manual"]);
+  });
+
+  it("nutrition: opens under the ingredients, stays per serving, and can be turned off in settings", async () => {
+    await alone();
+    routerMock().__params.current = { id: "hamsi-tava" };
+    const page = await render(<RecipePage />);
+    const line = screen.getByRole("button", { name: /^1 porsiyon: yaklaşık \d+ kcal$/ });
+    const label = screen.getByText(/yaklaşık \d+ kcal/).props.children;
+    await fireEvent.press(line);
+    expect(screen.getByText("Karbonhidrat")).toBeTruthy();
+    expect(screen.getByText(/tıbbi tavsiye değildir/)).toBeTruthy();
+    expect(screen.getByRole("button", { name: "Kaynak: USDA FoodData Central" })).toBeTruthy();
+    await fireEvent.press(more());
+    expect(screen.getByText(/yaklaşık \d+ kcal/).props.children).toEqual(label);
+    await page.unmount();
+
+    const settings = await render(<Settings />);
+    await fireEvent.press(within(screen.getByLabelText("Besin değerlerini göster")).getByRole("button", { name: "Kapalı" }));
+    await settings.unmount();
+    const hidden = await render(<RecipePage />);
+    expect(screen.queryByText(/kcal/)).toBeNull();
+    await hidden.unmount();
+    await render(<Settings />);
+    await fireEvent.press(within(screen.getByLabelText("Besin değerlerini göster")).getByRole("button", { name: "Açık" }));
   });
 });

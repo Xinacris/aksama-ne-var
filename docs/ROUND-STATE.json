@@ -1,46 +1,83 @@
 {
-  "round": "3.8",
-  "prompt": "docs/prompts/PROMPT-v3.8.md (local only)",
-  "databaseCase": "B",
+  "round": "3.9",
+  "prompt": "docs/prompts/PROMPT-v3.9.md (local only)",
+  "startCommit": "74bd28111485c3d71598b07796f7e4dce27ed12a",
   "phases": {
-    "1": {
+    "0": {
       "name": "Recon",
-      "status": "done"
-    },
-    "2": {
-      "name": "Core and server",
       "status": "done",
-      "branch": "video-import",
-      "mergeSha": "449b4a7"
+      "baseline": "all checks green on 74bd281: core 556, web 306, mobile 113, e2e 120 passed / 18 skipped, expo-doctor 21/21, iOS + Android exports",
+      "sizeBefore": {
+        "webLargestChunk": 4099470,
+        "iosBundle": 10592970,
+        "androidBundle": 10837202
+      }
     },
-    "3": {
-      "name": "Screens",
-      "status": "done",
-      "branch": "video-import-screens",
-      "mergeSha": "942adc4"
-    },
-    "4": {
-      "name": "Ads and purchases",
-      "status": "done, not merged on purpose",
-      "branch": "monetization/native",
-      "commit": "6c12dc4",
+    "1": {
+      "name": "Nutrition",
+      "status": "in progress",
+      "branch": "nutrition",
       "mergeSha": null
     },
-    "5": {
-      "name": "Quality test",
-      "status": "skipped: no paid Gemini key"
+    "2": {
+      "name": "Guidance foundation",
+      "status": "waiting",
+      "branch": "guidance-foundation",
+      "mergeSha": null
+    },
+    "gate": {
+      "status": "waiting"
+    },
+    "3": {
+      "name": "Guidance written by Haiku subagents",
+      "status": "waiting",
+      "branch": "guidance-content",
+      "mergeSha": null
     }
   },
-  "switches": "all off",
   "blocked": [],
   "previous": {
-    "round": "3.7",
+    "round": "3.8",
+    "phases": {
+      "1": {
+        "name": "Recon",
+        "status": "done"
+      },
+      "2": {
+        "name": "Core and server",
+        "status": "done",
+        "branch": "video-import",
+        "mergeSha": "449b4a7"
+      },
+      "3": {
+        "name": "Screens",
+        "status": "done",
+        "branch": "video-import-screens",
+        "mergeSha": "942adc4"
+      },
+      "4": {
+        "name": "Ads and purchases",
+        "status": "done, not merged on purpose",
+        "branch": "monetization/native",
+        "commit": "6c12dc4",
+        "mergeSha": null
+      },
+      "5": {
+        "name": "Quality test",
+        "status": "skipped: no paid Gemini key"
+      }
+    },
+    "switches": "all off",
     "status": "done",
-    "mergeShas": [
-      "6abbb677d77aeb1417cb556ed9f43d2ad1698031",
-      "c410b8091b57ac20535571d9924db894726908f6",
-      "562a85f7cedb1a616d78a686d9bfa7486e479d6a",
-      "81bec6c868f8bcdb1b2a638dab70d6d5d3dda2bf"
-    ]
+    "previous": {
+      "round": "3.7",
+      "status": "done",
+      "mergeShas": [
+        "6abbb677d77aeb1417cb556ed9f43d2ad1698031",
+        "c410b8091b57ac20535571d9924db894726908f6",
+        "562a85f7cedb1a616d78a686d9bfa7486e479d6a",
+        "81bec6c868f8bcdb1b2a638dab70d6d5d3dda2bf"
+      ]
+    }
   }
 }
