@@ -62,6 +62,75 @@
    }
   ]
  },
+ "32b068da-23c2-4d6b-8779-a728efbf0919": {
+  "hash": "d1b2401bb8e4992f",
+  "equipment": [
+   "Geniş tencere",
+   "Rende (ince taraf)",
+   "Tahta kaşık",
+   "Yağlı servis kabı",
+   "Spatula",
+   "Keskin bıçak"
+  ],
+  "prep": [
+   "Havucu soy, uçlarını kes.",
+   "Fıstığı iri parçalar halinde kır.",
+   "Servis kabını hafifçe yağla ve hazır tut."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Havucu rendenin ince tarafına hafifçe bastırarak sür.",
+     "Rendelenmiş havucu bir kaseye al."
+    ],
+    "cue": "Havuç toz gibi ince, yumuşak bir yığın oluyor."
+   },
+   {
+    "how": [
+     "Ateşi kısık ayarla, geniş tencerede tereyağını erit.",
+     "Rendelenmiş havucu ekle, tahta kaşıkla karıştır; sayacı başlat.",
+     "Sık sık karıştır; havuç yumuşarken dibi tutmasın."
+    ],
+    "cue": "Havuç yumuşamış, mutfak tatlı ve kavrulmuş bir kokuyla doluyor.",
+    "rescue": "Dibi tutmaya başlarsa biraz su ekle ve tabanı kaşıkla sıyır."
+   },
+   {
+    "how": [
+     "Sütü yavaşça dök, kaşıkla karıştır.",
+     "Ateşi kısık tut; sayacı başlat ve sık sık karıştır."
+    ],
+    "cue": "Karışım koyulaşmış; kaşıktan kalın bir akışla yavaş yavaş iniyor.",
+    "rescue": "Süt dibe yapışmaya başlarsa ateşi biraz daha kıs."
+   },
+   {
+    "how": [
+     "Şekeri ekle ve hemen karıştırmaya devam et.",
+     "Sayacı başlat ve sürekli karıştır; karışım tencere kenarından ayrılıncaya kadar pişsin."
+    ],
+    "cue": "Karışım tencerenin kenarlarından ayrılıp toplanıyor; kaşıkla geçince iz kalıyor."
+   },
+   {
+    "how": [
+     "Hindistan cevizini ve vanilyayı ekle.",
+     "Kaşıkla iyice karıştır, tencereyi ocaktan al."
+    ]
+   },
+   {
+    "how": [
+     "Karışımı yağlı servis kabına kaşıkla aktar, spatulayla düzle.",
+     "Fıstıkları üstüne eşit biçimde serp."
+    ],
+    "cue": "Yüzey düz, fıstıklar her yere dağılmış."
+   },
+   {
+    "how": [
+     "Önce oda sıcaklığında soğumasını bekle; sıcakken kesmeye çalışma.",
+     "Soğuyunca kabı buzdolabına koy, iyice soğuyunca dilimleyip servis et."
+    ],
+    "cue": "Tatlı katılaşmış; dilimleri dağılmadan düzgün duruyor."
+   }
+  ]
+ },
  "44a58415-4f24-4987-afdf-4fdc345d02a4": {
   "hash": "453e431ad0a3bbce",
   "equipment": [
@@ -186,6 +255,167 @@
      "Kalan portakal suyunu {{7}} pudra şekeriyle küçük bir kasede karıştır.",
      "Karışım pürüzsüz olunca kaşıkla kekin üstüne gezdir; kenarlardan aşağı süzülsün.",
      "Üst kat biraz tutunca dilimle ve servis et."
+    ]
+   }
+  ]
+ },
+ "7c702a84-4434-4f6b-a3a1-b3b3798cb7ac": {
+  "hash": "aabb8c79f594319d",
+  "equipment": [
+   "Fırın tepsisi",
+   "Küçük tencere (şerbet için)",
+   "Orta boy tencere (muhallebi için)",
+   "Tahta kaşık",
+   "Kase",
+   "Streç film",
+   "Servis tabağı"
+  ],
+  "prep": [
+   "Tereyağını küçük bir kapta eritip ılımaya bırak.",
+   "Limonu yıka ve ince dilimle.",
+   "Fıstığı kır; üstü için ayır.",
+   "Nişastayı küçük bir kapta, biraz sütle pürüzsüz bir karışım haline getir."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Fırını şimdi aç, 180°C'ye ayarla; rafı ortaya al."
+    ]
+   },
+   {
+    "how": [
+     "Şerbet için ayırdığın şekeri ve suyu küçük tencerede kaynat.",
+     "Limon dilimlerini ekle, sayacı başlat ve kaynamaya devam et.",
+     "Ocağı kapat, şerbetin soğumasını bekle."
+    ],
+    "cue": "Şerbet şeffaf ve hafif kıvamlı; limon dilimleri içinde."
+   },
+   {
+    "how": [
+     "Tel kadayıfı elinle ayır; telleri birbirine yapışık bırakma.",
+     "Eritilmiş tereyağını ekleyip ellerinle iyice gezdir.",
+     "Tepsiye yay, fırının ortasına koy ve sayacı başlat."
+    ],
+    "cue": "Kadayıf altın sarısı; kenarları gevrek ve kızarmış görünüyor.",
+    "rescue": "Üstü hızlı koyulaşırsa tepsiyi bir raf aşağı al."
+   },
+   {
+    "how": [
+     "Orta tencereye sütü ve muhallebi için ayırdığın şekeri koy; ısınmasını bekle.",
+     "Nişasta karışımını ekle, ateşi kısık tut.",
+     "Tahta kaşıkla sürekli karıştır; sayacı başlat ve dibi tutmasın."
+    ],
+    "cue": "Muhallebi kıvam almış; kaşıktan kalın bir damla gibi akıyor.",
+    "rescue": "Topaklanırsa ocaktan al ve kaşıkla hızlıca çırp."
+   },
+   {
+    "how": [
+     "Vanilyayı ekleyip muhallebiyi iyice karıştır.",
+     "Muhallebiyi kaseye al ve streç filmi üstüne doğrudan yapıştırarak soğumaya bırak."
+    ],
+    "cue": "Yüzey film altında kabuksuz ve pürüzsüz kalıyor."
+   },
+   {
+    "how": [
+     "Kadayıfı fırından çıkar, tepsisinde bırak.",
+     "Soğuk şerbeti kadayıfın üstüne kaşıkla yavaş yavaş dök, her yere yayılsın.",
+     "Sayacı başlat ve şerbetin emilmesini bekle."
+    ],
+    "cue": "Şerbet kadayıfa çekilmiş; tepside fazla şerbet birikmemiş."
+   },
+   {
+    "how": [
+     "Kadayıfı tepsiden tabağa yavaşça kaydırarak al.",
+     "Muhallebiyi kaşıkla kadayıfın yanına yay; fıstıkları en son üstüne serp."
+    ]
+   }
+  ]
+ },
+ "8307a1d8-1047-4bcf-86fb-758bfd7caafb": {
+  "hash": "ab15614991a549f5",
+  "equipment": [
+   "Yuvarlak kek kalıbı (20 cm)",
+   "Benmari için tencere ve üstüne oturan kase",
+   "El ya da elektrikli çırpıcı",
+   "Elek",
+   "İki karıştırma kabı (biri sarılar, biri aklar için)",
+   "Spatula",
+   "Tel kafes"
+  ],
+  "prep": [
+   "Yumurtaları kır; sarıları bir kaseye, akları temiz ve kuru başka bir kaseye ayır. Akın içine sarı kaçarsa köpük tutmaz.",
+   "Unu elekten geçir.",
+   "Çikolatayı kırıp parçala. Tereyağının küçük bir parçasını kalıp için ayır, kalanını çikolatanın yanına koy.",
+   "Kakaoyu küçük bir tabağa al; kalıbı kaplamak için hazır olsun."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Fırını şimdi aç, 190°C'ye ayarla; rafı ortaya al.",
+     "Kalıbın içini ayırdığın tereyağıyla sür; dibini ve yanlarını da unutma.",
+     "Kakaoyu kalıba serp, kalıbı çevirip her yerini kapla, fazlasını dök."
+    ],
+    "rescue": "Yanları çıplak kalırsa oraya biraz tereyağı sür; hamur yapışmasın."
+   },
+   {
+    "how": [
+     "Benmari tencerede su hafif kaynasın, kase suya değmeden üstüne otursun.",
+     "Çikolata ve tereyağını kasede yavaşça karıştır; tamamen eriyince kaseyi tencereden al.",
+     "Kaseyi kenara koy, biraz soğumasını bekle; sıcak olmamalı."
+    ],
+    "cue": "Çikolata pürüzsüz ve parlak; kaşıkla kaldırınca yavaş yavaş akıyor."
+   },
+   {
+    "how": [
+     "Sarıları ve şekeri büyük karıştırma kabına koy.",
+     "Sayacı başlat ve 3 dakika boyunca çırp; ara vermeden devam et."
+    ],
+    "cue": "Karışım açık renge dönüp kabarır; çırpıcıdan yavaş akan kalın bir şerit iner.",
+    "rescue": "Hâlâ sulu kalırsa biraz daha çırp; hemen çikolatayı eklemeye geçme."
+   },
+   {
+    "how": [
+     "Eritilmiş çikolatayı sarılı karışımın üstüne ekle, spatulayla karıştır.",
+     "Unu ve tutam tuzu üstüne serp; alttan üste doğru katla, hamur topaklanmasın."
+    ],
+    "cue": "Hamur koyu kahverengi, parlak; un izi kalmamış.",
+    "rescue": "Un topaklanırsa ezmeye çalışma; alttan üste katlamaya devam et."
+   },
+   {
+    "how": [
+     "Akları temiz, kuru bir kaseye al; çırpıcıyla kar gibi köpük olana kadar çırp.",
+     "Çırpıcıyı kaldırdığında köpüğün ucu dik kalmalı.",
+     "Akların üçte birini çikolatalı karışımın üstüne koy, spatulayla alttan üste katla. Kalan akları iki seferde aynı şekilde ekle."
+    ],
+    "cue": "Aklar kar gibi, parlak ve dik duruyor.",
+    "rescue": "Aklarda sarı varsa köpük tutmaz; temiz bir kaseyle yeniden başla."
+   },
+   {
+    "how": [
+     "Karışımı kalıba dök, spatulayla üstünü düzelt.",
+     "Kalıbı fırının ortasına koy ve sayacı başlat.",
+     "Pişerken fırının kapağını sık sık açma."
+    ]
+   },
+   {
+    "how": [
+     "Kalıbı fırından çıkar, sıcak tezgâha koy.",
+     "Sayacı başlat ve keki 10 dakika kalıpta beklet.",
+     "Süre dolunca keki kalıptan çıkarıp tel kafese al, soğumaya bırak."
+    ],
+    "cue": "Kenarları kuru görünüyor, ortası yumuşak ve hafif titrek kalıyor."
+   },
+   {
+    "how": [
+     "Krem şantiyi pudra şekeriyle kaseye al ve çırpıcıyla çırp.",
+     "Hafif sertleşince dur; fazla çırparsan krem tereyağına dönebilir."
+    ],
+    "cue": "Çırpıcıyı kaldırınca krem yumuşak bir tepe yapıyor ve şeklini koruyor."
+   },
+   {
+    "how": [
+     "Keki keskin bıçakla dilimle.",
+     "Dilimleri tabağa al, yanına ya da üstüne krem şanti ekle ve hemen servis et."
     ]
    }
   ]

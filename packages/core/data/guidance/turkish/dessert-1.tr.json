@@ -991,6 +991,90 @@
    }
   ]
  },
+ "cddc8045-775f-4e95-80e9-31e0b0db6fad": {
+  "hash": "f79a2c85cdeb7d49",
+  "equipment": [
+   "Geniş tencere",
+   "Ahşap kaşık",
+   "Sıkma torbası (geniş ağızlı uç)",
+   "Fırın tepsisi",
+   "Benmari için tencere ve kase",
+   "Çırpıcı",
+   "Elek",
+   "Krem için kase"
+  ],
+  "prep": [
+   "Yumurtaları buzdolabından önceden çıkar; oda sıcaklığında olsun.",
+   "Unu elekten geçir.",
+   "Çikolatayı kırıp parçala.",
+   "Kremayı iki kaseye ayır: büyük kısmı dolgu, küçük kısmı sos için."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Fırını şimdi aç, 200°C'ye ayarla; rafı ortaya al.",
+     "Yağlı kağıdı tepsinin üstüne tam yay; kıvrım kalmasın."
+    ]
+   },
+   {
+    "how": [
+     "Suyu, tereyağını ve tutam tuzu tencereye koy; tereyağı eriyene kadar ısıt.",
+     "Kaynayınca tencereyi ocaktan al; bir sonraki adıma hemen geç."
+    ],
+    "cue": "Tereyağı tamamen erimiş, kenarlarında kabarcıklar çıkıyor."
+   },
+   {
+    "how": [
+     "Unu tek seferde tencereye ekle, ahşap kaşıkla hızlıca karıştır.",
+     "Sayacı başlat ve 2 dakika karıştırmaya devam et; hamur tencerenin kenarlarından ayrılmalı."
+    ],
+    "cue": "Hamur tek bir top olmuş, tencerenin kenarından ayrılıp dönüyor.",
+    "rescue": "Un topaklı kalırsa kaşıkla ezerek karıştır; kuru beyaz yer bırakma."
+   },
+   {
+    "how": [
+     "Hamurun ılımasını bekle; hâlâ çok sıcaksa yumurta pişebilir.",
+     "Yumurtaları birer birer ekle; her birini kaşıkla tamamen karıştır.",
+     "Bir sonrakini, öncekisi hamura tamamen karıştıktan sonra ekle."
+    ],
+    "cue": "Hamur kaşıktan yavaşça süzülüyor; parlak ve pürüzsüz görünüyor."
+   },
+   {
+    "how": [
+     "Hamuru sıkma torbasına doldur.",
+     "Torbayı tepsiye dik tut, ceviz büyüklüğünde tepeler halinde sık; aralarında boşluk olsun."
+    ]
+   },
+   {
+    "how": [
+     "Tepsiyi fırının ortasına koy ve sayacı başlat.",
+     "Süre dolunca kabuklara bak; hâlâ açık renkse fırında biraz daha kalsın, fırını kapatma."
+    ],
+    "rescue": "Kabuklar çabuk koyulaşırsa fırının ısısını biraz düşür."
+   },
+   {
+    "how": [
+     "Dolgu için ayırdığın kremayı pudra şekeri ve vanilyayla kaseye al, çırpıcıyla çırp.",
+     "Krema dik durunca hemen dur; fazla çırparsan tereyağına dönebilir.",
+     "Kabuklar tamamen soğuyunca altlarından küçük bir delik aç ve kremayı torbayla içine sık."
+    ],
+    "cue": "Krem yumuşak bir tepe yapıyor, kaşıktan çıkınca şeklini koruyor."
+   },
+   {
+    "how": [
+     "Kalan kremayı ve çikolatayı benmari kasesine koy; su hafif kaynasın, kase suya değmesin.",
+     "Çikolata erirken spatulayla karıştır; pürüzsüz olunca kenara al."
+    ],
+    "cue": "Sos parlak ve pürüzsüz; kaşıktan yavaş akıyor."
+   },
+   {
+    "how": [
+     "Alt sırayı tabağa yuvarlak bir daire halinde diz; üst sırayı aradaki boşluklara oturt.",
+     "Sosu kaşıkla üstlerine ince çizgiler halinde gezdir; sos kenarlardan aşağı süzülsün."
+    ]
+   }
+  ]
+ },
  "d46c0947-37b5-40aa-88d1-84c08c50fec9": {
   "hash": "925b080208e1c2ee",
   "equipment": [
@@ -1044,6 +1128,86 @@
      "Cevizleri üstüne serp, sayacı başlat ve sayaç bitince ılık servis et."
     ],
     "cue": "Hasuda kaşıkla alınca kıvamını tutuyor, üstü düzgün ve ceviz üstte duruyor."
+   }
+  ]
+ },
+ "daeed9e5-ea25-48a7-a0d5-3451dc26e1f2": {
+  "hash": "59a04307f89f64cb",
+  "equipment": [
+   "Kare kalıp",
+   "El ya da elektrikli çırpıcı",
+   "Elek",
+   "Karıştırma kabı",
+   "Büyük kap (süt karışımı için)",
+   "Spatula",
+   "Çatal"
+  ],
+  "prep": [
+   "Yumurtaları buzdolabından önceden çıkar; oda sıcaklığında olsun.",
+   "Unu kabartma tozuyla birlikte elekten geçir.",
+   "Sütü ve süt kutularını açıp büyük kaba hazır tut.",
+   "Fıstığı iri kır; krem şantiyi soğuk tut."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Fırını şimdi aç, 180°C'ye ayarla; rafı ortaya al.",
+     "Kalıbın dibini ve yanlarını yağlı kağıtla kapla, kıvrım kalmasın."
+    ]
+   },
+   {
+    "how": [
+     "Yumurtaları ve şekeri karıştırma kabına koy.",
+     "Sayacı başlat ve çırpıcıyla 6 dakika boyunca çırp; yumurta açık renk alıp kabarmalı.",
+     "Vanilyayı en sonda ekle, bir kez karıştır."
+    ],
+    "cue": "Karışım açık sarı, köpüklü ve kabarmış; çırpıcıdan kalın bir şerit iner.",
+    "rescue": "Hâlâ kabarmadıysa çırpmaya devam et; unu henüz ekleme."
+   },
+   {
+    "how": [
+     "Unu kabartma tozuyla birlikte yumurtalı karışımın üstüne serp.",
+     "Spatulayla alttan üste doğru yavaşça katla; kabarcıkların çoğu kaybolmasın."
+    ],
+    "cue": "Un izi kalmamış; hamur hâlâ kabarık ve pürüzsüz."
+   },
+   {
+    "how": [
+     "Hamuru kalıba dök, spatulayla yüzeyini düzelt.",
+     "Kalıbı fırının ortasına koy ve sayacı başlat.",
+     "Pişerken fırının kapağını açma."
+    ]
+   },
+   {
+    "how": [
+     "Kalıbı fırından çıkar, sıcak olmayan bir yere koy.",
+     "Çatalın uçlarıyla keki yüzeyinin her yerine sık sık bas; delikler birbirine yakın olsun."
+    ],
+    "cue": "Yüzey delik delik, sütü emmeye hazır."
+   },
+   {
+    "how": [
+     "Sütleri büyük kapta iyice karıştır.",
+     "Karışımı kekin üstüne kaşıkla yavaş yavaş dök; her yere ulaşsın.",
+     "Sayacı başlat ve 2 saat boyunca kekin sütü çekmesini bekle."
+    ],
+    "cue": "Süt kekin içine çekilmiş; kalıbın dibinde süt birikintisi kalmamış.",
+    "rescue": "Süt üstünde kalıyorsa çatalla yeni delikler aç ve daha yavaş dök."
+   },
+   {
+    "how": [
+     "Soğuk krem şantiyi kaseye al, çırpıcıyla sert köpük olana kadar çırp.",
+     "Krem şantiyi kekin üstüne spatulayla yay, düz bir tabaka olsun."
+    ],
+    "cue": "Çırpıcıyı kaldırınca krem kar gibi dik duruyor."
+   },
+   {
+    "how": [
+     "Fıstıkları krem şantinin üstüne eşit biçimde serp.",
+     "Kalıbı buzdolabına koy ve sayacı başlat; kek kıvam almaya devam etsin.",
+     "Süre dolunca kesip servis et."
+    ],
+    "cue": "Krem sertleşmiş; kestiğinde dilimler düzgün ve dağılmadan duruyor."
    }
   ]
  }
