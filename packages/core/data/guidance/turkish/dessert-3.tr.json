@@ -374,6 +374,61 @@
    }
   ]
  },
+ "bda03c5f-3f3c-4792-955c-d604683d198c": {
+  "hash": "de85a726a91c475a",
+  "equipment": [
+   "Kapaklı orta boy tencere",
+   "Tahta kaşık",
+   "Kesme tahtası ve bıçak",
+   "Servis kaseleri"
+  ],
+  "prep": [
+   "Cevizleri kesme tahtasında bıçakla kabaca kır; fındık büyüklüğünde parçalar olsun, toz olmasın.",
+   "Sütü bir ölçü kabına koy, tencerenin yanında hazır dursun.",
+   "Şekeri ve tarçını ocağın yanında hazır bırak."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tencereyi orta ateşe koy, tereyağı tamamen eriyince irmiği ekle.",
+     "Tahta kaşıkla sürekli karıştır; irmik dibe yapışmasın.",
+     "Sayacı başlat. İrmik açık altın sarısı olana kadar kavur."
+    ],
+    "cue": "İrmik açık sarı olur, tost gibi kokar ve hâlâ tanecikli görünür.",
+    "rescue": "İrmik koyu kahverengiye dönmeye başlarsa ateşi kıs."
+   },
+   {
+    "how": [
+     "Sütü ince bir akışla, azar azar ekle; bir kerede dökme.",
+     "Her eklemeden sonra kaşıkla tencerenin dibini ve kenarlarını sıyır.",
+     "Ateşi değiştirmeden sürekli karıştır."
+    ],
+    "rescue": "Topaklar oluşursa karıştırmayı bırakma; kaşıkla ezip dağıt."
+   },
+   {
+    "how": [
+     "Ateşi kısık ateşe al ve şekeri ekleyip karıştır.",
+     "Sayacı başlat; ara sıra karıştırarak pişir."
+    ],
+    "cue": "Kaşığın arkasında kalın bir tabaka kalır ve kıvam almış görünür.",
+    "rescue": "Hâlâ çok akıcıysa biraz daha kısık ateşte pişmeye devam et."
+   },
+   {
+    "how": [
+     "Tencereyi ocaktan al ve kapağını kapat.",
+     "Sayacı başlat; tatlıyı karıştırmadan bırak."
+    ],
+    "cue": "Yüzeyinde kabarcık kalmaz, tatlı biraz daha kalınlaşır."
+   },
+   {
+    "how": [
+     "Tatlıyı kaselere eşit paylaştır.",
+     "{{4}} pekmezi kaselerin üstüne gezdir.",
+     "Cevizleri ve tarçını üstüne serp, ılık servis et."
+    ]
+   }
+  ]
+ },
  "c3165682-8152-45a8-a89d-ebff39caff1e": {
   "hash": "d14a635169b1ab75",
   "equipment": [
@@ -442,6 +497,66 @@
      "Sayacı başlat ve şerbeti çekmeleri için bekle."
     ],
     "cue": "Şerbet kurabiyelere işlemiş, yüzeyleri parlak ve ıslak."
+   }
+  ]
+ },
+ "c437c59f-b159-4969-9a0f-a3b68b5d7ae8": {
+  "hash": "2e31253807d713cc",
+  "equipment": [
+   "Fırın tepsisi",
+   "Orta boy tencere",
+   "Küçük kaplar (tereyağı ve nişasta için)",
+   "Tahta kaşık",
+   "Servis kaseleri"
+  ],
+  "prep": [
+   "Bayat ekmeği ceviz büyüklüğünde küpler halinde doğra.",
+   "Tereyağını küçük bir kapta eritip kenarda ılımaya bırak.",
+   "Nişastayı küçük bir kaba al.",
+   "Kaymağı buzdolabından çıkarıp servis kabına koy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Fırını şimdi 180 dereceye ayarla; tepsi orta rafa girecek.",
+     "Ekmek küplerini tereyağıyla bir kapta karıştır; her küp yağla kaplansın.",
+     "Küpleri tepsiye tek kat yay, sayacı başlat ve kurumalarını bekle."
+    ],
+    "cue": "Küpler dışarıdan kuru ve sert, hafif sarımsı bir renk almış.",
+    "rescue": "Küpler hızla koyulaşıyorsa tepsiyi fırından erken al."
+   },
+   {
+    "how": [
+     "Şekeri ve suyu tencereye koy, orta ateşte kaynat.",
+     "Kaynayınca vişneleri ekle, karıştır ve sayacı başlat.",
+     "Kaynamayı sürdürecek ateşte ara ara karıştırarak pişir."
+    ],
+    "cue": "Vişneler yumuşar ve suyunu salar; şerbet koyu kırmızı, kaşıktan yavaş akıyor.",
+    "rescue": "Köpük çıkarsa kaşıkla al."
+   },
+   {
+    "how": [
+     "{{5}} nişastayı küçük bir kapta azıcık soğuk suyla karıştır.",
+     "Bu karışımı vişneli şerbete ince bir akışla dök ve sürekli karıştır.",
+     "Şerbet koyulaşınca tencereyi ocaktan al."
+    ],
+    "cue": "Şerbet kaşığın arkasını ince bir tabakayla kaplar.",
+    "rescue": "Topaklanırsa tencereyi ocaktan al ve kaşıkla ezip dağıt."
+   },
+   {
+    "how": [
+     "Kurutulmuş ekmekleri bir fırın kabına ya da büyük kaseye al.",
+     "Sıcak şerbeti ekmeklerin üzerine yavaşça dök; ekmekler tamamen ıslanana kadar hafifçe karıştır.",
+     "Sayacı başlat ve ekmekler şerbeti çekene kadar dinlenmeye bırak."
+    ],
+    "cue": "Ekmek şerbeti emmiş, küpler koyu kırmızı ve yumuşak; altta sıvı birikmemiş.",
+    "rescue": "Şerbet kabın dibinde birikirse ekmekleri kaşıkla hafifçe bastır."
+   },
+   {
+    "how": [
+     "Tatlıyı kaselere paylaştır.",
+     "{{6}} kaymağı tatlının yanına koy; herkes istediği kadar alsın."
+    ]
    }
   ]
  },
@@ -516,6 +631,78 @@
     "how": [
      "Kırdığın fıstıkları baklavanın üstüne eşit serp.",
      "Kesim çizgilerinden dilimleri ayırarak servis et."
+    ]
+   }
+  ]
+ },
+ "e13c9bc6-bb90-4ff7-88b1-f53aba73ae6f": {
+  "hash": "b664ca169a48e5ca",
+  "equipment": [
+   "Elektrikli mikser",
+   "Büyük karıştırma kabı",
+   "Kuru tava",
+   "Elek",
+   "Fırın tepsisi ve yağlı kağıt",
+   "Kesme tahtası ve bıçak",
+   "Streç film"
+  ],
+  "prep": [
+   "Tereyağını buzdolabından çıkarıp oda sıcaklığında yumuşamaya bırak.",
+   "Yumurtayı buzdolabından çıkar, oda sıcaklığına gelsin.",
+   "Pudra şekerinin bir kısmını ayır ve üstüne serpmek için kenara koy.",
+   "Fırın tepsisinin üstüne yağlı kağıt yerleştir."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Fındıkları kuru tavaya koy, orta ateşte sık sık sallayarak kavur.",
+     "Sayacı başlat ve açık kahverengi olana kadar ara ara karıştır.",
+     "Ocaktan al, soğumasını bekle; sonra kesme tahtasında bıçakla kabaca kır, bir kısmı iri kalsın."
+    ],
+    "cue": "Fındıklar açık kahverengi ve fındık gibi kokuyor, yanık koku yok.",
+    "rescue": "Koyu renge dönerse acı olur; hemen tavadan al."
+   },
+   {
+    "how": [
+     "Yumuşamış tereyağını mikser kabına al, pudra şekerinin kalanını üstüne ekle.",
+     "Mikseri orta hızda çalıştır ve sayacı başlat.",
+     "Kabarıp açılana kadar çırp; kasenin kenarlarını spatulayla sıyırarak devam et."
+    ],
+    "cue": "Karışım açık renkli, kabarık ve yumuşak krema gibi.",
+    "rescue": "Tereyağı sert kalmışsa biraz daha bekle; sert tereyağı kabarmaz."
+   },
+   {
+    "how": [
+     "Yumurtayı ve vanilyayı ekleyip mikserde kısa süre karıştır.",
+     "Unu kabartma tozuyla birlikte elekten geçirip azar azar ekle; mikser yavaş çalışsın.",
+     "Tuzu ve fındıkların çoğunu ekle; elinle yumuşak bir hamur olana kadar yoğur."
+    ],
+    "rescue": "Hamur hâlâ dağılıyorsa biraz daha yoğur."
+   },
+   {
+    "how": [
+     "Hamuru yuvarlak bir top yap ve streç filmle sıkıca sar.",
+     "Buzdolabına koy ve sayacı başlat."
+    ],
+    "cue": "Hamur soğuk ve sert, parmağa yapışmıyor.",
+    "rescue": "Hamur hâlâ yumuşaksa buzdolabında biraz daha beklet."
+   },
+   {
+    "how": [
+     "Hamuru buzdolabından çıkar ve ceviz büyüklüğünde parçalar kopar.",
+     "Her parçayı avuçlarında yuvarla ve yağlı kağıtlı tepsiye, aralarında boşluk kalacak şekilde diz."
+    ]
+   },
+   {
+    "how": [
+     "Fırını şimdi 170°C'ye ayarla; tepsi girene kadar ısınsın.",
+     "Tepsiyi fırının orta rafına koy ve sayacı başlat; pişerken fırını açma."
+    ]
+   },
+   {
+    "how": [
+     "Kurabiyeleri tepsiden çıkar ve ılınmasını bekle; sıcakken pudra hemen erir.",
+     "Ayırdığın pudra şekerini eleğe koyup kurabiyelerin üstüne ince bir tabaka halinde serp."
     ]
    }
   ]
