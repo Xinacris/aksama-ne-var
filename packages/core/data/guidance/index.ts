@@ -5,6 +5,8 @@ import type { GuidanceFile } from "../../src/domain/guidance";
 export const GUIDANCE_PARTS: Record<string, number> = {
   "american/dessert": 1,
   "american/main": 2,
+  "american/salad": 1,
+  "american/side": 1,
   "british/main": 1,
   "indian/main": 2,
   "indonesian/main": 2,
@@ -22,6 +24,8 @@ export const GUIDANCE_FILES: Record<string, { tr: Load; en: Load }> = {
   "american/dessert-1": { tr: () => import("./american/dessert-1.tr.json"), en: () => import("./american/dessert-1.en.json") },
   "american/main-1": { tr: () => import("./american/main-1.tr.json"), en: () => import("./american/main-1.en.json") },
   "american/main-2": { tr: () => import("./american/main-2.tr.json"), en: () => import("./american/main-2.en.json") },
+  "american/salad-1": { tr: () => import("./american/salad-1.tr.json"), en: () => import("./american/salad-1.en.json") },
+  "american/side-1": { tr: () => import("./american/side-1.tr.json"), en: () => import("./american/side-1.en.json") },
   "british/main-1": { tr: () => import("./british/main-1.tr.json"), en: () => import("./british/main-1.en.json") },
   "indian/main-1": { tr: () => import("./indian/main-1.tr.json"), en: () => import("./indian/main-1.en.json") },
   "indonesian/main-2": { tr: () => import("./indonesian/main-2.tr.json"), en: () => import("./indonesian/main-2.en.json") },
