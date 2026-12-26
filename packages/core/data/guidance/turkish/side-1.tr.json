@@ -1,0 +1,53 @@
+{
+ "59fda4f2-d20d-4a2e-a11f-a66ba4a1c4b7": {
+  "hash": "d4cce52b07f0cdbf",
+  "equipment": [
+   "Süzgeç",
+   "Kapaklı, kalın tabanlı tencere",
+   "Tahta kaşık",
+   "Kağıt havlu"
+  ],
+  "prep": [],
+  "steps": [
+   {
+    "how": [
+     "Tuzlu suyu dök, pirinci süzgece al.",
+     "Musluk altında soğuk suyla elinle karıştırarak su berrak akana kadar yıka.",
+     "İyice süz ve suyunun akmasını bekle."
+    ],
+    "cue": "Süzgecin altından akan su artık bulanık değil, berrak."
+   },
+   {
+    "how": [
+     "Tencereyi orta ateşe koy, {{1}} tereyağını erit.",
+     "Pirinci ekle, tahta kaşıkla karıştırarak kavur.",
+     "Sayacı başlat ve 3-4 dakika, taneler şeffaflaşana kadar kavur."
+    ],
+    "cue": "Pirinç taneleri yarı saydam olmuş, tereyağına bulanmış.",
+    "rescue": "Pirinç kararmaya başlarsa ateşi kıs."
+   },
+   {
+    "how": [
+     "Kaynar suyu yavaşça dök, bir kez karıştır.",
+     "Tuzu ekle; ateş yüksek kalsın ki su kaynasın."
+    ]
+   },
+   {
+    "how": [
+     "Su kaynayınca ateşi en kısık seviyeye indir ve kapağı kapat.",
+     "Sayacı başlat; bu sürede kapağı açma."
+    ],
+    "cue": "Pirinçlerin suyu çekmiş, yüzeyde küçük delikler var, üstte su kalmamış.",
+    "rescue": "Yüzeyde hâlâ su varsa biraz daha kısık ateşte bekle."
+   },
+   {
+    "how": [
+     "Ocağı kapat, kapağı kaldırıp altına kağıt havlu koy ve kapağı geri kapat.",
+     "Sayacı başlat ve pilavın demlenmesini bekle."
+    ],
+    "cue": "Kapağın altı nemli, pilav yumuşak ve taneleri ayrı ayrı.",
+    "rescue": "Kağıt havlu ıslandıysa yenisini koy."
+   }
+  ]
+ }
+}

@@ -39,6 +39,6 @@ The app shows each recipe step as a headline. Under it goes YOUR text: how to ac
 - Never call meat, chicken, fish or egg ready while it is pink, raw or runny unless the recipe itself asks for it.
 - If a recipe looks unsafe or wrong, or can't be done as written (an ingredient that no step uses, a step that needs something not in the list, a missing cooking step), add `"issue"`: one English sentence saying what and where. Still write the guidance as well as you can, without working around it. Half a lemon or a bit of butter left over is not an issue. Don't use `issue` for taste or for small gaps your own text can fill.
 
-Before you finish, read each recipe once as the beginner: could you cook it without asking anyone? Is the oven on in time? Is everything in prep that the steps suppose is ready?
+Before you finish, read each recipe once as the beginner: could you cook it without asking anyone? Is the oven on in time? Is every onion and garlic peeled, everything washed? Is everything in prep that the steps suppose is ready?
 
 End with one line: `<BATCH>: <n> ok, <n> problems left, issues: <slugs or none>`.
