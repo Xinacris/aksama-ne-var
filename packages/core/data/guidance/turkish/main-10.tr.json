@@ -1,4 +1,80 @@
 {
+ "05133b21-3865-4aa0-8900-45b4e8b4cc28": {
+  "hash": "4a74478c386c89d8",
+  "equipment": [
+   "Testi (fırına uygun, ağzı geniş toprak kap)",
+   "Geniş tava (yaklaşık 28 cm)",
+   "Kesme tahtası ve keskin bıçak",
+   "Tahta kaşık",
+   "Alüminyum folyo",
+   "Fırın eldiveni"
+  ],
+  "prep": [
+   "Kuzu etini kağıt havluyla kurula.",
+   "Soğanı soy ve ince doğra.",
+   "Sarımsakları soy ve ez.",
+   "Domatesleri yıka, küp küp doğra.",
+   "Havucu ve patatesi soy, küp küp doğra.",
+   "Acı sivri biberleri yıka ve doğra.",
+   "Suyu ısıt ve kenara ayır."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Fırını şimdi 200 dereceye ayarla; testi girene kadar ısınsın."
+    ]
+   },
+   {
+    "how": [
+     "Tavayı yüksek ateşe koy, {{8}} zeytinyağını ekle ve ısınmasını bekle.",
+     "Kuzu etini tek kat ekle, sayacı başlat ve kavur.",
+     "Ara ara karıştır; et su salarsa suyu uçana kadar devam et."
+    ],
+    "cue": "Etin dışı kızarmış ve suyunu çekmiş.",
+    "rescue": "Et su salıp haşlanıyorsa tava kalabalıktır; yarısını tabağa al, sonra ayrıca kavurup geri ekle."
+   },
+   {
+    "how": [
+     "Ateşi orta yap, soğanı ve sarımsağı ekle ve sayacı başlat.",
+     "Ara ara karıştırarak kavur; dibi tutmasın."
+    ],
+    "cue": "Soğan yumuşamış, sarımsağın kokusu çıkmış.",
+    "rescue": "Dibi kararmaya başlarsa bir kaşık su ekle ve tahta kaşıkla sıyır."
+   },
+   {
+    "how": [
+     "Salçayı, tatlı kırmızı biberi ve kekiği ekle; bir kez karıştır.",
+     "Küp domatesi ekle, sayacı başlat ve pişirmeye devam et."
+    ],
+    "cue": "Domatesler dağılmış, sos koyulaşmaya başlamış."
+   },
+   {
+    "how": [
+     "Patates, havuç ve biberleri testinin dibine ve kenarlarına yerleştir.",
+     "Etli soslu karışımı bunların üstüne dök."
+    ]
+   },
+   {
+    "how": [
+     "Sıcak suyu ekle; tuz ve karabiberi serp.",
+     "Testinin ağzını folyo ile sıkıca kapat, kenarlarını bastırarak yapıştır."
+    ]
+   },
+   {
+    "how": [
+     "Testiyi fırının orta rafına koy ve sayacı başlat.",
+     "Pişerken fırını sık sık açma; sık açmak ısıyı düşürür."
+    ],
+    "rescue": "Folyo yırtılırsa yeni bir parçayla hemen kapat."
+   },
+   {
+    "how": [
+     "Fırın eldiveniyle testiyi masaya getir.",
+     "Folyoyu aç; ağzını bir kaşıkla kırıp sıcak sıcak servis et."
+    ]
+   }
+  ]
+ },
  "07b11130-dc63-4e10-8c7a-fd02dee8c579": {
   "hash": "8eeff5c53a9c1609",
   "equipment": [

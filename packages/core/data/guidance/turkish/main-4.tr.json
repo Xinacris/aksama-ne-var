@@ -106,5 +106,67 @@
     "cue": "Pırasa dilimleri yumuşak, çatalla kolayca bölünür; tencerede az sıvı kalmış."
    }
   ]
+ },
+ "df9fc802-806a-4394-9294-1abded31650a": {
+  "hash": "a8e05b46c18ceb6a",
+  "equipment": [
+   "Geniş tava (yaklaşık 28 cm)",
+   "Küçük tava",
+   "Süzgeç",
+   "Büyük kase",
+   "Tahta kaşık",
+   "Maşa",
+   "Servis tabağı",
+   "Kesme tahtası ve keskin bıçak"
+  ],
+  "prep": [
+   "Patlıcanları yıka ve kurula.",
+   "Sarımsağı soy ve ez.",
+   "Maydanozu yıka, yapraklarını ince kıy.",
+   "Kuzu kuşbaşını kağıt havluyla kurula; ıslak et tavada kızarmaz."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Patlıcanları ocak alevinin üstüne koy ve sayacı başlat.",
+     "Maşayla çevirerek her yanını eşit közle; kabuğu simsiyah olana kadar devam et."
+    ],
+    "cue": "Kabuk simsiyah, içi yumuşayıp çökmüş.",
+    "rescue": "Alev çok büyürse ocağı kıs ve çevirmeye devam et."
+   },
+   {
+    "how": [
+     "Patlıcanları biraz soğut, kabuklarını soy.",
+     "Etini süzgeçten geçirip püre yap; akan suyunu at."
+    ],
+    "cue": "Püre yumuşak, sulu değil."
+   },
+   {
+    "how": [
+     "{{2}} yoğurdu bir kasede tuzla çırp; ezilmiş sarımsağı ve patlıcan püresini içine kat.",
+     "Kaşığın arkasıyla tabağa düzgünce yay."
+    ],
+    "cue": "Sos krema gibi, tabakta düz duruyor."
+   },
+   {
+    "how": [
+     "Kuzu kuşbaşını tuz ve karabiberle tatlandır.",
+     "{{6}} zeytinyağını geniş tavada yüksek ateşte ısıt.",
+     "Eti tek kat ekle, sayacı başlat ve ara ara karıştırarak kavur."
+    ],
+    "rescue": "Et su salıp haşlanıyorsa tava kalabalıktır; azar azar kavur."
+   },
+   {
+    "how": [
+     "Eti tavadan kaşıkla al; yoğurtlu patlıcanın üstüne eşit dağıt."
+    ]
+   },
+   {
+    "how": [
+     "{{4}} tereyağını küçük tavada kısık ateşte eritip {{5}} pul biberi ekle.",
+     "Tereyağlı sosu etin üstüne gezdir; maydanozu serpip sıcak servis et."
+    ]
+   }
+  ]
  }
 }

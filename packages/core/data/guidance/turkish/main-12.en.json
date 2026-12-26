@@ -272,5 +272,65 @@
     ]
    }
   ]
+ },
+ "fd076095-2f75-447c-8e9e-48142c12a2a1": {
+  "hash": "c3f47e83ce9b9e3f",
+  "equipment": [
+   "A wide pan with a lid",
+   "A chopping board and sharp knife",
+   "A grater",
+   "A wooden spoon"
+  ],
+  "prep": [
+   "Peel the onion and chop it finely.",
+   "Wash the spring onions and chop them.",
+   "Wash the lettuce and cut it into quarters.",
+   "Wash the tomatoes, halve them and rub the cut side on the coarse side of the grater; throw the skin away.",
+   "Wash the dill and chop it finely."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Melt {{1}} of butter in a wide pot over medium heat, then add the lamb.",
+     "Start the timer and brown it, stirring."
+    ],
+    "cue": "The meat has changed colour and is lightly browned.",
+    "rescue": "If the meat releases juice and goes grey, turn the heat up a little."
+   },
+   {
+    "how": [
+     "Add the onion, start the timer and fry, stirring."
+    ],
+    "cue": "The onion has softened and turned pale."
+   },
+   {
+    "how": [
+     "Add {{6}} of tomato paste and the grated tomato, and stir.",
+     "Start the timer and cook, stirring now and then."
+    ],
+    "cue": "The sauce is thicker and there is oil at the edges.",
+    "rescue": "If the sauce sticks, add a spoonful of water."
+   },
+   {
+    "how": [
+     "Add {{8}} of water, then season with salt and pepper.",
+     "Put the lid on, turn the heat to low and start the timer."
+    ],
+    "rescue": "If the sauce drops too low, add a spoonful of water."
+   },
+   {
+    "how": [
+     "Add the spring onions and lettuce, stir and start the timer."
+    ],
+    "cue": "The lettuce has wilted and the spring onions have softened."
+   },
+   {
+    "how": [
+     "Scatter over the dill, put the lid back on and start the timer.",
+     "When the timer goes off, serve hot."
+    ],
+    "cue": "The smell of dill fills the kitchen."
+   }
+  ]
  }
 }

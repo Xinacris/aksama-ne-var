@@ -106,5 +106,67 @@
     "cue": "The leeks are soft, a fork goes through them easily, and only a little liquid is left."
    }
   ]
+ },
+ "df9fc802-806a-4394-9294-1abded31650a": {
+  "hash": "a8e05b46c18ceb6a",
+  "equipment": [
+   "A wide frying pan (about 28 cm)",
+   "A small frying pan",
+   "A sieve",
+   "A large bowl",
+   "A wooden spoon",
+   "Tongs",
+   "A serving plate",
+   "A chopping board and sharp knife"
+  ],
+  "prep": [
+   "Wash the aubergines and dry them.",
+   "Peel the garlic and crush it.",
+   "Wash the parsley and chop the leaves finely.",
+   "Dry the diced lamb with kitchen paper; wet meat won't brown."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Put the aubergines directly over the gas flame and start the timer.",
+     "Turn them with tongs so every side chars evenly, until the skin is black."
+    ],
+    "cue": "The skin is black and the flesh has softened and sunk.",
+    "rescue": "If the flame gets too big, turn it down and keep turning."
+   },
+   {
+    "how": [
+     "Let the aubergines cool a little, then peel off the skins.",
+     "Press the flesh through the sieve to make a purée, and pour away the liquid."
+    ],
+    "cue": "The purée is soft and not watery."
+   },
+   {
+    "how": [
+     "Stir {{2}} of yoghurt, the garlic and the aubergine purée together with salt in a bowl.",
+     "Spread the mixture over the serving plate."
+    ],
+    "cue": "The sauce is creamy and lies flat on the plate."
+   },
+   {
+    "how": [
+     "Season the diced lamb with salt and pepper.",
+     "Heat {{6}} of olive oil in the wide pan over high heat.",
+     "Add the lamb in one layer, start the timer and fry, stirring now and then."
+    ],
+    "rescue": "If the meat releases juice and boils, the pan is too full: fry it in smaller batches."
+   },
+   {
+    "how": [
+     "Lift the browned lamb out with a slotted spoon and spread it evenly over the yoghurt and aubergine base."
+    ]
+   },
+   {
+    "how": [
+     "Melt {{4}} of butter in a small pan over low heat, then stir in {{5}} of chilli flakes.",
+     "Drizzle the butter sauce over the lamb, scatter the parsley and serve warm."
+    ]
+   }
+  ]
  }
 }

@@ -272,5 +272,65 @@
     ]
    }
   ]
+ },
+ "fd076095-2f75-447c-8e9e-48142c12a2a1": {
+  "hash": "c3f47e83ce9b9e3f",
+  "equipment": [
+   "Geniş ve kapaklı tencere",
+   "Kesme tahtası ve keskin bıçak",
+   "Rende",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Soğanı soy ve ince doğra.",
+   "Yeşil soğanı yıka ve doğra.",
+   "Marulu yıka, dörde kes.",
+   "Domatesleri yıka, ikiye kes; kesik yüzünü rendenin iri tarafına sürt, kabuğu at.",
+   "Dereotunu yıka, ince kıy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Geniş tencerede {{1}} tereyağını orta ateşte eritip kuzu etini ekle.",
+     "Sayacı başlat ve karıştırarak kavur."
+    ],
+    "cue": "Etin rengi değişmiş ve hafifçe kızarmış.",
+    "rescue": "Et su salıp haşlanıyorsa ateşi biraz yükselt."
+   },
+   {
+    "how": [
+     "Soğanı ekle, sayacı başlat ve karıştırarak kavur."
+    ],
+    "cue": "Soğan yumuşamış, rengi açılmış."
+   },
+   {
+    "how": [
+     "{{6}} salçayı ve rendelenmiş domatesi ekle, karıştır.",
+     "Sayacı başlat ve ara ara karıştırarak pişir."
+    ],
+    "cue": "Sos koyulaşmış, kenarında yağ görünüyor.",
+    "rescue": "Sos yapışıyorsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "{{8}} suyu ekle; tuz ve karabiberi serp.",
+     "Kapağı kapat, ocağı kısık ateşe al ve sayacı başlat."
+    ],
+    "rescue": "Sos çok azalırsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Yeşil soğanı ve marulu ekle, karıştır ve sayacı başlat."
+    ],
+    "cue": "Marul solmuş, yeşil soğanlar yumuşamış."
+   },
+   {
+    "how": [
+     "Dereotunu serp, kapağı kapat ve sayacı başlat.",
+     "Sayaç bitince sıcak sıcak servis et."
+    ],
+    "cue": "Dereotu kokusu yayılmış, sos sıcak."
+   }
+  ]
  }
 }

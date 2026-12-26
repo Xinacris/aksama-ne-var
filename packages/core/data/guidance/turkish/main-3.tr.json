@@ -291,5 +291,68 @@
     "rescue": "Üst kısmı çabuk kararıyorsa kabın üstünü folyoyla gevşekçe ört."
    }
   ]
+ },
+ "b5aa05d1-d725-419b-a860-f07b3dd17df5": {
+  "hash": "1778c88f17e86713",
+  "equipment": [
+   "Kenarlı fırın tepsisi (geniş)",
+   "Folyo",
+   "Küçük kase (baharat için)",
+   "Fırça (yağ sürmek için)",
+   "Kesme tahtası ve keskin bıçak",
+   "Fırın eldiveni"
+  ],
+  "prep": [
+   "Soğanı soy, halka halka dilimle.",
+   "Sarımsakları soy, ikiye böl.",
+   "Patatesleri soy, büyük parçalara kes."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Fırını şimdi 160 dereceye ayarla; kuzu girene kadar ısınsın."
+    ]
+   },
+   {
+    "how": [
+     "Kuzu kolu tuz, karabiber, paprika ve kekikle ovala.",
+     "{{4}} zeytinyağını bir fırçayla etin her yanına sür.",
+     "Sayacı başlat ve oda sıcaklığında dinlenmeye bırak."
+    ],
+    "cue": "Baharat her yere yapışmış, et yağlı ve kokulu."
+   },
+   {
+    "how": [
+     "Fırın tepsisine soğan halkalarını ve sarımsakları yay.",
+     "Kuzu kolu üstüne koy; patates ve defne yapraklarını etrafına yerleştir."
+    ]
+   },
+   {
+    "how": [
+     "{{10}} suyu tepsiye yavaşça dök.",
+     "Tepsinin üstünü folyoyla sıkıca kapat, kenarlarını bastırarak yapıştır."
+    ]
+   },
+   {
+    "how": [
+     "Tepsiyi fırının orta rafına koy ve sayacı başlat.",
+     "Bu sürede folyoyu açma."
+    ],
+    "rescue": "Tepsi çok kuruyorsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Folyoyu aç ve fırının ısısını 200 dereceye çıkar.",
+     "Sayacı başlat ve üstü altın rengi alana kadar pişir."
+    ],
+    "cue": "Kenarları kızarmış, üstü altın rengi.",
+    "rescue": "Üstü hızlı kararıyorsa tepsiyi bir raf aşağı al."
+   },
+   {
+    "how": [
+     "Fırın eldiveniyle tepsiyi çıkar; eti kemikten ayırıp suyuyla sıcak servis et."
+    ]
+   }
+  ]
  }
 }
