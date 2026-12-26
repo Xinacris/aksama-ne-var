@@ -59,6 +59,81 @@
    }
   ]
  },
+ "25d06368-86eb-4e10-ab14-3cf92f635d61": {
+  "hash": "f3f2601686bc38e2",
+  "equipment": [
+   "Büyük karıştırma kabı",
+   "Küçük kase (yumurta için)",
+   "Rende",
+   "Kesme tahtası ve bıçak",
+   "Tava",
+   "Tahta kaşık",
+   "Fırın tepsisi",
+   "Fırça",
+   "Fırın eldiveni"
+  ],
+  "prep": [
+   "Kaşarı rendele.",
+   "Soğanı soy, ince doğra.",
+   "Sivri biberleri yıka, ince doğra.",
+   "Yumurtayı küçük bir kasede çırp."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Bir kaseye {{1}} mayayı ve {{3}} şekeri koy; ılık suyu üstüne dök.",
+     "Kaşıkla karıştır, mayanın suda çözülmesini bekle.",
+     "Sayacı başlat; yüzeyinde köpük ve kabarcıklar çıkana kadar dinlenmeye bırak."
+    ],
+    "cue": "Yüzeyde köpük ve kabarcıklar oluşmuş olur."
+   },
+   {
+    "how": [
+     "Büyük kaseye {{0}} unu koy; {{4}} tuzu ve {{5}} zeytinyağını ekle.",
+     "Mayalı karışımı ve kalan suyu ekle.",
+     "Sayacı başlat ve elinle yoğur; yumuşak ve pürüzsüz bir hamur olsun."
+    ],
+    "cue": "Hamur yumuşak; parmakla bastırınca geri kalkıyor."
+   },
+   {
+    "how": [
+     "Hamuru yuvarla, kaseye geri koy ve üstünü bezle ya da kapakla ört.",
+     "Mutfakta sıcak, rüzgarsız bir köşeye koy ve sayacı başlat."
+    ],
+    "cue": "Hamur kabarmış, neredeyse iki katına çıkmış."
+   },
+   {
+    "how": [
+     "Tavaya biraz zeytinyağı dök, soğanı ekle ve sayacı başlat; ara sıra karıştır.",
+     "{{6}} kıymayı ekle ve suyu çekilene kadar kavur.",
+     "{{8}} salçayı, sivri biberi ve karabiberi ekle; karıştır.",
+     "Ocaktan al, soğumaya bırak; bu sırada fırını şimdi aç, tepsi girene kadar ısınsın."
+    ]
+   },
+   {
+    "how": [
+     "Hamuru 4 eşit parçaya böl; her parçayı elinle uzun oval yap.",
+     "Kenarları parmaklarınla yukarı kaldır ve ortasına harcı eşit paylaştır.",
+     "Pideleri fırın tepsisine aralarında boşluk bırakarak diz."
+    ],
+    "cue": "Kenarlar yukarı kalkmış, ortası harçla dolu."
+   },
+   {
+    "how": [
+     "Pidelerin üstüne {{11}} kaşar peynirini serp.",
+     "Çırpılmış yumurtayı kenarlarına ve üstlerine fırçayla sür.",
+     "Pideleri fırının orta rafına koy ve sayacı başlat."
+    ],
+    "cue": "Kenarlar altın renk, kaşar kabarmış ve hafif kızarmış."
+   },
+   {
+    "how": [
+     "Fırın eldiveni tak; pideleri fırından çıkarıp kesme tahtasına al.",
+     "Hemen dilimleyip sıcak servis et."
+    ]
+   }
+  ]
+ },
  "2efe3c3e-bf83-4e60-bd22-c562f18cf193": {
   "hash": "a5c560e563429569",
   "equipment": [
@@ -470,6 +545,76 @@
     ],
     "cue": "Yağ kırmızıya döner ve biber kokar.",
     "rescue": "Pul biber karardıysa tavayı hemen ocaktan al; yağ acılaşabilir."
+   }
+  ]
+ },
+ "ca2214db-0e4e-460b-b312-fbdae7f3a63d": {
+  "hash": "05b33e3940059fc5",
+  "equipment": [
+   "Geniş tava",
+   "Tavanın kapağı",
+   "Büyük karıştırma kabı",
+   "Tahta kaşık",
+   "Kesme tahtası ve bıçak",
+   "Rende"
+  ],
+  "prep": [
+   "Patatesleri soy, yaklaşık 2 cm'lik küpler halinde doğra.",
+   "Soğanı soy, ince doğra.",
+   "Sivri biberleri yıka, halka halka doğra.",
+   "Domatesi yıka, ikiye kes; kesik yüzünü rendenin iri tarafına sürt. Kabuğu elinde kalır, at."
+  ],
+  "steps": [
+   {
+    "how": [
+     "{{0}} kıymayı büyük kaba koy; {{1}} galeta unu, tuz, karabiber ve {{8}} toz kırmızı biberi ekle.",
+     "Elinle sıkıp katlayarak iyice yoğur; her yer aynı renk olsun.",
+     "Ellerini ıslat, köfteleri avuçlarında yassılaştır."
+    ],
+    "cue": "Karışım ele yapışan tek bir topak olur."
+   },
+   {
+    "how": [
+     "Tavaya yağın yarısını dök ve orta ateşte ısıt.",
+     "Patates küplerini ekle, sayacı başlat ve çevirerek kızart.",
+     "Dışı altın sarısı olunca tavadan al, bir tabağa koy."
+    ],
+    "cue": "Dışı altın sarısı, çatal kolayca giriyor."
+   },
+   {
+    "how": [
+     "Kalan yağı tavaya dök ve orta ateşte ısıt.",
+     "Köfteleri tek tek yerleştir, aralarında boşluk olsun.",
+     "Alt yüzü kızarınca çevir, öbür yüzünü de kızart."
+    ],
+    "cue": "İki yüzü de kızarmış, ortası henüz pişmemiş."
+   },
+   {
+    "how": [
+     "Köfteleri tavanın bir kenarına it, boşalan yere soğanı ve sivri biberi ekle.",
+     "Tahta kaşıkla ara sıra karıştır; soğan yumuşayıp parlayana kadar kavur."
+    ],
+    "cue": "Soğan yumuşar, kenarları parlar; kahverengi olmaz.",
+    "rescue": "Soğan hızla kararıyorsa ateşi kıs ve bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "{{6}} salçayı ekle ve yağda bir kez çevir.",
+     "Rendelediğin domatesi dök, sayacı başlat ve karıştırarak kavur."
+    ],
+    "cue": "Sos koyulaşır; yağ kenarlarda parlamaya başlar."
+   },
+   {
+    "how": [
+     "{{11}} suyu tavaya dök ve kaynamasını bekle.",
+     "Kaynayınca patates küplerini ve köfteleri sosun içine yavaşça yerleştir."
+    ]
+   },
+   {
+    "how": [
+     "Tavanın kapağını kapat, ocağı kısık ateşe al ve sayacı başlat.",
+     "Sayaç bitince kapağı aç, tadına bakıp tuzunu ayarla ve sıcak servis et."
+    ]
    }
   ]
  }

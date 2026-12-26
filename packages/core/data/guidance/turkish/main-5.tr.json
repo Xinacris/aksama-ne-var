@@ -261,6 +261,75 @@
    }
   ]
  },
+ "48b2e252-8240-4503-9474-8271b009d291": {
+  "hash": "5b684d5027d21f94",
+  "equipment": [
+   "Geniş tava",
+   "Tavanın kapağı",
+   "Büyük karıştırma kabı",
+   "Tahta kaşık",
+   "Kesme tahtası ve bıçak",
+   "Tabak"
+  ],
+  "prep": [
+   "Soğanı soy, ince doğra.",
+   "Havucu soy, yaklaşık 1 cm'lik küpler halinde doğra.",
+   "Maydanozu yıka, ince doğra.",
+   "Dondurulmuş bezelyeyi çözdürme; donmuş halde kullanacaksın."
+  ],
+  "steps": [
+   {
+    "how": [
+     "{{0}} kıymayı büyük kaba koy; {{1}} galeta unu, tuz ve karabiberi ekle.",
+     "Elinle sıkıp katlayarak iyice yoğur.",
+     "Ellerini ıslat; köfteleri avuçlarında yuvarlarken sıkı tut ki dağılmasın."
+    ],
+    "cue": "Köfteler elde dağılmadan duruyor."
+   },
+   {
+    "how": [
+     "Tavaya {{6}} yağı dök ve orta ateşte ısıt.",
+     "Köfteleri tek tek yerleştir, aralarında boşluk olsun.",
+     "Alt yüzü kızarınca çevir, öbür yüzünü de kızart; bitince tabağa al."
+    ],
+    "cue": "İki yüzü de kahverengi, ortası henüz pişmemiş."
+   },
+   {
+    "how": [
+     "Soğanı ve havucu aynı tavaya ekle; sayacı başlat.",
+     "Ara sıra karıştırarak kavur; dibi tutmasın."
+    ],
+    "cue": "Soğan yumuşayıp parlar, havuç küpleri hafif yumuşar.",
+    "rescue": "Dibi tutmaya başladıysa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "{{5}} salçayı ekle ve tahta kaşıkla yağda iyice karıştır.",
+     "Sayacı başlat; salça koyu kırmızı bir renk alana kadar karıştır."
+    ],
+    "cue": "Salça koyu kırmızı olur ve kokusu çıkar."
+   },
+   {
+    "how": [
+     "{{7}} suyu ekle ve kaynamasını bekle.",
+     "Dondurulmuş bezelyeyi ekle, sayacı başlat ve karıştırarak pişir."
+    ],
+    "cue": "Bezelyeler yumuşamış, sos hafifçe koyulaşmış."
+   },
+   {
+    "how": [
+     "Köfteleri sosun içine tek tek yerleştir.",
+     "Kapağı kapat, ocağı kısık ateşe al ve sayacı başlat."
+    ]
+   },
+   {
+    "how": [
+     "Maydanozu üstüne serp.",
+     "Hemen sıcak servis et."
+    ]
+   }
+  ]
+ },
  "78eb3602-118a-410f-974c-a35b79fd8613": {
   "hash": "38ae1e4f4e79d283",
   "equipment": [
@@ -321,6 +390,70 @@
     "how": [
      "Şişleri tabağa al, yanına domates dilimlerini diz.",
      "Üstüne maydanozu serp ve hemen sıcak servis et."
+    ]
+   }
+  ]
+ },
+ "e810016c-ce7d-4e7a-9ef1-96ff1f81ded6": {
+  "hash": "63bc3080246a99bc",
+  "equipment": [
+   "Elek",
+   "Büyük kase",
+   "Rende",
+   "Küçük tencere (tereyağı için)",
+   "Küçük kase (yumurta için)",
+   "Fırın tepsisi",
+   "Fırça",
+   "Fırın eldiveni"
+  ],
+  "prep": [
+   "Unu elekten geçir.",
+   "Kaşarı rendele.",
+   "Suyu ılıt; parmağını batırınca sıcak ama yakmayan bir ılıklıkta olsun.",
+   "Tereyağını küçük bir tencerede eritip bir kenara al.",
+   "Yumurtayı küçük bir kasede çırp."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Büyük kaseye {{0}} unu, {{1}} mayayı, {{2}} şekeri ve tuzu koy; karıştır.",
+     "{{4}} ılık suyu ve {{5}} zeytinyağını ekle.",
+     "Sayacı başlat ve yumuşak bir hamur oluşana kadar yoğur."
+    ],
+    "cue": "Hamur yumuşak; parmağınla bastırınca geri kalkıyor."
+   },
+   {
+    "how": [
+     "Hamuru kaseye geri koy ve üstünü bezle ya da kapakla ört.",
+     "Ilık bir köşeye koy ve sayacı başlat."
+    ],
+    "cue": "Hamur neredeyse iki katına çıkmış."
+   },
+   {
+    "how": [
+     "Hamuru 4 eşit parçaya ayır ve her birini elinle yuvarla.",
+     "Her topu kayık gibi uzat; ortası ince, kenarları biraz kalın olsun."
+    ],
+    "cue": "Her parça uzun bir kayık gibi, kenarları biraz kalın."
+   },
+   {
+    "how": [
+     "Kaşarı dört pidenin ortasına eşit paylaştır.",
+     "Kenarları içe doğru kıvır ve kapat.",
+     "Yüzeylerine çırpılmış yumurtayı fırçayla sür.",
+     "Bu sırada fırını şimdi 240 dereceye aç; pideler girene kadar ısınsın."
+    ],
+    "cue": "Pideler kapalı, yüzeyi sarı ve parlak."
+   },
+   {
+    "how": [
+     "Pideleri fırın tepsisine koy, fırının orta rafına yerleştir ve sayacı başlat."
+    ]
+   },
+   {
+    "how": [
+     "Fırın eldiveniyle tepsiyi çıkar ve pideleri bir tabağa al.",
+     "Eritilmiş tereyağını fırçayla kenarlarına sür ve sıcak servis et."
     ]
    }
   ]

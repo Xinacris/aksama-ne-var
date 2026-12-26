@@ -261,6 +261,75 @@
    }
   ]
  },
+ "48b2e252-8240-4503-9474-8271b009d291": {
+  "hash": "5b684d5027d21f94",
+  "equipment": [
+   "A wide frying pan",
+   "The pan's lid",
+   "A large mixing bowl",
+   "A wooden spoon",
+   "A chopping board and knife",
+   "A plate"
+  ],
+  "prep": [
+   "Peel the onion and chop it finely.",
+   "Peel the carrot and cut it into cubes of about 1 cm.",
+   "Wash the parsley and chop it finely.",
+   "Do not thaw the frozen peas; you will use them straight from the freezer."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Put {{0}} of minced beef in the large bowl, then add {{1}} of breadcrumbs, the salt and the black pepper.",
+     "Squeeze and fold with your hands until evenly mixed.",
+     "Wet your hands and roll the meatballs in your palms, holding them firmly so they don't crumble."
+    ],
+    "cue": "The meatballs hold together in your hand."
+   },
+   {
+    "how": [
+     "Pour {{6}} of oil into the pan and heat it over medium heat.",
+     "Lay the meatballs in one at a time, with space between them.",
+     "When the bottom is brown, turn each one and brown the other side, then put them on the plate."
+    ],
+    "cue": "Both sides are brown; the middle is not cooked yet."
+   },
+   {
+    "how": [
+     "Add the onion and carrot to the same pan and start the timer.",
+     "Stir now and then so nothing sticks to the bottom."
+    ],
+    "cue": "The onion is soft and shiny, and the carrot cubes are starting to soften.",
+    "rescue": "If the bottom starts to stick, add a spoonful of water."
+   },
+   {
+    "how": [
+     "Add {{5}} of tomato paste and stir it well into the oil.",
+     "Start the timer and keep stirring until the paste turns a darker red."
+    ],
+    "cue": "The paste turns dark red and smells cooked."
+   },
+   {
+    "how": [
+     "Add {{7}} of water and wait for it to boil.",
+     "Stir in the frozen peas, start the timer and cook, stirring now and then."
+    ],
+    "cue": "The peas are soft and the sauce has thickened a little."
+   },
+   {
+    "how": [
+     "Lay the meatballs into the sauce one at a time.",
+     "Put the lid on, turn the heat to low and start the timer."
+    ]
+   },
+   {
+    "how": [
+     "Scatter the parsley over the top.",
+     "Serve straight away while hot."
+    ]
+   }
+  ]
+ },
  "78eb3602-118a-410f-974c-a35b79fd8613": {
   "hash": "38ae1e4f4e79d283",
   "equipment": [
@@ -321,6 +390,70 @@
     "how": [
      "Put the skewers on a plate and lay the tomato slices beside them.",
      "Sprinkle the parsley on top and serve hot straight away."
+    ]
+   }
+  ]
+ },
+ "e810016c-ce7d-4e7a-9ef1-96ff1f81ded6": {
+  "hash": "63bc3080246a99bc",
+  "equipment": [
+   "A sieve",
+   "A large bowl",
+   "A grater",
+   "A small pan (for the butter)",
+   "A small bowl (for the egg)",
+   "A baking tray",
+   "A pastry brush",
+   "Oven gloves"
+  ],
+  "prep": [
+   "Sift the flour through a sieve.",
+   "Grate the kaşar cheese.",
+   "Warm the water until it is lukewarm: warm to the finger, not hot.",
+   "Melt the butter in a small pan and set it aside.",
+   "Beat the egg in a small bowl."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Put {{0}} of flour, {{1}} of instant yeast, {{2}} of sugar and the salt in the large bowl, and stir.",
+     "Add {{4}} of lukewarm water and {{5}} of olive oil.",
+     "Start the timer and knead until you have a soft dough."
+    ],
+    "cue": "The dough is soft and springs back when you press it with a finger."
+   },
+   {
+    "how": [
+     "Put the dough back in the bowl and cover it with a cloth or lid.",
+     "Set it in a warm corner and start the timer."
+    ],
+    "cue": "The dough has risen to nearly double its size."
+   },
+   {
+    "how": [
+     "Divide the dough into 4 equal pieces and roll each into a ball.",
+     "Stretch each ball into a boat shape, thin in the middle and a little thicker at the edges."
+    ],
+    "cue": "Each piece looks like a long boat, with thicker edges."
+   },
+   {
+    "how": [
+     "Spread the kaşar cheese evenly over the middle of the four pides.",
+     "Fold the edges inwards and pinch them closed.",
+     "Brush the beaten egg over the surface with the brush.",
+     "Switch the oven on to 240 degrees now, so it is hot when the pides go in."
+    ],
+    "cue": "The pides are closed and the surface is yellow and shiny."
+   },
+   {
+    "how": [
+     "Put the pides on the baking tray, set it on the middle shelf of the oven and start the timer."
+    ]
+   },
+   {
+    "how": [
+     "Use oven gloves to take the tray out and move the pides onto a plate.",
+     "Brush the melted butter over the edges and serve warm."
     ]
    }
   ]

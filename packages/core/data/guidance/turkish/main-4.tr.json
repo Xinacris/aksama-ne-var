@@ -268,6 +268,73 @@
    }
   ]
  },
+ "5aee384d-058d-41c3-81f9-447d21e2153e": {
+  "hash": "60bbea9f0b51db8b",
+  "equipment": [
+   "Elek",
+   "Büyük kase",
+   "Kesme tahtası ve bıçak",
+   "Geniş tava",
+   "Tahta kaşık",
+   "Fırın tepsisi"
+  ],
+  "prep": [
+   "Unu elekten geçir.",
+   "Suyu ılıt; parmağını batırınca sıcak ama yakmayan bir ılıklıkta olsun.",
+   "Dana etini yaklaşık 1 cm'lik küpler halinde doğra.",
+   "Soğanı soy, ince doğra.",
+   "Sivri biberi yıka, halka halka doğra.",
+   "Domatesi yıka, küçük küp doğra."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Büyük kaseye {{0}} unu, {{1}} mayayı ve tuzu koy; karıştır.",
+     "{{3}} ılık suyu ve zeytinyağını ekle.",
+     "Sayacı başlat ve yumuşak bir hamur oluşana kadar yoğur."
+    ],
+    "cue": "Hamur yumuşak, artık ele yapışmıyor."
+   },
+   {
+    "how": [
+     "Hamuru kaseye geri koy ve üstünü bezle ya da kapakla ört.",
+     "Sıcak bir köşeye koy ve sayacı başlat."
+    ],
+    "cue": "Hamur neredeyse iki katına çıkmış."
+   },
+   {
+    "how": [
+     "Geniş tavaya kalan yağı dök ve yüksek ateşte ısıt.",
+     "Dana etini tavaya at, tek kat yay; sayacı başlat ve suyunu çekip rengi değişene kadar karıştırarak kavur.",
+     "Soğanı ekle ve yumuşayana kadar karıştırarak pişir."
+    ],
+    "cue": "Et kahverengi, soğan yumuşak ve parlak."
+   },
+   {
+    "how": [
+     "Sivri biberi, domatesi, {{9}} salçayı, {{10}} paprikayı ve karabiberi ekle; karıştır.",
+     "Ocağı kısık ateşe al ve sayacı başlat.",
+     "Sayaç bitince ocaktan al, harcı geniş bir tabağa yay ve soğumasını bekle."
+    ]
+   },
+   {
+    "how": [
+     "Hamuru 4 eşit parçaya böl; parçaları elinle yuvarla.",
+     "Her parçayı kayık şeklinde uzat; ortası ince, kenarları kalın olsun.",
+     "Harcı her birinin ortasına yay ve kenarları kıvırarak kapat.",
+     "Şimdi fırını aç, pideler girene kadar ısınsın."
+    ],
+    "cue": "Pideler kapalı, kenarları kıvrılmış, ortası hafif dolgun."
+   },
+   {
+    "how": [
+     "Pideleri fırın tepsisine koy ve fırının orta rafına yerleştir.",
+     "Sayacı başlat ve kenarları altın renk alana kadar pişmesini bekle."
+    ],
+    "cue": "Kenarları altın sarısı, altları hafif kızarmış."
+   }
+  ]
+ },
  "676a731d-838f-4149-93bb-6f85c5df1983": {
   "hash": "fe82a3ae84e4015a",
   "equipment": [
@@ -442,6 +509,58 @@
     "how": [
      "{{4}} tereyağını küçük tavada kısık ateşte eritip {{5}} pul biberi ekle.",
      "Tereyağlı sosu etin üstüne gezdir; maydanozu serpip sıcak servis et."
+    ]
+   }
+  ]
+ },
+ "e6df31ae-6b28-4680-abe1-ca8bc4c10bb1": {
+  "hash": "a4bda398cbd927b4",
+  "equipment": [
+   "Büyük karıştırma kabı",
+   "Rende",
+   "Kesme tahtası ve bıçak",
+   "Tava",
+   "Maşa",
+   "Kase (yoğurt için)"
+  ],
+  "prep": [
+   "Soğanı soy, rendele.",
+   "Maydanozu yıka, ince doğra.",
+   "Sarımsağı soy, bıçağın yan yüzüyle ez."
+  ],
+  "steps": [
+   {
+    "how": [
+     "{{0}} tavuk kıymayı büyük kaba koy; rendelediğin soğanı, yumurtayı, {{2}} galeta ununu, maydanozu ve {{5}} kimyonu ekle.",
+     "Tuzu ve karabiberi de at; elinle pürüzsüz olana kadar yoğur."
+    ],
+    "cue": "Karışım pürüzsüz ve ele yapışıyor."
+   },
+   {
+    "how": [
+     "Kabın üstünü ört ve buzdolabına koy.",
+     "Sayacı başlat; karışım soğuk ve sıkı kalsın."
+    ],
+    "cue": "Karışım soğuk ve sıkı; bastırınca şekil tutuyor."
+   },
+   {
+    "how": [
+     "Ellerini ıslat; karışımdan küçük parçalar al.",
+     "Avuçlarında hafifçe bastırıp yassı köfteler yap."
+    ]
+   },
+   {
+    "how": [
+     "Tavaya {{8}} yağı dök ve orta ateşte ısıt.",
+     "Köfteleri yağa tek tek yerleştir, birbirine değmesin.",
+     "Alt yüzü altın renk alınca maşayla çevir, öbür yüzünü de pişir."
+    ]
+   },
+   {
+    "how": [
+     "{{9}} yoğurdu bir kaseye koy; ezilmiş sarımsağı ve bir tutam tuzu ekle.",
+     "Kaşıkla iyice karıştır; yoğurt pürüzsüz olsun.",
+     "Köftelerin yanında servis et."
     ]
    }
   ]

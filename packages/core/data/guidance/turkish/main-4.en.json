@@ -268,6 +268,73 @@
    }
   ]
  },
+ "5aee384d-058d-41c3-81f9-447d21e2153e": {
+  "hash": "60bbea9f0b51db8b",
+  "equipment": [
+   "A sieve",
+   "A large bowl",
+   "A chopping board and knife",
+   "A wide frying pan",
+   "A wooden spoon",
+   "A baking tray"
+  ],
+  "prep": [
+   "Sift the flour through a sieve.",
+   "Warm the water until it is lukewarm: warm to the finger, not hot.",
+   "Cut the beef into small cubes of about 1 cm.",
+   "Peel the onion and chop it finely.",
+   "Wash the long green pepper and slice it into rings.",
+   "Wash the tomato and dice it small."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Put {{0}} of flour, {{1}} of instant yeast and the salt in the large bowl, and mix.",
+     "Add {{3}} of lukewarm water and the olive oil.",
+     "Start the timer and knead until you have a soft dough."
+    ],
+    "cue": "The dough is soft and no longer sticks to your hand."
+   },
+   {
+    "how": [
+     "Put the dough back in the bowl and cover it with a cloth or lid.",
+     "Set it in a warm corner and start the timer."
+    ],
+    "cue": "The dough has risen to nearly double its size."
+   },
+   {
+    "how": [
+     "Pour the rest of the oil into the wide pan and heat it over high heat.",
+     "Add the beef, spread it in one layer, start the timer and brown it, stirring now and then.",
+     "Add the onion and cook, stirring, until it is soft."
+    ],
+    "cue": "The meat is brown and the onion is soft and shiny."
+   },
+   {
+    "how": [
+     "Add the long green peppers, the tomato, {{9}} of tomato paste, {{10}} of paprika and the black pepper, then stir.",
+     "Turn the heat to low and start the timer.",
+     "When the timer goes off, take the pan off the heat and spread the filling on a plate to cool."
+    ]
+   },
+   {
+    "how": [
+     "Divide the dough into 4 equal pieces and roll each into a ball.",
+     "Stretch each into a boat shape, thin in the middle and thicker at the edges.",
+     "Spread the filling in the middle of each one and fold the edges over to close.",
+     "Switch the oven on now so it heats up before the pides go in."
+    ],
+    "cue": "The pides are closed, with curled edges and a slightly full middle."
+   },
+   {
+    "how": [
+     "Put the pides on the baking tray and set it on the middle shelf of the oven.",
+     "Start the timer and leave them until the edges are golden."
+    ],
+    "cue": "The edges are golden and the bottoms are lightly browned."
+   }
+  ]
+ },
  "676a731d-838f-4149-93bb-6f85c5df1983": {
   "hash": "fe82a3ae84e4015a",
   "equipment": [
@@ -442,6 +509,58 @@
     "how": [
      "Melt {{4}} of butter in a small pan over low heat, then stir in {{5}} of chilli flakes.",
      "Drizzle the butter sauce over the lamb, scatter the parsley and serve warm."
+    ]
+   }
+  ]
+ },
+ "e6df31ae-6b28-4680-abe1-ca8bc4c10bb1": {
+  "hash": "a4bda398cbd927b4",
+  "equipment": [
+   "A large mixing bowl",
+   "A grater",
+   "A chopping board and knife",
+   "A frying pan",
+   "Tongs",
+   "A bowl (for the yoghurt)"
+  ],
+  "prep": [
+   "Peel the onion and grate it.",
+   "Wash the parsley and chop it finely.",
+   "Peel the garlic and crush it with the flat side of the knife."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Put {{0}} of minced chicken in the large bowl and add the grated onion, the egg, {{2}} of breadcrumbs, the parsley and {{5}} of cumin.",
+     "Add the salt and pepper, then knead with your hands until smooth."
+    ],
+    "cue": "The mixture is smooth and sticks to your hand."
+   },
+   {
+    "how": [
+     "Cover the bowl and put it in the fridge.",
+     "Start the timer and let the mixture rest cold and firm."
+    ],
+    "cue": "The mixture is cold and firm, and holds its shape when pressed."
+   },
+   {
+    "how": [
+     "Wet your hands and take small pieces of the mixture.",
+     "Press them lightly between your palms to make flat meatballs."
+    ]
+   },
+   {
+    "how": [
+     "Pour {{8}} of oil into the pan and heat it over medium heat.",
+     "Lay the meatballs in the oil one at a time, so they don't touch.",
+     "When the bottom is golden, turn each one with tongs and cook the other side."
+    ]
+   },
+   {
+    "how": [
+     "Put {{9}} of yoghurt in a bowl and stir in the crushed garlic and a pinch of salt.",
+     "Mix well with a spoon until the yoghurt is smooth.",
+     "Serve it alongside the meatballs."
     ]
    }
   ]
