@@ -3,6 +3,11 @@ import type { GuidanceFile } from "../../src/domain/guidance";
 
 /** How many files a cuisine/category is split into; which one a recipe is in follows from its id (recipes/guidance.ts). */
 export const GUIDANCE_PARTS: Record<string, number> = {
+  "british/main": 1,
+  "indian/main": 2,
+  "indonesian/main": 2,
+  "italian/dessert": 1,
+  "italian/main": 3,
   "turkish/dessert": 4,
   "turkish/main": 16,
   "turkish/salad": 5,
@@ -12,8 +17,15 @@ export const GUIDANCE_PARTS: Record<string, number> = {
 
 type Load = () => Promise<{ default: GuidanceFile }>;
 export const GUIDANCE_FILES: Record<string, { tr: Load; en: Load }> = {
+  "british/main-1": { tr: () => import("./british/main-1.tr.json"), en: () => import("./british/main-1.en.json") },
+  "indian/main-1": { tr: () => import("./indian/main-1.tr.json"), en: () => import("./indian/main-1.en.json") },
+  "indonesian/main-2": { tr: () => import("./indonesian/main-2.tr.json"), en: () => import("./indonesian/main-2.en.json") },
+  "italian/dessert-1": { tr: () => import("./italian/dessert-1.tr.json"), en: () => import("./italian/dessert-1.en.json") },
+  "italian/main-2": { tr: () => import("./italian/main-2.tr.json"), en: () => import("./italian/main-2.en.json") },
   "turkish/dessert-3": { tr: () => import("./turkish/dessert-3.tr.json"), en: () => import("./turkish/dessert-3.en.json") },
+  "turkish/dessert-4": { tr: () => import("./turkish/dessert-4.tr.json"), en: () => import("./turkish/dessert-4.en.json") },
   "turkish/main-2": { tr: () => import("./turkish/main-2.tr.json"), en: () => import("./turkish/main-2.en.json") },
+  "turkish/main-4": { tr: () => import("./turkish/main-4.tr.json"), en: () => import("./turkish/main-4.en.json") },
   "turkish/main-6": { tr: () => import("./turkish/main-6.tr.json"), en: () => import("./turkish/main-6.en.json") },
   "turkish/main-8": { tr: () => import("./turkish/main-8.tr.json"), en: () => import("./turkish/main-8.en.json") },
   "turkish/main-12": { tr: () => import("./turkish/main-12.tr.json"), en: () => import("./turkish/main-12.en.json") },
