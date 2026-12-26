@@ -215,6 +215,75 @@
    }
   ]
  },
+ "20931e2e-187a-4466-9f1a-32c30215db42": {
+  "hash": "f0ef7df531e5b491",
+  "equipment": [
+   "Büyük tencere (makarna için)",
+   "Geniş tava",
+   "Süzgeç",
+   "Tahta kaşık",
+   "Rende",
+   "Kesme tahtası ve bıçak"
+  ],
+  "prep": [
+   "Soğanı soy ve ince ince doğra.",
+   "Sarımsağı soy ve bıçağın yassı yüzüyle ez.",
+   "Ton balığı kutularının suyunu süz.",
+   "Maydanozu ince ince kıy.",
+   "Parmesanı rende."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Bol tuzlu suyu kaynat, penneyi ekle ve ara sıra karıştır.",
+     "Sayacı başlat; süzüp bir kenara bırak."
+    ],
+    "cue": "Bir parça makarnayı ısırınca dışı yumuşak, ortası hafif dişli.",
+    "rescue": "Makarnalar birbirine yapışırsa biraz daha karıştır."
+   },
+   {
+    "how": [
+     "Tavaya {{4}} zeytinyağını dök, orta ateşte ısıt.",
+     "Soğanı ekle, sayacı başlat ve ara sıra karıştır."
+    ],
+    "cue": "Soğan şeffaflaşıp yumuşar, kenarları parlar; kahverengi olmaz."
+   },
+   {
+    "how": [
+     "Sarımsağı ekle ve kokusu tavayı sarana kadar karıştır.",
+     "{{5}} domates salçasını ekle ve hemen karıştır; yağa iyice karışsın."
+    ],
+    "cue": "Sarımsağın kokusu tavayı sarar; sos koyu kırmızıya dönmeye başlar."
+   },
+   {
+    "how": [
+     "{{6}} domates püresini ve pul biberi ekleyip karıştır.",
+     "Ateşi kıs, sayacı başlat ve sos ağır ağır pişsin."
+    ],
+    "cue": "Sos koyulaşmış, kaşığın arkasında ince bir kat kalıyor."
+   },
+   {
+    "how": [
+     "Ton balığını sosa ekle ve çatalla parçalayarak karıştır.",
+     "Tuz ve karabiberi azar azar ekle, tadına bak; sayacı başlat ve ısıt."
+    ]
+   },
+   {
+    "how": [
+     "Ocağı kapat ve makarnayı sosa boşalt.",
+     "Tahta kaşıkla alttan üste doğru çevirip her makarnanın sosla kaplanmasını sağla."
+    ],
+    "rescue": "Sos kuruysa bir kaşık sıcak su ekle."
+   },
+   {
+    "how": [
+     "Makarnayı tabaklara paylaştır.",
+     "Her tabağın üstüne maydanozu ve parmesanı serp.",
+     "Tabaklar hemen sofraya gitsin; makarna soğumadan yensin."
+    ]
+   }
+  ]
+ },
  "37d7ee69-6a98-4f90-9fa2-9afb6e1a121b": {
   "hash": "4fe55eb549122d01",
   "equipment": [
@@ -1014,6 +1083,63 @@
    {
     "how": [
      "Ocağı kapat. Kepçeyle sosu alttan alıp ayvanın ve etin üzerine gezdir."
+    ]
+   }
+  ]
+ },
+ "e13b75c0-1abb-4a46-bca3-ab111de97c9c": {
+  "hash": "771361d3046ec75f",
+  "equipment": [
+   "Kapaklı güveç kabı (fırına uygun)",
+   "Kesme tahtası ve keskin bıçak",
+   "Küçük kase",
+   "Tahta kaşık",
+   "Fırın eldiveni"
+  ],
+  "prep": [
+   "Sarımsağı soy ve bıçağın yassı yüzüyle ez.",
+   "Maydanozu ince ince kıy.",
+   "Limonu dilim dilim kes."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Balığı bir lokmalık parçalara ayır.",
+     "Parçaların her yüzüne tuz ve karabiber serp; sayacı başlat ve 15 dakika dinlendir."
+    ],
+    "cue": "Parçaların yüzeyi kuru, tuz ve karabiber yüzeye tutunmuş görünür."
+   },
+   {
+    "how": [
+     "Patatesleri soyup kalın dilimler halinde kes.",
+     "Soğanı soyup halka halka doğra; biberin sapını ve çekirdeklerini at, dilimle.",
+     "Domatesleri dilim dilim kes."
+    ]
+   },
+   {
+    "how": [
+     "Güveç kabının dibine {{6}} zeytinyağını gezdir.",
+     "Patatesleri ve soğanları tek kat olacak şekilde dibe yay; üst üste yığma."
+    ]
+   },
+   {
+    "how": [
+     "Biberi ve domatesi patateslerin üstüne diz, sarımsağı da üstüne serp.",
+     "{{7}} domates salçasını suyla açıp güveç kabına dök ve bir kez hafifçe karıştır.",
+     "Fırını şimdi 180°C'ye ayarla, güveç girene kadar ısınsın."
+    ]
+   },
+   {
+    "how": [
+     "Balık parçalarını sebzelerin üstüne, sosun içinde kalacak şekilde yerleştir.",
+     "Kapağını kapatıp güveci fırının orta rafına koy; sayacı başlat."
+    ],
+    "rescue": "Sos azalıp dibi kurursa bir kaşık sıcak su ekle."
+   },
+   {
+    "how": [
+     "Fırın eldiveni tak, güveci fırından çıkar; kap ve kulplar çok sıcaktır.",
+     "Güveci tahta bir altlığın üstüne koy, kaşıkla tabaklara paylaştır."
     ]
    }
   ]

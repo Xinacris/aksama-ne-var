@@ -64,7 +64,8 @@
   "B058",
   "B056",
   "B060",
-  "B059"
+  "B059",
+  "B057"
  ],
  "failed": {
   "dana-rosto": [
@@ -301,11 +302,6 @@
    [
     "TR step 7: \"Penneyi paket süresine göre al dente haşlayıp süzün, sosun içine ekleyin. Bir kepçe pişirme suyuyla gevşetip karıştırın.\" and line \"Süzüp sosa ekle; bir kepçe pişirme suyuyla sosu gevşetip karıştır.\": the cooking water is never set aside before draining, so after the penne is drained there is no water left to loosen the sauce. Right: say to keep a ladle of the pasta water before draining, as the other recipes in this batch do (\"Süzmeden önce bir kepçe pişirme suyu ayırın\")."
    ]
-  ],
-  "perde-pilavi": [
-   [
-    "tr.prep.3: \"kavurmaya\" isn't an ingredient of this recipe"
-   ]
   ]
  },
  "rewriting": [
@@ -421,9 +417,12 @@
   "pastirmali-kuru-fasulye": "TR step 1: \"suyunu süzgece dök ve at; fasulyeleri musluk altında bir kez çalkala\" vs EN step 1: \"pour the water into the sink, rinse the beans under the tap once and put them back in the pot\". The two languages disagree on where the boiled water goes (colander vs sink), and the EN line cannot be done as written: the beans are still in the pot, so they cannot be rinsed under the tap. Right: pour the pot (beans and water) into the colander, discard the water, rinse the beans under the tap in the colander, then return them to the pot. Use that same wording in both languages.",
   "karalahana-kavurma": "TR step 6: \"Ezilmiş sarımsağı ve pul biberi ekleyip\" (EN: \"Add the crushed garlic\"): no line tells the beginner to crush the garlic. INGREDIENTS says the garlic is crushed, and EQUIPMENT lists a garlic press, but PREP only says to peel it and step 2 only mentions the onion. Right: add to PREP or step 2, e.g. \"Sarımsağı ezici ya da bıçağın yassı yüzüyle ez.\" (as pazı kavurma does in its step 2).",
   "perde-pilavi": "TR step 2: \"1 yemek kaşığı tereyağında\" ile \"Tavaya ayırdığın tereyağını koy\" çelişiyor: PREP'te 80 g tereyağının yarısı tavaya ayrılıyor (yaklaşık 40 g, bir yemek kaşığından çok fazla). Miktar tek bir değerde netleştirilmeli. | TR step 8: \"Pasta altın renkli ve sert\": \"pasta\" bu yufkalı hamur işi için yanlış kelime; \"perde\" ya da \"hamur\" denmeli.",
-  "tirit": "TR step 6: \"köpürüp sararınca hemen ocaktan alma\" yanlış ve EN satırıyla çelişiyor (\"when it foams and turns golden, take it off the heat straight away\"). Doğrusu: köpürüp sararınca hemen ocaktan al."
+  "tirit": "TR step 6: \"köpürüp sararınca hemen ocaktan alma\" yanlış ve EN satırıyla çelişiyor (\"when it foams and turns golden, take it off the heat straight away\"). Doğrusu: köpürüp sararınca hemen ocaktan al.",
+  "balik-pilaki": "EN step 2: \"Dice the tomatoes on the board so the juice stays on the board\": this reverses the Turkish line, which says the juice must NOT spill onto the board (\"suyu tahtaya dökülmesin diye\"). It should read \"so the juice doesn't spill onto the board\".",
+  "ahtapot-izgara": "TR step 2: \"Kabarcıklar tam dolunca\": unnatural Turkish; no cook says bubbles \"fill up\". It should say \"Su iyice kaynayınca\" (when the water is boiling hard), as the EN line does."
  },
  "repaired": {
-  "palamut-izgara": "en.prep.1: an amount written out (\"Squeeze one lemon and keep the juice; slice the other for se…\"); use {{n}}"
+  "palamut-izgara": "en.prep.1: an amount written out (\"Squeeze one lemon and keep the juice; slice the other for se…\"); use {{n}}",
+  "perde-pilavi": "tr.prep.3: \"kavurmaya\" isn't an ingredient of this recipe"
  }
 }

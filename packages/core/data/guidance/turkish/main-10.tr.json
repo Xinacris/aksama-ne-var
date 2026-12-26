@@ -292,6 +292,72 @@
    }
   ]
  },
+ "5616b72d-6e2d-4058-95b9-127780c8ab98": {
+  "hash": "7a6dbb798bd5086d",
+  "equipment": [
+   "Büyük, kapaklı tencere",
+   "Izgara tavası ya da ızgara",
+   "Süzgeç",
+   "Küçük kase",
+   "Kesme tahtası ve keskin bıçak"
+  ],
+  "prep": [
+   "Soğanı soy ve kabaca doğra.",
+   "Sarımsağı soy ve bıçağın yassı yüzüyle ez.",
+   "Maydanozu ince ince kıy.",
+   "Limonu ikiye böl; birini sıkıp suyunu kaseye al, diğerini dilim dilim kes."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Ahtapotun gözlerini ve sert gagasını çıkar.",
+     "İç kısmını temizle, bol suyla iyice yıka."
+    ],
+    "cue": "Ahtapotun içi boş ve temiz, yıkama suyu berrak akıyor."
+   },
+   {
+    "how": [
+     "Tencereyi büyük ocağa koy ve suyu kaynat.",
+     "Su fokur fokur kaynayınca soğanı, defne yapraklarını ve sirkeyi ekle."
+    ],
+    "cue": "Su sık kabarcıklarla kaynıyor, yüzeyinden buhar çıkıyor."
+   },
+   {
+    "how": [
+     "Ahtapotu bacaklarından tutup kaynayan suya daldır ve hemen çıkar; her seferinde suyun yeniden kaynamasını bekle.",
+     "Kapağını kapatıp ocağı kısık ateşe al ve sayacı başlat."
+    ],
+    "rescue": "Su taşacak gibi olursa ocağı biraz kıs."
+   },
+   {
+    "how": [
+     "Ahtapotu kepçeyle suyundan çıkarıp tabağa al, soğumasını bekle.",
+     "Soğuyunca bacaklarını 3 cm parçalara kes."
+    ],
+    "cue": "Bıçak dirençsiz giriyor; bacaklar yumuşamış."
+   },
+   {
+    "how": [
+     "Kaseye {{5}} zeytinyağını dök, limon suyunu ekleyip sos ayrışmadan çırp.",
+     "Ahtapot parçalarını sosa bulayıp kaseyi bir kenara koy ve sayacı başlat."
+    ],
+    "cue": "Ahtapot parçaları yağlı sosla kaplanmış, kasenin dibinde sos birikmiş."
+   },
+   {
+    "how": [
+     "Izgarayı iyice kızdır ve ahtapot parçalarını tek kat diz; üst üste yığma.",
+     "Kıpırdatma; sayacı başlat ve alt yüzü pişince maşayla çevir."
+    ],
+    "rescue": "Ahtapot ızgaraya yapışıyorsa ızgara henüz yeterince kızmamıştır; biraz daha bekle."
+   },
+   {
+    "how": [
+     "Ahtapot parçalarını tabağa al, üstüne maydanozu serp.",
+     "Limon dilimlerini yanına koy ve sıcak servis et."
+    ]
+   }
+  ]
+ },
  "57c27dca-734b-4da7-8866-95a8ede6e66b": {
   "hash": "f0398cdeb6b8a922",
   "equipment": [
@@ -356,6 +422,91 @@
      "Ocağı kapat ve tencereyi sıcak olmayan bir yere al.",
      "Limon suyunu ve maydanozu tahta kaşıkla dibinden kazıyarak karıştır; kapağı açık bırak."
     ]
+   }
+  ]
+ },
+ "5d45a23d-71b4-4273-b9fb-510ba89639b1": {
+  "hash": "5b5fdfe34ae1dad7",
+  "equipment": [
+   "Kapaklı geniş tava (yaklaşık 26 cm)",
+   "Fırın tepsisi",
+   "Kesme tahtası ve keskin bıçak",
+   "Fırça (yufkayı yağlamak için)",
+   "Tahta kaşık",
+   "Küçük kap (tereyağını eritmek için)"
+  ],
+  "prep": [
+   "Tavuk butlarının kemiklerini ayır, etleri 2 cm'lik küpler halinde doğra.",
+   "Pirinci kaseye koy, suyu berrak akana kadar birkaç kez değiştirerek yıka, sonra süz.",
+   "Soğanı soy, 5 mm'lik küçük küpler halinde doğra.",
+   "Tereyağını küçük kapta erit; azını tava için, çoğunu yufkaları yağlamak için ayır.",
+   "Tavuk suyunu ısıt, sıcak olsun.",
+   "Yufkaları paketinden çıkarıp nemli bir bezle ört, kurumasınlar."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tavuk küplerini geniş bir kaseye al ve elinle karıştır.",
+     "Tuzu, karabiberi ve yenibaharı üstüne serp; her küpe değecek şekilde bir kez daha karıştır."
+    ],
+    "cue": "Küplerin yüzeyi baharatla kaplanmış, toz gibi görünüyor."
+   },
+   {
+    "how": [
+     "Tavaya ayırdığın tereyağını koy ve orta-yüksek ateşte erit.",
+     "Tavuk küplerini tek kat yay; sığmıyorsa iki partide yap.",
+     "Altları renk alana kadar karıştırma, sonra çevirip diğer yüzlerini de kavur."
+    ],
+    "cue": "Küplerin dışı altın renk, kenarları kahverengi.",
+    "rescue": "Tavuk suyunu salıp haşlanıyorsa tava kalabalıktır; yarısını tabağa al, suyu uçunca geri koy."
+   },
+   {
+    "how": [
+     "Soğanı tavaya ekle, tahta kaşıkla karıştır ve 5 dakika sotele; sayacı başlat.",
+     "Soğan yumuşayınca pirinci ekle ve yarım dakika kadar karıştır; taneler yağla kaplansın."
+    ],
+    "cue": "Soğan yumuşamış; pirinç taneleri yağla kaplanıp parlıyor.",
+    "rescue": "Soğan kararıyorsa ateşi kıs ve bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Sıcak tavuk suyunu yavaşça dök, tavanın dibindeki pirinci kaşıkla kaldır.",
+     "Sıvı kaynayınca kapağı kapat, ateşi kısık ateşe al ve sayacı başlat.",
+     "Pişerken kapağı kaldırma, buhar kaçar."
+    ],
+    "cue": "Sıvı pirincin altına çekilmiş, tavada su kalmamış; taneler yumuşamış.",
+    "rescue": "Pirinç hâlâ sertse ve sıvı bittiyse bir kaşık sıcak su ekle, kapağı kapalı tut."
+   },
+   {
+    "how": [
+     "Şimdi fırını 200 dereceye ayarla; tepsi girene kadar ısınsın.",
+     "Yufkaları tek tek tepsiye koy, her birini eritilmiş tereyağıyla fırçala ve üst üste diz.",
+     "Yığının ortasına pilavı ve dolmalık fıstığı yay; kenarlarda boşluk bırak."
+    ],
+    "cue": "Yufka yığını yassı ve düzgün; ortasında pilav ve fıstık görünüyor.",
+    "rescue": "Yufka yırtılırsa dert etme; bir sonraki yufkayla üstünü kapat, içeride kalır."
+   },
+   {
+    "how": [
+     "Yufkaların iki kenarını ortaya doğru katla.",
+     "Bir kenardan başlayarak bohça gibi sar; dikiş alta gelsin.",
+     "Üstünü kalan eritilmiş tereyağıyla fırçala."
+    ],
+    "cue": "Bohça kapalı, üstü parlak ve yağlı; kenarları dağılmıyor."
+   },
+   {
+    "how": [
+     "Tepsiyi fırının orta rafına koy ve sayacı başlat.",
+     "Fırın kapağını sık sık açma, ısı kaçar."
+    ],
+    "rescue": "Üstü çabuk koyu renk alıyorsa tepsiyi folyoyla gevşekçe ört."
+   },
+   {
+    "how": [
+     "Fırın eldiveni tak, tepsiyi çıkar ve tezgâha bırak; sayacı başlat.",
+     "Süre dolunca keskin bıçakla dilimle ve sıcak servis et."
+    ],
+    "cue": "Üstü altın renkli ve sert; dilim kesince pilav dağılmıyor."
    }
   ]
  },

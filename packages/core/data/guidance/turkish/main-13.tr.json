@@ -101,6 +101,71 @@
    }
   ]
  },
+ "15614fa2-fdf4-44ed-bf40-91d9cbcc88b6": {
+  "hash": "59cdd28184f4e0bd",
+  "equipment": [
+   "Geniş, kapaklı tencere",
+   "Küçük tava",
+   "Küçük kase",
+   "Kesme tahtası ve keskin bıçak",
+   "Tahta kaşık",
+   "Kağıt havlu"
+  ],
+  "prep": [
+   "Dolmalık fıstığı kuru bir tavada hafifçe kavur; renk alınca hemen bir tabağa dök.",
+   "Domatesleri yıka, yuvarlak ve kalın dilimler halinde kes.",
+   "Limonu ikiye kes, bir kenara ayır."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Uskumruların iç organlarını çıkar.",
+     "Soğuk su altında içini ve dışını çalkala, kağıt havluyla iyice kurula."
+    ],
+    "cue": "Karın boşluğu temiz, içinde kan ya da iç kalıntısı kalmamış."
+   },
+   {
+    "how": [
+     "Soğanı soy, maydanozu da ince ince kıy.",
+     "Kuş üzümünü ılık suya koy, yumuşayınca süz."
+    ],
+    "cue": "Soğan ve maydanoz ince kırıntılar halinde, kuş üzümü şişmiş."
+   },
+   {
+    "how": [
+     "Tavada zeytinyağının yarısını orta ateşte ısıt, soğanı ekle.",
+     "Soğan yumuşayana kadar ara sıra karıştır; fıstığı ve kuş üzümünü ekleyip bir kez karıştır."
+    ],
+    "cue": "Soğan şeffaflaşır, kenarları parlar; kahverengi olmaz.",
+    "rescue": "Soğan kararmaya başlarsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Ocaktan al; maydanozu, tuzu ve karabiberi ekleyip karıştır.",
+     "Harcı uskumruların içine eşit şekilde doldur."
+    ]
+   },
+   {
+    "how": [
+     "Tencerenin dibine domates dilimlerini yay, uskumruları üstüne tek kat diz.",
+     "Kalan yağı uskumruların üstüne gezdir; suyu tencerenin kenarından dök."
+    ]
+   },
+   {
+    "how": [
+     "Kapağını kapatıp ocağı kısık ateşe al.",
+     "Sayacı başlat ve kapağı açmadan bekle."
+    ],
+    "rescue": "Su çok azalırsa bir kaşık sıcak su ekle."
+   },
+   {
+    "how": [
+     "Limonun suyunu uskumruların üstüne sık.",
+     "Tencerenin dibindeki suyu kaşıkla alıp üstüne gezdir, sonra tabağa al."
+    ]
+   }
+  ]
+ },
  "2821818d-9a06-4aeb-9e1a-8f65c63eae50": {
   "hash": "fc769a5836dbc6a4",
   "equipment": [
@@ -1039,6 +1104,70 @@
     "how": [
      "Pirzolaları tabağa al.",
      "Sumağı pirzolaların üstüne elinle ince bir tabaka halinde serp, domates dilimlerini yanına koy."
+    ]
+   }
+  ]
+ },
+ "d6e9b5d5-a879-4971-81c8-11d0ab150cb1": {
+  "hash": "ace186b67db6c03a",
+  "equipment": [
+   "Geniş tava (yaklaşık 28 cm)",
+   "Geniş tabak (un için)",
+   "Küçük kase (yumurta için)",
+   "Maşa ya da spatula",
+   "Kağıt havlu",
+   "Kesme tahtası ve bıçak"
+  ],
+  "prep": [
+   "Limonu dilim dilim kes.",
+   "Maydanozu ince ince kıy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Mezgit filetolarını soğuk suda yıka, kağıt havluyla iyice kurula.",
+     "Her yüzüne tuz ve karabiber serp; sayacı başlat ve 10 dakika dinlendir."
+    ],
+    "cue": "Filetoların yüzeyi kuru, tuz ve karabiber yüzeye tutunmuş görünür."
+   },
+   {
+    "how": [
+     "Yumurtayı küçük kaseye kır ve çatalla iyice çırp.",
+     "Unu geniş tabağa dök, yumurtanın yanına koy."
+    ],
+    "cue": "Yumurta sarısı ve akı tek renk, pürüzsüz bir karışım olur."
+   },
+   {
+    "how": [
+     "Filetoyu önce unda çevir, sonra yumurtaya bulayıp tekrar unla kapla.",
+     "Fazla unu silkele ve ayrı bir tabağa koy."
+    ],
+    "cue": "Her fileto ince bir un tabakasıyla kaplı, yüzeyi kuru görünür."
+   },
+   {
+    "how": [
+     "Geniş tavaya {{3}} ayçiçek yağını dök, orta ateşte ısıt.",
+     "Yağın hazır olup olmadığını anlamak için bir parça un at; hemen köpürürse yağ hazır."
+    ],
+    "rescue": "Yağ dumanlanmaya başlarsa ateşi biraz kıs ve bekle."
+   },
+   {
+    "how": [
+     "Filetoları yağa tek tek bırak; yan yana olsun ama üst üste gelmesin.",
+     "Kıpırdatma; kenarını hafifçe kaldırıp alt yüzünün rengine bak."
+    ],
+    "cue": "Alt yüzü altın sarısı, kenarları kızarmış görünür."
+   },
+   {
+    "how": [
+     "Filetoları spatulayla dikkatle çevir.",
+     "Diğer yüzünü kızartmak için sayacı başlat; bitince kağıt havluya al."
+    ]
+   },
+   {
+    "how": [
+     "Filetoları servis tabağına diz, üstüne maydanozu serp.",
+     "Limon dilimlerini yanlarına koy ve sıcak servis et."
     ]
    }
   ]
