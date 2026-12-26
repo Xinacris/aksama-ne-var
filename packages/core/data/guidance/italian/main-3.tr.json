@@ -254,6 +254,160 @@
    }
   ]
  },
+ "72500668-4db5-44e4-a9e5-82ef8a0fcf07": {
+  "hash": "f65bad2779f9a8eb",
+  "equipment": [
+   "Büyük tencere (makarna için)",
+   "Geniş tava, kapaklı",
+   "Süzgeç",
+   "Tahta kaşık",
+   "Sert fırça",
+   "Kesme tahtası ve bıçak"
+  ],
+  "prep": [
+   "Midyelerin kabuklarını sert fırçayla kaz.",
+   "Sakallarını çek: kabuktan çıkan iplik gibi kısmı parmağınla kopar.",
+   "Sarımsağı soy, ince doğra.",
+   "Maydanozu ince kıy.",
+   "Domates püresini ve şarabı ölçüp kenara koy.",
+   "Makarna için büyük tencereye suyu doldur."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Midyeleri akan soğuk suyun altında tek tek çevirerek yıka.",
+     "Açık kalanları, dokununca kapanmayanları ve kırık olanları çöpe at."
+    ],
+    "cue": "Kalan midyelerin kabukları kapalı ve sağlam."
+   },
+   {
+    "how": [
+     "Tencerede suyu kaynat, bol tuz at ve spagettiyi ekle.",
+     "Paketin yazdığı süreye göre al dente pişir; dişe hafif direnç versin.",
+     "Süzmeden önce bir kepçe makarna suyunu ayır.",
+     "Makarnayı süz ve kenara al."
+    ],
+    "cue": "Makarnanın ortasında beyaz bir çizgi kalmamış, dişe hafif direnç veriyor.",
+    "rescue": "Makarna suyunu ayırmayı unuttuysan sosa biraz sıcak su ekleyerek kıvamı açabilirsin."
+   },
+   {
+    "how": [
+     "Tavaya {{4}} zeytinyağını koy ve orta ateşte ısıt.",
+     "Sarımsağı ve pul biberi ekle, tahta kaşıkla karıştır.",
+     "Sayacı başlat; sarımsak kararmasın."
+    ],
+    "cue": "Sarımsağın kokusu çıkıyor, rengi açık sarı; pul biber yağa renk veriyor.",
+    "rescue": "Sarımsak kararırsa acılaşır; hemen bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Beyaz şarabı tavaya dök.",
+     "Tahta kaşıkla dibi sıyır; kahverengi parçalar sosa karışsın.",
+     "Sayacı başlat ve şarap kaynasın."
+    ],
+    "cue": "Sert alkol kokusu azalır, tavanın dibi temizlenir."
+   },
+   {
+    "how": [
+     "Domates püresini tavaya ekle ve karıştır.",
+     "Ateşi kıs; sos hafif hafif kaynasın.",
+     "Sayacı başlat; ara sıra karıştır, dibi tutmasın."
+    ],
+    "cue": "Sos koyu kırmızı, yüzeyinde ince kabarcıklar var; kaşıktan yavaş akıyor."
+   },
+   {
+    "how": [
+     "Midyeleri sosa ekle ve bir kez karıştır.",
+     "Kapağı kapat ve sayacı başlat; kapağı sık sık açma, buhar kaçar.",
+     "Bitince açılmayanları at."
+    ]
+   },
+   {
+    "how": [
+     "Makarnayı tavaya ekle.",
+     "Ayırdığın makarna suyundan birkaç kaşık ekle ve makarnayı sosla karıştır.",
+     "Sayacı başlat ve karıştırmaya devam et."
+    ],
+    "cue": "Makarna sosu emmiş, sos makarnaya yapışmış ve parlıyor.",
+    "rescue": "Makarna kuruyorsa biraz daha makarna suyu ekle."
+   },
+   {
+    "how": [
+     "Makarnayı tabaklara ayır, üstüne maydanozu serp.",
+     "Hemen sıcak servis et."
+    ],
+    "cue": "Midyeler kabuğunda, maydanozun yeşili sosta belli oluyor."
+   }
+  ]
+ },
+ "8ea1f96a-c64d-4f3e-8303-434b425623f2": {
+  "hash": "0a656b01e4128865",
+  "equipment": [
+   "Geniş tava (yaklaşık 28 cm)",
+   "Tahta kaşık",
+   "Kâse (un için)",
+   "Limon sıkacağı",
+   "Tabak",
+   "Kağıt havlu"
+  ],
+  "prep": [
+   "Dana dilimlerini kağıt havluyla kurula.",
+   "Tereyağını ikiye böl: yarısı kızartmaya, kalan yarısı sosun sonuna.",
+   "Limonun suyunu sık; birkaç ince dilimini servis için ayır.",
+   "Maydanozu ince kıy.",
+   "Unu bir kâseye koy.",
+   "Marsalayı ve et suyunu ölçüp kenara koy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Dana dilimlerinin her yüzüne tuz ve karabiber serp.",
+     "Dilimleri unla hafifçe kapla, elinde sallayarak fazla unu döktür.",
+     "Unu uzun süre bekletme; nemlenip topaklanır."
+    ],
+    "cue": "Dilimler ince bir un tabakasıyla mat görünüyor, topak yok."
+   },
+   {
+    "how": [
+     "Geniş tavaya {{4}} zeytinyağını ve tereyağının yarısını koy, orta-yüksek ateşte ısıt.",
+     "Dilimleri iki partide, tek kat olacak şekilde diz.",
+     "Her parti iki yüzü sararınca tabağa al; uzun kalırsa et sertleşir."
+    ],
+    "rescue": "Dilim tavaya yapışırsa zorlama; sarardığında kendiliğinden ayrılır."
+   },
+   {
+    "how": [
+     "Tavaya marsalayı dök ve tahta kaşıkla dibi sıyır.",
+     "Kahverengi parçalar sıvıya karışsın.",
+     "Sayacı başlat ve marsalanın kaynamasını bekle."
+    ],
+    "cue": "Alkol kokusu azalır, tavanın dibindeki kahverengi parçalar sıvıya geçmiş."
+   },
+   {
+    "how": [
+     "Et suyunu ve limon suyunu ekle.",
+     "Ateşi orta yap, sayacı başlat; sos yarıya inene kadar ara ara karıştır."
+    ],
+    "cue": "Sos tahta kaşığın arkasını ince bir kat olarak kaplar; kabarcıklar iri ve yavaş.",
+    "rescue": "Sos hızla çok koyulaşırsa ateşi kıs ve bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Dana dilimlerini ve tereyağının kalan yarısını tavaya geri koy.",
+     "Tavayı sallayarak sosu etlere yedir.",
+     "Sayacı başlat ve dilimler ısınsın."
+    ],
+    "cue": "Tereyağı sosa karışmış, sos parlak ve dilimler sıcak."
+   },
+   {
+    "how": [
+     "Dilimleri tabağa al ve sosu üstüne gezdir.",
+     "Maydanozu serp, limon dilimleriyle birlikte sıcak servis et."
+    ],
+    "cue": "Maydanozun yeşili sosun parlaklığında belli oluyor."
+   }
+  ]
+ },
  "90b55b53-3a81-41e3-8c1d-4a4ddbe7f8ec": {
   "hash": "0b694b17db9f015b",
   "equipment": [

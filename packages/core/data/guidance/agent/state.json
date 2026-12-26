@@ -26,7 +26,8 @@
   "B019",
   "B020",
   "B021",
-  "B023"
+  "B023",
+  "B022"
  ],
  "failed": {
   "dana-rosto": [
@@ -331,6 +332,7 @@
   "ravioli-ispanakli": "TR step 5 (PREP): \"Parmesanı ince rendele\" and \"Muskatı taze rendele\": both need a grater, but EQUIPMENT has no grater (rende). Add 'Rende' to EQUIPMENT.",
   "orecchiette-brokoli": "TR step 3: \"iki kepçe pişirme suyunu ayır\" (STEP says two ladlefuls) vs the line 'kepçeyle pişirme suyundan ayırıp kenara koy' (EN line: 'lift out a ladleful'). The line gives one ladleful, so a beginner sets aside only one and step 6 ('iki kepçe') fails. The line must say two ladlefuls.",
   "caprese-salatasi": "PREP: \"Mozzarellayı süzgeçte iyice süz\": the line needs a sieve (süzgeç), but EQUIPMENT has no sieve. Add 'Süzgeç' to EQUIPMENT.",
-  "roka-parmesan-salatasi": "TR step 3: \"Limonun sarı kabuğunu ince rendeyle rendele\": the line needs a grater, but EQUIPMENT has no grater (rende). Add 'Rende' to EQUIPMENT."
+  "roka-parmesan-salatasi": "TR step 3: \"Limonun sarı kabuğunu ince rendeyle rendele\": the line needs a grater, but EQUIPMENT has no grater (rende). Add 'Rende' to EQUIPMENT.",
+  "italyan-koftesi": "TR step 1 (IF IT GOES WRONG): \"Ekmek hâlâ ıslaksa daha sık\": the sentence is unfinished and unnatural; a native speaker would say \"Ekmek hâlâ ıslaksa bir kez daha sıkın\" (the EN line says \"squeeze it again\")."
  }
 }
