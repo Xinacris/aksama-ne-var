@@ -73,6 +73,165 @@
    }
   ]
  },
+ "3165b144-2c13-4064-98aa-e26f3f1cc390": {
+  "hash": "1147afe27ec4c4c6",
+  "equipment": [
+   "Geniş karıştırma kasesi",
+   "Oklava",
+   "Keskin bıçak ve kesme tahtası",
+   "Fırın tepsisi ve fırın kağıdı",
+   "Yumurta fırçası",
+   "Küçük kase (çırpılmış yumurta için)",
+   "Plastik sargı"
+  ],
+  "prep": [
+   "Tereyağını küp küp doğra; buzdolabından yeni çıkmış, çok soğuk olsun.",
+   "Soğuk suyu ayrı bir kaseye koy; buz gibi kalsın.",
+   "Patatesi, şalgamı ve soğanı soy.",
+   "Kekiğin yapraklarını saplarından ayır, yıka ve kurula.",
+   "Yumurtayı küçük kasede çatalla çırp."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Unu ve bir tutam tuzu geniş kaseye koy; küp tereyağını ekle.",
+     "Parmak uçlarınla tereyağını una ufalayarak karıştır; avuçlarınla yoğurma, tereyağı erir.",
+     "Karışım galeta unu gibi küçük topaklar olunca dur."
+    ],
+    "cue": "Karışım galeta unu gibi, küçük topaklı ve kuru.",
+    "rescue": "Tereyağı yağlanıp topaklaşırsa kaseyi buzdolabına koy, soğuyunca tekrar ufala."
+   },
+   {
+    "how": [
+     "Soğuk suyu azar azar ekle; her eklemeden sonra kaşıkla karıştır.",
+     "Hamur bir araya gelince elinle hızlıca yoğur; uzun yoğurursan sert olur.",
+     "Plastik sarıp buzdolabına koy ve sayacı başlat."
+    ],
+    "cue": "Hamur yumuşak, ele yapışmayan, pürüzsüz bir top.",
+    "rescue": "Hamur hâlâ dağılıyorsa birkaç damla su daha ekle."
+   },
+   {
+    "how": [
+     "Dana etini yarım santimlik küpler halinde doğra.",
+     "Patatesi ve şalgamı aynı boyda küpler halinde doğra; soğanı çok ince doğra.",
+     "Hepsini kekik yapraklarıyla, tuz ve karabiberle bir kasede karıştır; et parçalarını elinle ayır."
+    ],
+    "cue": "Kekik ve karabiber her parçaya dağılmış, et parçaları birbirinden ayrı."
+   },
+   {
+    "how": [
+     "Hamuru dört eşit parçaya böl; her parçayı avuçlarında yuvarlak bir top yap.",
+     "Tezgâhı hafifçe unla, oklavayla her topu ince bir daireye aç.",
+     "Kenarları düzgün ve yırtıksız olsun; yırtılan yerleri parmağınla birleştir."
+    ],
+    "cue": "Hamur ince, düzgün bir daire; kenarları bozuk değil.",
+    "rescue": "Hamur yapışıyorsa tezgâhı biraz daha unla."
+   },
+   {
+    "how": [
+     "Fırını şimdi 200°C'ye ayarla; pastalar şekillenirken ısınsın.",
+     "Harcı dairenin bir yarısına, kenarlardan boş bir şerit bırakarak yay.",
+     "Kenarı parmakla ıslat, ikiye katla ve küçük kıvrımlarla sıkıca kapat."
+    ],
+    "cue": "Kenar sıkı bir çizgi halinde kapanmış, harç dışarı çıkmamış.",
+    "rescue": "Kenar açılıyorsa biraz su sürüp yeniden kıvır."
+   },
+   {
+    "how": [
+     "Pastaların üstünü ve kenarlarını çırpılmış yumurtayla fırçala.",
+     "Pastaları tepsiye aralarında boşluk kalacak şekilde diz.",
+     "Sayacı 45 dakikaya ayarla ve pişerken fırını açma."
+    ],
+    "rescue": "Üstü hızla koyulaşıyorsa folyoyla gevşekçe ört."
+   },
+   {
+    "how": [
+     "Tepsiyi fırından çıkar, pastaları 10 dakika dinlendir.",
+     "Sıcak ya da ılık servis et; içi çok sıcak olabilir, ilk ısırıkta dikkatli ol."
+    ],
+    "cue": "Pasta elde tutulacak kadar toparlanmış, hamuru dağılmıyor."
+   }
+  ]
+ },
+ "5ba0d2ee-b300-43ff-af48-08d5c01b5f6d": {
+  "hash": "a470bd49f5443d65",
+  "equipment": [
+   "Küçük tencere",
+   "Tahta kaşık",
+   "Küçük kase (yumurta sarısı için)",
+   "Fırının ızgarası ya da tost makinesi",
+   "Fırın tepsisi",
+   "Rende",
+   "Fırın eldiveni"
+  ],
+  "prep": [
+   "Cheddarı iri delikli rendeyle rendele.",
+   "Yumurtayı kır, sadece sarısını küçük kaseye al.",
+   "Domatesleri yıka, kalın dilimler halinde kes.",
+   "Birayı bir ölçü kabına koy, ocağın yanında hazır beklesin."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tereyağını küçük tencerede orta ateşte erit.",
+     "Unu ekleyip tahta kaşıkla sürekli karıştır; sarı, kıvamlı bir macun olsun.",
+     "Sayacı başlat ve bu sürede karıştırmayı bırakma."
+    ],
+    "cue": "Karışım sarı, pürüzsüz bir macun; un kokusu hafif bisküvi gibi.",
+    "rescue": "Tencereye yapışıyorsa ateşi biraz kıs."
+   },
+   {
+    "how": [
+     "Birayı her eklemeden önce kaşıkla iyice karıştır, topak kalmasın.",
+     "Ateşi kısık tut; sos kenarlardan hafifçe kabarcıklansın.",
+     "Sayacı başlat ve sosu karıştırmaya devam et."
+    ],
+    "cue": "Sos ipek gibi pürüzsüz, kaşıktan yavaş yavaş akıyor.",
+    "rescue": "Topak oluşursa ocaktan al, çırparak dağıt; sonra kısık ateşe geri koy."
+   },
+   {
+    "how": [
+     "Ateşi kısık tut; peyniri bir avuç bir avuç ekle.",
+     "Her avuçtan sonra peynirin erimesini bekle, sonra bir sonrakini ekle; tahta kaşıkla geniş hareketlerle karıştır.",
+     "Tadına bak; gerekirse biraz daha tuz ya da karabiber ekle."
+    ],
+    "cue": "Peynir tamamen erimiş, sos koyu sarı ve parlak.",
+    "rescue": "Yağ ayrılırsa ateşi iyice kıs ve bir kaşık su ekleyip karıştır."
+   },
+   {
+    "how": [
+     "Tencereyi ocaktan al, sos biraz soğuyup kıvam alsın.",
+     "Sosun birazını yumurta sarısının üstüne ekleyip karıştır.",
+     "Karışımı tencereye geri döküp pürüzsüz olana kadar karıştır."
+    ],
+    "cue": "Sos kalın ve parlak, kaşıktan yavaş akıyor.",
+    "rescue": "Sarı topaklanırsa sos hâlâ çok sıcaktır; biraz daha soğutup çırp."
+   },
+   {
+    "how": [
+     "Fırının ızgarasını şimdi aç, ızgara ısınsın.",
+     "Ekmek dilimlerini ızgaranın altına ya da tost makinesine tek kat koy.",
+     "Bir yüzü kızarınca ters çevir; kızarmamış yüz üste gelsin."
+    ],
+    "cue": "Bir yüzü altın sarısı, öbür yüzü hâlâ ekmek rengi.",
+    "rescue": "Ekmek hızla yanıyorsa tepsiyi ızgaradan biraz uzaklaştır."
+   },
+   {
+    "how": [
+     "Tepsiyi ızgaranın altına, ısıya yakın bir rafa koy.",
+     "Sosu ekmeklerin açık yüzüne kalın bir tabaka halinde yay; kenarlarına kadar kapat.",
+     "Sayacı başlat ve ızgaranın başından ayrılma."
+    ],
+    "rescue": "Üst kısım çok hızlı kararıyorsa tepsiyi bir raf aşağı indir."
+   },
+   {
+    "how": [
+     "Ekmekleri tabağa al, domates dilimlerini yanına koy.",
+     "Sıcakken servis et; sos soğuyunca katılaşır."
+    ]
+   }
+  ]
+ },
  "aca6c176-94a5-4098-8942-a0282fac8968": {
   "hash": "1bc81ec4a69dd6c0",
   "equipment": [

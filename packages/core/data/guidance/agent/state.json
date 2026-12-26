@@ -7,7 +7,8 @@
   "B003",
   "B004",
   "B006",
-  "B005"
+  "B005",
+  "B007"
  ],
  "failed": {
   "dana-rosto": [
@@ -122,6 +123,22 @@
    [
     "TR step 5: \"Salça, kekik ve tuzu\": INGREDIENTS lists Karabiber (black pepper), but no step uses it. Right: add black pepper with the salt in this step (\"tuzu ve karabiberi\"), EN \"salt and black pepper\"."
    ]
+  ],
+  "creme-br-lee": [
+   [
+    "TR step 7: \"Ramekinlerin üstüne 4 tatlı kaşığı şekerini eşit serp\": the EN line says \"over each custard\", which makes it 4 dessert spoons per ramekin (16 in all), but INGREDIENTS lists 4 dessert spoons for the whole topping, in a thin layer. Say the 4 dessert spoons are shared across all the ramekins (about 1 teaspoon each).",
+    "TR INGREDIENTS: \"Tuz\": salt is listed, but no step or sub-line says when to add it. Say where (for example, with the egg yolks and sugar in step 3) or drop it from the list."
+   ]
+  ],
+  "clafoutis": [
+   [
+    "TR step 5: \"Hamuru kalıbı tutarak kirazların üzerine ince bir sızma halinde dök\": holding the dish while pouring is not a natural instruction, and the batter bowl is never named. It should read like the EN line: \"Hamuru kirazların üzerine ince bir sızma halinde dök.\""
+   ]
+  ],
+  "crepes-suzette": [
+   [
+    "TR step 7: \"Krepi iki kez katlayıp dörde böl\": the crepe is folded into quarters, not cut, and the STEP line says \"dörde katla\". Say \"Krepi iki kez katlayıp dörde katlanmış halde tabağa diz\"."
+   ]
   ]
  },
  "rewriting": [
@@ -144,9 +161,7 @@
   "fish-pie",
   "full-english",
   "clam-chowder",
-  "sticky-toffee-pudding",
-  "fish-and-chips",
-  "coban-turtasi"
+  "sticky-toffee-pudding"
  ],
  "skipped": []
 }
