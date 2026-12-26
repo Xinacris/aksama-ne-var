@@ -1,4 +1,71 @@
 {
+ "08515d16-960a-4522-9869-ef77db680bc7": {
+  "hash": "4aa90bc68ae5f1d2",
+  "equipment": [
+   "Büyük fırın tepsisi",
+   "Alüminyum folyo",
+   "Kase",
+   "Tahta kaşık",
+   "Keskin bıçak"
+  ],
+  "prep": [
+   "Patatesleri soy, kalın dilimler halinde kes.",
+   "Kuru soğanın kabuğunu soy, halka halka doğra.",
+   "Domatesleri yıka, dilimle.",
+   "Sarımsakların kabuğunu soy, ince dilimle."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Fırının rafını orta seviyeye al.",
+     "Fırını şimdi aç; tepsi girene kadar ısınsın."
+    ]
+   },
+   {
+    "how": [
+     "Kuzu kolun iki yüzüne de tuz ve karabiber serp.",
+     "Paprika ve kekiği üstüne serp, ellerinle bastırarak et yüzeyine yay.",
+     "Etin üstüne birkaç derin yarık aç; sarımsak dilimlerini yarıklara tek tek it."
+    ]
+   },
+   {
+    "how": [
+     "Patates, soğan ve domates dilimlerini tepsinin dibine tek kat yay.",
+     "Kuzu kolu bu sebzelerin ortasına koy; sebzeler etin etrafını sarsın."
+    ],
+    "cue": "Sebzeler tepsinin dibinde, et ortada."
+   },
+   {
+    "how": [
+     "{{6}} salçayı, {{5}} zeytinyağını ve {{9}} suyu bir kapta iyice karıştır.",
+     "Sosu tepsinin kenarından dök; etin üstüne dökme.",
+     "Tepsiyi folyoyla sıkıca kapat, fırına ver ve sayacı başlat."
+    ]
+   },
+   {
+    "how": [
+     "Folyoyu dikkatli aç; buhar çıkacağı için yüzünü uzak tut.",
+     "Tepsideki suyu ve sosu kaşıkla al, etin üstüne gezdir.",
+     "Tepsiyi fırına geri koy ve sayacı başlat."
+    ],
+    "cue": "Etin üstü kızarmaya başlamış; sos tepsinin dibinde koyulaşmış."
+   },
+   {
+    "how": [
+     "Üstü altın sarısı olunca tepsiyi fırından çıkar.",
+     "Tepsiyi bir tahtanın üstüne koy, sayacı başlat ve etin dinlenmesini bekle."
+    ],
+    "cue": "Üst kısım altın sarısı; sos parlak ve kıvamlı.",
+    "rescue": "Üst kısım çabuk kararıyorsa folyoyu gevşekçe geri ört."
+   },
+   {
+    "how": [
+     "Eti kemiğinden ayırıp büyük dilimler halinde kes.",
+     "Sebzeleri tepsiden tabaklara al, etle birlikte sıcak sıcak servis et."
+    ]
+   }
+  ]
+ },
  "40321daf-693e-4caa-9df7-3d7d3b0c65c3": {
   "hash": "a4387341f890d53d",
   "equipment": [
@@ -114,6 +181,94 @@
      "Ocağı kapat, kekiği parmaklarının arasında ufalayarak serp.",
      "Tuzu azar azar at, karıştır, tadına bak.",
      "Sıcakken tabaklara al; bulgur pilavı yaptıysan yanına koy."
+    ]
+   }
+  ]
+ },
+ "caedcec2-7c2f-4bb4-85c9-6aa79f0ebfff": {
+  "hash": "3192ff5c8ae84d98",
+  "equipment": [
+   "Derin tencere",
+   "Süzgeç",
+   "Kase",
+   "Tahta kaşık",
+   "Tabak",
+   "Mutfak ipi",
+   "Fırın tepsisi",
+   "Folyo",
+   "Keskin bıçak"
+  ],
+  "prep": [
+   "Kuru soğanın kabuğunu soy, çok ince doğra.",
+   "Kaburgaların etli yüzünün açık olduğunu kontrol et.",
+   "Tereyağını, fıstığı ve kuş üzümünü tezgaha çıkar."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Pirinci süzgecin içinde musluk suyuyla yıka, elinle karıştır.",
+     "Pirinci ılık suyla dolu bir kaseye koy ve sayacı başlat.",
+     "Süre bitince pirinci süzgece alıp suyunu iyice akıt."
+    ],
+    "cue": "Taneler biraz şişmiş ve yumuşamış, suyunu çekmiş."
+   },
+   {
+    "how": [
+     "Tereyağını tencerede orta ateşte eritir.",
+     "Soğanı ekle, tahta kaşıkla ara sıra karıştır.",
+     "Sayacı başlat; soğan yumuşayıp camlaşana kadar kavur."
+    ],
+    "cue": "Soğan yumuşamış, açık sarı; kahverengiye dönmemiş."
+   },
+   {
+    "how": [
+     "Kıymayı tencereye ekle, kaşıkla parçalayarak soğanla karıştır.",
+     "Sayacı başlat ve suyu çekilene kadar ara sıra karıştır."
+    ],
+    "cue": "Kıymanın suyu gitmiş; tencerede kuru ve dağınık kalmış."
+   },
+   {
+    "how": [
+     "Pirinci, fıstığı ve kuş üzümünü ekle.",
+     "Kuru naneyi, kimyonu, pul biberi, tuzu ve karabiberi serp; kaşıkla iyice çevir.",
+     "Sayacı başlat ve karıştırarak kavur."
+    ],
+    "cue": "Fıstıklar hafif kokuyor, pirinç taneleri yağla parlıyor."
+   },
+   {
+    "how": [
+     "Suyu yavaşça tencereye dök ve bir kez karıştır.",
+     "Ocağı kısık ateşe al ve kapağını kapat.",
+     "Pirinç suyunu tamamen çekene kadar ara sıra kontrol et."
+    ],
+    "cue": "Pirinç yumuşamış, tencerenin dibinde su kalmamış."
+   },
+   {
+    "how": [
+     "Harcı tabağa yay, elinle dokunabilecek kadar soğusun.",
+     "Harcı kaburgaların etli yüzüne eşit yay.",
+     "Kaburgayı sıkıca sar ve mutfak ipiyle birkaç yerden bağla."
+    ],
+    "rescue": "Sarma gevşek kalırsa dolma tepsiye dağılır; ipi biraz daha sık bağla."
+   },
+   {
+    "how": [
+     "Fırını şimdi aç; tepsi girene kadar ısınsın.",
+     "Dolmaları tepsiye yan yana diz.",
+     "Tepsiye kalan suyu dök, folyoyla sıkıca kapat ve sayacı başlat."
+    ]
+   },
+   {
+    "how": [
+     "Folyoyu aç ve tepsiyi fırında bırak.",
+     "Sayacı başlat; üstü kızarana kadar bekle."
+    ],
+    "cue": "Dolmaların üstü altın rengi, yüzeyi biraz kurumuş."
+   },
+   {
+    "how": [
+     "Fırın eldiveniyle tepsiyi çıkar; ipleri dikkatlice çöz.",
+     "Dolmaları bıçakla dilimleyip sıcak servis yap."
     ]
    }
   ]

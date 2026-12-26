@@ -127,5 +127,133 @@
     ]
    }
   ]
+ },
+ "a2c0140c-6ebc-472f-87f9-92f5aa33eea2": {
+  "hash": "0d60734329298b87",
+  "equipment": [
+   "Büyük kase",
+   "Pişirme kağıdı",
+   "Fırın tepsisi",
+   "Keskin bıçak",
+   "Tahta kaşık",
+   "Kesme tahtası"
+  ],
+  "prep": [
+   "Soğanın kabuğunu soy.",
+   "Patatesleri soy, kalın dilimler halinde kes.",
+   "Biberlerin sapını ve çekirdeklerini çıkar, yıka.",
+   "Domatesleri yıka, dilimle.",
+   "Sarımsağın kabuğunu soy, ez."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Fırını şimdi aç; tepsi girene kadar ısınsın.",
+     "Rafı tam ortaya ayarla."
+    ]
+   },
+   {
+    "how": [
+     "Kuzu kuşbaşı etini büyük kaseye koy.",
+     "{{6}} zeytinyağını, tuzu, karabiberi, paprikayı, kekiği ve ezdiğin sarımsağı ekle.",
+     "Elinle iyice karıştır; sayacı başlat ve et marine olsun."
+    ],
+    "cue": "Et her tarafından yağlı ve baharatla kaplı; kokusu güçlü."
+   },
+   {
+    "how": [
+     "Patates dilimlerini bir kasede tuz ve biraz yağla karıştır.",
+     "Soğanı halka halka doğra; biberleri şerit şerit kes."
+    ]
+   },
+   {
+    "how": [
+     "Pişirme kağıdını dört parçaya kes; her parça içine koyacağın malzemeyi sarabilecek kadar büyük olsun.",
+     "Her birine bir porsiyon et, patates, soğan, biber ve domates koy.",
+     "Kenarlarını katlayıp kağıdı sıkıca kapat."
+    ],
+    "cue": "Paketler şişkin ve kenarları sımsıkı kapalı."
+   },
+   {
+    "how": [
+     "Paketleri fırın tepsisine yan yana diz.",
+     "Tepsiyi ısınmış fırına koy ve sayacı başlat."
+    ]
+   },
+   {
+    "how": [
+     "Paketleri fırın eldiveniyle dikkatlice aç; buhar yüzüne çıkmasın diye başını uzak tut.",
+     "Açtığın paketleri bir dakika bekletip buharının dağılmasını bekle."
+    ],
+    "cue": "Buhar yavaş yavaş çıkıyor; paketin içindeki et ve patatesler sulu görünüyor."
+   },
+   {
+    "how": [
+     "Kağıt kebaplarını tabaklara koy.",
+     "Sıcak sıcak, paketinden servis et."
+    ]
+   }
+  ]
+ },
+ "e88a2e34-beb0-4623-acbc-29fbd9480a3a": {
+  "hash": "24cb475b35083d2f",
+  "equipment": [
+   "Küçük kase",
+   "Kaşık",
+   "Izgara ya da geniş tava (yaklaşık 28 cm)",
+   "Maşa",
+   "Servis tabağı"
+  ],
+  "prep": [
+   "Sarımsağın kabuğunu soy.",
+   "Limonu dilimle, servis için ayır."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Kaseye {{2}} zeytinyağını dök.",
+     "Ezdiğin sarımsağı yağın içine at.",
+     "Kuru biberiye, kekik ve pul biberi ekle; üstüne bir tutam karabiber serp.",
+     "Kaşıkla karıştır; yağlı, yeşilimsi ve kokulu bir marina olsun."
+    ],
+    "cue": "Marina kokulu ve yağlı; içinde sarımsak parçaları görünüyor."
+   },
+   {
+    "how": [
+     "Pirzolaları tuzla tatlandır; iki yüzüne de serp.",
+     "Marinayı kaşıkla iki yüzüne de sür, kenarlarına da yay.",
+     "Tabağa ya da kaseye koy, buzdolabına kapat ve sayacı başlat."
+    ],
+    "cue": "Pirzolaların yüzeyi marinayla kaplı ve parlak görünüyor.",
+    "rescue": "Marina sıyrılıp döküldüyse eti elinle hafifçe bastır, eksik kalan yere sür."
+   },
+   {
+    "how": [
+     "Izgarayı ya da geniş tavayı yüksek ateşte iyice ısıt.",
+     "Pirzolayı koymadan önce ısının tam yükseldiğinden emin ol."
+    ],
+    "cue": "Tava ya da ızgara çok sıcak; üstüne atılan parça hemen cızırdar."
+   },
+   {
+    "how": [
+     "Pirzolaları sıcak ızgaraya ya da tavaya aralarında boşluk bırakarak diz.",
+     "Bir yüzü pişince maşayla çevir ve öbür yüzünü de pişir.",
+     "Sayacı başlat; pişerken sık sık oynatma."
+    ],
+    "rescue": "Dışı çabuk kararıyorsa ateşi biraz kıs."
+   },
+   {
+    "how": [
+     "Pirzolaları tabağa al.",
+     "Üstünü sıkıca kapatma; kısa süre dinlenip suyunu toparlasın."
+    ]
+   },
+   {
+    "how": [
+     "Limon dilimlerini pirzolaların yanına koy.",
+     "Pirzolaları sıcak sıcak, limonla birlikte servis et."
+    ]
+   }
+  ]
  }
 }
