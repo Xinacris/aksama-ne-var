@@ -1,4 +1,64 @@
 {
+ "13d4183b-886e-4f57-be69-26e8f289a7ca": {
+  "hash": "bac9498400638b80",
+  "equipment": [
+   "Geniş tava (kapaklı)",
+   "Kesme tahtası",
+   "Keskin bıçak",
+   "Kâse (yoğurt için)",
+   "Servis tabağı",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Kabakları yıka, uçlarını kes ve yaklaşık yarım santim kalınlığında yarım ay şeklinde doğra.",
+   "Soğanı soy ve ince doğra.",
+   "Domatesi yıka, küçük küp doğra.",
+   "Sarımsakları soy ve ez.",
+   "Dereotunu yıka ve ince kıy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Geniş tavaya {{2}} zeytinyağını koy, orta ateşte ısıt.",
+     "Soğanı ekle, ara sıra karıştırarak yumuşayana kadar kavur; renk almasın."
+    ],
+    "cue": "Soğan yumuşamış ve saydam görünüyor."
+   },
+   {
+    "how": [
+     "Kabak yarım aylarını tavaya ekle ve karıştır.",
+     "Ocağı kısık ateşe al, sayacı başlat; dibi tutmaması için ara sıra karıştır."
+    ],
+    "cue": "Kabaklar yumuşamış, parlak yeşil rengini kaybetmiş."
+   },
+   {
+    "how": [
+     "Domatesleri ekle, bir tutam tuz ve karabiberi serp; karıştır.",
+     "Kapağı kapat, sayacı başlat ve kısık ateşte pişmeye bırak."
+    ],
+    "cue": "Domatesler suyunu bırakmış, tavada sos gibi bir sıvı oluşmuş.",
+    "rescue": "Tava çok kuruyorsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Kabaklar yumuşayınca tavayı ocaktan al ve kapağını kaldır.",
+     "Tavayı ocağın dışında, oda sıcaklığına gelene kadar beklet."
+    ],
+    "cue": "Buhar kalmamış, tava elde tutulabilecek kadar ılımış."
+   },
+   {
+    "how": [
+     "Yoğurdu kâseye al, ezilmiş sarımsağı ve bir tutam tuzu ekle; pürüzsüz olana kadar karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Kabakları, tavada kalan sosuyla birlikte servis tabağına al.",
+     "Yoğurdu üstüne yay; {{8}} kuru naneyi ve dereotunu serp."
+    ]
+   }
+  ]
+ },
  "18816989-2bff-4840-9087-4375ada33d8f": {
   "hash": "7eafa98a2f747fde",
   "equipment": [
@@ -267,6 +327,67 @@
     ],
     "cue": "Taneler parlak ve yağlı; soğan ve maydanoz tanelerin arasına dağılmış.",
     "rescue": "Tadı sönük gelirse biraz limon suyu ya da tuz ekleyip tekrar tadına bak."
+   }
+  ]
+ },
+ "80de3ea4-f5c4-4af7-9542-31cac9d40a3b": {
+  "hash": "8efa6dc610eb4652",
+  "equipment": [
+   "Kesme tahtası",
+   "Keskin bıçak",
+   "Geniş tava (kapaklı)",
+   "Kâse (yoğurt için)",
+   "Küçük tava",
+   "Servis tabağı",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Ispanağı iyice yıka, sapları ayır.",
+   "Soğanı soy ve ince doğra.",
+   "Sarımsağı soy ve ez."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Ispanakları tahtada kabaca doğra.",
+     "Yapraklarda kalan su damlalarını silme; pişerken onları o suyla yumuşatacaksın."
+    ]
+   },
+   {
+    "how": [
+     "Tavaya {{2}} zeytinyağını koy, orta ateşte ısıt.",
+     "Soğanı ekle, sayacı başlat ve ara sıra karıştır; renk almasın."
+    ],
+    "cue": "Soğan yumuşamış, saydamlaşmış ama rengi değişmemiş."
+   },
+   {
+    "how": [
+     "Ispanakları tavaya ekle, bir kez karıştır ve kapağını kapat.",
+     "Ateşi kısık tut ve sayacı başlat."
+    ],
+    "cue": "Yapraklar solmuş, tavada su birikmeye başlamış.",
+    "rescue": "Dibi tutuyorsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Kapağı kaldır, ateşi orta yap; suyu uçana kadar sık sık karıştır.",
+     "Su uçunca bir tutam tuz ekle ve tadına bak."
+    ],
+    "cue": "Tavanın dibinde sıvı kalmamış, ispanak koyu ve kıvamlı.",
+    "rescue": "Dip tutarsa ateşi biraz kıs ve karıştırmayı sıklaştır."
+   },
+   {
+    "how": [
+     "Yoğurdu kâseye al, ezilmiş sarımsağı ve bir tutam tuzu ekle; pürüzsüz olana kadar karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Ispanağı servis tabağına al; yoğurdu yanına ya da üstüne kaşıkla koy.",
+     "Küçük tavada {{7}} tereyağını kısık ateşte erit; {{6}} kuru naneyi ve {{8}} pul biberi ekle.",
+     "Nane kokusu çıkınca ateşten al ve sıcak yağı ispanağın üstüne gezdir."
+    ],
+    "cue": "Yağ kırmızı renk almış, nane kokusu yayılmış."
    }
   ]
  },

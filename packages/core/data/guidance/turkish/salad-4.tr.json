@@ -116,6 +116,71 @@
    }
   ]
  },
+ "127fc06c-da4e-44b3-8987-5d95ff0611b8": {
+  "hash": "d2c261f6c9e5992a",
+  "equipment": [
+   "Kesme tahtası",
+   "Keskin bıçak",
+   "Blender",
+   "Kâse",
+   "Geniş tava",
+   "Küçük kap (sos için)",
+   "Kağıt havlu",
+   "Kaşık"
+  ],
+  "prep": [
+   "Kabakları yıka, boyuna ince dilimle.",
+   "Cevizi iri kır.",
+   "Bayat ekmeğin kabuklarını al.",
+   "Sarımsakları soy.",
+   "Maydanozu yıka, ince kıy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Kabak dilimlerini kağıt havluya tek kat diz; üstlerine bir tutam tuz serp.",
+     "Sayacı başlat ve kabakların suyunu süzmesini bekle."
+    ],
+    "cue": "Kağıt havlunun altı ıslanmış, kabak dilimleri yumuşamış."
+   },
+   {
+    "how": [
+     "Ekmek dilimlerini kaseye koy, üstüne su dökerek sayacı başlat.",
+     "Süre dolunca ekmeği avuçlarında iyice sık; su damlamayana kadar sık, sonra küçük parçalara ayır."
+    ],
+    "cue": "Sıkılan ekmek yumuşak bir topak, artık su damlamıyor."
+   },
+   {
+    "how": [
+     "Ceviz, sarımsak, ekmek ve üzüm sirkesini blender kabına koy; zeytinyağının yarısını da ekle.",
+     "Kapağı kapat, kısa aralıklarla çalıştır; tamamen pürüzsüz olmasın, hafif tane tane kalsın."
+    ],
+    "cue": "Karışım koyu ve pürüzlü, kaşıkla alınca tane tane kalıyor."
+   },
+   {
+    "how": [
+     "Blenderi durdur, süzme yoğurdu ekle ve kaşıkla iyice karıştır.",
+     "Tuzu azar azar ekle, tadına bak; sosu küçük kaba boşalt ve buzdolabına kaldır."
+    ],
+    "cue": "Sos açık renkli, kaşıktan yavaş akıyor."
+   },
+   {
+    "how": [
+     "Geniş tavaya {{7}} sıvı yağı koy, orta-yüksek ateşte ısıt.",
+     "Kabakları iki partide tek kat dizip çevir; altın sarısı olunca kağıt havluya al, sonra kalanı yap."
+    ],
+    "cue": "Dilimler iki yüzünde altın sarısı ve çıtır.",
+    "rescue": "Tavayı doldurursan kabak buharda pişip solar; partileri ayır."
+   },
+   {
+    "how": [
+     "Sosu geniş servis tabağına kaşığın arkasıyla yay.",
+     "Kızarmış kabakları sıra sıra diz; üstüne {{10}} pul biberi ve maydanozu serp."
+    ],
+    "cue": "Sos tabağa yayılmış, kabaklar düzgün sıralarda."
+   }
+  ]
+ },
  "1a0ed151-c4b3-45a0-86d5-7c18fe2534f6": {
   "hash": "53360dfa90357116",
   "equipment": [
@@ -456,6 +521,135 @@
      "Karidesleri ve kalan limon suyunu üstüne koy.",
      "Tahta kaşıklarla nazikçe karıştır, avokado ezilmesin; hemen servis et."
     ]
+   }
+  ]
+ },
+ "910fcdb1-7980-4ab8-8a38-cf16c9fd9ac4": {
+  "hash": "67d9d1f39be75fcf",
+  "equipment": [
+   "Izgara tavası (kenarları çizgili)",
+   "Kesme tahtası",
+   "Keskin bıçak",
+   "Kâse (yoğurt için)",
+   "Tahta kaşık",
+   "Küçük tava",
+   "Geniş servis tabağı",
+   "Kağıt havlu"
+  ],
+  "prep": [
+   "Kabakların uçlarını kes ve yıka.",
+   "Sarımsakları soy.",
+   "Dereotunu yıka ve ince kıy.",
+   "Limonu ikiye kes, suyunu sıkıp bir kenara ayır."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Kabakları boyuna, yarım santim kalınlıkta dilimle.",
+     "Dilimleri bir tabağa diz, bir tutam tuz serp ve sayacı başlat."
+    ],
+    "cue": "Dilimlerin üstünde su terlemeye başlar, kenarları biraz yumuşar."
+   },
+   {
+    "how": [
+     "Izgara tavasını yüksek ateşte iyice ısıt.",
+     "Dilimleri kağıt havluyla hafifçe kurula; ıslak dilim buharda pişer, çizgi yapmaz.",
+     "Dilimleri tek kat diz, çizgi izleri oluşunca çevir ve öbür yüzünü de aynı şekilde pişir."
+    ],
+    "cue": "Dilimler yumuşamış, her iki yüzünde koyu çizgiler var."
+   },
+   {
+    "how": [
+     "Süzme yoğurdu kaseye koy.",
+     "Sarımsağı bıçağın yassı yüzüyle ezip yoğurda ekle; yağın yarısını ve bir tutam tuzu da at, pürüzsüz olana kadar karıştır."
+    ],
+    "cue": "Yoğurt pürüzsüz, topak yok ve sarımsak kokuyor."
+   },
+   {
+    "how": [
+     "Yoğurdu geniş tabağın ortasına kaşığın arkasıyla yay; kenarlara doğru ince bir tabaka olsun.",
+     "Izgara dilimleri yoğurdun üstüne üst üste binmeden diz; biraz ılımasını bekle."
+    ]
+   },
+   {
+    "how": [
+     "Kalan zeytinyağını küçük bir tavada kısık ateşte ısıt; {{5}} kuru naneyi ve {{6}} pul biberi ekle.",
+     "Nane kokusu çıkınca ateşten al ve yağı kabakların üstüne kaşıkla gezdir."
+    ],
+    "cue": "Yağ nane ve biber kokuyor, pul biber yağa kırmızı bir renk veriyor.",
+    "rescue": "Pul biber kararırsa yağ acılaşır; ateşi hemen kapat."
+   },
+   {
+    "how": [
+     "Dereotunu üstüne serp, limon suyunu kaşıkla gezdir.",
+     "Son olarak karabiberi taze öğüterek üstüne serp ve hemen servis et."
+    ]
+   }
+  ]
+ },
+ "adeea0ad-7a29-4295-8cd8-2c732acb53c8": {
+  "hash": "441950165767ae82",
+  "equipment": [
+   "Kesme tahtası",
+   "Keskin bıçak",
+   "Süzgeç",
+   "Geniş servis kasesi",
+   "Küçük kâse ya da havan"
+  ],
+  "prep": [
+   "Domatesleri, yeşil biberi ve acı biberi yıka.",
+   "Kırmızı soğanı ve sarımsağı soy.",
+   "Maydanozu yıka, yapraklarını ince kıy.",
+   "Limonu sıkıp suyunu bir kenara ayır."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Domatesleri ikiye kes, her yarıyı dilimle, sonra fındık büyüklüğünde küpler halinde doğra.",
+     "Küpleri süzgece koy ve sayacı başlat; suyu alttaki kaba aksın."
+    ],
+    "cue": "Süzgecin altına artık su damlamıyor."
+   },
+   {
+    "how": [
+     "Biberleri boyuna ikiye kes, iç zarlarını ve çekirdeklerini bıçağın ucuyla kazı.",
+     "Yarımları ince şeritlere kes, sonra şeritleri çevirip küçük parçalara ayır."
+    ],
+    "rescue": "Çekirdek kalırsa salatada sert parçalar olur; gördüklerini ayıkla."
+   },
+   {
+    "how": [
+     "Soğanı ikiye kes, her yarıyı ince yarım halkalar halinde doğra.",
+     "Soğanı küçük bir kaseye al, bir tutam tuz ekle ve elinle sık; suyu çıksın."
+    ],
+    "cue": "Soğan yumuşar, kasenin dibinde kendi suyu birikir."
+   },
+   {
+    "how": [
+     "Sarımsağı bıçağın yassı yüzüyle bir tutam tuzla birlikte ezip macun gibi yap.",
+     "Sarımsak macununu soğanın olduğu kaseye ekle ve karıştır."
+    ],
+    "rescue": "Parça parça kalırsa büyükleri salatada sert durur; biraz daha ez."
+   },
+   {
+    "how": [
+     "Süzgeçteki domatesleri, tahtadaki biberleri ve soğan karışımını geniş servis kasesine boşalt.",
+     "Maydanozu üstüne serp ve kaşıkla nazikçe bir kez karıştır."
+    ]
+   },
+   {
+    "how": [
+     "{{6}} nar ekşisini ekle, sonra {{7}} zeytinyağını ve limon suyunu dök.",
+     "{{9}} pul biberi serp ve kaşıkla dipten yukarı doğru karıştır."
+    ],
+    "cue": "Her parça koyu kırmızı bir sosa bulanmış görünür."
+   },
+   {
+    "how": [
+     "Kaseyi buzdolabına koy ve sayacı başlat.",
+     "Süre dolunca bir kez karıştırıp servis et; sos dibinde kalmasın."
+    ],
+    "cue": "Domatesler sosu çekmiş, salata biraz kıvamlanmış görünüyor."
    }
   ]
  },

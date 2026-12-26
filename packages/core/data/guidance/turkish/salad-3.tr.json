@@ -60,6 +60,68 @@
    }
   ]
  },
+ "0c919ce2-3780-43fc-b46f-2fe91015f2a6": {
+  "hash": "b11ffbef44557773",
+  "equipment": [
+   "Kesme tahtası",
+   "Keskin bıçak",
+   "Geniş tava",
+   "Küçük tava",
+   "İki kâse (biri su, biri yoğurt için)",
+   "Temiz bez",
+   "Geniş servis tabağı",
+   "Kağıt havlu",
+   "Kaşık"
+  ],
+  "prep": [
+   "Patlıcanları yıka, uçlarını kes ve boyuna 1 santim kalınlığında dilimle.",
+   "Sarımsakları soy ve bıçağın yassı yüzüyle ez.",
+   "Dereotunu yıka ve ince kıy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Kâseye su koy, bir tutam tuz at; patlıcan dilimlerini ekle ve elinle suya bastır.",
+     "Sayacı başlat; süre dolunca dilimleri süz ve temiz bezle her iki yüzünü kurula."
+    ],
+    "cue": "Dilimler suyu bırakmış, biraz yumuşamış görünüyor."
+   },
+   {
+    "how": [
+     "Yoğurdu diğer kâseye al; ezilmiş sarımsağı ve bir tutam tuzu ekle.",
+     "Pürüzsüz olana kadar kaşıkla karıştır; kenara koy."
+    ]
+   },
+   {
+    "how": [
+     "Geniş tavaya {{1}} sıvı yağı koy, orta ateşte ısıt.",
+     "Dilimleri partiler halinde tek kat olacak şekilde tavaya diz; altları kızarınca çevir ve öbür yüzünü de kızart.",
+     "Bitince kağıt havluya al."
+    ],
+    "rescue": "Yağ kızmadan koyarsan patlıcan yağı emer; yağ ısınınca koy."
+   },
+   {
+    "how": [
+     "Küçük tavada {{5}} tereyağını kısık ateşte erit.",
+     "Erimiş tereyağına {{6}} biber salçasını ve {{7}} pul biberi ekle; karıştır, sayacı başlat ve salça yanmasın."
+    ],
+    "cue": "Yağ parlak kırmızı olur, biber kokusu gelir.",
+    "rescue": "Salça kararırsa acılaşır; ateşi kıs ve hemen karıştır."
+   },
+   {
+    "how": [
+     "Sarımsaklı yoğurdu geniş servis tabağına kaşığın arkasıyla yay.",
+     "Kızarmış patlıcanları yoğurdun üstüne üst üste binmeden diz."
+    ]
+   },
+   {
+    "how": [
+     "Tereyağlı biber sosunu kaşıkla patlıcanların üstüne, dilimlerin arasına süzülecek şekilde gezdir.",
+     "Dereotunu serp ve sıcak ya da ılık servis et."
+    ]
+   }
+  ]
+ },
  "2644953c-3226-4e91-9ac1-dda94794a455": {
   "hash": "0bdc1687a406660b",
   "equipment": [

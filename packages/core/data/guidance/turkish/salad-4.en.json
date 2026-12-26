@@ -116,6 +116,71 @@
    }
   ]
  },
+ "127fc06c-da4e-44b3-8987-5d95ff0611b8": {
+  "hash": "d2c261f6c9e5992a",
+  "equipment": [
+   "Chopping board",
+   "Sharp knife",
+   "Blender",
+   "Bowl",
+   "Wide frying pan",
+   "Small container (for the sauce)",
+   "Kitchen paper",
+   "Spoon"
+  ],
+  "prep": [
+   "Wash the courgettes and slice them thinly lengthways.",
+   "Roughly chop the walnuts.",
+   "Cut the crusts off the stale bread.",
+   "Peel the garlic.",
+   "Wash the parsley and chop it finely."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Lay the courgette slices on kitchen paper in one layer and sprinkle a pinch of salt over them.",
+     "Start the timer and leave them to drain."
+    ],
+    "cue": "The kitchen paper underneath is damp and the slices look limp."
+   },
+   {
+    "how": [
+     "Put the bread slices in a bowl, pour water over them and start the timer.",
+     "When the time is up, squeeze the bread hard in your hands until no more water drips out, then break it into small pieces."
+    ],
+    "cue": "The squeezed bread is a soft lump and no water drips from it."
+   },
+   {
+    "how": [
+     "Put the walnuts, garlic, bread, grape vinegar and half the olive oil into the blender jar.",
+     "Blend in short bursts; it should stay coarse and slightly grainy, not smooth."
+    ],
+    "cue": "It looks thick and grainy, like a coarse paste."
+   },
+   {
+    "how": [
+     "Stop the blender, add the yoghurt and stir well with a spoon.",
+     "Add a pinch of salt, taste and adjust, then pour the sauce into a small container and put it in the fridge."
+    ],
+    "cue": "The sauce is pale and runs slowly off the spoon."
+   },
+   {
+    "how": [
+     "Put {{7}} of vegetable oil into the wide pan and heat it over medium-high heat.",
+     "Fry the courgette in two batches in one layer; turn each slice when it is golden, then lift it onto kitchen paper and do the rest."
+    ],
+    "cue": "The slices are golden on both sides and crisp.",
+    "rescue": "If you crowd the pan, the courgette steams and goes limp; keep the slices apart."
+   },
+   {
+    "how": [
+     "Spread the sauce over the wide serving plate with the back of a spoon.",
+     "Lay the fried courgette in neat rows on top, then scatter over {{10}} of chilli flakes and the parsley."
+    ],
+    "cue": "The sauce covers the plate and the courgettes sit in neat rows."
+   }
+  ]
+ },
  "1a0ed151-c4b3-45a0-86d5-7c18fe2534f6": {
   "hash": "53360dfa90357116",
   "equipment": [
@@ -456,6 +521,135 @@
      "Add the prawns and the rest of the lemon juice.",
      "Toss gently with two wooden spoons so the avocado doesn't get squashed, then serve at once."
     ]
+   }
+  ]
+ },
+ "910fcdb1-7980-4ab8-8a38-cf16c9fd9ac4": {
+  "hash": "67d9d1f39be75fcf",
+  "equipment": [
+   "Griddle pan (ridged)",
+   "Chopping board",
+   "Sharp knife",
+   "Bowl (for the yoghurt)",
+   "Wooden spoon",
+   "Small frying pan",
+   "Wide serving plate",
+   "Kitchen paper"
+  ],
+  "prep": [
+   "Cut off the ends of the courgettes and wash them.",
+   "Peel the garlic.",
+   "Wash the dill and chop it finely.",
+   "Halve the lemon, squeeze out the juice and keep it aside."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Slice the courgettes lengthways, about half a centimetre thick.",
+     "Lay the slices on a plate, sprinkle with a pinch of salt and start the timer."
+    ],
+    "cue": "Water beads on the slices and their edges look softer."
+   },
+   {
+    "how": [
+     "Heat the griddle pan over high heat until it is very hot.",
+     "Pat the slices dry with kitchen paper; wet slices steam instead of charring.",
+     "Lay them in one layer, and when they have char lines, turn them and do the other side too."
+    ],
+    "cue": "The slices are soft and have dark lines on both sides."
+   },
+   {
+    "how": [
+     "Put the strained yoghurt in the bowl.",
+     "Crush the garlic with the flat of the knife, then add it to the yoghurt with half the olive oil and a pinch of salt. Stir until smooth."
+    ],
+    "cue": "The yoghurt is smooth with no lumps and smells of garlic."
+   },
+   {
+    "how": [
+     "Spread the yoghurt over the wide plate with the back of a spoon, in a thin layer that reaches the edges.",
+     "Lay the grilled courgette slices on top without piling them up, then leave the plate to cool slightly."
+    ]
+   },
+   {
+    "how": [
+     "Warm the remaining olive oil in a small pan over low heat, then add {{5}} of dried mint and {{6}} of chilli flakes.",
+     "When the mint smells strong, take the pan off the heat and spoon the warm oil over the courgette."
+    ],
+    "cue": "The oil smells of mint and chilli, and the chilli has coloured it red.",
+    "rescue": "If the chilli turns dark, take the pan off the heat at once."
+   },
+   {
+    "how": [
+     "Scatter the dill over the top and drizzle the lemon juice with a spoon.",
+     "Grind black pepper over it last, and serve at once."
+    ]
+   }
+  ]
+ },
+ "adeea0ad-7a29-4295-8cd8-2c732acb53c8": {
+  "hash": "441950165767ae82",
+  "equipment": [
+   "Chopping board",
+   "Sharp knife",
+   "Sieve",
+   "Wide serving bowl",
+   "Small bowl or mortar"
+  ],
+  "prep": [
+   "Wash the tomatoes, the green pepper and the hot pepper.",
+   "Peel the red onion and the garlic.",
+   "Wash the parsley and chop the leaves finely.",
+   "Squeeze the lemon and keep the juice aside."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Halve the tomatoes, slice each half, then cut them into small cubes about the size of a hazelnut.",
+     "Put the cubes in the sieve and start the timer so the juice drips out below."
+    ],
+    "cue": "No more juice drips from the sieve."
+   },
+   {
+    "how": [
+     "Cut the peppers in half lengthways and scrape out the seeds and white membranes with the tip of a knife.",
+     "Cut the halves into thin strips, then turn them and chop into small pieces."
+    ],
+    "rescue": "Leftover seeds stay hard in the salad; pick out any you see."
+   },
+   {
+    "how": [
+     "Halve the onion and cut each half into thin half-moons.",
+     "Put the onion in a small bowl, add a pinch of salt and squeeze it with your hands until it softens and gives up its juice."
+    ],
+    "cue": "The onion goes soft and some liquid gathers in the bowl."
+   },
+   {
+    "how": [
+     "Crush the garlic to a paste with the flat of the knife and a pinch of salt.",
+     "Stir the paste into the onion in the small bowl."
+    ],
+    "rescue": "If there are still lumps, crush them again; big pieces stay hard in the salad."
+   },
+   {
+    "how": [
+     "Tip the drained tomatoes, the chopped peppers and the onion mixture into the wide serving bowl.",
+     "Scatter the chopped parsley over the top and stir once gently with a spoon."
+    ]
+   },
+   {
+    "how": [
+     "Add {{6}} of pomegranate molasses, then pour in {{7}} of olive oil and the lemon juice.",
+     "Sprinkle over {{9}} of chilli flakes and stir from the bottom up with a spoon."
+    ],
+    "cue": "Every piece looks coated in the same dark red sauce."
+   },
+   {
+    "how": [
+     "Put the bowl in the fridge and start the timer.",
+     "When the time is up, stir once from the bottom and serve it straight away, with the sauce mixed in."
+    ],
+    "cue": "The tomatoes have soaked up some of the sauce and the salad looks thicker."
    }
   ]
  },

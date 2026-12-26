@@ -48,6 +48,72 @@
    }
   ]
  },
+ "1336b812-e023-46f7-b687-fb04fea15a73": {
+  "hash": "ebc7f4e8d2519274",
+  "equipment": [
+   "Geniş tencere (kapaklı)",
+   "Süzgeç",
+   "Kesme tahtası",
+   "Keskin bıçak",
+   "İki kâse (biri kabuk, biri yoğurt için)",
+   "Servis tabağı",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Soğanı soy ve ince doğra.",
+   "Sarımsağı soy ve ez.",
+   "Dereotunu yıka ve ince kıy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Bakla kabuklarını açıp tanelerini çıkar; kabukları bir kenara at.",
+     "Taneleri süzgeçte bol soğuk suyla yıka."
+    ]
+   },
+   {
+    "how": [
+     "Geniş tencereye {{2}} zeytinyağını koy, orta ateşte ısıt.",
+     "Soğanı ekle, sayacı başlat ve tahta kaşıkla ara sıra karıştır; renk almasın."
+    ],
+    "cue": "Soğan yumuşamış, saydam ve açık renkli."
+   },
+   {
+    "how": [
+     "Baklaları tencereye ekle ve soğanla iyice karıştır.",
+     "Sayacı başlat; ara sıra karıştırarak kavur."
+    ],
+    "cue": "Baklalar parlak yeşil, soğanla karışmış."
+   },
+   {
+    "how": [
+     "{{3}} suyu ve bir tutam tuzu ekle; karıştır.",
+     "Kapağı kapat, ateşi kıs ve sayacı başlat."
+    ],
+    "cue": "Su hafifçe kabarıyor, baklalar yumuşamaya başlamış.",
+    "rescue": "Su çabuk çekiliyorsa azar azar sıcak su ekle."
+   },
+   {
+    "how": [
+     "Baklaların suyu neredeyse bittiğinde ocağı kapat.",
+     "Tencereyi ocaktan alıp oda sıcaklığına gelmesini bekle."
+    ],
+    "cue": "Tencerede çok az sıvı kalmış, baklalar yumuşak ve kıvamlı."
+   },
+   {
+    "how": [
+     "Yoğurdu kâseye al, ezilmiş sarımsağı ve bir tutam tuzu ekle; pürüzsüz olana kadar karıştır."
+    ],
+    "cue": "Yoğurt pürüzsüz, sarımsak kokuyor."
+   },
+   {
+    "how": [
+     "Baklaları servis tabağına al; tencerede kalan sıvıyı da üstüne dök.",
+     "Yoğurdu yanına koy ve üstüne dereotu serp."
+    ]
+   }
+  ]
+ },
  "25cf4398-2020-46d0-ac01-89a45f067928": {
   "hash": "1e1afd3b6d210737",
   "equipment": [
@@ -605,6 +671,133 @@
      "Soğuk olarak servis et."
     ],
     "cue": "Üstü sumakla kırmızımsı, yüzeyi parlak."
+   }
+  ]
+ },
+ "ce838967-da1c-4a3a-994d-65c80d7d06ec": {
+  "hash": "a2f204c36018aac7",
+  "equipment": [
+   "Büyük tencere",
+   "Süzgeç",
+   "İki kâse (soğuk su için)",
+   "Büyük salata kasesi",
+   "Çatal ya da küçük çırpıcı",
+   "Kesme tahtası",
+   "Keskin bıçak"
+  ],
+  "prep": [
+   "Fasulyelerin uçlarını al, her birini 4 parçaya böl.",
+   "Kırmızı soğanı soy, ince halkalar halinde doğra.",
+   "Sarımsağı soy ve ez.",
+   "Limonu sıkıp suyunu bir kenara ayır.",
+   "Dereotunu yıka ve ince kıy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tencerede suyu kaynat, bir tutam tuz at ve fasulyeleri ekle.",
+     "Sayacı başlat; süre dolunca süzgece dök, hemen bir kâse soğuk suya al."
+    ],
+    "cue": "Fasulyeler parlak yeşil ve gevrek, çatal ancak hafifçe giriyor."
+   },
+   {
+    "how": [
+     "Soğan halkalarını ikinci kâseye koy, soğuk su ekle ve sayacı başlat.",
+     "Süre dolunca süzgece dök ve suyunu iyice süz."
+    ],
+    "cue": "Soğan halkaları soluklaşmış ve gevrek görünüyor."
+   },
+   {
+    "how": [
+     "Sarımsağı büyük salata kasesine al; {{3}} limon suyunu ve {{4}} zeytinyağını ekle.",
+     "Bir tutam tuz ve karabiber ekle; çatalla hızlıca çırp, sos bulanık ve kremsi olsun."
+    ],
+    "cue": "Sos bulanık ve kremsi, çataldan yavaş akıyor."
+   },
+   {
+    "how": [
+     "Fasulyeleri süzgeçte iyice salla; suyunu tamamen at.",
+     "Fasulyeleri salata kasesine ekle, sosun her yerine bulaşana kadar karıştır."
+    ],
+    "cue": "Her fasulye parçası sosla kaplı, parlıyor."
+   },
+   {
+    "how": [
+     "Soğan halkalarını salataya ekle, karıştır ve sayacı başlat.",
+     "Süre dolunca dereotunu üstüne serp ve hemen servis et."
+    ],
+    "cue": "Soğan halkaları sosun içine dağılmış, salata oturmuş."
+   }
+  ]
+ },
+ "d0837c05-be14-4963-922e-b67d91de39e3": {
+  "hash": "ebf3537cf2697378",
+  "equipment": [
+   "Büyük tencere",
+   "Süzgeç",
+   "Kesme tahtası",
+   "Keskin bıçak",
+   "Tava",
+   "Küçük tencere",
+   "Kâse",
+   "Tahta kaşık",
+   "Geniş servis tabağı"
+  ],
+  "prep": [
+   "Pazıyı iyice yıka, saplarını yapraklarından ayır.",
+   "Soğanı soy ve ince doğra.",
+   "Sarımsakları soy ve ez."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Saplarını 2 cm'lik parçalar halinde doğra.",
+     "Tencerede suyu kaynat, bir tutam tuz at; sap parçalarını ekleyip sayacı başlat."
+    ],
+    "cue": "Saplar yumuşamış, çatal kolayca batıyor."
+   },
+   {
+    "how": [
+     "Yaprakları suya ekle, sayacı yeniden başlat.",
+     "Süzgeçte iyice süz, avuçlarınla sıkıp suyunu çıkar; sonra tahtada kaba kıy."
+    ],
+    "cue": "Yapraklar koyu yeşil ve yumuşak, sıkınca su bırakıyor."
+   },
+   {
+    "how": [
+     "Yoğurdu kâseye koy, ezilmiş sarımsağı ve bir tutam tuzu ekle.",
+     "Kaşıkla pürüzsüz olana kadar karıştır."
+    ],
+    "cue": "Yoğurt pürüzsüz ve sarımsak kokuyor."
+   },
+   {
+    "how": [
+     "Tavaya {{4}} zeytinyağını koy, orta ateşte ısıt.",
+     "Soğanı ekle, kısık ateşte ara sıra karıştırarak kenarları pembeleşinceye kadar kavur."
+    ],
+    "cue": "Soğan yumuşamış, kenarları hafifçe pembeleşmiş."
+   },
+   {
+    "how": [
+     "Pazıları tavaya ekle ve yağ ile soğana iyice karışana kadar çevir.",
+     "Sayacı başlat; ara sıra karıştır. Süre bitince tadına bak, gerekirse bir tutam tuz ekle."
+    ],
+    "cue": "Pazı yumuşamış, tavada sıvı kalmamış ve yağla parlıyor.",
+    "rescue": "Pazı yapışıyorsa ateşi kıs ve bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Küçük tencerede {{5}} tereyağını kısık ateşte erit.",
+     "{{6}} pul biberi ekle, bir kez karıştır, ocağı kapatıp kenara al."
+    ],
+    "cue": "Yağ kırmızı renk alır, biber kokuyor.",
+    "rescue": "Pul biber kararırsa yağ acılaşır; hemen ocağı kapat."
+   },
+   {
+    "how": [
+     "Pazıyı geniş servis tabağına al, üstüne sarımsaklı yoğurdu yay.",
+     "Pul biberli tereyağını kaşıkla gezdir, {{7}} sumağı serp ve hemen servis et."
+    ]
    }
   ]
  },
