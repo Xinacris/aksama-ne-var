@@ -16,7 +16,8 @@
   "B011",
   "R002",
   "B012",
-  "B013"
+  "B013",
+  "B014"
  ],
  "failed": {
   "dana-rosto": [
@@ -227,6 +228,11 @@
    [
     "TR step 4: \"Garam masala, zerdeçal, kimyon, defne yaprağı ve tuzu ekleyip yoğurdu azar azar katarak karıştır.\": the bullets reverse the order. The first bullet adds 3 yemek kaşığı yoğurt, and only the second adds the spices. The step says the spices go in first, then the yoghurt is added gradually. The bullets should say: add the garam masala, zerdeçal, kimyon, defne yaprağı and tuz first, stir for a few seconds, then add the yoghurt a spoonful at a time, stirring after each."
    ]
+  ],
+  "samosa": [
+   [
+    "TR step 4: \"1 çay kaşığı tuzu\": the INGREDIENTS list says Tuz 1 çay kaşığı for the whole recipe, and Step 1 already salts the dough, so this line adds a second teaspoon and contradicts the ingredient amount. Right: remove the amount from this line (for example \"tuzu ve kişnişi ekle\") and keep the single teaspoon split as the recipe intends, or change the ingredient amount so both lines agree."
+   ]
   ]
  },
  "rewriting": [
@@ -271,6 +277,7 @@
   "clam-chowder"
  ],
  "overruled": {
-  "dolgulu-hindi": "TR step 6: \"Tepsiyi fırına geri koy\": tepsi 5. adımda zaten fırına konmuştu ve adım tepsinin çıkarıldığını söylemiyor; okuyan kişi tepsiyi fırından çıkarıp mı yoksa içeride mi bırakacağını bilemez. Tepsinin fırından çıkarılıp suyunun gezdirilip geri konulduğu açıkça yazılmalı. Aynı sorun EN step 6 satırında da var (\"Put it back in the oven\")."
+  "dolgulu-hindi": "TR step 6: \"Tepsiyi fırına geri koy\": tepsi 5. adımda zaten fırına konmuştu ve adım tepsinin çıkarıldığını söylemiyor; okuyan kişi tepsiyi fırından çıkarıp mı yoksa içeride mi bırakacağını bilemez. Tepsinin fırından çıkarılıp suyunun gezdirilip geri konulduğu açıkça yazılmalı. Aynı sorun EN step 6 satırında da var (\"Put it back in the oven\").",
+  "pakora": "TR step 4: \"Her parça hamura bulansın\": wrong word. \"Bulansın\" means turn cloudy, not get coated. Right: \"Her parça hamura bulaşsın; fazla hamur kaseye damlasın.\""
  }
 }

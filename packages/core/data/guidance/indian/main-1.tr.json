@@ -807,6 +807,86 @@
    }
   ]
  },
+ "cd6cb9b6-bbb9-4c0a-8aab-71ac06fe54e4": {
+  "hash": "cc9fc4091c5058e5",
+  "equipment": [
+   "Büyük tencere (ıspanak için)",
+   "Geniş tencere, kapaklı",
+   "Blender",
+   "Süzgeç",
+   "Kâse (soğuk su için)",
+   "Tahta kaşık",
+   "Bıçak ve kesme tahtası",
+   "Rende"
+  ],
+  "prep": [
+   "Ispanakların sapını ayır, iyice yıka.",
+   "Soğanı soy ve ince doğra.",
+   "Sarımsağı soy ve ez; zencefilin kabuğunu soy ve rendele.",
+   "Domatesi yıka, ikiye kes ve küp küp doğra: kenarı yaklaşık 1 cm.",
+   "Tavuğu kuşbaşı doğra: 2-3 cm'lik parçalar olsun.",
+   "Baharatları ve yoğurdu ölç, tezgâhta sıraya diz."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Büyük tencerede suyu kaynat; ıspanakları ekle ve sayacı 3 dakikaya kur.",
+     "Süzüp soğuk suda beklet ve soğut.",
+     "Ispanağı blendere alıp pürüzsüz bir püre olana kadar çalıştır."
+    ],
+    "cue": "Ispanak parlak yeşil ve yumuşak; sert sap parçası kalmıyor."
+   },
+   {
+    "how": [
+     "Geniş tencereyi orta-yüksek ateşe koy, {{12}} yağı ekle ve ısınmasını bekle.",
+     "Tavuk küplerini tek kat yay; bir yüzü renk alana kadar dokunma, sonra çevirip kavur ve bir tabağa al."
+    ],
+    "cue": "Tavuğun dış yüzü açık kahverengi; tencerede kızarma sesi var."
+   },
+   {
+    "how": [
+     "{{6}} kimyon tohumunu yağa ekle ve kokusu çıkana kadar bekle.",
+     "Soğanı ekle, ara sıra karıştırarak sayacı 8 dakikaya kur ve kavur."
+    ],
+    "cue": "Soğanlar yumuşar ve altın sarısı olur; kimyon kokusu tencereye yayılır.",
+    "rescue": "Soğan kararmaya başlarsa bir kaşık su ekle ve dibini tahta kaşıkla sıyır."
+   },
+   {
+    "how": [
+     "Sarımsak ve zencefili ekle; sayacı 1 dakikaya kur ve kavur.",
+     "Sayaç bitince domatesi ve baharatları ekle: {{7}} garam masala, {{8}} kişniş tozu, {{9}} zerdeçal."
+    ],
+    "cue": "Domates yumuşar, karışım koyu kırmızımsı bir macun gibi olur."
+   },
+   {
+    "how": [
+     "Tavuğu ve birikmiş suyunu tencereye geri koy.",
+     "{{10}} yoğurdu ekle; kısık ateşte karıştırarak sayacı 5 dakikaya kur ve kavur."
+    ],
+    "cue": "Yoğurt sosla karışmış, kremsi bir kıvam aldı; ayrışmıyor.",
+    "rescue": "Yoğurt ayrılırsa ateşi çok kıs ve sürekli karıştır."
+   },
+   {
+    "how": [
+     "Ispanak püresini ve {{11}} tavuk suyunu ekle; iyice karıştır.",
+     "Kapağını kapat, kısık ateşte sayacı 15 dakikaya kur ve pişir."
+    ],
+    "rescue": "Sos tencerenin dibine yapışıyorsa ateşi biraz daha kıs ve kaşıkla sıyır."
+   },
+   {
+    "how": [
+     "Tuzu azar azar ekle, her seferinde tadına bak.",
+     "Sos çok koyu gelirse biraz tavuk suyu ekle."
+    ]
+   },
+   {
+    "how": [
+     "Sıcak sıcak kaselere al.",
+     "Yanına pilav ya da naan koy."
+    ]
+   }
+  ]
+ },
  "dd5f1b73-0464-46ad-b35a-b00b6ccd935f": {
   "hash": "c03220e8cf438984",
   "equipment": [
@@ -875,6 +955,74 @@
     "how": [
      "Kişnişi üstüne serp.",
      "Pilav ya da naanla hemen servis et."
+    ]
+   }
+  ]
+ },
+ "e073f7ab-ddcf-4965-9df8-43507d05776d": {
+  "hash": "79456cda07ffd00e",
+  "equipment": [
+   "Geniş kap",
+   "Metal şişler",
+   "Izgara tavası",
+   "Rende",
+   "Bıçak ve kesme tahtası",
+   "Temiz bez",
+   "Kaşık"
+  ],
+  "prep": [
+   "Soğanı soy.",
+   "Sarımsakların kabuğunu soy ve ez.",
+   "Zencefilin kabuğunu soy ve rendele.",
+   "Kişnişin kalın sapını at, yapraklarını ince kıy.",
+   "Acı biberin sapını kes, ikiye bölüp çekirdeklerini çıkar, sonra ince kıy.",
+   "Limonu ikiye, sonra her yarısını üç dilime kes.",
+   "Pideleri kuru tavada hafifçe ısıt; temiz bir bezle sarıp sıcak tut.",
+   "{{9}} yağı şişlerin üzerine sür."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Soğanı ince rendenin ince tarafında rendele.",
+     "Rendelenmiş soğanı avuçlarında sık; suyunu lavaboya dök."
+    ],
+    "cue": "Sıkınca kalan lapa nemli ama artık damlamıyor."
+   },
+   {
+    "how": [
+     "{{0}} kıymayı geniş kaba koy.",
+     "Soğanı, sarımsağı, zencefili, kişnişi ve biberi ekle; {{6}} garam masalayı, {{7}} kimyonu, {{8}} galeta ununu ve tuzu da ekle.",
+     "Elinle sıkıp katlayarak 5 dakika yoğur; her yer aynı renk olsun."
+    ],
+    "cue": "Karışım tek bir yapışkan kitle olur ve elinden kolay ayrılmaz.",
+    "rescue": "Karışım dağılıyorsa soğanın suyunu iyice sıktığından emin ol, sonra biraz daha yoğur."
+   },
+   {
+    "how": [
+     "Kaseyi kapatıp buzdolabına koy.",
+     "Sayacı 30 dakikaya kur; soğuyunca karışım şekil vermek kolaylaşır."
+    ],
+    "cue": "Karışım soğuk ve sıkı; parça koparıp baskılayınca dağılmıyor."
+   },
+   {
+    "how": [
+     "Ellerini suya batır ve ıslat; kıyma parmaklarına yapışmasın.",
+     "Bir parça kıymayı şişin üzerine sar, ellerinle sıkıp parmak kalınlığında uzun bir kebap şekli ver."
+    ],
+    "cue": "Kıyma şişe sıkıca yapışmış, kaymıyor.",
+    "rescue": "Kıyma şişten kayıyorsa ellerini tekrar ıslatıp daha sıkı bastır."
+   },
+   {
+    "how": [
+     "Izgara tavasını orta-yüksek ateşe koy ve iyice ısınmasını bekle.",
+     "Şişleri tavaya diz, arada çevirerek sayacı 10 dakikaya kur ve pişir."
+    ],
+    "rescue": "Kebap yapışıyorsa çevirmeden biraz bekle; yüzeyi kızarınca kendiliğinden ayrılır."
+   },
+   {
+    "how": [
+     "Şişin ucunu temiz bezle tut; kebapları bir kaşıkla kaydırarak çıkar ve sıcak pidelerin üzerine diz.",
+     "Yanına limon dilimlerini koy ve servis et."
     ]
    }
   ]
