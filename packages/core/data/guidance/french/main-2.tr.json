@@ -1,4 +1,64 @@
 {
+ "08c3a95a-9db6-4c6b-91ec-f33d99ad321a": {
+  "hash": "a766243a6fff2f36",
+  "equipment": [
+   "Büyük kapaklı tencere ve buhar süzgeci",
+   "Dört büyük pişirme kağıdı",
+   "Fırın tepsisi"
+  ],
+  "prep": [
+   "Somonun derisini al ve dört parçaya kes.",
+   "Havucu soy, ince jülyen çubuklara kes.",
+   "Kabağı ince dilimle.",
+   "Pırasanın beyaz kısmını ayır, ince halka halinde kes.",
+   "Limonu ince dilimle.",
+   "Tereyağını küçük parçalara böl.",
+   "Dereotunu ayır."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Fırını şimdi aç ve 200 °C'ye ayarla; tepsi girene kadar ısınsın.",
+     "Orta rafı boş bırak; paketler orta rafta pişecek."
+    ]
+   },
+   {
+    "how": [
+     "Tencerenin dibine biraz su koy ve kaynat; sebzeleri süzgecin içine yerleştir.",
+     "Kapağı kapat ve sayacı başlat."
+    ],
+    "cue": "Havuç çatalla hafif direnç gösterir, sebzelerin rengi parlak kalır."
+   },
+   {
+    "how": [
+     "Kağıtları tezgâhta düz aç; kenarları kıvrılmasın.",
+     "Her birinin ortasına sebzelerin dörtte birini yerleştir.",
+     "Tuz ve karabiber serp."
+    ]
+   },
+   {
+    "how": [
+     "Her somon parçasını sebzelerin üstüne koy.",
+     "{{4}} tereyağı parçalarını paketler arasında paylaştır.",
+     "{{7}} zeytinyağını ve {{8}} kekiği dört pakete eşit dağıt.",
+     "Limon dilimlerini ve dereotunu üstüne ekle."
+    ]
+   },
+   {
+    "how": [
+     "Kağıtların kenarlarını sıkıca kıvırarak paketleri kapat.",
+     "Paketleri tepsiye diz, orta rafa koy ve sayacı başlat."
+    ],
+    "rescue": "Kenarlar tam kapanmazsa buhar kaçar; kenarı bir kat daha kıvır."
+   },
+   {
+    "how": [
+     "Paketleri sofrada, kenarından makasla keserek aç ve buharın yüzüne gelmemesi için yüzünü uzak tut.",
+     "Sıcak servis et."
+    ]
+   }
+  ]
+ },
  "518eb817-99a7-4356-8e0b-5e1920b122c4": {
   "hash": "9210c2a3f5a93357",
   "equipment": [
@@ -274,6 +334,70 @@
     "how": [
      "Limonun suyunu sosa sık ve bir kez karıştır.",
      "Defne yaprağını elinle ayıkla, maydanozu ekle ve sıcak servis et."
+    ]
+   }
+  ]
+ },
+ "e6f5d3b5-0f14-48e3-986e-47ce4d4429de": {
+  "hash": "f53e89baac2fe0f6",
+  "equipment": [
+   "Geniş tava",
+   "Tabak (un ve balık için)",
+   "Küçük kase",
+   "Spatula"
+  ],
+  "prep": [
+   "Filetoların her yüzüne tuz serp, sonra kağıt havluyla iyice kurula.",
+   "Limonun yarısını sık ve suyunu küçük bir kaseye al.",
+   "Limonun kalan yarısını takoz şeklinde dilimle.",
+   "Maydanozu ince kıy.",
+   "Tereyağını ikiye ayır: yarısı filetoları kavurmak, yarısı sos için.",
+   "Unu bir tabağa koy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Filetoların her yüzüne karabiber serp.",
+     "Unlu tabakta iki yüzünü hafifçe bula; fazla unu silkeleyip tabağa geri dök ve filetoları bir kenara al."
+    ],
+    "cue": "Filetoların yüzeyinde ince, kuru bir un tabakası var."
+   },
+   {
+    "how": [
+     "Geniş tavayı orta ateşe koy.",
+     "Tereyağının yarısını ekle ve köpürene kadar bekle."
+    ],
+    "cue": "Tereyağı köpürür, yüzeyinde kabarcıklar belirir."
+   },
+   {
+    "how": [
+     "Filetoları tavaya, birbirine değmeyecek şekilde yerleştir.",
+     "Her yüzü için sayacı başlatıp altın renk alana kadar kavur.",
+     "Spatulayla yavaşça çevirip iki yüzü de bitince tabağa al."
+    ],
+    "rescue": "Balık yapışıyorsa zorla çevirme; biraz daha bekle, kendiliğinden ayrılır."
+   },
+   {
+    "how": [
+     "Ocağı kısık ateşe al.",
+     "Kalan tereyağını tavaya ekle.",
+     "Açık kahverengiye dönene kadar bekle; siyaha dönmesine izin verme."
+    ],
+    "cue": "Tereyağı fındık gibi kokar, rengi açık kahverengi olur.",
+    "rescue": "Tereyağı kararırsa hemen ocaktan al; kararmış yağ acı olur."
+   },
+   {
+    "how": [
+     "Limon suyunu tavaya dök; sıçrayacağı için biraz geri dur.",
+     "Maydanozu ekleyip birkaç saniye karıştır."
+    ],
+    "cue": "Sos köpürür ve maydanoz parlak yeşil olur."
+   },
+   {
+    "how": [
+     "Sosu filetoların üzerine kaşıkla dök, tabakta biraz birikmesine izin ver.",
+     "Tuzunu tadına bakıp ayarla.",
+     "Limon takozlarıyla birlikte hemen servis et."
     ]
    }
   ]
