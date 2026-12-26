@@ -79,6 +79,7 @@ export const GUIDANCE_FILES: Record<string, { tr: Load; en: Load }> = {
   "spanish/side-1": { tr: () => import("./spanish/side-1.tr.json"), en: () => import("./spanish/side-1.en.json") },
   "spanish/soup-1": { tr: () => import("./spanish/soup-1.tr.json"), en: () => import("./spanish/soup-1.en.json") },
   "turkish/dessert-1": { tr: () => import("./turkish/dessert-1.tr.json"), en: () => import("./turkish/dessert-1.en.json") },
+  "turkish/dessert-2": { tr: () => import("./turkish/dessert-2.tr.json"), en: () => import("./turkish/dessert-2.en.json") },
   "turkish/dessert-3": { tr: () => import("./turkish/dessert-3.tr.json"), en: () => import("./turkish/dessert-3.en.json") },
   "turkish/dessert-4": { tr: () => import("./turkish/dessert-4.tr.json"), en: () => import("./turkish/dessert-4.en.json") },
   "turkish/main-2": { tr: () => import("./turkish/main-2.tr.json"), en: () => import("./turkish/main-2.en.json") },
