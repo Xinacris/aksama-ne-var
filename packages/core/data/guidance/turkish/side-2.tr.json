@@ -382,6 +382,85 @@
    }
   ]
  },
+ "7bbc9f8a-deb0-4d2f-b129-eb7f163fe4f5": {
+  "hash": "c976d0541fba3750",
+  "equipment": [
+   "Büyük kase",
+   "Kesme tahtası",
+   "Keskin bıçak",
+   "Fırça (tereyağı ve yumurta için)",
+   "Fırın tepsisi"
+  ],
+  "prep": [
+   "Sütü ılıt; parmağını batırınca ılık hissetmeli.",
+   "Tereyağını eritip biraz soğut; tepsiyi yağlamak için bunun bir kısmını ayır.",
+   "Yumurtayı küçük bir kapta çırp."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Unu büyük kaseye koy; mayayı, şekeri ve tuzu ekle.",
+     "Tuzu mayadan uzak tutarak elinle karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Ilık sütü unun ortasına dök.",
+     "Avuç içinle iterek ve kenarlardan unu ortaya çekerek yoğur.",
+     "Sayacı başlat ve hamur yumuşayıp ellerine yapışmayana kadar yoğur."
+    ],
+    "cue": "Hamur pürüzsüz, esnek ve parmağına yapışmıyor.",
+    "rescue": "Yapışıyorsa biraz un ekle; sertse biraz süt ekle."
+   },
+   {
+    "how": [
+     "Hamuru kaseye koy, üstünü örtüp sıcak bir yere al.",
+     "Sayacı başlat ve hamurun dinlenmesini bekle."
+    ],
+    "cue": "Hamur kabarmış, iki katına yakın olmuş."
+   },
+   {
+    "how": [
+     "Hamuru bıçakla 6 eşit parçaya böl.",
+     "Her parçayı elinle ince bir yufka gibi aç; yırtılırsa biraz dinlendirip tekrar aç."
+    ]
+   },
+   {
+    "how": [
+     "Açtığın her parçanın üstüne eritilmiş tereyağından sür.",
+     "Her yufkayı sıkıca rulo yap, rulonun ucunu bastırıp kapat.",
+     "Ruloları 4 cm'lik dilimlere kes."
+    ],
+    "rescue": "Rulo gevşekse dilimlerken dağılır; daha sıkı sar."
+   },
+   {
+    "how": [
+     "Dilimleri yağlı tepsiye kesik yüzleri yukarı gelecek şekilde diz, aralarında boşluk bırak.",
+     "Fırını şimdi aç ve 190 dereceye ayarla; tepsi girene kadar ısınsın.",
+     "Sayacı başlat, dilimler mayalansın."
+    ],
+    "cue": "Dilimler şişmiş, hacmi büyümüş, yumuşak görünüyor."
+   },
+   {
+    "how": [
+     "Fırının 190 dereceye ayarlı ve ısınmış olduğundan emin ol.",
+     "Çırpılmış yumurtayı fırçayla dilimlerin üstüne sür.",
+     "Üstüne susam serp."
+    ]
+   },
+   {
+    "how": [
+     "Tepsiyi fırının orta rafına koy ve sayacı başlat."
+    ]
+   },
+   {
+    "how": [
+     "Tepsiyi fırından çıkar, kalan eritilmiş tereyağını üstlerine gezdir.",
+     "Sıcak sıcak servis et."
+    ]
+   }
+  ]
+ },
  "7eea2436-fbdb-4dc9-85f6-7eec3d7b43e5": {
   "hash": "4fbf8ff30aea85df",
   "equipment": [
@@ -527,6 +606,69 @@
     "how": [
      "Tepsiyi fırından dikkatle çıkar.",
      "Sıcak servis et."
+    ]
+   }
+  ]
+ },
+ "c411aa0b-2ae8-4950-b602-59fc025cd029": {
+  "hash": "11f0616bfa65f7f7",
+  "equipment": [
+   "Elek",
+   "Büyük kase",
+   "Kalın tabanlı tava",
+   "Kesme tahtası",
+   "Kaşık (tereyağını sürmek için)"
+  ],
+  "prep": [
+   "Unu elekten geçir.",
+   "Suyu ılıt; parmağını batırınca ılık hissetmeli.",
+   "Tereyağını dilimle, küçük bir tabağa al; bazlamalar sıcakken kolay sürülsün."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Unu büyük kaseye koy.",
+     "Mayayı, şekeri ve tuzu unun üstüne serp; tuz mayaya değmesin.",
+     "Elinle karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Yoğurdu ve ılık suyu unun ortasına dök.",
+     "Avucunla iterek yoğur, kenarlardaki unu ortaya çek.",
+     "Sayacı başlat ve hamur yumuşayıp ellerine yapışmayana kadar yoğurmaya devam et."
+    ],
+    "cue": "Hamur yumuşak, ellerine yapışmıyor ve esniyor.",
+    "rescue": "Hamur çok yapışıyorsa biraz un ekle; sert kalırsa biraz su ekle."
+   },
+   {
+    "how": [
+     "Kasenin içine biraz sıvı yağ sür, hamuru içine al.",
+     "Hamurun üstüne de biraz sıvı yağ sür, üstünü örtüp sıcak bir yere koy ve sayacı başlat."
+    ],
+    "cue": "Hamur kabarmış, kasenin içinde yukarı çıkmış."
+   },
+   {
+    "how": [
+     "Hamuru 6 eşit parçaya böl.",
+     "Her parçayı avuçlarında yuvarla.",
+     "Her topu avucunla bastırıp yaklaşık 1 santim kalınlığında, yuvarlak bir yassı yap."
+    ],
+    "cue": "Yassılar yuvarlak, kalınlığı eşit ve birbirinden ayrı duruyor."
+   },
+   {
+    "how": [
+     "Kalın tabanlı tavayı orta ateşte ısıt; yağ koyma.",
+     "Bazlamaları tavaya diz, kapağını kapat ve sayacı başlat.",
+     "Sayaç yarıya gelince bazlamaları çevir."
+    ],
+    "rescue": "Altları çok çabuk kararıyorsa ateşi kıs."
+   },
+   {
+    "how": [
+     "Bazlamaları sıcakken tabağa al.",
+     "{{7}} tereyağını bazlamaların üstüne sür.",
+     "Ilık servis et."
     ]
    }
   ]
@@ -699,6 +841,71 @@
      "Ruloları maşayla çıkarıp kağıt havluya al, yağları süzülsün.",
      "Süzülünce kesme tahtasında dilimle ve sıcak servis et."
     ]
+   }
+  ]
+ },
+ "d8764ff2-34ee-4311-b1b7-aacfb55de814": {
+  "hash": "b59976cbd0ac8cbf",
+  "equipment": [
+   "Büyük kase",
+   "Kuru tava (susam için)",
+   "Kesme tahtası",
+   "Fırça (pekmez için)",
+   "Fırın tepsisi",
+   "Tabak (susam için)"
+  ],
+  "prep": [
+   "Tereyağını önceden buzdolabından çıkar, oda sıcaklığına gelsin.",
+   "Susamı kuru bir tavada orta ateşte kavur; altın sarısı olunca bir tabağa al."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Unu büyük kaseye koy; kabartma tozu, şeker ve tuzu ekle.",
+     "Elinle karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Oda sıcaklığındaki tereyağını, yoğurdu ve yumurtayı kaseye ekle.",
+     "Elinle yoğurmaya başla ve sayacı başlat.",
+     "Hamur düzgün ve pürüzsüz olana kadar yoğur."
+    ],
+    "cue": "Hamur pürüzsüz, elinde ve kasenin kenarında yapışmıyor."
+   },
+   {
+    "how": [
+     "Hamuru topla, üstünü örtüp bir kenara koy.",
+     "Sayacı başlat ve hamurun dinlenmesini bekle."
+    ],
+    "cue": "Hamur dinlenmiş, daha yumuşak ve kolay şekil alıyor."
+   },
+   {
+    "how": [
+     "Hamuru 8 eşit parçaya böl.",
+     "Her parçayı avuçlarında yuvarla.",
+     "Her topu avucunla hafifçe bastırıp yassı bir poğaça şekli ver."
+    ]
+   },
+   {
+    "how": [
+     "Fırını şimdi aç, 200 dereceye ayarla; tepsi girene kadar ısınsın.",
+     "Fırça ile {{8}} pekmezi poğaçaların üstüne ince bir tabaka halinde sür.",
+     "Susamı üstlerine bastırarak kaplat.",
+     "Poğaçaları fırın tepsisine diz."
+    ]
+   },
+   {
+    "how": [
+     "Tepsiyi fırının orta rafına koy ve sayacı başlat."
+    ]
+   },
+   {
+    "how": [
+     "Poğaçaları fırından çıkar, tepsisinde sayacı başlat ve beklet.",
+     "Sayaç bitince tabağa al, ılık servis et."
+    ],
+    "cue": "Pekmez parlıyor, susam üstünde sabit duruyor, poğaçalar ılık."
    }
   ]
  },

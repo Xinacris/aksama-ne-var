@@ -66,6 +66,84 @@
    }
   ]
  },
+ "162dda1d-f250-43df-a44a-bd3db1e4342e": {
+  "hash": "2d7b0daa0dae2f0e",
+  "equipment": [
+   "Geniş tava (soğan ve pirinç için)",
+   "Kapaklı tencere (sarmalar için)",
+   "Büyük kase (yaprakları suya koymak için)",
+   "Süzgeç",
+   "Tahta kaşık",
+   "Çay kaşığı (harcı yaprağa koymak için)",
+   "Tabak (sarmaları bastırmak için)",
+   "Kesme tahtası ve bıçak"
+  ],
+  "prep": [
+   "Soğanı soy.",
+   "Maydanozu ve dereotunu ince kıy, bir kaseye al.",
+   "Limonu ince dilimle."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Yaprakları büyük kasede bol suya koy ve sayacı başlat.",
+     "Sayaç bitince yaprakları tek tek ayır, sert saplarını bıçakla kes."
+    ],
+    "cue": "Yapraklar yumuşamış, esnek ve kolayca ayrılıyor.",
+    "rescue": "Hâlâ çok tuzlu kokuyorsa suyunu değiştir ve biraz daha beklet."
+   },
+   {
+    "how": [
+     "Soğanı çok ince doğra.",
+     "Geniş tavada zeytinyağının yarısını orta ateşte ısıt, soğanı ekle.",
+     "Soğan yumuşayana kadar tahta kaşıkla karıştırarak kavur.",
+     "Çam fıstığını ekle ve sürekli karıştırarak birlikte kavur."
+    ],
+    "cue": "Soğan yumuşamış, çam fıstıkları hafif sarı renk almış.",
+    "rescue": "Soğan kararmaya başlarsa ateşi kıs ve biraz su ekle."
+   },
+   {
+    "how": [
+     "Pirinci süzgeçte soğuk suyla yıka, iyice süz.",
+     "Pirinci soğanlı tavaya ekle, karıştır.",
+     "Maydanozu, dereotunu ve tuzu ekle; pirinç taneleri yağla parlayana kadar karıştır."
+    ],
+    "cue": "Pirinç taneleri yağla parlıyor, otlar pirincin içine karışmış."
+   },
+   {
+    "how": [
+     "Yaprağı önüne koy, damarlı yüzü yukarı, sap ucu sana gelecek şekilde.",
+     "Sap tarafına harcı çay kaşığıyla koy.",
+     "Yaprağın iki yanını içe doğru katla.",
+     "Sapından başlayarak sıkıca rulo yap."
+    ],
+    "cue": "Sarma küçük ve sıkı, harç dışarı çıkmıyor.",
+    "rescue": "Yaprak yırtılırsa yırtık tarafı içe gelecek şekilde sar."
+   },
+   {
+    "how": [
+     "Sarmaları tencerenin dibine sıkı sıkıya diz; üst üste gelirse katman katman yap.",
+     "Sarmaların üstüne limon dilimlerini koy.",
+     "{{9}} suyu ve kalan zeytinyağını ekle.",
+     "Üstüne bir tabak koyup bastır, kapağını kapat ve sayacı başlat; kısık ateşte pişir."
+    ],
+    "cue": "Yapraklar yumuşamış, sular azalmış, sarmalar sıkı duruyor.",
+    "rescue": "Tencere kurumaya başlarsa biraz su ekle ve ateşi daha da kıs."
+   },
+   {
+    "how": [
+     "Ocağı kapat, tencereyi ocaktan al.",
+     "Kapağı kapalı halde sarmaları oda sıcaklığına gelene kadar soğumaya bırak."
+    ]
+   },
+   {
+    "how": [
+     "Sarmaları bir tabağa dizip oda sıcaklığında servis et.",
+     "Yanlarına limon dilimi koy."
+    ]
+   }
+  ]
+ },
  "21674b4a-4111-46dc-bdde-07a65296083d": {
   "hash": "25e75a2d675e5b59",
   "equipment": [
@@ -186,6 +264,69 @@
    }
   ]
  },
+ "3143adf3-4fb7-4fd0-a7e6-2da391a7e0ec": {
+  "hash": "6784d7b077e7abbc",
+  "equipment": [
+   "Büyük kase",
+   "Kesme tahtası",
+   "Fırın tepsisi",
+   "Fırça (yumurta için)",
+   "Tel ızgara",
+   "Küçük kap (çırpılmış yumurta için)"
+  ],
+  "prep": [
+   "Tereyağını önceden buzdolabından çıkar, oda sıcaklığına gelsin.",
+   "Yumurtalardan birini hamur için bir kenara ayır; diğerini küçük bir kapta çırp.",
+   "Beyaz peyniri ufala."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Unu büyük kaseye koy, ortasını aç.",
+     "Oda sıcaklığındaki tereyağını, yoğurdu, yumurtayı, kabartma tozunu ve tuzu ortaya koy.",
+     "Elinle yoğurarak yumuşak bir hamur yap."
+    ],
+    "cue": "Hamur yumuşak, kolay şekil alıyor ve elini fazla yapıştırmıyor.",
+    "rescue": "Hamur çok sertse biraz yoğurt ekle; çok yapışkansa biraz un ekle."
+   },
+   {
+    "how": [
+     "Hamuru topla, bir tabağa al ve üstünü ört.",
+     "Buzdolabına koy ve sayacı başlat."
+    ],
+    "cue": "Sayaç bittiğinde hamur soğuk, daha sıkı ve kolay bölünür."
+   },
+   {
+    "how": [
+     "Hamuru ceviz büyüklüğünde toplara ayır.",
+     "Her topu avucunda yassılaştır, ortasına kaşıkla beyaz peynir koy.",
+     "Kenarlarını toplayıp kapat, yuvarlak bir top yap."
+    ],
+    "cue": "Poğaçalar kapalı, peynir dışarı çıkmıyor.",
+    "rescue": "Peynir sızarsa kenarları bir kez daha bastırıp kapat."
+   },
+   {
+    "how": [
+     "Tepsiyi biraz tereyağıyla yağla, poğaçaları aralıklı diz.",
+     "Fırçayla üstlerine çırpılmış yumurtayı sür.",
+     "Üstüne çörek otunu serp.",
+     "Fırını şimdi aç, 180 dereceye ayarla; tepsi girene kadar ısınsın."
+    ]
+   },
+   {
+    "how": [
+     "Fırın ısınınca tepsiyi orta rafa koy.",
+     "Sayacı başlat ve poğaçaları pişmeye bırak."
+    ]
+   },
+   {
+    "how": [
+     "Poğaçaları tepsiden dikkatle al, tel ızgaraya diz.",
+     "Hava alsın diye tel ızgarada tamamen soğumaya bırak."
+    ]
+   }
+  ]
+ },
  "33e61f76-2f2d-43f0-83c8-0b6599c2faad": {
   "hash": "093bb25253328486",
   "equipment": [
@@ -241,6 +382,78 @@
     ],
     "cue": "Pişiler kabarıp şişmiş, iki yüzü altın renk olmuş.",
     "rescue": "Yağ çok sıcaksa dışı çabuk kararır, içi çiğ kalır; ateşi biraz kıs."
+   }
+  ]
+ },
+ "3dbad1d1-6737-4ef9-9f99-3ab1b0fc858d": {
+  "hash": "7df39dd27b481096",
+  "equipment": [
+   "Geniş, kapaklı tencere",
+   "Kuru tava (cevizler için)",
+   "Ayrı tencere (sebze suyu için)",
+   "Tahta kaşık",
+   "Çatal (bulguru kabartmak için)",
+   "Süzgeç",
+   "Kesme tahtası ve bıçak"
+  ],
+  "prep": [
+   "Soğanı soy, ince doğra.",
+   "Cevizleri kabaca kır.",
+   "Maydanozu ince kıy.",
+   "Bulguru süzgeçte yıka, iyice süz.",
+   "Sebze suyunu ayrı bir tencerede ısıt; sıcak olsun."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Geniş tencerede zeytinyağının yarısını orta ateşte ısıt, soğanı ekle.",
+     "Sayacı başlat, soğan kararmadan yumuşasın."
+    ],
+    "cue": "Soğan yumuşamış, camsı ve hâlâ açık renkli."
+   },
+   {
+    "how": [
+     "Salçayı ekle, tahta kaşıkla karıştır.",
+     "Sayacı başlat ve salça yağla karışıp koyulaşana kadar sürekli karıştır."
+    ],
+    "cue": "Salça koyulaşmış, yağla karışmış, kokusu çıkmış.",
+    "rescue": "Salça tencerenin dibine yapışıp yanacak gibi olursa biraz su ekle."
+   },
+   {
+    "how": [
+     "Bulguru tencereye ekle, kalan zeytinyağını üstüne gezdir.",
+     "Sayacı başlat ve bulguru tahta kaşıkla karıştırarak kavur."
+    ],
+    "cue": "Bulgur taneleri yağla parlıyor, hafif kokulu ve kararmamış."
+   },
+   {
+    "how": [
+     "{{5}} sıcak sebze suyunu bulgurun üstüne dök.",
+     "Tuzu ekle, bir kez karıştır.",
+     "Kaynayınca ocağı kısık ateşe al, kapağını kapat ve sayacı başlat."
+    ],
+    "cue": "Sıvı neredeyse çekilmiş, bulgur taneleri yumuşamış."
+   },
+   {
+    "how": [
+     "Ocağı kapat.",
+     "Kapağı kapalı halde tencerede bırak ve sayacı başlat."
+    ],
+    "cue": "Bulgur yumuşamış, sıvıyı tamamen emmiş."
+   },
+   {
+    "how": [
+     "Cevizleri kuru tavaya ekle, orta ateşte sık sık karıştır ve sayacı başlat.",
+     "Sayaç bitince cevizleri bulgurun üstüne ekle.",
+     "Çatalla bulguru alttan yukarı doğru karıştırıp kabart."
+    ],
+    "cue": "Cevizler hafifçe kızarmış, kokusu çıkmış."
+   },
+   {
+    "how": [
+     "Maydanozu ve pul biberi üstüne serp.",
+     "Hemen servis et."
+    ]
    }
   ]
  },
@@ -730,6 +943,84 @@
      "Sonra kesme tahtasında dilimle ve servis et."
     ],
     "cue": "Dilimler dağılmadan kesiliyor, üstü altın renk."
+   }
+  ]
+ },
+ "d0fa81d0-0454-4d07-991f-2215bf33eff2": {
+  "hash": "78e2a9bcfca65428",
+  "equipment": [
+   "Geniş, kapaklı tencere",
+   "Tahta kaşık",
+   "Büyük kase (tuzlu su için)",
+   "Süzgeç",
+   "Kesme tahtası ve keskin bıçak",
+   "Soyma bıçağı"
+  ],
+  "prep": [
+   "Sarımsağı soy, ince doğra.",
+   "Soğanı soy, ince doğra.",
+   "Domatesleri küp küp doğra.",
+   "Sivri biberi halka halka doğra.",
+   "Maydanozu ince kıy, küçük bir kaseye al.",
+   "Zeytinyağının yarısını patlıcan için, kalanını sos için ayır. Salça, şeker ve tuzu ocağın yanında hazır tut."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Patlıcanların kabuklarını çizgili çizgili soy, 2 cm'lik parçalara kes.",
+     "Büyük kaseye su ve bir tutam tuz koy, patlıcanları içine bırak; sayacı başlat.",
+     "Sayaç bitince patlıcanları süzgece dök, suyunu iyice akıt."
+    ],
+    "cue": "Parçalar biraz solgun ve yumuşak görünür, suyu akıtınca kolayca süzülür."
+   },
+   {
+    "how": [
+     "Zeytinyağının yarısını geniş tencerede orta ateşte ısıt.",
+     "Patlıcanları ekle, tahta kaşıkla ara sıra çevir.",
+     "Hafif renk alınca patlıcanları bir tabağa al ve bir kenara koy."
+    ],
+    "cue": "Patlıcanların dış yüzeyi hafif altın sarısı, içi yumuşak.",
+    "rescue": "Yağ çabuk biterse biraz yağ ekle; patlıcan tencerede kuru kalmasın."
+   },
+   {
+    "how": [
+     "Kalan yağı tencereye ekle, ateşi orta yap.",
+     "Soğanı ve sarımsağı ekle, yumuşayana kadar tahta kaşıkla karıştırarak kavur.",
+     "Sarımsak kararmaya başlarsa ateşi kıs."
+    ],
+    "cue": "Soğan şeffaflaşmış, sarımsağın kokusu çıkmış."
+   },
+   {
+    "how": [
+     "Salçayı tencereye ekle, tahta kaşıkla karıştır.",
+     "Sayacı başlat ve salçayı durmadan karıştırarak kavur."
+    ],
+    "cue": "Salça yağla karışır, rengi koyulaşır ve kokusu çıkar.",
+    "rescue": "Salça yapışıp tencerenin dibini tutmaya başlarsa biraz su ekle."
+   },
+   {
+    "how": [
+     "Doğranmış domatesleri, halka biberleri ve şekeri tencereye ekle.",
+     "Tahta kaşıkla iyice karıştır.",
+     "Ateşi orta yap, karışım hafifçe kaynasın."
+    ],
+    "cue": "Domatesler çöker, sos yavaş yavaş kabarcıklanır."
+   },
+   {
+    "how": [
+     "Patlıcanları sosun içine geri koy, yavaşça karıştır.",
+     "Kapağını kapat, ateşi kıs.",
+     "Sayacı başlat ve kısık ateşte pişmeye bırak."
+    ],
+    "cue": "Patlıcanlar çok yumuşamış, sos koyulaşmış; çatalla kolayca dağılır.",
+    "rescue": "Sos çok azalır ve dibe yapışırsa biraz su ekle, kapağını aralık tut."
+   },
+   {
+    "how": [
+     "Tuzunu tadına bakarak ayarla.",
+     "Maydanozu üstüne serp, ocağı kapat.",
+     "Tencerede oda sıcaklığına gelmesini bekle, sonra servis et."
+    ]
    }
   ]
  }
