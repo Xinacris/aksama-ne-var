@@ -1,4 +1,70 @@
 {
+ "02cbe3c1-ab48-4a8f-9744-5b8011b52e0d": {
+  "hash": "bf19d9d80c031434",
+  "equipment": [
+   "Geniş tava (yaklaşık 28 cm)",
+   "Güveç kabı (kapaklı, fırına uygun)",
+   "Kesme tahtası",
+   "Keskin bıçak",
+   "Soyacak",
+   "Rende",
+   "Sarımsak presi",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Soğanı ve sarımsakları soy.",
+   "Domatesleri ikiye kes, kesik yüzünü rendenin iri tarafına sürt; kabuğu elinde kalır, at.",
+   "Kişnişi ince kıy, servise ayır.",
+   "Salçayı, tuzu ve karabiberi tezgâha çıkar."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Patatesleri soyacakla soy; dilimlerin kalınlığı birbirine yakın olsun.",
+     "Patlıcan ve kabağı önce ikiye böl, sonra yarım ay şeklinde dilimle.",
+     "Biberin sapını ve çekirdeklerini çıkar, iri doğra."
+    ],
+    "cue": "Dilimler ve yarım aylar birbirine yakın büyüklükte."
+   },
+   {
+    "how": [
+     "Geniş tavaya {{8}} zeytinyağını dök ve orta ateşte ısıt.",
+     "İnce doğranmış soğanı ve iri doğranmış biberi ekle; yumuşayana kadar tahta kaşıkla sote et.",
+     "Ezilmiş sarımsağı en sona ekle, bir kez karıştır; kokusu çıkınca yeter."
+    ],
+    "cue": "Soğan camsı ve parlak, biber yumuşamış; sarımsak kokusu yayılmış."
+   },
+   {
+    "how": [
+     "Rendelediğin domatesi tavaya ekle, üstüne {{7}} salçayı koy.",
+     "{{9}} suyu dök ve karıştır.",
+     "Kaynamaya başlayınca sayacı başlat ve kısık ateşte bırak."
+    ],
+    "cue": "Sos biraz koyulaşmış; yavaş yavaş kabarcık çıkıyor."
+   },
+   {
+    "how": [
+     "Fırını şimdi aç; güveç kabı girdiğinde ısınmış olsun.",
+     "Patates dilimlerini kabın dibine yay; patlıcan, kabak ve biber parçalarını aralarına yerleştir.",
+     "Tuzu ve karabiberi serpip sosu dilimlerin üstüne dök, hepsi ıslansın."
+    ]
+   },
+   {
+    "how": [
+     "Kapağını kapat ve kabı fırının orta rafına yerleştir.",
+     "Sayacı başlat ve pişerken fırın kapısını açma."
+    ]
+   },
+   {
+    "how": [
+     "Fırın eldiveniyle kapağı aç; kabı fırında açık bırak.",
+     "Sayacı başlat; buharın dağılması için kapağı açık kalsın.",
+     "Fırından çıkınca kişnişi üstüne serp, sıcak sıcak servis et."
+    ],
+    "cue": "Üst yüzeyde hafif kahverengi lekeler var, sos hâlâ kabarcık çıkarıyor."
+   }
+  ]
+ },
  "06308d26-984e-4ebd-b2e7-c6a3c516f84d": {
   "hash": "025f2b5b8de21b9f",
   "equipment": [
@@ -1083,6 +1149,71 @@
      "Sayaç bitince sıcak sıcak servis et."
     ],
     "cue": "Domatesler dağılmış, sos kıvamlanmış; kenarlarda yağ parlıyor."
+   }
+  ]
+ },
+ "db4d16a8-d374-447f-9b8e-1104467e72ec": {
+  "hash": "47f5358488337e78",
+  "equipment": [
+   "Kapaklı tencere",
+   "Soyacak",
+   "Kesme tahtası",
+   "Keskin bıçak",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Soğanı soy.",
+   "Sivri biberleri ve domatesleri yıka.",
+   "Salçayı, pul biberi ve tuzu tezgâha çıkar."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Patatesleri soyacakla soy, kesme tahtasına al.",
+     "Büyük küpler halinde doğra, suya koymadan bir kenara ayır."
+    ],
+    "cue": "Küpler birbirine yakın büyüklükte, iri ama lokmalık."
+   },
+   {
+    "how": [
+     "Soğanı ikiye bölüp her yarısını ince doğra; küçük parçalar çabuk yumuşar.",
+     "Biberleri halka halka kes; domatesleri küp küp doğra, tahtadaki suyunu da tencereye at."
+    ]
+   },
+   {
+    "how": [
+     "Tencereyi orta ateşe koy, {{5}} zeytinyağını dök ve ısınmasını bekle.",
+     "Soğanı ve biberi ekle, sayacı başlat; soğan yumuşayana kadar tahta kaşıkla karıştır."
+    ],
+    "cue": "Soğan camsı oldu, biber yumuşadı; ikisi de kahverengi değil.",
+    "rescue": "Dibi tutuyorsa bir kaşık su ekle ve kaşıkla sıyır."
+   },
+   {
+    "how": [
+     "Küp doğradığın domatesleri suyuyla birlikte tencereye ekle.",
+     "{{4}} salçayı ve {{6}} pul biberi üstüne koy, hepsini iyice karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Patatesleri tencereye ekle ve sosla kaplanana kadar karıştır.",
+     "{{8}} suyu dök, tuzu serp; kaynayana kadar bekle."
+    ]
+   },
+   {
+    "how": [
+     "Ateşi kıs, kapağı kapat ve sayacı başlat.",
+     "Arada bir kapağı kısa süre aralayıp dibini karıştır, hemen kapat."
+    ],
+    "cue": "Patatesler yumuşamış, çatal giriyor; sos koyulaşmış.",
+    "rescue": "Su çok çabuk çekilirse bir kaşık sıcak su ekle."
+   },
+   {
+    "how": [
+     "Ocağı kapat, kapağı kapalı bırak ve sayacı başlat.",
+     "Süre bitince kapağı aç ve sıcak sıcak servis et."
+    ],
+    "cue": "Sos kıvam almış; kaşıkla kaldırınca yavaşça akıyor."
    }
   ]
  },

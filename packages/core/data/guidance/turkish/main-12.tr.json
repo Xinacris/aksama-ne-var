@@ -69,6 +69,76 @@
    }
   ]
  },
+ "060949c1-49d7-4518-8cd2-3a9683d6bad8": {
+  "hash": "c89de6076b2b668b",
+  "equipment": [
+   "Geniş tencere (kapaklı)",
+   "Süzgeç",
+   "Kesme tahtası",
+   "Keskin bıçak",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Soğanları soy, ince doğra.",
+   "Domatesleri yıka, küçük küp doğra.",
+   "Dereotunu ince kıy; yarısını pişirme için ayır, kalan yarısı servise gitsin.",
+   "Limonu dilimle, servise ayır.",
+   "Salçayı, şekeri ve tuzu tezgâha çıkar."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Baklaları süzgece dök, musluk altında elinle karıştırarak durula.",
+     "Su berrak akana kadar devam et, sonra süzgeci kenara koyup iyice süzülmesini bekle."
+    ],
+    "cue": "Süzgeçten akan su berrak olur."
+   },
+   {
+    "how": [
+     "Ocağı orta ateşe al ve {{4}} zeytinyağını tencereye dök.",
+     "Yağ ısınınca soğanı ekle, sayacı başlat; tahta kaşıkla ara sıra karıştır."
+    ],
+    "cue": "Soğan yumuşar, kenarları camsı parlar; kahverengi olmaz.",
+    "rescue": "Soğan hızla kararıyorsa ateşi kıs ve bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Domatesleri tencereye ekle, üstüne {{3}} salçayı koy.",
+     "Tahta kaşıkla karıştır, sayacı başlat ve karıştırmaya devam et."
+    ],
+    "cue": "Salça koyu kırmızıya döner, yağı kenarlarda ayrılmaya başlar.",
+    "rescue": "Salça dibe yapışıyorsa bir kaşık su ekle ve dibini kaşıkla sıyır."
+   },
+   {
+    "how": [
+     "Süzdüğün baklaları tencereye ekle ve iyice karıştır.",
+     "{{7}} suyu dök; üstüne {{5}} şekeri ve tuzu ekle.",
+     "Ateşi orta-yüksek yap ve kaynamasını bekle."
+    ]
+   },
+   {
+    "how": [
+     "Ateşi kıs, kapağı kapat ve sayacı başlat.",
+     "Kapağı yalnızca karıştırmak için aralayıp hemen geri kapat."
+    ],
+    "cue": "Baklalar yumuşamış; birini parmaklarınla ezince dağılır.",
+    "rescue": "Su çok azaldıysa bir kaşık sıcak su ekle; baklalar dibe tutmasın."
+   },
+   {
+    "how": [
+     "Ayırdığın dereotunun yarısını tencereye serp ve karıştır.",
+     "Sayacı başlat; bu sırada ara sıra karıştır."
+    ],
+    "cue": "Dereotu koyu yeşile döner, sos biraz koyulaşır."
+   },
+   {
+    "how": [
+     "Ocağı kapat, tencereyi soğumaya bırak.",
+     "Kalan dereotunu üstüne serp, limon dilimlerini yanına koy."
+    ]
+   }
+  ]
+ },
  "08515d16-960a-4522-9869-ef77db680bc7": {
   "hash": "4aa90bc68ae5f1d2",
   "equipment": [

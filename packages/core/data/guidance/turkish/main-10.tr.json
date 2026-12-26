@@ -696,6 +696,90 @@
    }
   ]
  },
+ "6cb17efa-be66-4ee5-a1fc-14b224a2dda5": {
+  "hash": "02144223c7118c57",
+  "equipment": [
+   "Büyük tencere (haşlamak için)",
+   "Süzgeç",
+   "Geniş tava",
+   "Fırın kabı",
+   "Kesme tahtası",
+   "Keskin bıçak",
+   "Rende",
+   "Kase",
+   "Çırpma teli",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Soğanı soy, ince doğra.",
+   "Biberi yıka, küp küp doğra.",
+   "Domatesleri yıka, küp küp doğra.",
+   "Kaşar peynirini rendele.",
+   "Maydanozu ince kıy, servis için ayır.",
+   "Salçayı, karabiberi ve tuzu tezgâha çıkar."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Karnabahardan sert gövdeyi bıçakla kesip at.",
+     "Çiçekleri elinle ayır, büyük olanları ikiye böl; süzgeçte musluk altında iyice yıka."
+    ],
+    "cue": "Yıkanan su berrak akar ve çiçekler birbirinden ayrılmıştır."
+   },
+   {
+    "how": [
+     "Büyük tencerede suyu kaynat ve bir tutam tuz at.",
+     "Kaynayan suya çiçekleri bırak, sayacı başlat.",
+     "Süre bitince çiçekleri süzgece al, iyice süzülsün."
+    ],
+    "cue": "Çiçekler iyice beyaz, çatal giriyor ama dağılmamış.",
+    "rescue": "Dağılmaya başlarlarsa hemen süz; kalan pişme fırında olur."
+   },
+   {
+    "how": [
+     "Tavayı orta ateşe koy, {{5}} zeytinyağını dök ve ısınmasını bekle.",
+     "Önce soğanı ekle, sayacı başlat; soğan yumuşayınca küp küp doğranmış biberi de ekle."
+    ],
+    "cue": "Soğan camsı, biber yumuşamış; ikisi de kahverengi değil.",
+    "rescue": "Dibi tutmaya başlarsa bir kaşık su ekle ve kaşıkla sıyır."
+   },
+   {
+    "how": [
+     "Küp doğradığın domatesleri tavaya ekle; üstüne {{4}} salçayı koy.",
+     "Karıştır, sayacı başlat ve domatesler sosa dönene kadar ara sıra karıştır."
+    ],
+    "cue": "Domatesler dağılmış, sos kaşıktan yavaş akıyor ve kenarlarında yağ görünüyor.",
+    "rescue": "Sos çok sulu kalırsa ateşi biraz yükselt ve karıştırmaya devam et."
+   },
+   {
+    "how": [
+     "Fırını şimdi 180 dereceye ayarla, ısınsın.",
+     "Karnabahar çiçeklerini fırın kabının dibine eşit yay.",
+     "Sosu çiçeklerin üstüne dök, karabiberi serp."
+    ]
+   },
+   {
+    "how": [
+     "Yumurtaları kasede çırp; sarısı ve akı iyice karışsın.",
+     "Rendelediğin kaşarı ekleyip karıştır.",
+     "Karışımı çiçeklerin üzerine kaşıkla yay, kenarlarına kadar dağıt."
+    ]
+   },
+   {
+    "how": [
+     "Kabı fırının orta rafına koy ve sayacı başlat.",
+     "Pişerken fırın kapağını sık sık açma; yumurta ve peynir oturması için zaman tanı."
+    ]
+   },
+   {
+    "how": [
+     "Fırın eldiveniyle kabı çıkar, masaya koy ve sayacı başlat; dinlenmeye bırak.",
+     "Süre bitince üstüne kıyılmış maydanozu serp ve sıcak servis et."
+    ],
+    "cue": "Ortası katılaşmış, kesilen yer dağılmadan ayrılıyor."
+   }
+  ]
+ },
  "89620873-0345-4a9e-95c8-e0bff0a00f07": {
   "hash": "6bae8d66d7c8d142",
   "equipment": [

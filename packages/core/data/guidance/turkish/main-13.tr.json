@@ -166,6 +166,81 @@
    }
   ]
  },
+ "1aa4783e-b55d-40f4-b842-66ad879d2b20": {
+  "hash": "b278339b23692797",
+  "equipment": [
+   "Geniş tava (yaklaşık 28 cm)",
+   "İkinci tava",
+   "Fırın kabı",
+   "Kağıt havlu",
+   "Soyacak",
+   "Kesme tahtası",
+   "Keskin bıçak",
+   "Maşa",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Soğanı soy, ince doğra.",
+   "Domatesleri yıka, küp küp doğra.",
+   "Dolmalık biberi yıka ve küp küp doğra.",
+   "Salçayı, pul biberi, karabiberi ve tuzu tezgâha çıkar."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Patatesleri soyacakla soy, kesme tahtasına al.",
+     "Dilimleri üst üste yığmadan tabağa tek kat diz."
+    ],
+    "cue": "Dilimler birbirine yakın kalınlıkta ve tabağa tek kat dizili."
+   },
+   {
+    "how": [
+     "Geniş tavayı orta-yüksek ateşe koy, {{6}} sıvı yağı dök ve ısınmasını bekle.",
+     "Dilimleri azar azar yağa bırak; tavayı doldurma, maşayla çevirerek kızart."
+    ],
+    "cue": "Dilim iki yüzde de altın sarısı, kenarları hafif sert.",
+    "rescue": "Yağ çok sıcaksa dilimler dışarıda yanar, içinde çiğ kalır; ateşi biraz kıs."
+   },
+   {
+    "how": [
+     "İkinci tavayı orta ateşe koy ve ince doğradığın soğanı ekle, tahta kaşıkla karıştır.",
+     "Soğan yumuşayınca kıymayı ekle ve tahta kaşıkla ufalayarak karıştır.",
+     "Kıymanın rengi değişince sayacı başlat; suyunu çekene kadar pişir."
+    ],
+    "cue": "Kıyma kahverengi ve dane dane; tavada sıvı kalmamış.",
+    "rescue": "Kıyma yapışıp kızarıyorsa ateşi kıs ve bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Kıymanın üstüne domatesleri, biberi ve {{5}} salçayı ekle, iyice karıştır.",
+     "{{7}} pul biberi serp; karabiberi ve tuzu da ekle.",
+     "Ateşi kıs, sayacı başlat ve ara sıra karıştırarak sosun koyulaşmasını bekle."
+    ],
+    "cue": "Domatesler çökmüş, sos koyulaşmış, kıyma sosla kaplanmış."
+   },
+   {
+    "how": [
+     "Fırını şimdi 180 dereceye ayarla, tepsi girene kadar ısınsın.",
+     "Patateslerin yarısını fırın kabının dibine diz; üstüne kıymalı sosun tamamını yay.",
+     "Kalan patatesleri en üste diz."
+    ]
+   },
+   {
+    "how": [
+     "Kabı fırının orta rafına koy, üstü açık kalsın.",
+     "Sayacı başlat ve pişmesini bekle."
+    ],
+    "rescue": "Üstü çok erken koyulaşıyorsa kabın üstünü gevşekçe folyoyla ört."
+   },
+   {
+    "how": [
+     "Fırın eldiveniyle kabı çıkar, masaya koy ve sayacı başlat; dinlenmeye bırak.",
+     "Süre bitince keskin bıçakla dilimleyip servis et."
+    ],
+    "cue": "Dilim dağılmadan tabağa oturuyor; üst kısım kızarmış."
+   }
+  ]
+ },
  "2821818d-9a06-4aeb-9e1a-8f65c63eae50": {
   "hash": "fc769a5836dbc6a4",
   "equipment": [
@@ -286,6 +361,70 @@
     ],
     "cue": "Enginarın dibine çatal kolayca giriyor; sos azalmış ve parlak.",
     "rescue": "Sos hâlâ çok sulu ise kapağı açıp kısık ateşte biraz daha bekle."
+   }
+  ]
+ },
+ "435078c6-20fd-40c6-8efb-7e396d383205": {
+  "hash": "b66d1a2d18654859",
+  "equipment": [
+   "Kapaklı tencere",
+   "Süzgeç",
+   "Kesme tahtası",
+   "Keskin bıçak",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Soğanı ve havucu soy.",
+   "Limonu dilimle, servise ayır.",
+   "Salçayı, pul biberi, kuru naneyi ve tuzu tezgâha çıkar.",
+   "Suyu ölçüp tencerenin yanına koy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Mercimeği süzgece koy, musluk altında elinle karıştırarak yıka.",
+     "Su berrak akana kadar durula, sonra süzgeci kenara koyup süzülmesini bekle.",
+     "Soğanı ve havucu küçük küp doğra; parçalar eşit olsun ki aynı sürede yumuşasın."
+    ],
+    "cue": "Süzgeçten akan su berrak olur."
+   },
+   {
+    "how": [
+     "Ocağı orta ateşe koy, {{4}} sıvı yağı tencereye dök.",
+     "Yağ ısınınca küp doğradığın soğanı ekle, sayacı başlat ve tahta kaşıkla ara sıra karıştır."
+    ],
+    "cue": "Soğan yumuşar, camsı parlar; kahverengi olmaz.",
+    "rescue": "Kararmaya başlarsa ateşi kıs ve bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Küp doğradığın havucu tencereye ekle, üstüne {{3}} salçayı koy.",
+     "{{5}} pul biberi serp ve karıştır; havuç yağa bulanınca dur."
+    ],
+    "cue": "Havuç yağla parlar, salça biraz koyulaşır."
+   },
+   {
+    "how": [
+     "Süzgeçteki mercimeği tencereye ekle ve iyice karıştır.",
+     "{{8}} suyu yavaşça dök, tuzu da at.",
+     "Kaynayınca ateşi kıs, sayacı başlat ve ara sıra karıştır."
+    ],
+    "cue": "Mercimekler yumuşayıp dağılmaya başlamış, karışım koyulaşıyor.",
+    "rescue": "Köpürüp taşacak gibi olursa ateşi biraz kıs ve karıştır."
+   },
+   {
+    "how": [
+     "{{6}} kuru naneyi avucunda ufalayıp tencereye ekle.",
+     "Karıştır ve sayacı başlat."
+    ],
+    "cue": "Yemek kaşıktan yavaşça akıyor ve nane kokusu çıkıyor.",
+    "rescue": "Çok koyulaştıysa azar azar sıcak su ekle."
+   },
+   {
+    "how": [
+     "Ocağı kapat ve yemeği sıcak sıcak kaselere al.",
+     "Yanına limon dilimlerini koy; pilav ya da ekmek de servis et."
+    ]
    }
   ]
  },

@@ -518,6 +518,89 @@
    }
   ]
  },
+ "7b2c6d7c-e4e9-4102-904a-836790149c0e": {
+  "hash": "5847f8155008f7d9",
+  "equipment": [
+   "Geniş tava (yaklaşık 28 cm)",
+   "Fırın kabı",
+   "Kağıt havlu",
+   "Maşa",
+   "Kesme tahtası",
+   "Keskin bıçak",
+   "Rende",
+   "Sarımsak presi",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Soğanı soy, ince doğra.",
+   "Sarımsakları soy ve ez.",
+   "Domatesleri ikiye kes, kesik yüzünü rendenin iri tarafına sürt; kabuğu elinde kalır, at.",
+   "Salçayı, karabiberi ve tuzu tezgâha çıkar."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Kabakların uçlarını kesip yıka.",
+     "Uzun yönde dilimlerken kalınlığı hep aynı tutmaya çalış; hepsi aynı sürede kızarsın."
+    ],
+    "cue": "Dilimler yaklaşık aynı kalınlıkta ve düz."
+   },
+   {
+    "how": [
+     "Geniş tavaya zeytinyağı dök ve ısınmasını bekle.",
+     "Dilimleri azar azar yağa koy; bir yüzü altın olunca maşayla çevir.",
+     "İki yüzü de altın olunca kağıt havluya al."
+    ],
+    "cue": "İki yüzü de altın sarısı, dilimler yumuşak ama dağılmıyor.",
+    "rescue": "Dilimler hızla kararıyorsa ateşi kıs ve sonraki grubu öyle pişir."
+   },
+   {
+    "how": [
+     "Yağ ısınınca ince doğradığın soğanı ekle, tahta kaşıkla karıştır.",
+     "Soğan yumuşayınca ezdiğin sarımsağı ekle ve sayacı başlat.",
+     "Sarımsak yanmasın diye sürekli karıştır."
+    ],
+    "cue": "Soğan yumuşak, sarımsak kokusu tavayı sarmış; renkleri koyulaşmamış.",
+    "rescue": "Sarımsak kararmaya başlarsa ateşi hemen kıs."
+   },
+   {
+    "how": [
+     "Kıymayı tavaya ekle, tahta kaşıkla ufalayarak karıştır.",
+     "Rengi değişince {{5}} salçayı ve rendelediğin domatesi ekle.",
+     "Tuzu ve karabiberi serp, iyice karıştır."
+    ],
+    "rescue": "Kıyma yapışıyorsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Ateşi kıs, sayacı başlat ve sosun kısık ateşte pişmesini bekle.",
+     "Ara sıra karıştır ki dibi tutmasın."
+    ],
+    "cue": "Sos koyulaşmış, kaşıktan yavaş akıyor; kenarında yağ görünüyor.",
+    "rescue": "Sos hâlâ çok sulu kaldıysa ateşi biraz yükselt ve daha bekle."
+   },
+   {
+    "how": [
+     "Fırını şimdi 180 dereceye ayarla; kap girene kadar ısınsın.",
+     "Fırın kabının dibine kabak dilimlerinin yarısını diz, üstüne kıymalı sosun yarısını yay.",
+     "Kalan kabakları ve sosu aynı şekilde katla."
+    ]
+   },
+   {
+    "how": [
+     "Kabı fırının orta rafına koy ve sayacı başlat.",
+     "Pişerken fırın kapağını sık sık açma."
+    ]
+   },
+   {
+    "how": [
+     "Fırın eldiveniyle kabı çıkar, masaya koy ve sayacı başlat; dinlenmeye bırak.",
+     "Süre bitince dilimleyerek servis et."
+    ],
+    "cue": "Dilimler kaşıkla kaldırılınca dağılmadan ayrılıyor."
+   }
+  ]
+ },
  "a0b7737a-04ec-410c-b2c7-4bea0d760017": {
   "hash": "6a1cf1c5bb5d8189",
   "equipment": [

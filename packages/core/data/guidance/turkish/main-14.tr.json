@@ -426,6 +426,68 @@
    }
   ]
  },
+ "cc2ce8e3-17cf-4a3d-b8d2-368809e5b86e": {
+  "hash": "53c8e533e18495bf",
+  "equipment": [
+   "Geniş tava (kapaklı)",
+   "Küçük kase",
+   "Kesme tahtası",
+   "Keskin bıçak",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Soğanı soy.",
+   "Domatesleri ve biberi yıka.",
+   "Beyaz peyniri ellerinle ufala; bir tabağa al.",
+   "Pul biberi, karabiberi ve tuzu tezgâha çıkar."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Biberin sapını kopar, halkaları ince kes.",
+     "Soğanı ikiye bölüp her yarısını ince doğra; küçük parçalar çabuk yumuşar.",
+     "Domatesleri küp küp doğrarken tahtadaki suyunu da tencereye at."
+    ]
+   },
+   {
+    "how": [
+     "Ocağı orta ateşe al, {{3}} tereyağını tavaya koy ve erimesini bekle.",
+     "Soğanı ve biberi ekle, sayacı başlat; tahta kaşıkla karıştır."
+    ],
+    "cue": "Soğan camsı oldu, biber yumuşadı; ikisi de kahverengi değil.",
+    "rescue": "Tereyağı kahverengiye dönmeye başlarsa ateşi hemen kıs."
+   },
+   {
+    "how": [
+     "Küp doğradığın domatesleri ve tahtadaki suyunu tavaya ekle.",
+     "Sayacı başlat; ara sıra karıştırarak domatesler çökene kadar pişir."
+    ],
+    "cue": "Domatesler dağılmış, sıvı azalmış; yumuşak bir sos olmuş.",
+    "rescue": "Sos hâlâ çok sulu kalırsa ateşi biraz yükselt ve karıştırmaya devam et."
+   },
+   {
+    "how": [
+     "{{6}} pul biberi, karabiberi ve tuzu tavaya serp; karıştır.",
+     "Yumurtaları birer birer küçük kaseye kır, sonra sosun üstüne kaydırarak koy."
+    ],
+    "rescue": "Kabuk düşerse kaşıkla hemen çıkar."
+   },
+   {
+    "how": [
+     "Ateşi kıs; akı beyazlaşmaya başlayınca yumurtaları yavaşça karıştır.",
+     "Sayacı başlat; arada bir karıştır ama sarıları tamamen dağıtma."
+    ],
+    "cue": "Aklar beyaz ve katı, sarılar hâlâ parlak ve akışkan.",
+    "rescue": "Yumurtalar hızla sertleşirse ateşi daha da kıs."
+   },
+   {
+    "how": [
+     "Peyniri yumurtaların üstüne dağıt; tavanın kapağını kapat ve sayacı başlat.",
+     "Süre bitince kapağı kaldır, sıcak sıcak servis et."
+    ]
+   }
+  ]
+ },
  "d3fa32c0-b2dc-4f92-8e77-8c17649b373b": {
   "hash": "c96326784ca1da34",
   "equipment": [
