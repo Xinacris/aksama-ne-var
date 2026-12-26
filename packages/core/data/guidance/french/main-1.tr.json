@@ -1,4 +1,90 @@
 {
+ "5c52d42d-639c-4aa7-ad3f-47390a5bef79": {
+  "hash": "2cf3076fa8719333",
+  "equipment": [
+   "Büyük tencere",
+   "Küçük tencere (sos için)",
+   "Süzgek ya da delikli kaşık",
+   "Çırpıcı",
+   "Kase",
+   "Tahta kaşık",
+   "Bıçak ve kesme tahtası"
+  ],
+  "prep": [
+   "Dana etini 4 cm'lik küpler halinde kes.",
+   "Soğanı soy, ince dilimle.",
+   "Havuçları soy ve yaklaşık 5 mm kalınlığında dilimle.",
+   "Mantarları silip dörde böl.",
+   "Yumurtaların sarılarını beyazlarından ayır; sadece sarılar kullanılacak.",
+   "Limonun suyunu sık.",
+   "Maydanozun yapraklarını ince kıy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Ocağı orta-yüksek ateşe koy; su kaynayınca yüzeye çıkan gri köpükleri kaşıkla topla.",
+     "Kirli suyu dök; etleri akan suyun altında elinle durulayıp bir kenara koy."
+    ],
+    "cue": "Yüzeyde gri köpük kalmadı; etler temiz ve açık renkli."
+   },
+   {
+    "how": [
+     "Etleri temiz tencereye koy ve {{6}} et suyunu ekle; etler tamamen su altında kalsın.",
+     "Soğanı ve defne yaprağını etlerin arasına yerleştir.",
+     "Ateşi en kısık seviyeye indir, kapağı yarım aç ve sayacı başlat; sadece hafifçe kaynasın."
+    ],
+    "rescue": "Kaynama sert olursa ateşi biraz kıs; hızlı kaynayan et sertleşir."
+   },
+   {
+    "how": [
+     "Havuçları ve mantarları etin üstündeki suyun içine yerleştir.",
+     "Kapağı yarım aç, ateşi kısık tutup sayacı başlat.",
+     "Ara sıra kontrol et; sıvı azalırsa sıcak su ekle."
+    ],
+    "cue": "Çatal havuca kolayca giriyor; mantarlar küçülüp koyulaşmış."
+   },
+   {
+    "how": [
+     "Kaseyi tencerenin yanına koy, et ve sebzeleri teker teker kaseye al.",
+     "Pişirme sıvısını ayrı bir kapta sakla; sosu ondan yapacaksın."
+    ]
+   },
+   {
+    "how": [
+     "{{1}} tereyağını küçük tencereye koy ve kısık ateşte erit.",
+     "{{2}} unu ekleyip tahta kaşıkla hızla karıştır; topak kalmasın.",
+     "Sayacı başlat; sürekli karıştır, renk açık sarı kalsın."
+    ],
+    "cue": "Karışım pürüzsüz, un kokusu gitmiş; topak yok.",
+    "rescue": "Topaklanırsa ocağı kıs ve kaşıkla ezerek karıştır."
+   },
+   {
+    "how": [
+     "Sıvıyı azar azar ekle; her eklemede çırpıcıyla hızla karıştır.",
+     "Tüm sıvıyı ekledikten sonra ocağı kısık tut; sos hafifçe kaynasın.",
+     "Sayacı başlat ve sosun koyulaşmasını bekle; ara ara karıştır."
+    ],
+    "cue": "Sos pürüzsüz; kaşığın arkasını ince bir tabaka kaplıyor.",
+    "rescue": "Topak olduysa çırpıcıyla hızla çırp; sonra kaynatmaya devam et."
+   },
+   {
+    "how": [
+     "Yumurta sarılarını {{9}} kremayla kaseye al ve iyice çırp.",
+     "Kaseye birkaç kaşık sıcak sos ekle ve çırp; yumurta birden pişmesin.",
+     "Karışımı sosun içine geri dök, ocağı en kısık ayarla ve kaynatmadan kıvam al."
+    ],
+    "cue": "Sos parlak ve kremalı; kaynamamış.",
+    "rescue": "Yumurta topaklanırsa ocağı hemen kapat ve hızla çırp."
+   },
+   {
+    "how": [
+     "Et ve sebzeleri sosa nazikçe geri al; ocağı çok kısık tutarak ısıt, kaynatma.",
+     "Limon suyunu, tuzu ve beyaz biberi azar azar ekle; her eklemede tadına bak.",
+     "Servis tabaklarını önceden ısıt; sos soğursa kaynatmadan yeniden ısıt."
+    ]
+   }
+  ]
+ },
  "66d846ae-7597-484c-920d-5d883982462b": {
   "hash": "072bbce2c94d5196",
   "equipment": [
@@ -153,6 +239,85 @@
    }
   ]
  },
+ "7efeb614-ef8d-44d1-adfa-dccb1a3569a1": {
+  "hash": "9e57596a466b7616",
+  "equipment": [
+   "Geniş tencere (kapaklı)",
+   "Tabak",
+   "Tahta kaşık",
+   "Kesme tahtası ve bıçak"
+  ],
+  "prep": [
+   "Soğanı soy ve ince doğra: küçük, düzgün küpler.",
+   "Sarımsak dişlerini soy ve çok ince kıy.",
+   "Domatesleri yıka ve yaklaşık 1 cm'lik küpler halinde doğra.",
+   "Maydanozu ince kıy; servis için ayır."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tuzu ve karabiberi tavukların her iki yüzüne eşit serp; parçaları elinle hafifçe bastır.",
+     "Tabağı bir kenara koy; tuz etin içine işlesin."
+    ],
+    "cue": "Tuz ve karabiberin taneleri derinin üstünde görünüyor."
+   },
+   {
+    "how": [
+     "Geniş tencerede zeytinyağını orta ateşte ısıt; yağ ısınınca tavukları derisi aşağı gelecek şekilde yerleştir.",
+     "Derisi altın renk alana kadar kıpırdatma; sonra çevirip diğer tarafını da kavur.",
+     "Tavukları tabağa al; yağı tencerede bırak, sonraki adımda kullanacaksın."
+    ],
+    "cue": "Deri çıtır ve altın sarısı; parçalar tencerenin dibinden kolayca ayrılıyor.",
+    "rescue": "Tavuk yapışıyorsa zorlama; deri kızarınca kendiliğinden ayrılır."
+   },
+   {
+    "how": [
+     "Soğanı ve sarımsağı yağa ekle; sarımsak yanmasın diye ateşi biraz kıs.",
+     "Tahta kaşıkla sürekli karıştır; soğan yumuşayıp şeffaflaşsın.",
+     "Sayacı başlat."
+    ],
+    "cue": "Soğan yumuşak ve camsı; sarımsağın kokusu yayılıyor, rengi koyulaşmadı.",
+    "rescue": "Sarımsak kararırsa acılaşır; bir kaşık su ekle ve karıştırarak dibi sıyır."
+   },
+   {
+    "how": [
+     "Domatesleri ekle; tahta kaşıkla bir iki kez ezerek suyunu salmasını sağla.",
+     "{{7}} kekiği ve defne yapraklarını da at, karıştır; sayacı başlat."
+    ],
+    "cue": "Domatesler dağılmış, sos kırmızımsı ve kaşıktan yavaş akıyor."
+   },
+   {
+    "how": [
+     "{{5}} beyaz şarabı yavaşça dök; tencerenin dibindeki kahverengi parçaları kaşıkla sıyır.",
+     "Ateşi biraz yükselt ki şarap kaynasın; sayacı başlat."
+    ],
+    "cue": "Sıvı biraz azalır ve alkol kokusu uçar."
+   },
+   {
+    "how": [
+     "Tavukları tabaktaki suyuyla birlikte sosa geri koy.",
+     "Zeytinleri ekle, karıştır ve kapağı kapat.",
+     "Ateşi kısık tut, sadece hafifçe kaynasın; sayacı başlat."
+    ]
+   },
+   {
+    "how": [
+     "Kapağı aç, sosu kaşıkla dibinden karıştır.",
+     "Ateşi biraz yükselt ki sos koyulaşsın; taşmasın diye ara ara bak.",
+     "Sayacı başlat."
+    ],
+    "cue": "Sos kaşığın arkasında ince bir tabaka bırakır, yüzeyinde yağ parıldar.",
+    "rescue": "Sos hâlâ çok sulu ise biraz daha bekle; ateşi kısma."
+   },
+   {
+    "how": [
+     "Tavukları servis tabağına al; zeytinleri de yanlarına dağıt.",
+     "Maydanozu üstüne serp ve sosu kaşıkla tavuğun üzerine gezdir."
+    ],
+    "cue": "Sos parlak ve kıvamlı."
+   }
+  ]
+ },
  "9061cfc6-972d-4670-a67e-2a95bbc1947d": {
   "hash": "bce92276cac71ffa",
   "equipment": [
@@ -222,6 +387,93 @@
     ],
     "cue": "Yüzey sertleşmiş, dilim keserken dolgu dağılmıyor.",
     "rescue": "Dilimler hâlâ dağılıyorsa biraz daha bekle; sıcakken yumuşak kalır."
+   }
+  ]
+ },
+ "90a81354-161e-4561-945e-ae5339d6716f": {
+  "hash": "8c00cddc96fcc1a8",
+  "equipment": [
+   "Fırına dayanıklı güveç ya da fırın kabı",
+   "Geniş tava",
+   "Büyük tencere (fasulye için)",
+   "Süzgeç",
+   "Tahta kaşık",
+   "Kağıt havlu"
+  ],
+  "prep": [
+   "Soğanı soy, nohut büyüklüğünde küpler halinde doğra.",
+   "Havuçları soy, 1 cm'lik küpler halinde doğra.",
+   "Sarımsakları soy, bıçağın yassı yüzüyle ez.",
+   "Tavuk butlarının derisini çıkar, kemiğiyle birlikte iri parçalara kes.",
+   "Dana sucuğunu kalın dilimler halinde kes.",
+   "Zeytinyağının yarısını tavuk için ayır; kalanını soğan ve havuç için sakla.",
+   "Konserve domatesi ve tavuk suyunu tezgâha çıkar."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Musluğu açık tut ve dün ıslattığın fasulyeleri elinle karıştırarak yıka.",
+     "Suyu berrak akana kadar devam et; ıslatma suyundan fasulyede iz kalmasın."
+    ],
+    "cue": "Alttan akan su artık bulanık değil, berrak."
+   },
+   {
+    "how": [
+     "Fasulyeleri tencereye koy, defne yaprağını ekle ve üzerlerini bol suyla kapat.",
+     "Ocağı orta ateşe koy; kaynayınca ateşi kıs, sadece hafifçe kaynasın.",
+     "Sayacı başlat ve ara ara kontrol et; su azalırsa sıcak su ekle."
+    ],
+    "cue": "Fasulyeler yumuşar; bir tanesini parmaklarınla ezince kolayca dağılır.",
+    "rescue": "Su fasulyelerin üstünden çekilirse sıcak su ekle; soğuk su fasulyeyi sertleştirebilir."
+   },
+   {
+    "how": [
+     "Tavuğu kağıt havluyla kurula, tuzu her yüzüne serp; ıslak tavuk kızarmaz.",
+     "Tavayı orta-yüksek ateşe koy, yağın yarısını ekle ve ısınmasını bekle.",
+     "Parçaları tek kat yay; sığmıyorsa iki seferde yap ve alt yüzü renk alana kadar dokunma."
+    ],
+    "cue": "Kenarları altın sarısı, tavanın dibinden kolayca ayrılıyor.",
+    "rescue": "Tavuk kendi suyunda haşlanıyorsa tava çok kalabalıktır; yarısını tabağa al, sonra geri koy."
+   },
+   {
+    "how": [
+     "Sucukları tavada kalan yağda kavur; yeni yağ ekleme.",
+     "Ara ara çevirerek iki tarafının da hafifçe kızarmasını sağla.",
+     "Sayacı 2 dakikaya kur ve başlat."
+    ],
+    "cue": "Kenarları kızarmış, kıvrılmaya başlamış ve biraz yağ salmış.",
+    "rescue": "Tavada yağ birikirse bir kaşığını dökerek al."
+   },
+   {
+    "how": [
+     "Soğan, havuç ve sarımsağı kalan yağa ekle; tahta kaşıkla ara sıra karıştır.",
+     "Soğan yumuşayınca {{6}} salçayı ekleyip sebzelere iyice karıştır.",
+     "Sayacı başlat; dibi tutmasın diye karıştırmayı sürdür."
+    ],
+    "cue": "Soğan yumuşayıp parlar, salça koyu kırmızıya döner ve kokusu tatlılaşır.",
+    "rescue": "Dibi kararmaya başlarsa bir kaşık su ekle ve dibini tahta kaşıkla sıyır."
+   },
+   {
+    "how": [
+     "{{7}} konserve domatesi tavaya koy ve kaşıkla ezerek parçala.",
+     "{{8}} tavuk suyunu, {{9}} kekiği ve kalan defne yaprağını ekle.",
+     "Kaynamaya başlayınca ateşi biraz kıs; dibi tutmasın diye ara ara karıştır."
+    ],
+    "cue": "Sos koyu kırmızı, kenarlarında küçük kabarcıklar var."
+   },
+   {
+    "how": [
+     "Fırını şimdi 180 °C'ye ayarla; kap girene kadar ısınsın.",
+     "Tavuk, sucuk, fasulye ve sosu kaba dök; tavuk parçalarını üst üste yığmadan dizmeye çalış.",
+     "Tuzunu tadına bakarak ayarla; galeta ununu üstüne eşit serp."
+    ]
+   },
+   {
+    "how": [
+     "Kabı fırının orta rafına koy ve fırın kapağını sık sık açma; ısı kaçar.",
+     "Fırın eldiveni tak, kabı sıcakken dikkatle çıkar."
+    ],
+    "rescue": "Üstü erken koyulaşırsa kabın üstünü folyoyla gevşekçe ört."
    }
   ]
  },
