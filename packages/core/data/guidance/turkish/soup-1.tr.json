@@ -437,6 +437,67 @@
    }
   ]
  },
+ "e802abe8-a594-4a3d-bb67-88222f1388b5": {
+  "hash": "6a68775749fd0e9b",
+  "equipment": [
+   "Geniş tencere",
+   "Süzgeç",
+   "Kesme tahtası ve keskin bıçak",
+   "Tahta kaşık",
+   "Küçük kase"
+  ],
+  "prep": [
+   "Sarımsakları soy ve ez.",
+   "Soğanı soy ve ince doğra.",
+   "Limonu sık, suyunu küçük kaseye al."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Akşamdan suya bıraktığın bamyaları süzgece dök ve süz.",
+     "Sap uçlarını kes ve at; uzun olanları ikiye böl."
+    ]
+   },
+   {
+    "how": [
+     "Geniş tencerede tereyağını orta ateşte erit.",
+     "Soğanı ekle ve yumuşayana kadar kavur."
+    ],
+    "cue": "Soğan yumuşar ve saydamlaşır."
+   },
+   {
+    "how": [
+     "Sarımsağı ve salçayı ekle, sayacı başlat.",
+     "1 dakika karıştırarak kavur."
+    ],
+    "cue": "Sarımsağın kokusu çıkar, salça koyu kırmızıya döner.",
+    "rescue": "Sarımsak kararırsa acılaşır; ateşi hemen kıs."
+   },
+   {
+    "how": [
+     "Unu üstüne serp ve tahta kaşıkla yağla iyice birleştir.",
+     "{{1}} tavuk suyunu azar azar dök, her seferinde karıştır."
+    ],
+    "rescue": "Topak oluşursa tahta kaşıkla ezip dağıt ve suyu daha yavaş ekle."
+   },
+   {
+    "how": [
+     "Bamyaları ekle ve karıştır.",
+     "Sayacı başlat ve 30 dakika kısık ateşte pişir; ara ara karıştır."
+    ],
+    "cue": "Bamyalar yumuşar ve kaşıkla ezince kolayca dağılır.",
+    "rescue": "Dibe yapışıyorsa ateşi biraz kıs ve sık karıştır."
+   },
+   {
+    "how": [
+     "Tuzu azar azar ekle ve karıştır.",
+     "Limon suyunu ekle, sayacı başlat ve 5 dakika daha kaynat.",
+     "Sıcak sıcak servis yap."
+    ],
+    "cue": "Limonun kokusu çıkar; çorba hafif ekşi ve parlak olur."
+   }
+  ]
+ },
  "f963a87e-02d8-469b-b891-ded2fdc021ac": {
   "hash": "295336a873d0424c",
   "equipment": [
@@ -499,6 +560,69 @@
     "how": [
      "Ocağı kısık tut, sayacı başlat ve kaynatmadan ısıt.",
      "Karabiberi serp ve sıcak servis et."
+    ]
+   }
+  ]
+ },
+ "fb49850d-8315-4b8e-9c9a-5265ce9d6a64": {
+  "hash": "ec21183a8ed221b6",
+  "equipment": [
+   "Kuru tava",
+   "Havan ya da mutfak robotu",
+   "Orta boy tencere",
+   "Küçük kase",
+   "Tel çırpıcı",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Yumurtanın sarısını beyazından ayır; sadece sarı kullanılacak.",
+   "Süt ile suyu ocağın yanına hazır tut."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Kuru tavayı orta ateşe koy, fındıkları ekle.",
+     "Sayacı başlat ve 5 dakika sık sık karıştırarak kavur.",
+     "Soğuyunca havanda ya da robotta iri iri çek."
+    ],
+    "cue": "Fındıklar açık kahverengi, tavadan fındık kokusu yükseliyor.",
+    "rescue": "Fındıklar koyu kahverengi olursa acılaşır; ateşi hemen kıs."
+   },
+   {
+    "how": [
+     "Tencerede tereyağını orta ateşte erit.",
+     "Unu ekle, sayacı başlat ve 2 dakika karıştırarak kavur."
+    ],
+    "cue": "Un tereyağıyla macun olur, çiğ un kokusu gider.",
+    "rescue": "Un kararmaya başlarsa ateşi kıs; açık renkte kalsın."
+   },
+   {
+    "how": [
+     "Sütü ve suyu yavaş yavaş dök.",
+     "Her eklemeden sonra tel çırpıcıyla karıştır; topak kalmasın."
+    ],
+    "cue": "Karışım pürüzsüz ve sulu bir krema gibi, topak yok.",
+    "rescue": "Topak oluşursa hızla çırp; küçük topaklar çırpınca dağılır."
+   },
+   {
+    "how": [
+     "Ocağı orta ateşe al ve çekilmiş fındığı ekle.",
+     "Sürekli karıştırarak sayacı başlat ve 10 dakika kaynat."
+    ],
+    "cue": "Çorba koyulaşır, kaşıktan yavaş akar ve dibe yapışmaz.",
+    "rescue": "Dibe yapışıyorsa ateşi biraz kıs ve karıştırmayı bırakma."
+   },
+   {
+    "how": [
+     "Yumurta sarısını küçük kasede, yukarıdaki cümlede yazan miktarda sıcak çorbayla çırp.",
+     "Karışımı tencereye dök, sayacı başlat ve sürekli karıştırarak 2 dakika daha pişir."
+    ],
+    "rescue": "Kaynarsa yumurta topaklanır; ateşi kıs ve karıştırmayı sürdür."
+   },
+   {
+    "how": [
+     "Şekeri ve bir tutam tuzu ekle, tahta kaşıkla çözülene kadar karıştır.",
+     "Tarçını üstüne ince bir tabaka halinde serp ve sıcak servis yap."
     ]
    }
   ]

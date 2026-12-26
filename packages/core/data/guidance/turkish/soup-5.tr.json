@@ -535,5 +535,78 @@
     ]
    }
   ]
+ },
+ "f6cb7e5d-7bf2-4714-a48a-4a1b18b84bde": {
+  "hash": "5492042e796ab9ba",
+  "equipment": [
+   "Derin tencere",
+   "Süzgeç",
+   "Kepçe",
+   "Küçük kase",
+   "Tel çırpıcı",
+   "Tahta kaşık",
+   "Kesme tahtası ve bıçak"
+  ],
+  "prep": [
+   "Tavuk butlarının derisini çıkar; kemikleri kalsın.",
+   "Soğanı soy ve ikiye kes.",
+   "Limonu sık, suyunu bir kenara al.",
+   "Yumurtaların sarısını beyazından ayır."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tavuk butlarını ve ikiye kesilmiş soğanı tencereye koy.",
+     "Üzerine suyu dök."
+    ]
+   },
+   {
+    "how": [
+     "Tencereyi ocağa koy, kaynayınca ateşi kıs.",
+     "Yüzeyde çıkan köpükleri kepçeyle al.",
+     "Sayacı başlat ve 40 dakika kısık ateşte pişir."
+    ],
+    "rescue": "Sert kaynarsa et sertleşir; ateş kısık kalsın, sadece kabarcıklansın."
+   },
+   {
+    "how": [
+     "Tavukları kepçeyle çıkarıp bir tabağa al.",
+     "Soğuyunca etini elinle kemiklerden ayırıp lifler halinde ayır.",
+     "Suyu süzgeçten geçirip temiz bir kaba al ve tencereyi boşalt."
+    ]
+   },
+   {
+    "how": [
+     "Tencereyi ocağa koy, tereyağını orta ateşte erit.",
+     "Unu ekle, sayacı başlat ve sürekli karıştırarak 2 dakika kavur."
+    ],
+    "cue": "Un tereyağıyla kumlu bir macun olur, açık sarı kalır ve bisküvi gibi kokar.",
+    "rescue": "Un koyulaşıyorsa ateşi kıs; kahverengi olmasın."
+   },
+   {
+    "how": [
+     "Ateşi kıs ve badem ununu ekle.",
+     "Yukarıdaki cümlede yazan miktarda süzdüğün sudan ekleyip çırparak pürüzsüz yap.",
+     "Sayacı başlat ve 10 dakika kısık ateşte pişir."
+    ],
+    "cue": "Karışım koyulaşır, kaşıktan yavaşça akar ve topak kalmaz.",
+    "rescue": "Topak kalırsa ateşi kıs ve çırpmaya devam et."
+   },
+   {
+    "how": [
+     "Yumurta sarılarını limon suyuyla küçük kasede çırp.",
+     "Çorbadan bir kepçe alıp kaseye ekle, karıştır.",
+     "Karışımı tencereye dök ve sürekli karıştırarak kaynatmadan ısıt."
+    ],
+    "rescue": "Yumurta topaklanırsa ateşi tamamen kapat ve hızla çırp."
+   },
+   {
+    "how": [
+     "Didiklediğin tavuk etini ekle ve ısınsın.",
+     "Tuz ve karabiberi azar azar at, iyice karıştır.",
+     "Hemen sıcak servis yap."
+    ]
+   }
+  ]
  }
 }

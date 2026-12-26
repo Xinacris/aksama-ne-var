@@ -203,6 +203,68 @@
    }
   ]
  },
+ "2c107686-72ec-4a52-baff-49e7008fb097": {
+  "hash": "9a45b7f174906f55",
+  "equipment": [
+   "Derin tencere",
+   "Küçük tava",
+   "Süzgeç",
+   "Kesme tahtası ve bıçak",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Taze naneyi yıka, yaprakları sapından ayır.",
+   "Limonu dilim şeklinde kes, servise ayır."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Nohutları süzgece koy ve soğuk suyun altında iyice yıka."
+    ]
+   },
+   {
+    "how": [
+     "Tencerede zeytinyağı ve tereyağını orta ateşte ısıt.",
+     "Salçayı ekle, sayacı başlat ve 1 dakika kavur."
+    ],
+    "cue": "Salça yağda koyulaşır ve pişmiş bir koku verir."
+   },
+   {
+    "how": [
+     "{{5}} tavuk suyunu ekle.",
+     "Ocağın ateşini orta tutup kaynamasını bekle."
+    ]
+   },
+   {
+    "how": [
+     "Nohutları suya ekle ve karıştırarak dağıt.",
+     "Sayacı başlat, ateşi kısık tut ve 10 dakika pişir; çorba sadece hafifçe kabarsın."
+    ],
+    "cue": "Nohutlar suyun içinde dolaşır ve kenarları yumuşar."
+   },
+   {
+    "how": [
+     "Erişteyi bir avuç bir avuç ekle; yapışmaması için karıştır.",
+     "Sayacı başlat ve 8 dakika pişir; ara ara karıştır."
+    ],
+    "cue": "Erişte yumuşar, ortasında sertlik kalmaz.",
+    "rescue": "Erişte dibe yapışıyorsa ateşi biraz kıs ve karıştır."
+   },
+   {
+    "how": [
+     "Küçük tavada tereyağını kısık ateşte ısıt.",
+     "Kuru naneyi ve pul biberi ekleyip birkaç saniye kavur; çorbanın üstüne gezdir."
+    ],
+    "cue": "Yağ kırmızıya döner, nane kokusu yükselir."
+   },
+   {
+    "how": [
+     "Tuzu azar azar ekle ve karıştır.",
+     "Taze naneyi serp, limon dilimleriyle sıcak servis yap."
+    ]
+   }
+  ]
+ },
  "3c5f8402-fcff-4bd3-8e4f-6bcd91fd328d": {
   "hash": "e24fafa463cb41d0",
   "equipment": [
@@ -252,6 +314,145 @@
     "how": [
      "Tuzu azar azar ekle, tadına bak.",
      "Kuru naneyi serp, karıştırıp sıcak servis et."
+    ]
+   }
+  ]
+ },
+ "575a81e7-afbb-44a9-b362-769db606b5c1": {
+  "hash": "a2a71ac4e689fe00",
+  "equipment": [
+   "Büyük tencere (yaklaşık 4 litrelik)",
+   "Küçük tencere",
+   "Süzgeç",
+   "Kepçe",
+   "Tel çırpıcı",
+   "Küçük kase",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Soğanı soy ve ikiye kes.",
+   "Maydanozu yıka ve ince kıy.",
+   "Limonu sık ve suyunu bir kenara al.",
+   "Yumurtaların sarısını beyazından ayır."
+  ],
+  "steps": [
+   {
+    "how": [
+     "İncikleri soğuk suyla yıkayıp büyük tencereye koy.",
+     "Üzerine suyu, soğanı, defne yapraklarını ve tane karabiberi ekle."
+    ]
+   },
+   {
+    "how": [
+     "Tencereyi ocağa koy ve kaynatmaya başla.",
+     "Kaynayınca yüzeydeki köpüğü kepçeyle al.",
+     "Sayacı başlat, ateşi kısıp 90 dakika kısık ateşte pişir."
+    ],
+    "rescue": "Ateş çok yüksek kalırsa et sertleşir; ateşi kıs ki sadece hafifçe kabarcıklansın."
+   },
+   {
+    "how": [
+     "İncikleri kepçeyle çıkarıp bir tabağa al.",
+     "Biraz soğuyunca etini kemiklerden ayırıp küçük parçalara böl.",
+     "Suyu süzgeçten geçirip temiz bir kaba al."
+    ]
+   },
+   {
+    "how": [
+     "Küçük tencerede tereyağını orta ateşte erit.",
+     "Unu ekle, sayacı başlat ve 2 dakika sürekli karıştırarak kavur."
+    ],
+    "cue": "Un tereyağıyla kumlu bir macun olur, açık sarı kalır.",
+    "rescue": "Un koyulaşıyorsa ateşi kıs."
+   },
+   {
+    "how": [
+     "Süzdüğün sudan yukarıdaki cümlede yazan miktarı yavaş yavaş ekle, her seferinde çırp.",
+     "Sayacı başlat ve sürekli karıştırarak 10 dakika kaynat."
+    ],
+    "cue": "Çorba pürüzsüz ve koyulaşmış; kepçeden yavaş akar.",
+    "rescue": "Topak oluşursa ateşi kıs ve hızla çırp."
+   },
+   {
+    "how": [
+     "Yumurta sarılarını limon suyuyla küçük kasede çırp.",
+     "Çorbadan bir kepçe alıp kaseye ekle ve karıştır.",
+     "Karışımı tencereye dök ve sürekli karıştırarak kaynatmadan ısıt."
+    ],
+    "rescue": "Yumurta topaklanırsa ateşi kapat ve hızla çırp."
+   },
+   {
+    "how": [
+     "Etleri ekle ve ısınsın.",
+     "Tuzu azar azar at ve karıştır.",
+     "Maydanozu serpip servis yap."
+    ]
+   }
+  ]
+ },
+ "6d5cd1be-f752-45e3-ae72-bcfa39594ff7": {
+  "hash": "ef99ab72cc83d656",
+  "equipment": [
+   "Orta boy tencere",
+   "Tel çırpıcı",
+   "Tahta kaşık",
+   "Küçük kase",
+   "Kesme tahtası ve bıçak"
+  ],
+  "prep": [
+   "Soğanı soy ve çok ince doğra.",
+   "Salçayı, pul biberi ve kuru naneyi ocağın yanına koy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tencereyi orta ateşe koy, tereyağını erit.",
+     "Soğanı ekle, sayacı başlat ve 5 dakika kavur; sık sık karıştır."
+    ],
+    "cue": "Soğan yumuşar, saydamlaşır; kahverengi olmaz.",
+    "rescue": "Soğan hızla kararıyorsa ateşi kıs ve bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Salçayı ve pul biberi ekle.",
+     "Sayacı başlat ve 1 dakika karıştırarak kavur."
+    ],
+    "cue": "Salça koyu kırmızıya döner, mutfağa güzel bir koku yayılır.",
+    "rescue": "Salça yapışıp kararıyorsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Suyu dök ve ateşi yükselt.",
+     "Bir kez karıştır, sonra kaynayana kadar bekle."
+    ],
+    "cue": "Su kabarcıklanır ve kaynamaya başlar."
+   },
+   {
+    "how": [
+     "Ateşi kıs ve mısır ununu azar azar serp.",
+     "Bir yandan tel çırpıcıyla sürekli çırp, topak kalmasın."
+    ],
+    "cue": "Çorba yavaş yavaş koyulaşır, topak yoktur.",
+    "rescue": "Topak oluşursa çırpmaya devam et; dağılır."
+   },
+   {
+    "how": [
+     "Sayacı başlat ve 15 dakika kısık ateşte pişir.",
+     "Sık sık karıştır ve dibi tahta kaşıkla sıyır."
+    ],
+    "cue": "Çorba kaşıktan ağır ağır akar, mısır kokusu gelir ve dibe yapışmaz.",
+    "rescue": "Çok kalınlaşırsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Kuru naneyi ekle, bir kez karıştır.",
+     "Tuzu azar azar at, karıştırıp tadına bak."
+    ]
+   },
+   {
+    "how": [
+     "Yoğurdu ayrı küçük bir kaseye al.",
+     "Çorbayı sıcak sıcak kaselere koy, yoğurdu yanında servis et."
     ]
    }
   ]

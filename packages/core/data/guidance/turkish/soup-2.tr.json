@@ -519,6 +519,70 @@
    }
   ]
  },
+ "b8623c8d-547e-492f-9c03-250afe4b0366": {
+  "hash": "279668f0d1cc9d74",
+  "equipment": [
+   "Derin tencere",
+   "Kesme tahtası ve keskin bıçak",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Soğanı, havucu ve patatesi soy.",
+   "Kabağı yıka.",
+   "Maydanozu yıka ve ince kıy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Soğanı, havucu, patatesi ve kabağı yaklaşık 2 cm'lik küpler halinde doğra.",
+     "Her birini ayrı bir tabağa koy; sırası gelince tencereye at."
+    ]
+   },
+   {
+    "how": [
+     "Tencerede zeytinyağını orta-yüksek ateşte ısıt.",
+     "Kıymayı ekle ve tahta kaşıkla ufalayarak suyunu çekene kadar kavur."
+    ],
+    "rescue": "Kıyma topak yaparsa kaşıkla ufalamaya devam et."
+   },
+   {
+    "how": [
+     "Soğanı ekle ve sayacı başlat.",
+     "5 dakika kavur; yumuşayana kadar ara sıra karıştır."
+    ],
+    "cue": "Soğan yumuşar ve kenarları parlar."
+   },
+   {
+    "how": [
+     "Salçayı ve pul biberi ekle, sayacı başlat.",
+     "1 dakika karıştırarak kavur."
+    ],
+    "cue": "Salça koyu kırmızıya döner, kokusu çıkar.",
+    "rescue": "Salça yapışıp kararıyorsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Havucu, patatesi ve suyu ekle.",
+     "Kaynayınca sayacı başlat, ateşi kıs ve 15 dakika hafifçe kaynat."
+    ],
+    "cue": "Havuç ve patates bir çatala kolayca giriyor.",
+    "rescue": "Çok köpürürse köpüğü kaşıkla al ve ateşi biraz kıs."
+   },
+   {
+    "how": [
+     "Kabağı ekle ve bir kez karıştır.",
+     "Sayacı başlat ve 10 dakika daha pişir; kabak dağılmasın diye çok karıştırma."
+    ],
+    "cue": "Kabak yumuşar, rengi koyulaşır ve çatal kolayca girer."
+   },
+   {
+    "how": [
+     "Ateşi kapat, tuzu ve karabiberi azar azar ekle.",
+     "Maydanozu serp ve sıcak servis yap."
+    ]
+   }
+  ]
+ },
  "bd43c03a-9f86-4958-841e-5c655255ec4f": {
   "hash": "a2eb6de9aa8c9aa5",
   "equipment": [
@@ -787,6 +851,77 @@
     "how": [
      "Tuzu azar azar ekle ve tadına bak.",
      "Kasede limonu sık ve sıcak servis et."
+    ]
+   }
+  ]
+ },
+ "e35a1383-69ac-47fb-89ac-0cc827c9b7d1": {
+  "hash": "9147d7c30c4f6507",
+  "equipment": [
+   "Derin tencere",
+   "Geniş kesme tahtası",
+   "Oklava",
+   "Keskin bıçak",
+   "Unlanmış tepsi",
+   "Küçük kase",
+   "Tahta kaşık",
+   "Süzgeç"
+  ],
+  "prep": [
+   "Mercimeği ayıkla, taşlarını çıkar ve süzgeçte yıka.",
+   "Soğanı soy ve ince doğra.",
+   "Limonu dilimle, servise ayır.",
+   "Tepsiye biraz un serp."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Unu tahtanın üstüne koy ve ortasına bir çukur aç.",
+     "Yumurtayı ve bir tutam tuzu ekleyip elinle sert bir hamur olana kadar yoğur.",
+     "Hamuru küçük bir kaseyle ört, sayacı başlat ve 20 dakika dinlendir."
+    ],
+    "cue": "Hamur ele yapışmaz; sert ama yumuşak ve kolay şekil alır.",
+    "rescue": "Hamur çok yapışkansa biraz un serp ve yoğurmaya devam et."
+   },
+   {
+    "how": [
+     "Hamuru unlanmış tahtada çok ince aç.",
+     "Parmak boyutunda kesmeler halinde kes; unlanmış tepsiye dizip biraz kurumaya bırak."
+    ],
+    "rescue": "Kesmeler birbirine yapışırsa aralarına biraz un serp."
+   },
+   {
+    "how": [
+     "Tencerede tereyağını orta ateşte erit.",
+     "İnce doğranmış soğanı ekle, sayacı başlat ve 5 dakika kavur."
+    ],
+    "cue": "Soğan yumuşar, parlak görünür ve kahverengi olmaz."
+   },
+   {
+    "how": [
+     "Salçayı ve yıkanmış mercimeği ekle, sayacı başlat.",
+     "1 dakika orta ateşte karıştırarak kavur; sonra {{9}} suyu ekle ve tencerenin dibini sıyır."
+    ],
+    "cue": "Salça koyu kırmızıya döner, mercimekler yağla parlar."
+   },
+   {
+    "how": [
+     "Kaynayınca ateşi kıs ve sayacı başlat.",
+     "25 dakika kısık ateşte pişir; dibi tutmasın diye ara ara karıştır."
+    ],
+    "cue": "Mercimekler dağılır ve çorba kalınlaşır.",
+    "rescue": "Köpürürse köpüğü kaşıkla al."
+   },
+   {
+    "how": [
+     "Kesmeleri ekle ve karıştır.",
+     "Sayacı başlat ve 10 dakika daha pişir; kesmeler birbirine yapışmasın diye ara ara karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Tuzu azar azar ekle ve karıştır.",
+     "Kuru naneyi ve pul biberi üstüne serp; limon dilimleriyle sıcak servis yap."
     ]
    }
   ]
