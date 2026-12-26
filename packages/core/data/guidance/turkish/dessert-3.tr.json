@@ -62,6 +62,134 @@
    }
   ]
  },
+ "44a58415-4f24-4987-afdf-4fdc345d02a4": {
+  "hash": "453e431ad0a3bbce",
+  "equipment": [
+   "Küçük tencere (şerbet için)",
+   "Orta boy tencere (un helvası için)",
+   "Tahta kaşık",
+   "Servis kaseleri"
+  ],
+  "prep": [
+   "Çam fıstığını ve tarçını servise için kenara koy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Küçük tencereye {{2}} şekeri ve {{3}} suyu koy, ocağa al.",
+     "Kaynayınca ateşi biraz kıs; 5 dakika kaynatmaya devam et ve sayacı başlat.",
+     "Şerbeti en düşük ateşte sıcak tut."
+    ],
+    "cue": "Şeker tamamen erimiş; şerbet berrak ve hafif kıvamlı."
+   },
+   {
+    "how": [
+     "Orta boy tencereyi orta ateşe koy.",
+     "{{0}} tereyağını ekle; erirken bir kez karıştır ki eşit erisin."
+    ],
+    "cue": "Tereyağı tamamen erimiş, sarı ve sıvı; yüzünde biraz köpük var."
+   },
+   {
+    "how": [
+     "{{1}} unu tereyağına ekle ve hemen karıştırmaya başla.",
+     "Kısık ateşte durmadan karıştır; kaşığı tencerenin dibinde gezdir ki yanmasın.",
+     "Sayacı başlat; un açık kumral renk alıp fındık gibi kokana kadar kavur."
+    ],
+    "cue": "Un açık kumral, fındık gibi kokuyor ve topak kalmamış.",
+    "rescue": "Un hızla koyulaşıyorsa ateşi biraz daha kıs."
+   },
+   {
+    "how": [
+     "Yüzünü tencereden uzak tut; sıcak şerbeti kepçeyle azar azar dök, sıçrayabilir.",
+     "Hızlıca karıştır; un ve şerbet tamamen birleşsin.",
+     "Karışım kıvam alıncaya kadar tahta kaşıkla çevirmeye devam et."
+    ],
+    "cue": "Karışım koyulaşmış; kaşıkla çekince yüzeyinde iz kalıyor.",
+    "rescue": "Şerbet fazla sıçrarsa ocağı kıs, ara vererek az az dök."
+   },
+   {
+    "how": [
+     "Kısık ateşte bırak; kapağı kapalı tut, kaldırırsan buhar halvanın üstüne damlar.",
+     "Sayacı başlat ve karıştırmadan bekle."
+    ],
+    "cue": "Yüzey düzleşmiş ve yumuşak; kaşıkla alınca dağılmadan bir parça halinde kalkıyor.",
+    "rescue": "Halva çok sert kalırsa bir kaşık sıcak su ekleyip karıştır."
+   },
+   {
+    "how": [
+     "Halvayı tabaklara kaşıkla paylaştır, tepesini hafifçe düzelt.",
+     "{{4}} çam fıstığını halvanın üstüne serp.",
+     "{{5}} tarçını da üstüne serp; hemen servis et."
+    ]
+   }
+  ]
+ },
+ "4efa7f76-0466-4207-b92b-f25235d4f2f8": {
+  "hash": "d88c4c9f5a34c373",
+  "equipment": [
+   "Büyük karıştırma kabı",
+   "El çırpıcısı ya da mikser",
+   "Spatula",
+   "Kek kalıbı",
+   "Rende",
+   "Kürdan",
+   "Küçük kase (üst karışım için)"
+  ],
+  "prep": [
+   "Portakalları yıka, rendesini ince rendeden al, sonra suyunu sık ve yarısını ayır."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Fırını şimdi 180 dereceye ayarla, ısınsın.",
+     "Kalıbın içini yağla sür, üzerine biraz un serp; fazla unu silkip at."
+    ]
+   },
+   {
+    "how": [
+     "Yumurtaları ve {{1}} şekeri büyük kaseye koy; çırpıcıyla orta hızda çırp ve sayacı başlat.",
+     "Karışım açık sarı, kalınlaşmış olana kadar çırp; sayaç bitince dur."
+    ],
+    "cue": "Karışım açık sarı, kalınlaşmış ve çırpıcının izi kalıyor.",
+    "rescue": "Köpük hâlâ az kalıyorsa çırpıcıyı biraz daha hızlı çalıştır."
+   },
+   {
+    "how": [
+     "{{3}} yoğurdu ve {{4}} sıvı yağı ekle; spatulayla karıştır.",
+     "Portakalın rendesini ve ayırdığın suyu da ekle, iyice karıştır."
+    ]
+   },
+   {
+    "how": [
+     "{{0}} unu ve {{6}} kabartma tozunu ekle.",
+     "Spatulayla hafifçe, alttan üste doğru karıştır; fazla karıştırma, kek sertleşir.",
+     "Hamuru kalıba dök ve yüzeyini düzleştir."
+    ]
+   },
+   {
+    "how": [
+     "Kalıbı ısınmış fırının orta rafına koy ve sayacı başlat.",
+     "Pişerken fırın kapağını açma; hamur çöker."
+    ],
+    "rescue": "Üst yüzü hızla koyulaşıyorsa kalıbın üstünü folyoyla gevşekçe ört."
+   },
+   {
+    "how": [
+     "Kalıbı fırından çıkar, fırın eldiveni tak ve tezgaha koy; sayacı başlat.",
+     "Süre dolunca kekin kenarını ince bir bıçakla gezdir ve kalıbı ters çevirip keki tabağa al."
+    ],
+    "cue": "Kek kalıbın kenarından ayrılmış ve kolayca kayıyor.",
+    "rescue": "Kek yapışırsa zorlamadan kenarı yeniden gezdir ve biraz daha bekle."
+   },
+   {
+    "how": [
+     "Kalan portakal suyunu {{7}} pudra şekeriyle küçük bir kasede karıştır.",
+     "Karışım pürüzsüz olunca kaşıkla kekin üstüne gezdir; kenarlardan aşağı süzülsün.",
+     "Üst kat biraz tutunca dilimle ve servis et."
+    ]
+   }
+  ]
+ },
  "88dc696e-f61b-4699-9508-d52f1a48cc42": {
   "hash": "7bde777428be95d8",
   "equipment": [
@@ -182,6 +310,67 @@
      "Üstüne ince doğranmış {{6}} antep fıstığını serp, kaseleri buzdolabında düz bir rafa koy ve sayacı başlat."
     ],
     "cue": "Muhallebi soğuk ve kıvamlı; kaşıkla dokununca hafifçe titriyor."
+   }
+  ]
+ },
+ "bb9b525d-c9f4-4eb0-badc-8df42860447d": {
+  "hash": "95bc2b27e45d2363",
+  "equipment": [
+   "Orta boy tencere (kalın tabanlı)",
+   "Tahta kaşık",
+   "Ölçü bardağı (sütü ılıtmak için)",
+   "Servis kaseleri",
+   "Kesme tahtası ve bıçak",
+   "Süzgeç"
+  ],
+  "prep": [
+   "Sütü küçük bir tencerede ya da ölçü bardağında ılıt; ılık olunca kenara koy.",
+   "Lor peynirini süzgeçte süz, fazla suyu akıtıp bırak.",
+   "Antep fıstığını ince kıy: küçük parçalar kalsın, toz olmasın."
+  ],
+  "steps": [
+   {
+    "how": [
+     "{{0}} tereyağını tencereye koy, orta ateşte eritmeye başla.",
+     "Erimesinden sonra {{1}} unu ekle; tahta kaşıkla durmadan karıştır.",
+     "Sayacı başlat ve un açık sarı olana kadar kavur."
+    ],
+    "cue": "Karışım pürüzsüz, açık sarı ve tereyağı kokuyor.",
+    "rescue": "Un koyu kahverengi olmaya başlarsa ateşi kıs."
+   },
+   {
+    "how": [
+     "Ocağı kısık ateşe al, sonra {{2}} sütü tencereye azar azar dök.",
+     "Her eklemeden sonra hızlıca çırp ki topak olmasın."
+    ],
+    "cue": "Karışım sulu bir krema kıvamında ve hiç topak yok."
+   },
+   {
+    "how": [
+     "{{3}} lor peynirini tencereye ekle, kaşıkla ezerek karıştır.",
+     "{{4}} şekeri ve tuzu da ekleyip iyice karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Ocağı kısık ateşe ayarla ve sayacı başlat.",
+     "Dibi tutmasın diye sık sık karıştır."
+    ],
+    "cue": "Karışım koyulaşmış; kaşıkla çekince yüzeyinde iz kalıyor ve parlıyor.",
+    "rescue": "Dibi tutmaya başlarsa kaşıkla dibini sıyırıp karıştır, ateşi biraz daha kıs."
+   },
+   {
+    "how": [
+     "Tencereyi ocaktan al, kenarda beklet ve sayacı başlat.",
+     "Süre dolunca kaseleri hazırla ve halvayı kaşıkla eşit paylaştır."
+    ],
+    "cue": "Yüzey biraz toparlanmış; kaşıkla alınca dağılmadan bir parça halinde kalkıyor."
+   },
+   {
+    "how": [
+     "{{6}} fıstığını kasenin üstüne eşit dağıtarak serp.",
+     "Ilıkken servis et; soğudukça kıvamı sertleşir."
+    ]
    }
   ]
  },

@@ -38,7 +38,8 @@
   "B029",
   "B032",
   "B031",
-  "B034"
+  "B034",
+  "B033"
  ],
  "failed": {
   "dana-rosto": [
@@ -357,6 +358,7 @@
   "irmik-helvasi": "TR step 1: \"Süt, bir su bardağı su ve şekeri\": the step uses 1 cup of water, but the INGREDIENTS line has no water. Add \"Su 1 su bardağı\" (EN: Water 1 cup (200 ml)) to INGREDIENTS.",
   "revani": "TR step 1: \"İki su bardağı şekeri 2,5 su bardağı su ve limonla\": the step uses 2.5 cups of water, but the INGREDIENTS line has no water. Add \"Su 2,5 su bardağı\" (EN: Water 2.5 cups (500 ml)) to INGREDIENTS.",
   "tulumba-tatlisi": "TR step 4: \"kızgın yağın üzerine 6 cm uzunluğunda sık\": the oil is only poured and heated later, in step 5 (\"1 l yağı derin tencereye dök\", \"Yağı orta ateşte ısıt\"), so the beginner has no hot oil when this step starts. Right: the oil is poured into the deep pan and heated over medium heat (until hot) inside step 4, before piping starts.",
-  "hosaf": "TR step 2: \"Meyveleri ve suyunu süzgeçten bir kaba boşalt.\": the fruit is poured into the bowl, but the next line says to rinse the fruit in the sieve, so the two lines disagree. Right: drain the fruit in the sieve and say what to do with the soaking water (e.g. \"Suyunu bir kaba boşalt, meyveleri süzgecin içinde bırak.\"). | EN step 2: \"Pour the fruit and its soaking water through the sieve into a large bowl.\": same contradiction with \"Rinse the fruit in the sieve under running water\". Right: \"Drain the soaking water through the sieve into a large bowl and keep the fruit in the sieve.\""
+  "hosaf": "TR step 2: \"Meyveleri ve suyunu süzgeçten bir kaba boşalt.\": the fruit is poured into the bowl, but the next line says to rinse the fruit in the sieve, so the two lines disagree. Right: drain the fruit in the sieve and say what to do with the soaking water (e.g. \"Suyunu bir kaba boşalt, meyveleri süzgecin içinde bırak.\"). | EN step 2: \"Pour the fruit and its soaking water through the sieve into a large bowl.\": same contradiction with \"Rinse the fruit in the sieve under running water\". Right: \"Drain the soaking water through the sieve into a large bowl and keep the fruit in the sieve.\"",
+  "un-helvasi": "TR step 6: \"Halvayı servis kaselerine kaşıkla paylaştır\": the STEP line says \"Tabaklara alın\" (plates), but this line changes the vessel to serving bowls. Right: \"Halvayı tabaklara kaşıkla paylaştır, tepesini hafifçe düzelt.\""
  }
 }

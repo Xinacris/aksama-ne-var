@@ -115,6 +115,84 @@
    }
   ]
  },
+ "2193ae36-0794-4dc6-843e-cc77cca39c4c": {
+  "hash": "73de6ce974bd6135",
+  "equipment": [
+   "Büyük karıştırma kabı",
+   "El çırpıcısı ya da mikser",
+   "Spatula",
+   "Oklava",
+   "Yuvarlak kesici (bardak ya da kapak olabilir)",
+   "Küçük tava (elma için)",
+   "Fırın tepsisi",
+   "Streç film",
+   "Tatlı kaşığı",
+   "İnce süzgeç (pudra şekeri için)"
+  ],
+  "prep": [
+   "Elmaları soy ve küçük küpler halinde doğra."
+  ],
+  "steps": [
+   {
+    "how": [
+     "{{0}} tereyağını ve {{1}} toz şekeri kaseye koy.",
+     "Çırpıcıyla orta hızda çırp; renk açılıp kremsi bir kıvam alana kadar devam et."
+    ],
+    "cue": "Karışım açık renkli, yumuşacık ve pürüzsüz."
+   },
+   {
+    "how": [
+     "Yumurtayı ve {{5}} vanilyayı ekle.",
+     "Kenardaki karışımı spatulayla ortaya sıyır; hepsi karışsın."
+    ],
+    "cue": "Karışım pürüzsüz ve sarı, topak yok."
+   },
+   {
+    "how": [
+     "{{3}} unu, {{4}} kabartma tozunu ve tuzu kaseye yavaş yavaş ekle; spatulayla karıştır.",
+     "Hamur toparlanınca elinle yoğurup yumuşak bir hamur yap."
+    ],
+    "cue": "Hamur yumuşak, elden çıkıyor ve parmağa yapışmıyor.",
+    "rescue": "Hamur hâlâ yapışkansa biraz un serpip tekrar yoğur."
+   },
+   {
+    "how": [
+     "Hamuru streç filmle sar ve buzdolabına koy.",
+     "Sayacı başlat; hamur soğuyunca kolay açılır."
+    ],
+    "cue": "Hamur soğumuş, sertleşmiş ve kolay açılır kıvamda."
+   },
+   {
+    "how": [
+     "Elma küplerini küçük tavaya koy, şekeri ve {{7}} tarçını ekle; orta ateşte karıştır.",
+     "Sayacı başlat; ara ara karıştırarak elmalar yumuşasın ve suyu çekilsin."
+    ],
+    "cue": "Elmalar yumuşamış, suyu çekilmiş; koyu bir harç gibi.",
+    "rescue": "Harç hâlâ sulu kalırsa ateşi biraz yükselt ve biraz daha pişir."
+   },
+   {
+    "how": [
+     "Hamurun iki parçasını da 3 mm kalınlığa aç ve daire kesiciyle yuvarlaklar kes.",
+     "Yuvarlakların yarısının ortasına tatlı kaşığıyla elma harcı koy.",
+     "Üstüne ikinci yuvarlağı kapat ve kenarlarını parmağınla bastırarak mühürle."
+    ],
+    "rescue": "Elma harcı taşarsa kenarı kapatmadan önce fazlasını kaşıkla al."
+   },
+   {
+    "how": [
+     "Fırını şimdi 180 dereceye ayarla, tepsi girene kadar ısınsın.",
+     "Kurabiyeleri tepsiye aralarında boşluk bırakarak diz, orta rafa koy ve 18 dakika sayacı başlat."
+    ],
+    "rescue": "Alt tarafları hızla koyulaşıyorsa tepsiyi bir üst rafa al."
+   },
+   {
+    "how": [
+     "Kurabiyeler tamamen soğuyana kadar tepside bekletmeye devam et.",
+     "Soğuyunca {{8}} pudra şekerini ince süzgeçten üzerlerine serp."
+    ]
+   }
+  ]
+ },
  "2275764b-3a32-4e24-a7ef-9fb1b4d7e628": {
   "hash": "91b107d686864552",
   "equipment": [
@@ -186,6 +264,79 @@
      "Sayaç bitince bıçakla dilimle ve ılık servis et."
     ],
     "cue": "Börek artık titremiyor; dilimlerken kesit düzgün kalıyor."
+   }
+  ]
+ },
+ "29ae70e4-f296-4dcb-b8f5-32758314f26a": {
+  "hash": "85c6372b0e749c97",
+  "equipment": [
+   "Büyük kase",
+   "Oklava",
+   "Geniş tava (yaklaşık 28 cm)",
+   "Fırça (tereyağı sürmek için)",
+   "Maşa ya da spatula",
+   "Kağıt havlu",
+   "İnce elek (pudra şekeri için)"
+  ],
+  "prep": [
+   "Tereyağını küçük tencerede eritip kenarda sıcak tut.",
+   "Antep fıstığını ince kıy: kum gibi toz olmasın, küçük parçalar kalsın."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Unu ve tuzu kaseye koy, karıştır; ortasını aç.",
+     "Ilık suyu azar azar dök, bir yandan elinle karıştır.",
+     "Hamur yumuşak olana kadar elinle yoğur."
+    ],
+    "cue": "Hamur yumuşak; dokununca kulak memesi gibi esniyor."
+   },
+   {
+    "how": [
+     "Hamuru yağladığın kaseye al, üstüne de biraz yağ sür.",
+     "Üstünü ört ve sayacı başlat; 30 dakika bekle."
+    ],
+    "cue": "Hamur dinlenince yumuşamış; parmakla bastırınca çukur kalıyor.",
+    "rescue": "Hamur hâlâ çok sertse bir kaşık ılık su ekleyip kısa süre yoğur."
+   },
+   {
+    "how": [
+     "Hamuru iki eşit parçaya bölerken biri öbüründen büyük kalmasın.",
+     "Oklavayla her parçayı çok ince aç; tezgaha un serp ki yapışmasın.",
+     "Açarken hamuru bir yandan çevirerek çalış, her yer eşit incelsin."
+    ],
+    "cue": "Hamur neredeyse şeffaf; altındaki yüzey hafifçe görünüyor.",
+    "rescue": "Hamur yırtılırsa parçaları üst üste bastırıp tekrar aç."
+   },
+   {
+    "how": [
+     "Kaymağın yarısını hamurun ortasına kaşıkla yay; kenarlardan yaklaşık 2 cm boş bırak.",
+     "Fıstıkların yarısını kaymağın üstüne eşit dağıt; bir yere yığma.",
+     "Kenarları içe doğru katla ve parmağınla bastırarak kapat ki kaymak akmasın."
+    ],
+    "rescue": "Kaymak taşarsa dışarı çıkanı kaşıkla geri it ve kenarı yeniden katla."
+   },
+   {
+    "how": [
+     "Geniş tavayı orta ateşe koy ve ısınmasını bekle.",
+     "Tavaya bir parça tereyağı at; erirken katmerleri hazır tut.",
+     "Katmerleri tek kat ve birbirine değmeyecek şekilde tavaya al."
+    ],
+    "rescue": "Tereyağı hızla kararıyorsa ateşi biraz kıs."
+   },
+   {
+    "how": [
+     "Sayacı başlat ve altlarına bak; alt yüz altın rengi alınca maşayla çevir.",
+     "Üst yüzüne fırçayla biraz tereyağı sür.",
+     "Diğer yüz de pişince maşayla al ve kağıt havlunun üstüne bırak."
+    ],
+    "rescue": "Katmer yanmaya başlarsa ateşi kıs ve biraz daha tereyağı ekle."
+   },
+   {
+    "how": [
+     "Katmerleri ikiye keserek sıcak tabağa al.",
+     "Pudra şekerini ince elekten üzerlerine serp."
+    ]
    }
   ]
  },
@@ -375,6 +526,77 @@
      "Sayaç bitince dilimleri servis tabağına al ve servis et."
     ],
     "cue": "Şerbet dilimlere iyice işlemiş; dilimler ıslak ve parlak görünüyor."
+   }
+  ]
+ },
+ "77937dca-d4fb-4e00-affe-3623a61846bd": {
+  "hash": "e4b4e834c60ed4d8",
+  "equipment": [
+   "Kesme tahtası ve keskin bıçak",
+   "Tencere (şerbet için, yaklaşık 2 litrelik)",
+   "Küçük tencere (tereyağı için)",
+   "Fırın tepsisi",
+   "Fırça (tereyağı sürmek için)",
+   "Fırın eldiveni"
+  ],
+  "prep": [
+   "Tereyağını küçük tencerede eritip kenarda sıcak tut."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tencereye {{3}} şekeri, {{4}} suyu ve {{5}} limon suyunu koy, orta ateşte karıştırarak kaynat.",
+     "Kaynayınca ateşi biraz kıs; 10 dakika kaynatmaya devam et ve sayacı başlat.",
+     "Ocaktan al ve tamamen soğuması için kenara koy."
+    ],
+    "cue": "Şerbet biraz koyulaşmış; kaşıktan ince bir iplik gibi akıyor.",
+    "rescue": "Taşacak gibi köpürürse ateşi biraz daha kıs."
+   },
+   {
+    "how": [
+     "Fıstıkları bıçakla kır; küçük ve büyük parçalar karışık kalsın, un gibi olmasın.",
+     "Yufkaları bir cetvel ya da bıçakla 15 cm genişliğinde şeritlere kes; kurumasın diye temiz bir bezle ört."
+    ]
+   },
+   {
+    "how": [
+     "Şeridi uzun kenarı sana bakacak şekilde tezgaha koy.",
+     "Fırçayla tereyağını ince bir tabaka halinde sür, kenarlara da değsin.",
+     "Fıstıkları şeridin alt kenarında bir çizgi halinde dağıt, kenarlara taşmasın.",
+     "Alt kenardan başlayıp yukarı doğru sıkıca sar; her turda hafifçe bastır."
+    ],
+    "rescue": "Yufka yırtılırsa yırtığa biraz daha tereyağı sür, üstüne yapıştır; sarma yine olur."
+   },
+   {
+    "how": [
+     "Fırını şimdi 180 dereceye ayarla; tepsi girene kadar ısınsın.",
+     "Ruloları dikiş tarafı aşağı gelecek şekilde tepsiye yan yana diz.",
+     "Kalan tereyağını ruloların üzerine kaşıkla gezdir."
+    ],
+    "rescue": "Ruloları birbirine çok yaklaştırma; aralarında biraz boşluk kalsın."
+   },
+   {
+    "how": [
+     "Tepsiyi fırının orta rafına koy ve 30 dakika sayacı başlat.",
+     "Ortada bir kez tepsiyi çevir, her taraf eşit pişsin."
+    ],
+    "cue": "Ruloların üstü altın sarısı ve dokununca çıtır.",
+    "rescue": "Üstü hızla kararıyorsa tepsiyi bir raf aşağı al."
+   },
+   {
+    "how": [
+     "Fırından çıkarırken fırın eldiveni tak; tepsi çok sıcak.",
+     "Soğumuş şerbeti ruloların üzerine yavaş yavaş dök; rulolar sıvıyı emsin.",
+     "Dökünce tepsiyi bir kenara koy ve sayacı başlat."
+    ],
+    "cue": "Şerbetin çoğu rulolara çekilmiş, tepsinin dibinde fazla sıvı kalmamış.",
+    "rescue": "Tepsinin dibinde sıvı birikirse tepsiyi hafifçe eğ, sıvı ruloların üstüne doğru aksın."
+   },
+   {
+    "how": [
+     "Kalan fıstıkları rulolara serpip avucunla hafifçe bastır, tutunsun.",
+     "Keskin bıçakla ruloları iki parmak genişliğinde dilimle."
+    ]
    }
   ]
  },
