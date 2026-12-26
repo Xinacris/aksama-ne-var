@@ -250,6 +250,153 @@
    }
   ]
  },
+ "ad9fa715-f0a0-4efd-9423-ab431541ea50": {
+  "hash": "14fb39c2a555045e",
+  "equipment": [
+   "Geniş tava ya da wok",
+   "Büyük tencere (pirinç için)",
+   "Süzgeç",
+   "Tepsi (pirincin soğuması için)",
+   "Tahta kaşık ya da spatula",
+   "İkinci küçük tava (sahanda yumurta için)",
+   "Keskin bıçak ve kesme tahtası"
+  ],
+  "prep": [
+   "Arpacık soğanları soy, ince doğra.",
+   "Sarımsakları soy ve ez.",
+   "Tavuk butunu küp küp doğra: kenarları yaklaşık 1 cm olsun.",
+   "Havucu soy, küçük küpler halinde doğra.",
+   "Salatalığı dilim dilim kes; servis için ayır.",
+   "Yeşil soğanları ince doğra."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Büyük tencerede bol suyu kaynat; {{0}} yasemin pirincini ekle ve sayacı başlat.",
+     "Sayaç bitince pirinci süzgece dök ve iyice süz.",
+     "Pirinci tepsiye ince bir tabaka halinde yay ve tamamen soğumasını bekle."
+    ],
+    "cue": "Pirinç taneleri ayrı ayrı, yapışkan değil ve soğumuş.",
+    "rescue": "Sıcak pirinç tepside yapışır; ince yay ve tamamen soğumasını bekle."
+   },
+   {
+    "how": [
+     "Geniş tavayı orta ateşe koy, {{5}} sıvı yağı ekle ve ısınsın.",
+     "Arpacık soğanları ve sarımsakları ekle; tahta kaşıkla karıştırarak altın rengi olana kadar kavur."
+    ],
+    "cue": "Soğanlar altın sarısı, sarımsağın kokusu mutfağa yayılmış.",
+    "rescue": "Sarımsak kararırsa acılaşır; ateşi kıs ve hemen tavuğa geç."
+   },
+   {
+    "how": [
+     "Tavuk parçalarını tavaya ekle ve sayacı başlat.",
+     "Sık sık çevirerek parçaları her yerinden pişir."
+    ],
+    "rescue": "Tavuk su salıp haşlanıyorsa tava kalabalıktır; iki partide pişir."
+   },
+   {
+    "how": [
+     "Havucu tavaya ekle, sayacı başlat ve sürekli çevirerek pişir.",
+     "Sayaç bitince {{8}} sambalı ve {{7}} soya sosunu ekle; karıştır."
+    ],
+    "cue": "Havuç biraz yumuşamış; sambal yağa karışıp kırmızılaşmış.",
+    "rescue": "Sambal yapışıp yanıyorsa bir kaşık su ekle ve sıyır."
+   },
+   {
+    "how": [
+     "Soğuk pirinci tavaya ekle; yüksek ateşte pirinci dağıta dağıta sürekli karıştır.",
+     "{{6}} tatlı soya sosunu gezdirip karıştır; tuzunu ayarla."
+    ],
+    "cue": "Pirinç sıcak, taneler ayrı ayrı ve sos rengi sarmış.",
+    "rescue": "Pirinç tavada topaklanıyorsa spatulayla ayır ve birkaç saniye yüksek ateşte çevir."
+   },
+   {
+    "how": [
+     "Ayrı küçük tavada biraz sıvı yağ ısıt; yumurtaları tek tek kır.",
+     "Orta ateşte kenarları çıtır, sarıları akışkan kalacak şekilde pişir.",
+     "Beyazı katılaşınca ocaktan al."
+    ],
+    "cue": "Beyazı katılaşmış, kenarları çıtır; sarısı parlak ve akışkan.",
+    "rescue": "Yumurta tavaya yapışıyorsa biraz sıvı yağ ekle ve kenarlardan kaldır."
+   },
+   {
+    "how": [
+     "Pirinci tabağa al, üstünü düzle.",
+     "Sahanda yumurtayı pilavın üstüne koy.",
+     "Salatalık dilimleri ve yeşil soğanla servis et."
+    ]
+   }
+  ]
+ },
+ "c33c01c7-2eb0-42d3-82d8-4c8b481df6eb": {
+  "hash": "383fa99be6186827",
+  "equipment": [
+   "Büyük tava ya da wok",
+   "Büyük tencere (erişte için)",
+   "Süzgeç",
+   "Tahta kaşık ya da spatula",
+   "Keskin bıçak ve kesme tahtası"
+  ],
+  "prep": [
+   "Tavuk göğsünü ince dilimle.",
+   "Lahanayı ince ince doğra.",
+   "Havucu soy, ince çubuklar halinde (jülyen) doğra.",
+   "Soğanı soy, ince doğra.",
+   "Sarımsakları soy ve ez.",
+   "Yeşil soğanı ince kes."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tuzlu kaynar suda {{1}} erişteyi haşla.",
+     "Paketin üstündeki süre dolunca erişteyi süzgece dök.",
+     "Erişteyi soğuk suyla durulayıp süz ve kenara al."
+    ],
+    "cue": "Erişte dişe yumuşak gelir ama dağılmaz.",
+    "rescue": "Erişte birbirine yapışmışsa soğuk suyla durulamayı biraz uzat ve elinle ayır."
+   },
+   {
+    "how": [
+     "Tavuk dilimlerini tuz ve karabiberle tatlandır.",
+     "Geniş tavayı yüksek ateşte ısıt, yağın üçte birini ekle.",
+     "Tavuk dilimlerini tek kat yay, sayacı başlat ve sık sık çevirerek pişir."
+    ],
+    "rescue": "Tavuk su salıp haşlanıyorsa tava kalabalıktır; iki partide kavur."
+   },
+   {
+    "how": [
+     "Tavuğu tavanın kenarına it.",
+     "Kalan yağı boş tarafa dök; soğanı ve sarımsağı ekle.",
+     "Kokusu çıkana kadar tahta kaşıkla karıştırarak kavur."
+    ],
+    "cue": "Soğan yumuşamış, sarımsağın kokusu mutfağa yayılmış.",
+    "rescue": "Sarımsak kararırsa acı olur; ateşi kıs ve havucu hemen ekle."
+   },
+   {
+    "how": [
+     "Havucu ve lahanayı tavaya ekle, sayacı başlat.",
+     "Sürekli sotele; lahana solsun ama çok yumuşamasın."
+    ],
+    "cue": "Lahana solmuş, havuç çubukları yumuşamaya başlamış.",
+    "rescue": "Tava kuruyorsa bir kaşık su ekle ve çevirmeye devam et."
+   },
+   {
+    "how": [
+     "Tavanın bir kenarını aç, yumurtaları kırıp tavanın boş yerinde karıştır.",
+     "Erişteyi, tavukları, {{8}} tatlı soya sosunu, {{9}} soya sosunu ve {{10}} tatlı acı sosu ekle.",
+     "Sayacı başlat ve yüksek ateşte, sürekli karıştırarak pişir."
+    ],
+    "cue": "Erişte sosu emmiş, koyu renkli; yumurta parçaları erişteye karışmış.",
+    "rescue": "Erişte yapışıp yanıyorsa bir kaşık su ekle ve ateşi biraz kıs."
+   },
+   {
+    "how": [
+     "Yeşil soğanı ekle ve iki kez karıştır.",
+     "Ocaktan al ve sıcak sıcak tabaklara paylaştır."
+    ]
+   }
+  ]
+ },
  "fe123add-2661-4375-8b5b-77173cec20f1": {
   "hash": "850ec4ac420862a8",
   "equipment": [

@@ -18,7 +18,8 @@
   "B012",
   "B013",
   "B014",
-  "B016"
+  "B016",
+  "B015"
  ],
  "failed": {
   "dana-rosto": [
@@ -233,6 +234,11 @@
   "samosa": [
    [
     "TR step 4: \"1 çay kaşığı tuzu\": the INGREDIENTS list says Tuz 1 çay kaşığı for the whole recipe, and Step 1 already salts the dough, so this line adds a second teaspoon and contradicts the ingredient amount. Right: remove the amount from this line (for example \"tuzu ve kişnişi ekle\") and keep the single teaspoon split as the recipe intends, or change the ingredient amount so both lines agree."
+   ]
+  ],
+  "paratha": [
+   [
+    "TR step 1 READY WHEN: \"Karışım kumsal gibi, dağılıyor ama ufalanmıyor.\": the Turkish says the mix does not crumble, but the EN READY WHEN says it looks crumbly, like fine sand. Right: \"Karışım ince kum gibi, ufalanıyor ama topaklanmıyor.\" so both languages say the same thing."
    ]
   ]
  },
