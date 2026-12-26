@@ -48,6 +48,127 @@
    }
   ]
  },
+ "15e29c2e-02fe-45c9-b7b1-c16d59fd8e92": {
+  "hash": "af75074b288e6f47",
+  "equipment": [
+   "Geniş kase",
+   "Süzgeç",
+   "Çatal",
+   "Sos için küçük kap",
+   "Keskin bıçak",
+   "Kağıt havlu"
+  ],
+  "prep": [
+   "Kırmızı soğanı soy.",
+   "Maydanozu yıka, kurula ve yapraklarını ince kıy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Soğanı soğuk suya koy; dilimler tamamen suyla kaplansın.",
+     "Sayacı başlat, 10 dakika suda kalsın.",
+     "Süzgeçte süz ve kağıt havluyla kurula."
+    ],
+    "cue": "Dilimler solmuş, kenarları hafif beyazlaşmış ve sertliği gitmiş."
+   },
+   {
+    "how": [
+     "Fasulyeleri süzgece dök ve konserve suyunu süz.",
+     "Musluğun altında yıka, tekrar süz ve geniş kaseye al."
+    ],
+    "cue": "Fasulyelerden kaygan su akmıyor, taneler tek tek görünüyor."
+   },
+   {
+    "how": [
+     "Ton balığının yağını süz.",
+     "Çatalla kabaca ez ve fasulyelerin üstüne bırak."
+    ],
+    "cue": "Ton balığı lokma lokma, fasulyelerin arasında dağılmış."
+   },
+   {
+    "how": [
+     "Limonu ikiye kes, suyunu sıkıp küçük kaba koy.",
+     "{{5}} zeytinyağını, tuzu ve karabiberi ekle.",
+     "Çatalla iyice çırp; yağ ve limon birbirine karışsın."
+    ],
+    "cue": "Sos bulanık ve pürüzsüz, yağ ile limon ayrılmıyor."
+   },
+   {
+    "how": [
+     "Soğanı, maydanozu ve sosu fasulyelerin üstüne ekle.",
+     "Kaşıkla nazikçe karıştır; fasulyeler ezilmesin.",
+     "Tadına bak, azsa biraz tuz ya da limon ekle ve hemen servis et."
+    ],
+    "cue": "Fasulyeler sosla parlıyor; soğan ve maydanoz her yere dağılmış."
+   }
+  ]
+ },
+ "35727948-b655-46f5-89b3-e9541e57554f": {
+  "hash": "a8b422eba09b6d2f",
+  "equipment": [
+   "Büyük tencere",
+   "Süzgeç",
+   "Geniş tepsi ya da tabak",
+   "Sos için küçük kap",
+   "Kapaklı büyük kase"
+  ],
+  "prep": [
+   "Çeri domatesleri ikiye kes.",
+   "Minik mozzarellaları süzgeçte süz, ikiye böl.",
+   "Kırmızı soğanı soy, ince doğra.",
+   "Zeytinlerin çekirdeklerini çıkar, ikiye kes.",
+   "Fesleğen yapraklarını bıçakla kesmeden, elinle parçala."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Büyük tencereye bol su koy, tuzu ekle ve kaynat.",
+     "Kaynayınca burgu makarnayı ekle, karıştır ve 10 dakika pişir; sayacı başlat.",
+     "Ara sıra karıştır ki dibine yapışmasın."
+    ],
+    "cue": "Bir parça ısırdığında dişe hafif direnç veriyor, ortasında beyaz çizgi yok.",
+    "rescue": "Su taşıyorsa ateşi biraz kıs; makarna yapışıyorsa daha sık karıştır."
+   },
+   {
+    "how": [
+     "Makarnayı süzgece dök, soğuk suyun altında kısa süre yıka.",
+     "İyice süz, suyu kalmasın.",
+     "Tepsiye biraz zeytinyağı sür, makarnayı tek kat yay."
+    ],
+    "cue": "Makarnalar birbirinden kolayca ayrılıyor ve soğumaya başlıyor."
+   },
+   {
+    "how": [
+     "Sos için küçük kaba {{6}} zeytinyağını ve {{7}} elma sirkesini koy.",
+     "{{8}} hardalı, tuzu ve karabiberi ekle.",
+     "Çırpıcıyla iyice çırp; yağ ile sirke ayrışmasın."
+    ],
+    "cue": "Sos pürüzsüz ve bulanık; yağ ile sirke birbirinden ayrılmıyor."
+   },
+   {
+    "how": [
+     "Soğumuş makarnayı büyük kaseye al.",
+     "Çeri domatesleri, mozzarellayı, soğanı ve zeytinleri ekle.",
+     "Sosu üstüne gezdir, iki kaşıkla alttan üste karıştır; makarnalar sosla kaplansın."
+    ],
+    "cue": "Domates, mozzarella ve zeytinler her yere dağılmış, makarnalar sosla parlıyor."
+   },
+   {
+    "how": [
+     "Fesleğeni ekleyip yavaşça karıştır.",
+     "Kapağını kapat, buzdolabına koy ve sayacı başlat."
+    ],
+    "cue": "Makarnalar sosu çekmiş, kuru görünmüyor ve sos kasenin dibinde toplanmamış."
+   },
+   {
+    "how": [
+     "Bir parça makarnadan tadına bak.",
+     "Tuz ya da sirke az geliyorsa azar azar ekle ve karıştır.",
+     "Kuru görünüyorsa biraz zeytinyağı gezdir ve servis et."
+    ]
+   }
+  ]
+ },
  "96840464-547e-468e-8118-edce63d40c2d": {
   "hash": "c5c5bf7c766ecf50",
   "equipment": [
@@ -158,6 +279,54 @@
     "how": [
      "Kiraz domatesleri rokanın üstüne ekle.",
      "Parmesan talaşlarını üstüne serp, kalan sosu gezdir ve hemen servis et."
+    ]
+   }
+  ]
+ },
+ "bc273a3b-5587-47be-8f0c-27ab95dd323e": {
+  "hash": "bf7705126a7867ae",
+  "equipment": [
+   "Geniş servis tabağı",
+   "Küçük kap (sos için)",
+   "Keskin bıçak",
+   "Kesme tahtası",
+   "Süzgeç"
+  ],
+  "prep": [
+   "Rokayı yıka ve iyice kurula; ıslak roka sosu seyreltir.",
+   "Salam dilimleri kalınsa, ince dilimle.",
+   "Mozzarellayı 1 cm'lik küpler halinde kes.",
+   "Közlenmiş biberi kavanozdan çıkar, şeritler halinde kes.",
+   "Yeşil ve siyah zeytinlerin çekirdeklerini çıkar.",
+   "Kaparileri süzgeçte süz."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Rokayı tabağın kenarlarına kadar yay, yapraklar ortada üst üste yığılmasın."
+    ]
+   },
+   {
+    "how": [
+     "Her salam dilimini ikiye katla.",
+     "Rokanın üstüne, aralarında boşluk kalacak şekilde diz; roka biraz görünsün."
+    ]
+   },
+   {
+    "how": [
+     "Mozzarella küplerini salam katlarının arasına tek tek sok.",
+     "Biber şeritlerini ve zeytinleri tabağın her yerine dağıt; tek bir yere yığma."
+    ]
+   },
+   {
+    "how": [
+     "Kaparileri tabağın üstüne, her yere eşit gelecek şekilde serp."
+    ]
+   },
+   {
+    "how": [
+     "Küçük kapta {{8}} zeytinyağını ve {{7}} balzamik sirkeyi iyice çırp.",
+     "Tuz ve karabiberi ekleyip bir kez daha çırp."
     ]
    }
   ]
