@@ -152,9 +152,10 @@ function forReview(c: CatalogRecipe, g: Guidance): string {
     for (const p of c.prepAhead ?? []) out.push(`DONE AHEAD: ${p.text[l]}`);
     out.push(`EQUIPMENT: ${g[l].equipment.join(" · ")}`, `PREP: ${g[l].prep.map(fill).join(" / ")}`);
     g[l].steps.forEach((x, i) => {
-      const cue = labels[String(i)]?.cue?.[l] ?? x.cue;
+      const own = labels[String(i)]?.cue?.[l];
       out.push(`STEP ${i + 1}: ${c.steps[i].text[l]}`, ...x.how.map((h) => `  - ${fill(h)}`));
-      if (cue) out.push(`  READY WHEN: ${fill(cue)}`);
+      if (own) out.push(`  RECIPE SAYS READY WHEN: ${own}`);
+      else if (x.cue) out.push(`  READY WHEN: ${fill(x.cue)}`);
       if (x.rescue) out.push(`  IF IT GOES WRONG: ${fill(x.rescue)}`);
     });
   }
@@ -173,8 +174,8 @@ function settle(batch: string) {
   const failed: string[] = [];
   for (const slug of plan()[batch]) {
     if (r.issues.has(slug)) issues[slug] = r.issues.get(slug)!;
-    const why = r.bad.get(slug) ?? (review[slug]?.length ? review[slug] : null);
-    if (why) {
+    const why = [...(r.bad.get(slug) ?? []), ...(review[slug] ?? [])];
+    if (why.length) {
       failed.push(slug);
       (st.failed[slug] ??= []).push(why);
       if (st.failed[slug].length > 1) st.skipped.push(slug);

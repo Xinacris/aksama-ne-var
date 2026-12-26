@@ -26,6 +26,14 @@ const JARGON: Record<Locale, RegExp> = {
 /** "Sen" only: the polite plural of the verbs kitchens use. The last three are also other words, so only at the end of a clause. */
 const FORMAL = /(?<!\p{L})(?:ekleyin|pişirin|karıştırın|eritin|doğrayın|bekletin|bırakın|kapatın|açın|dökün|sürün|serpin|yoğurun|çırpın|süzün|yıkayın|soyun|haşlayın|kavurun|kızartın|çevirin|yerleştirin|dizin|ısıtın|çıkarın|servis edin|yapın|kullanın|ayarlayın|dilimleyin|rendeleyin|dinlendirin|(?:koyun|alın|kesin)(?=\s*(?:[.,;:]|$)))(?!\p{L})/iu;
 
+/** An onion that nobody peels: beginners do exactly what the text says. */
+const PEEL: [RegExp, RegExp, string][] = [
+  [/^(?:kuru |kırmızı |beyaz |arpacık )?soğan(?!\p{L})/iu, /soğan/iu, "onion"],
+  [/^sarımsak(?!\p{L})/iu, /sarımsa/iu, "garlic"],
+];
+
+const PEELED = /(?<!\p{L})(?:soy|soyup|soyul\p{L}*|soyma\p{L}*|soyar\p{L}*|soyduğ\p{L}*|soyun|kabuğu\p{L}*|kabuklar\p{L}*|kabuklu)(?!\p{L})/iu;
+
 /** Endings a first draft gets wrong: "suda bekle" (the cook waits in the water) and "Roka yıka" (no object ending). */
 const ENDINGS: [RegExp, string][] = [
   [/(?:suda|sütte|tezg[âa]hta|buzdolabında|sıcaklığında|kasede|tepside|hazır)\s+bekle(?!\p{L})/iu, 'food is left: "beklet"'],
@@ -218,6 +226,11 @@ export function guidanceProblems(c: CatalogRecipe, raw: unknown, scaling: Recipe
     size("prep", g[l].prep.length, LIMITS.prep);
     g[l].equipment.forEach((x, i) => check(`equipment.${i}`, x, LIMITS.equipment[2], null));
     g[l].prep.forEach((x, i) => check(`prep.${i}`, x, LIMITS.prep[2], null));
+    if (l === "tr") for (const [ing, named, what] of PEEL) {
+      const it = c.ingredients.find((x) => ing.test(x.name.tr));
+      const all = [...g.tr.prep, ...g.tr.steps.flatMap((s) => s.how), ...c.steps.map((s) => s.text.tr)].filter((t) => named.test(t));
+      if (it && !PEELED.test([...all, it.note?.tr ?? ""].join(" "))) out.push(`prep: nobody says to peel the ${what} (TR and EN)`);
+    }
     g[l].steps.forEach((s, i) => {
       if (onlyRepeats(c.steps[i].text[l], s.how, l)) out.push(`${l}.steps.${i}.how: only repeats the headline; add what it leaves out (pan, heat, how big, how to stir, lid)`);
       s.how.forEach((x, n) => check(`steps.${i}.how.${n}`, x, LIMITS.how[2], i));
