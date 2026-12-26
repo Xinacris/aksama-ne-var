@@ -90,7 +90,8 @@
   "B082",
   "B084",
   "B085",
-  "B083"
+  "B083",
+  "B088"
  ],
  "failed": {
   "dana-rosto": [
@@ -475,7 +476,11 @@
   "pogaca": "TR step 4: \"Poğaçaları yağlı fırın tepsisine diz\" diyor, ama detay satırı \"Tepsiye fırın kağıdı ser\" diyor. Tepsi yağlanacak mı, kağıt mı serilecek belli değil, ayrıca tepsiyi yağlama adımı hiç yok. Yağlı tepsi istiyorsan \"Tepsiyi tereyağıyla ya da sıvı yağla yağla\" adımı eklenmeli; kağıt istiyorsan detaydaki satır ve STEP'teki \"yağlı\" kelimesi birbiriyle uyumlu hale getirilmeli.",
   "arpa-sehriye-pilavi": "EN step 4: \"the orzo is soft grain by grain\": reads like a calque of Turkish \"tane tane\"; a native would say the orzo is tender all the way through.",
   "tutmac-corbasi": "TR step 9: \"Yağı çorbanın üstüne gezdir ve hemen servis et.\": çorbayı kaselere alma adımı yok (diğer çorbalarda var). Doğrusu: \"Kepçeyle çorbayı kaselere al, üstüne bu yağı gezdirip servis et.\" gibi bir satır eklenmeli. | EN step 9: \"Drizzle the butter over the soup and serve it right away.\": the beginner is never told to ladle the soup into bowls first, so it is unclear where to serve it. Add a line such as \"Ladle the soup into bowls, then drizzle the butter over it.\"",
-  "arabasi-corbasi": "TR step 2: \"Suyu tencerede bırak; kemik kırıntıları varsa kepçeyle al.\": the STEP says \"Suyu süzüp tencereye geri koy\" (strain the broth and put it back). This line drops the straining and only skims bits with the ladle, so the beginner ends up with an unstrained broth. Right: say to strain the broth through the süzgeç (listed in EQUIPMENT) back into the pot, as the STEP says."
+  "arabasi-corbasi": "TR step 2: \"Suyu tencerede bırak; kemik kırıntıları varsa kepçeyle al.\": the STEP says \"Suyu süzüp tencereye geri koy\" (strain the broth and put it back). This line drops the straining and only skims bits with the ladle, so the beginner ends up with an unstrained broth. Right: say to strain the broth through the süzgeç (listed in EQUIPMENT) back into the pot, as the STEP says.",
+  "bakla-corbasi": "EN step 2: \"chop the onion finely on the board into it\": reads like a translation and says nothing clear; right: \"chop the onion finely on the board and add it to the pan\" (the TR line 'tahtada ince doğrayıp at' is correct).",
+  "mas-fasulyesi-corbasi": "TR step 2: \"tereyağının yarısını erit\" leaves the other half of the butter with no instruction, yet step 6 says \"Küçük tavada kalan tereyağına\" as if it were already in the small pan: the beginner never moves it there; right: say at step 2 or step 6 to put the remaining butter in the small pan and melt it.",
+  "siyez-bulguru-corbasi": "TR step 2: \"Tencerede tereyağını orta ateşte eritip soğanı ince doğra\" and EN step 2: \"finely chop the onion into it\": tells the cook to chop the onion inside the pot; right: chop the onion on the board, then add it to the melted butter.",
+  "semizotu-corbasi": "TR step 7: \"tuzunu ayarla\" (step) vs \"burada yeniden tuz ekleme\" (detail): the lines contradict each other; right: taste and add salt only if it needs it, and say so in one line. | EN step 7: \"season with salt\" (step) vs \"don't add more\" (detail): same contradiction; right: taste, then add salt only if needed."
  },
  "repaired": {
   "palamut-izgara": "en.prep.1: an amount written out (\"Squeeze one lemon and keep the juice; slice the other for se…\"); use {{n}}",

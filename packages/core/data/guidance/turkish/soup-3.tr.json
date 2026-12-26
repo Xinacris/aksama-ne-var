@@ -131,5 +131,140 @@
     ]
    }
   ]
+ },
+ "e6a9ac06-0d61-4520-9da9-ee94b2786bbe": {
+  "hash": "5ca2e08168385c35",
+  "equipment": [
+   "Büyük kapaklı tencere (yaklaşık 4 litrelik)",
+   "Küçük tava",
+   "Kepçe",
+   "Tahta kaşık",
+   "Kesme tahtası ve bıçak",
+   "Tel çırpıcı",
+   "Servis kaseleri",
+   "Çatal"
+  ],
+  "prep": [
+   "Soğanı ve havucu soy.",
+   "Patatesleri soy.",
+   "Hindi budunun derisini çıkar.",
+   "Dereotunu yıka, kurula ve ince kıy.",
+   "Limonu sık, suyunu küçük bir kaseye al.",
+   "Yumurtayı kır, küçük bir kaseye al."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Soğanı, havucu ve kerevizi tahtada iri parçalar halinde doğra.",
+     "Patatesleri küp küp kes ve bir kenara koy."
+    ]
+   },
+   {
+    "how": [
+     "Hindi budunu tencereye al ve üstüne suyu dök.",
+     "Ocağı yak, kaynamaya bırak ve yüzeyde toplanan köpükleri kepçeyle sıyırıp at."
+    ],
+    "cue": "Yüzeyde gri köpük toplanır."
+   },
+   {
+    "how": [
+     "Tuzu ekle, ardından sebzeleri tencereye at.",
+     "Ateşi kıs, kapağı yarı açık bırak ve sayacı başlat; köpük çıkarsa almaya devam et."
+    ],
+    "rescue": "Su çok azalırsa bir kepçe sıcak su ekle, etin üstü kapalı kalsın."
+   },
+   {
+    "how": [
+     "Budu kepçeyle çıkarıp tabağa al; tutabileceğin kadar soğusun.",
+     "Etini kemikten ayır, lifleri boyunca çatalla didikle; kemiği at."
+    ]
+   },
+   {
+    "how": [
+     "Küçük tavada tereyağını kısık ateşte erit, unu ekle ve sayacı başlat.",
+     "Tahta kaşıkla sürekli karıştır; un topak olmasın.",
+     "Tencereden bir kepçe çorba alıp tavaya ekle, pürüzsüz olana kadar çırp; sonra tencereye dök."
+    ],
+    "cue": "Karışım pürüzsüz, un kokusu gitmiş olur.",
+    "rescue": "Topaklandıysa kepçeyle bir kepçe daha çorba ekleyip tekrar çırp."
+   },
+   {
+    "how": [
+     "Çırparken sıcak çorbadan bir kepçe yavaş yavaş ekle; yumurta topaklanmasın.",
+     "Karışımı tencereye dök, ocağı çok kısık tut ve karıştırarak ısıt; kaynamasın.",
+     "Didiklediğin eti ekle; dereotu ve karabiberi kasenin üstüne serpip servis et."
+    ],
+    "cue": "Çorba hafifçe koyulaşır ve kaşıktan yavaş akar."
+   }
+  ]
+ },
+ "f8c4dd29-79f2-47c9-b925-c052c2795c1d": {
+  "hash": "26accfd16b9dc60d",
+  "equipment": [
+   "Kapaklı tencere (yaklaşık 3 litrelik)",
+   "Süzgeç",
+   "Tahta kaşık",
+   "Kepçe",
+   "Kesme tahtası ve bıçak",
+   "Küçük kase ve çırpıcı",
+   "Servis kaseleri"
+  ],
+  "prep": [
+   "Kuru soğanı soy ve ince doğra.",
+   "Yumurtanın sarısını beyazından ayır; sarıyı küçük bir kaseye al.",
+   "Limonun suyunu sık, bir kaseye al."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Semizotunu süzgeçte soğuk suyun altında iyice yıka; kum kalmaması için yaprakları tek tek ayır.",
+     "Kalın sapları ayırıp at; yaprakları ve ince sapları tahtada ince ince kıy.",
+     "Kıydığın semizotunu ikiye böl; bir yarısı önce, öbür yarısı en sonda girecek."
+    ]
+   },
+   {
+    "how": [
+     "Tencereyi orta ateşe koy, tereyağını erit.",
+     "Soğanı ekle, sayacı başlat ve yumuşayana kadar karıştır."
+    ],
+    "cue": "Soğan yumuşar ve açık renkte kalır."
+   },
+   {
+    "how": [
+     "Unu soğanın üstüne serp ve sayacı başlat.",
+     "Bir dakika sürekli karıştır; sonra suyu yavaş yavaş dök, her seferinde karıştır."
+    ],
+    "cue": "Un yağla birleşir; su eklenince topak kalmadan pürüzsüz akar.",
+    "rescue": "Topak olursa biraz daha su ekleyip karıştır."
+   },
+   {
+    "how": [
+     "Pirinci tencereye ekle ve karıştır.",
+     "Ateşi kıs, sayacı başlat ve ara sıra karıştır."
+    ],
+    "cue": "Pirinç taneleri şişer, çorba yavaş yavaş koyulaşmaya başlar."
+   },
+   {
+    "how": [
+     "Semizotunun ilk yarısını ve kuru naneyi tencereye ekle, karıştır.",
+     "Tuzu azar azar ekleyip tadına bak; yumurta sonra gireceği için tuzu şimdi ayarla.",
+     "Sayacı başlat ve ara sıra karıştırarak pişir."
+    ],
+    "cue": "Yapraklar solmuş, koyu yeşil olmuş; çorba koyulaşmış."
+   },
+   {
+    "how": [
+     "Yumurta sarısını limon suyuyla kasede çırp.",
+     "Çırparken çorbadan bir kepçe sıcak çorbayı yavaş yavaş ekle; sarı topaklanmasın.",
+     "Karışımı tencereye dök, ocağı çok kısık tut ve karıştırarak ısıt; kaynamasın."
+    ]
+   },
+   {
+    "how": [
+     "Kalan semizotunu tencereye ekle ve yavaşça karıştır; yapraklar hafifçe solsun.",
+     "Tuzu yumurtadan önce ayarladığın için şimdi eklemen gerekmez; çorbayı sıcak servis et."
+    ]
+   }
+  ]
  }
 }
