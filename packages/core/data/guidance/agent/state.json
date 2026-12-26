@@ -6,7 +6,8 @@
   "B001",
   "B003",
   "B004",
-  "B006"
+  "B006",
+  "B005"
  ],
  "failed": {
   "dana-rosto": [
@@ -100,6 +101,26 @@
   "full-english": [
    [
     "TR step 6: \"Kalan tereyağı ve yağla tavada yumurtaları sahanda pişir\": mantarlar step 3'ten beri aynı geniş tavada duruyor ve hiçbir yerde tavadan alınmaları söylenmiyor. Doğrusu: step 3'ün sonunda mantarları bir tabağa alıp tavayı boşaltmak, sonra yumurtayı pişirmek."
+   ]
+  ],
+  "clam-chowder": [
+   [
+    "TR step 2: \"1 tereyağını tencereye ekle\": the amount has no unit and contradicts INGREDIENTS (Tereyağı 2 yemek kaşığı), so the second tablespoon is never used. Right: \"2 yemek kaşığı tereyağını tencereye ekle, erimesini bekle\" (EN: \"Add 2 tbsp (30 ml) of butter\")."
+   ]
+  ],
+  "sticky-toffee-pudding": [
+   [
+    "TR step 6: \"keki üstüne\": wrong Turkish case; \"üstüne\" needs the genitive. Right: \"kekin üstüne\"."
+   ]
+  ],
+  "fish-and-chips": [
+   [
+    "TR step 2 (IF IT GOES WRONG): \"tenceredi\": typo. Right: \"tencereyi\"."
+   ]
+  ],
+  "coban-turtasi": [
+   [
+    "TR step 5: \"Salça, kekik ve tuzu\": INGREDIENTS lists Karabiber (black pepper), but no step uses it. Right: add black pepper with the salt in this step (\"tuzu ve karabiberi\"), EN \"salt and black pepper\"."
    ]
   ]
  },
