@@ -325,6 +325,72 @@
    }
   ]
  },
+ "9e7bb288-832f-42f1-a3a2-6356a27c58c0": {
+  "hash": "72dc56a054dbecac",
+  "equipment": [
+   "Geniş ve ağır tencere (kapaklı)",
+   "Ayrı küçük tencere (et suyu için)",
+   "Süzgeç",
+   "Tahta kaşık",
+   "Kepçe",
+   "Kesme tahtası ve keskin bıçak",
+   "Kase (yoğurt için)"
+  ],
+  "prep": [
+   "Bulguru süzgece koy, suyu berrak akana kadar yıka ve iyice süz.",
+   "Soğanı soy, ince doğra.",
+   "Et suyunu ayrı bir tencerede ısıt, sıcak tut.",
+   "Yoğurdu servis kasesine koy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Dana etini tuz ve karabiberle tatlandır; küplerin her yüzüne gelecek şekilde serp.",
+     "Tencerede {{2}} tereyağını ve {{3}} sıvı yağı ısıt, etleri ekle.",
+     "Sayacı başlat; etler renk alana kadar ara sıra karıştır."
+    ],
+    "cue": "Etin suyu çekilmiş, kenarları kahverengi.",
+    "rescue": "Et kendi suyunda kaynıyorsa ateşi biraz aç ve tencereyi çok doldurma."
+   },
+   {
+    "how": [
+     "Soğanı ekle ve sayacı başlat; yumuşayıp parlayana kadar karıştır.",
+     "Sayaç bitince {{5}} domates salçasını ve {{7}} pul biberi ekle, kısa süre çevir."
+    ],
+    "cue": "Soğan yumuşak ve parlak; salçanın kokusu çıkmış.",
+    "rescue": "Pul biber yanarsa acılaşır; kararmaya başlarsa hemen sıcak et suyunu ekle."
+   },
+   {
+    "how": [
+     "{{6}} sıcak et suyunu ekle ve kaynamasını bekle.",
+     "Kaynayınca ısıyı kıs ve sayacı başlat; sos hafif kaynasın."
+    ],
+    "rescue": "Köpük çıkarsa kepçeyle al."
+   },
+   {
+    "how": [
+     "Bulguru ekle ve iyice karıştır.",
+     "Sayacı başlat; sosu emsin diye karıştırarak pişir."
+    ],
+    "cue": "Bulgur yumuşamaya başlamış, sos koyulaşıp bulgura karışmış."
+   },
+   {
+    "how": [
+     "Kapağını kapat ve ocağı kısık tut.",
+     "Sayacı başlat; bulgur suyunu çekene kadar kapağı kapalı tut."
+    ],
+    "cue": "Tencerede sıvı kalmamış; bulgur tanesi yumuşamış ve dolgun.",
+    "rescue": "Su bitip bulgur hâlâ sertse biraz sıcak su ekle ve kapağı kapalı tut."
+   },
+   {
+    "how": [
+     "Ocaktan al, kapağı kapalı halde sayacı başlat ve dinlendir.",
+     "Sıcak servis ederken yoğurdu yanına koy."
+    ],
+    "cue": "Bulgur dinlenince suyunu tamamen çekmiş; tanesi yumuşak ama dağılmamış."
+   }
+  ]
+ },
  "c542e3b0-7e69-4431-9345-975f99479de1": {
   "hash": "97dec0c58d54bd21",
   "equipment": [

@@ -512,6 +512,81 @@
    }
   ]
  },
+ "8f67ccd5-2f79-43ca-a49a-ae18f1209081": {
+  "hash": "293dfff036ff894c",
+  "equipment": [
+   "Büyük tencere (erişte için)",
+   "Geniş tava (yaklaşık 28 cm)",
+   "Fırın kabı (6 kişilik)",
+   "Süzgeç",
+   "Tel çırpıcı",
+   "Tahta kaşık",
+   "Rende",
+   "Kesme tahtası ve bıçak",
+   "Fırın eldiveni"
+  ],
+  "prep": [
+   "Soğanı soy, ince doğra.",
+   "Kaşarı rendele ve yarısını ayrı bir kaseye koy.",
+   "Tereyağını ince dilimle."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tuzlu suyu büyük tencerede kaynat, erişteyi at ve karıştır.",
+     "Sayacı başlat; ara sıra karıştırarak haşla.",
+     "Süzgece boşalt, soğuk suyun altında kısaca çalkala ve kenara al."
+    ],
+    "cue": "Erişte yumuşamış ama dağılmamış.",
+    "rescue": "Erişte birbirine yapışırsa soğuk suyun altında hemen ayır."
+   },
+   {
+    "how": [
+     "Geniş tavaya {{3}} sıvı yağı koy, orta ateşte ısıt.",
+     "Soğanı ekle, sayacı başlat ve yumuşayana kadar ara sıra karıştır."
+    ],
+    "cue": "Soğan yumuşamış, kenarları parlak; kahverengi olmamış.",
+    "rescue": "Soğan hızla kararırsa ateşi kıs ve bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Kıymayı tavaya ekle; suyu çekilene ve kahverengi olana kadar ufalayarak kavur.",
+     "{{4}} domates salçasını, {{5}} tatlı kırmızı biberi, tuzu ve karabiberi ekleyip karıştır."
+    ],
+    "cue": "Kıyma pembelik kalmamış, kahverengi ve ufalanmış.",
+    "rescue": "Kıyma yapışıp dibi kararıyorsa biraz su ekle ve kazıyarak karıştır."
+   },
+   {
+    "how": [
+     "Ocağı kıs ve sayacı başlat.",
+     "Sosu kısık ateşte ara sıra karıştırarak pişir; tencerede sulu kısım kalmasın."
+    ],
+    "cue": "Sos koyulaşmış, tencerede sulu kısım kalmamış.",
+    "rescue": "Sos çok kuru kalırsa az su ekle."
+   },
+   {
+    "how": [
+     "Fırını şimdi aç, 180 dereceye ayarla; kap girene kadar ısınsın.",
+     "Fırın kabının içine biraz sıvı yağ sür."
+    ]
+   },
+   {
+    "how": [
+     "Erişteyi kaba yay; köşelerini ve kenarlarını da doldur.",
+     "Üzerine kıymalı sosun yarısını kaşıkla dök ve yüzeyini kaşığın arkasıyla düzelt.",
+     "Kalan erişte ve sosu üstüne ekle, katman katman yap; tereyağı dilimlerini ve kaşarın yarısını üstüne serp."
+    ]
+   },
+   {
+    "how": [
+     "{{7}} sütü, yumurtaları ve tuzu bir kapta çırp.",
+     "Karışımı kabın üstüne yavaşça dök; kalan kaşarı serp.",
+     "Kabı fırının orta rafına koy, sayacı başlat; üstü kızarınca çıkar."
+    ],
+    "rescue": "Üstü çok çabuk koyulaşırsa kabın üstünü folyoyla gevşekçe ört."
+   }
+  ]
+ },
  "df9fc802-806a-4394-9294-1abded31650a": {
   "hash": "a8e05b46c18ceb6a",
   "equipment": [

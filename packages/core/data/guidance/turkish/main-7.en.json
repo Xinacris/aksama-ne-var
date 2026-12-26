@@ -397,6 +397,77 @@
    }
   ]
  },
+ "713de48e-96ac-45b4-bc71-27ec3f5c58ec": {
+  "hash": "3ed234a5932a2b91",
+  "equipment": [
+   "Wide, heavy pan with a lid",
+   "Large sieve",
+   "Small pan (for the stock)",
+   "Small frying pan (for the pine nuts)",
+   "Wooden spoon",
+   "Ladle"
+  ],
+  "prep": [
+   "Heat the beef stock in a separate pan and keep it hot.",
+   "Put the tomato paste, salt, black pepper and pine nuts on the counter."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Put the rice in a bowl with plenty of water, rinse it and pour the water off; do this once more.",
+     "Drain the rice well in the sieve.",
+     "Cover it with water and start the timer."
+    ],
+    "cue": "The rinsing water runs clear now and there is no powder left on the grains.",
+    "rescue": "If the water still runs cloudy, rinse the rice once more."
+   },
+   {
+    "how": [
+     "Put {{2}} of butter and {{3}} of oil in the wide pan and heat them over medium-high heat.",
+     "Add the beef, start the timer and stir often until the juices have gone."
+    ],
+    "cue": "The meat has lost its juice and the edges are brown.",
+    "rescue": "If the beef is steaming in its own juice, the pan is too full: take half out and put it back later."
+   },
+   {
+    "how": [
+     "Add the vermicelli and start the timer.",
+     "Keep stirring so it turns golden all over."
+    ],
+    "cue": "The vermicelli is golden with a toasty smell.",
+    "rescue": "If it turns dark brown, turn the heat down at once."
+   },
+   {
+    "how": [
+     "Add {{5}} of tomato paste and stir it for a short while.",
+     "Add the salt and black pepper and stir once."
+    ]
+   },
+   {
+    "how": [
+     "Add the drained rice to the pan.",
+     "Start the timer and stir constantly so every grain is coated in fat."
+    ],
+    "cue": "The grains look glossy with fat and stay separate.",
+    "rescue": "If the rice sticks to the pan, turn the heat down a little."
+   },
+   {
+    "how": [
+     "Pour in {{6}} of hot beef stock and bring it to the boil.",
+     "Once it boils, turn the heat to the lowest setting, cover with the lid and start the timer."
+    ],
+    "rescue": "Don't lift the lid until the liquid is absorbed; the steam escapes and the rice dries out."
+   },
+   {
+    "how": [
+     "Turn off the heat, keep the lid on and start the timer to let the rice rest.",
+     "Meanwhile, toast {{7}} of pine nuts in a little oil in the small frying pan.",
+     "Scatter the toasted pine nuts over the rice when they are golden."
+    ],
+    "cue": "The pine nuts are golden brown and smell toasted."
+   }
+  ]
+ },
  "95f05bf8-9539-41c1-9864-199f626175fd": {
   "hash": "3f897c5eb7267882",
   "equipment": [

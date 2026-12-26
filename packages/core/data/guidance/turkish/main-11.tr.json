@@ -1,4 +1,70 @@
 {
+ "64628ee9-240b-4869-94e7-a8b0f7b785d6": {
+  "hash": "aa0be324987bba08",
+  "equipment": [
+   "Büyük tencere (makarna için)",
+   "Geniş tava (yaklaşık 28 cm)",
+   "Süzgeç",
+   "Tahta kaşık",
+   "Rende",
+   "Kesme tahtası ve keskin bıçak"
+  ],
+  "prep": [
+   "Tavuk göğsünü yaklaşık 2 cm'lik küpler halinde doğra.",
+   "Soğanı soy, ince doğra.",
+   "Sarımsakları soy, bıçağın yanıyla ez.",
+   "Maydanozu yıka, yaprakları ince kıy.",
+   "Parmesanı ince tarafta rendele."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tuzlu suyu büyük tencerede kaynat, penneyi at ve karıştır.",
+     "Sayacı başlat; ara sıra karıştırarak haşla.",
+     "Süzüp kenara al."
+    ],
+    "cue": "Makarna dişinde hafif diri, dışı yumuşak olmalı.",
+    "rescue": "Makarna yapışırsa hemen tahta kaşıkla ayır; su kaynamaya devam etmeli."
+   },
+   {
+    "how": [
+     "Tavuk küplerini bir kaseye koy.",
+     "Tuzu, karabiberi ve {{5}} tatlı kırmızı biberi ekle; her küpe bulaşacak şekilde karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Geniş tavaya {{4}} zeytinyağını koy, orta-yüksek ateşte ısıt.",
+     "Tavukları tek kat yay ve sayacı başlat; altlarını kızarana kadar karıştırma.",
+     "Çevir, diğer yüzlerini de altın rengi olana kadar kızart."
+    ],
+    "cue": "Parçaların dışı altın sarısı; birini kestiğinde içi beyaz.",
+    "rescue": "Tavuk kendi suyunda kaynıyorsa tava çok dolu demektir; yarısını tabağa al, sonra geri koy."
+   },
+   {
+    "how": [
+     "Soğanı tavaya ekle ve sayacı başlat.",
+     "Ara sıra karıştırarak soğanı yumuşat."
+    ],
+    "cue": "Soğan yumuşayıp camsı parladı.",
+    "rescue": "Dibi kararmaya başlarsa biraz su ekle ve tahta kaşıkla sıyır."
+   },
+   {
+    "how": [
+     "Sarımsağı ekle, bir an çevir.",
+     "Kremayı dök, karıştır ve sayacı başlat.",
+     "Ocağı kıs; sos koyulaşana kadar ara sıra karıştır."
+    ],
+    "rescue": "Sos hâlâ sulu kalırsa ocağı biraz aç ve karıştırmaya devam et."
+   },
+   {
+    "how": [
+     "Makarnayı sosun içine ekle ve tahta kaşıkla alttan üste çevirerek sosu her yere bulaştır.",
+     "Parmesanı ve maydanozu ekleyip bir kez daha çevir, hemen sıcak tabaklara al."
+    ]
+   }
+  ]
+ },
  "6e05901e-e5c4-42d0-8443-ec8202b7e198": {
   "hash": "30e579d805a8923c",
   "equipment": [
@@ -179,6 +245,60 @@
      "Sayacı başlat; dinlendikten sonra limon dilimleriyle servis et."
     ],
     "cue": "Sos soğumuş ve kalınlaşmış; barbunyalar sosu çekmiş."
+   }
+  ]
+ },
+ "a607ff0d-5460-44c2-a727-95c104aa3a2f": {
+  "hash": "4b8d87865130df52",
+  "equipment": [
+   "Büyük tencere (makarna için)",
+   "Küçük tava",
+   "Süzgeç",
+   "Kase (yoğurt için)",
+   "Tahta kaşık",
+   "Kepçe"
+  ],
+  "prep": [
+   "Süzme yoğurdu buzdolabından çıkar, kaseye al ve oda sıcaklığına gelmesini bekle.",
+   "Sarımsakları soy, bıçağın yanıyla ez."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tuzlu suyu büyük tencerede kaynat, penneyi at ve karıştır.",
+     "Sayacı başlat; ara sıra karıştırarak haşla.",
+     "Süzmeden önce kepçeyle haşlama suyundan alıp kenara koy, sonra süzgeçte süz."
+    ],
+    "cue": "Makarna dişinde hafif diri, dışı yumuşak olmalı.",
+    "rescue": "Makarna birbirine yapıştıysa hemen tahta kaşıkla ayır."
+   },
+   {
+    "how": [
+     "Ezilmiş sarımsağı yoğurdun içine ekle, kaşıkla iyice karıştır.",
+     "Tuzu azar azar ekle, tadına bakıp hafif tuzlu olmasını sağla."
+    ]
+   },
+   {
+    "how": [
+     "Küçük tavaya {{3}} tereyağını koy, kısık ateşte erit.",
+     "Tereyağı köpürünce {{4}} kuru naneyi ve {{5}} pul biberi ekle, bir an çevirip hemen ocaktan al."
+    ],
+    "cue": "Tereyağı kırmızımsı olur ve biberin kokusu gelir.",
+    "rescue": "Biber kararırsa yağ acılaşır; bu yağı kullanma."
+   },
+   {
+    "how": [
+     "Makarnayı yoğurtlu kaseye ekle ve yoğurdun her yanına bulaşması için çevir.",
+     "Kıvam sıkı kalırsa haşlama suyundan azar azar ekle."
+    ],
+    "cue": "Yoğurt makarnaya yapışmış, yumuşak ve pürüzsüz görünüyor.",
+    "rescue": "Makarna çok sıcak çıkarsa önce biraz soğumasını bekle."
+   },
+   {
+    "how": [
+     "Nane ve pul biberli tereyağını makarnanın üstüne gezdir.",
+     "Karabiber serp ve hemen servis et."
+    ]
    }
   ]
  },

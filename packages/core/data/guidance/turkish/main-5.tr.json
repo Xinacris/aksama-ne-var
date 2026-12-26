@@ -82,6 +82,79 @@
    }
   ]
  },
+ "0da33b8b-4939-4ba4-8093-5027c82414ea": {
+  "hash": "a6498d3861eaf2d4",
+  "equipment": [
+   "Büyük tencere (makarna için)",
+   "Geniş tava (yaklaşık 28 cm)",
+   "Süzgeç",
+   "Tahta kaşık",
+   "Rende (ince tarafı)",
+   "Kesme tahtası ve bıçak"
+  ],
+  "prep": [
+   "Soğanı soy, ince ince doğra.",
+   "Sarımsakları soy, bıçağın yanıyla ez.",
+   "Maydanozu yıka, yaprakları ince kıy.",
+   "Parmesanı ince tarafta rendele.",
+   "Salçayı, domates püresini, paprikayı, tuzu ve karabiberi ocağın yanına çıkar."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tuzlu suyu büyük tencerede kaynat, penneyi at ve karıştır.",
+     "Sayacı başlat; ara sıra karıştırarak haşla.",
+     "Süzüp kenara koy; sos hazır olana kadar bekletebilirsin."
+    ],
+    "cue": "Makarna dişinde hafif diri: dışı yumuşak, ortası hafif diri olmalı.",
+    "rescue": "Makarna yapışıyorsa hemen tahta kaşıkla ayır; su kaynamaya devam etmeli."
+   },
+   {
+    "how": [
+     "Tavaya {{4}} zeytinyağını koy, orta ateşte ısıt.",
+     "Soğanı ekle, sayacı başlat ve yumuşayana kadar ara sıra karıştır."
+    ],
+    "cue": "Soğan yumuşamış, kenarları camsı parlıyor; kahverengi olmamış.",
+    "rescue": "Soğan hızla kararıyorsa ateşi kıs ve bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Kıymayı tavaya ekle; orta-yüksek ateşte ufalayarak kavur.",
+     "Suyu çekilip rengi kahverengiye dönünce ezilmiş sarımsağı ekle ve bir kez çevir."
+    ],
+    "cue": "Kıyma ufalanmış ve kahverengi; tavada su kalmamış.",
+    "rescue": "Kıyma yapışıp dibi kararıyorsa biraz su ekle ve kazıyarak karıştır."
+   },
+   {
+    "how": [
+     "Salçayı ekle ve sayacı başlat.",
+     "Tahta kaşıkla yağda çevirerek kavur; rengi koyulaşıp kokusu çıkınca hazır."
+    ],
+    "cue": "Salça kıymayla karışmış, rengi koyulaşmış ve yağı kırmızıya çalmış.",
+    "rescue": "Salça yapışıp kararıyorsa ateşi kıs ve bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Domates püresini, paprikayı, tuzu ve karabiberi tavaya ekle; bir kez karıştır.",
+     "Ateşi kıs, sayacı başlat ve sosun kısık ateşte pişmesini bekle."
+    ],
+    "rescue": "Sos çok koyulaşırsa biraz su ekle."
+   },
+   {
+    "how": [
+     "Haşlanmış makarnayı sosun içine ekle.",
+     "Tahta kaşıkla iyice karıştır; makarnanın her parçası sosla kaplansın."
+    ],
+    "cue": "Makarnanın her parçası sosla kaplı, tavanın dibinde sos kalmıyor."
+   },
+   {
+    "how": [
+     "Sıcak servis kaplarına al.",
+     "Üstüne maydanozu ve parmesanı serp; sıcak servis et."
+    ]
+   }
+  ]
+ },
  "0fbaaa7a-1a65-4ec3-9969-632e86504ada": {
   "hash": "c292dab63e237f32",
   "equipment": [
@@ -473,6 +546,62 @@
     "how": [
      "Şişleri tabağa al, yanına domates dilimlerini diz.",
      "Üstüne maydanozu serp ve hemen sıcak servis et."
+    ]
+   }
+  ]
+ },
+ "976658b7-c47a-4716-ab90-2e1cf0c69e7c": {
+  "hash": "ca566bab255fdbf7",
+  "equipment": [
+   "Büyük tencere (makarna için)",
+   "Geniş tencere ya da tava",
+   "Süzgeç",
+   "Tel çırpıcı",
+   "Rende",
+   "Kesme tahtası ve bıçak"
+  ],
+  "prep": [
+   "Beyaz peyniri elinle ufala; büyük parça kalmasın.",
+   "Kaşarı rendele.",
+   "Maydanozu yıka, yaprakları ince kıy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tuzlu suyu büyük tencerede kaynat, penneyi at ve karıştır.",
+     "Sayacı başlat; ara sıra karıştırarak haşla.",
+     "Süzüp kenara al."
+    ],
+    "cue": "Makarna dişinde hafif diri, dışı yumuşak olmalı.",
+    "rescue": "Makarna yapışıyorsa hemen tahta kaşıkla ayır."
+   },
+   {
+    "how": [
+     "Geniş tencerede {{4}} tereyağını orta ateşte erit.",
+     "{{5}} unu ekle, sayacı başlat ve sürekli karıştırarak kavur."
+    ],
+    "cue": "Un tereyağına karışmış, kokusu bisküvi gibi ve rengi açık sarı.",
+    "rescue": "Un topaklanırsa karıştırmaya devam et; sütü ekleyince yumuşar."
+   },
+   {
+    "how": [
+     "Sütü azar azar ekle ve sürekli çırpıp karıştır.",
+     "Sayacı başlat; sos koyulaşana kadar orta ateşte karıştır."
+    ],
+    "cue": "Sos koyulaşmış, kaşığın arkasında kalacak kadar kıvam almış.",
+    "rescue": "Süt çabuk eklenirse topaklanır; ocağı kısıp çırpmaya devam et."
+   },
+   {
+    "how": [
+     "Ocağı kıs, beyaz peyniri ve rendelenmiş kaşarı ekle.",
+     "Peynirler eriyene kadar tahta kaşıkla karıştır; tuz ve karabiberle tatlandır."
+    ],
+    "cue": "Peynir tamamen erimiş, sos pürüzsüz."
+   },
+   {
+    "how": [
+     "Makarnayı sosa ekleyip iyice karıştır.",
+     "Üstüne maydanozu ve {{7}} pul biberi serp; hemen servis et."
     ]
    }
   ]

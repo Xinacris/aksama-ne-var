@@ -397,6 +397,77 @@
    }
   ]
  },
+ "713de48e-96ac-45b4-bc71-27ec3f5c58ec": {
+  "hash": "3ed234a5932a2b91",
+  "equipment": [
+   "Geniş ve ağır tencere (kapaklı)",
+   "Büyük süzgeç",
+   "Küçük tencere (et suyu için)",
+   "Küçük tava (çam fıstığı için)",
+   "Tahta kaşık",
+   "Kepçe"
+  ],
+  "prep": [
+   "Et suyunu ayrı bir tencerede ısıt ve sıcak tut.",
+   "Salçayı, tuzu, karabiberi ve çam fıstığını tezgâha çıkar."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Pirinci kaba koy, bol suyla yıka ve suyunu dök; bu işi bir kez daha yap.",
+     "Pirinci süzgece al, iyice süz.",
+     "Üzerini su ile kapla ve sayacı başlat."
+    ],
+    "cue": "Yıkama suyu artık bulanık değil; pirinç taneleri üzerinde toz kalmamış.",
+    "rescue": "Su hâlâ bulanık akıyorsa bir kez daha yıka."
+   },
+   {
+    "how": [
+     "Geniş tencereye {{2}} tereyağını ve {{3}} sıvı yağı koy, orta-yüksek ateşte ısıt.",
+     "Etleri ekle, sayacı başlat ve suyu çekilene kadar sık sık karıştır."
+    ],
+    "cue": "Etin suyu çekilmiş, kenarları kahverengi.",
+    "rescue": "Et tencerede kendi suyunda kaynıyorsa tencere çok dolu: yarısını bir tabağa al, sonra geri koy."
+   },
+   {
+    "how": [
+     "Tel şehriyeyi ekle ve sayacı başlat.",
+     "Sürekli çevirerek altın rengi olana kadar kavur."
+    ],
+    "cue": "Şehriyeler altın sarısı, kokusu kavrulmuş gibi.",
+    "rescue": "Koyu kahverengi olmaya başlarsa ateşi hemen kıs."
+   },
+   {
+    "how": [
+     "{{5}} domates salçasını ekle ve kısa süre çevirerek kavur.",
+     "Tuzu ve karabiberi de ekleyip bir kez karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Süzdüğün pirinci tencereye ekle.",
+     "Sayacı başlat ve sürekli çevirerek her tanenin yağla kaplanmasını sağla."
+    ],
+    "cue": "Pirinç taneleri yağda parlıyor ve ayrı ayrı duruyor.",
+    "rescue": "Pirinç tencereye yapışıyorsa ateşi biraz kıs."
+   },
+   {
+    "how": [
+     "{{6}} sıcak et suyunu dök ve kaynamasını bekle.",
+     "Kaynayınca ocağı en kısık ateşe al, kapağını kapat ve sayacı başlat."
+    ],
+    "rescue": "Su tamamen çekilmeden kapağı açma; açarsan buhar kaçar ve pilav kuru kalır."
+   },
+   {
+    "how": [
+     "Ocağı kapat; kapağı kapalı kalsın ve sayacı başlat.",
+     "Bu sırada küçük tavada biraz yağla {{7}} çam fıstığını kızart.",
+     "Fıstıklar kızarınca pilavın üstüne serp."
+    ],
+    "cue": "Çam fıstıkları altın sarısına dönünce ocaktan al."
+   }
+  ]
+ },
  "95f05bf8-9539-41c1-9864-199f626175fd": {
   "hash": "3f897c5eb7267882",
   "equipment": [
