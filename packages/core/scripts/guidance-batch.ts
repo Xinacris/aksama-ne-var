@@ -4,7 +4,10 @@
  *   npx tsx packages/core/scripts/guidance-batch.ts plan               make the batches (once)
  *   npx tsx packages/core/scripts/guidance-batch.ts show <BATCH>       write work/<BATCH>.txt: the recipes as the agent reads them
  *   npx tsx packages/core/scripts/guidance-batch.ts check <BATCH>      check staging/<BATCH>.json, list exact problems
- *   npx tsx packages/core/scripts/guidance-batch.ts merge <BATCH…>     put what passes into data/guidance (never run by agents)
+ *   npx tsx packages/core/scripts/guidance-batch.ts review <BATCH>     write work/<BATCH>.review.txt for the reviewer (agent/REVIEW.md)
+ *   npx tsx packages/core/scripts/guidance-batch.ts settle <BATCH…>    after the review: put what passed into data/guidance, note the
+ *                                                                      rest in state.json (failed once → rewrite, failed twice → skipped)
+ *   npx tsx packages/core/scripts/guidance-batch.ts rewrite            put everything that failed once into new batches R001…
  *   npx tsx packages/core/scripts/guidance-batch.ts drop <slug…>       take a recipe's guidance out again
  *   npx tsx packages/core/scripts/guidance-batch.ts retry <NEW> <slug…>  a new batch from single recipes
  *   npx tsx packages/core/scripts/guidance-batch.ts read <slug…>       print finished guidance for reading
@@ -16,8 +19,9 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { CATALOG_FILES } from "../data/recipes/index";
-import { fingerprint, guidanceHash, type Guidance, type GuidanceFile, type GuidanceText } from "../src/domain/guidance";
+import { fingerprint, guidanceHash, renderGuidance, type Guidance, type GuidanceFile, type GuidanceText } from "../src/domain/guidance";
 import { scalingOf } from "../src/domain/scaling";
+import { setLocale } from "../src/i18n/index";
 import { findDurations } from "../src/domain/durations";
 import { guidanceProblems } from "../src/recipes/guidanceValidate";
 import { catalogToRecipe } from "../src/recipes/load";
@@ -28,10 +32,15 @@ const DATA = path.join(import.meta.dirname, "../data/guidance");
 const AGENT = path.join(DATA, "agent");
 const PLAN = path.join(AGENT, "batches.json");
 const ISSUES = path.join(AGENT, "issues.json");
+const STATE = path.join(AGENT, "state.json");
 const SIZE = 10;
 const PER_FILE = 20;
 const LANGS = ["tr", "en"] as const;
 type Staged = { tr: GuidanceText; en: GuidanceText; issue?: string };
+
+/** failed: why, one list per try. rewriting: already in an R batch. skipped: failed twice, stays without guidance. */
+type State = { settled: string[]; failed: Record<string, string[][]>; rewriting: string[]; skipped: string[] };
+const state = () => json<State>(STATE, { settled: [], failed: {}, rewriting: [], skipped: [] });
 
 const recipes = new Map<string, CatalogRecipe>();
 for (const rows of Object.values(CATALOG_FILES)) for (const c of rows as CatalogRecipe[]) recipes.set(c.slug, c);
@@ -110,6 +119,8 @@ function put(c: CatalogRecipe, g: Guidance | null) {
 function describe(c: CatalogRecipe): string {
   const labels = scalingFor(c)?.steps ?? {};
   const out = [`## ${c.slug} — ${c.title.tr} / ${c.title.en} (${c.cuisine} ${c.category}, for ${c.servings})`];
+  const before = state().failed[c.slug];
+  if (before) out.push(`AN EARLIER TEXT FAILED THE REVIEW. Write a new one without these mistakes: ${before.at(-1)!.join(" | ")}`);
   c.ingredients.forEach((i, n) => {
     const amount = i.amount ? `${i.amount} ${i.unit ?? ""}`.trim() : "no amount: never write {{" + n + "}}";
     out.push(`I${n}: ${i.name.tr} / ${i.name.en} [${amount}]${i.note ? ` (${i.note.tr} / ${i.note.en})` : ""}`);
@@ -126,6 +137,58 @@ function describe(c: CatalogRecipe): string {
     out.push(`   → ${facts.join("; ")}`);
   });
   return out.join("\n");
+}
+
+/** What the reader will see: each headline with its guidance, amounts filled in. */
+function forReview(c: CatalogRecipe, g: Guidance): string {
+  const labels = scalingFor(c)?.steps ?? {};
+  const out = [`## ${c.slug} — ${c.title.tr} / ${c.title.en} (for ${c.servings})`];
+  for (const l of LANGS) {
+    setLocale(l);
+    const r = catalogToRecipe(c);
+    const fill = (t: string) => renderGuidance(t, r, r.servings);
+    const name = (i: CatalogRecipe["ingredients"][number]) => `${i.name[l]} ${fill(`{{${c.ingredients.indexOf(i)}}}`)}${i.note ? ` (${i.note[l]})` : ""}`.replace(/\s+/g, " ").trim();
+    out.push(`[${l.toUpperCase()}] INGREDIENTS: ${c.ingredients.map(name).join("; ")}`);
+    for (const p of c.prepAhead ?? []) out.push(`DONE AHEAD: ${p.text[l]}`);
+    out.push(`EQUIPMENT: ${g[l].equipment.join(" · ")}`, `PREP: ${g[l].prep.map(fill).join(" / ")}`);
+    g[l].steps.forEach((x, i) => {
+      const cue = labels[String(i)]?.cue?.[l] ?? x.cue;
+      out.push(`STEP ${i + 1}: ${c.steps[i].text[l]}`, ...x.how.map((h) => `  - ${fill(h)}`));
+      if (cue) out.push(`  READY WHEN: ${fill(cue)}`);
+      if (x.rescue) out.push(`  IF IT GOES WRONG: ${fill(x.rescue)}`);
+    });
+  }
+  return out.join("\n");
+}
+
+function settle(batch: string) {
+  const reviewFile = path.join(AGENT, "staging", `${batch}.review.json`);
+  if (!existsSync(reviewFile)) throw new Error(`${batch}: no review yet`);
+  const st = state();
+  if (st.settled.includes(batch)) throw new Error(`${batch}: already settled`);
+  const review = json<Record<string, string[]>>(reviewFile, {});
+  const r = check(batch);
+  const issues = json<Record<string, string>>(ISSUES, {});
+  let n = 0;
+  const failed: string[] = [];
+  for (const slug of plan()[batch]) {
+    if (r.issues.has(slug)) issues[slug] = r.issues.get(slug)!;
+    const why = r.bad.get(slug) ?? (review[slug]?.length ? review[slug] : null);
+    if (why) {
+      failed.push(slug);
+      (st.failed[slug] ??= []).push(why);
+      if (st.failed[slug].length > 1) st.skipped.push(slug);
+    } else if (!r.issues.has(slug)) {
+      put(recipes.get(slug)!, r.ok.get(slug)!);
+      n++;
+    }
+  }
+  st.settled.push(batch);
+  save(STATE, st);
+  save(ISSUES, issues);
+  console.log(`${batch}: ${n} in, ${r.issues.size} with an issue, ${failed.length} failed`);
+  for (const slug of failed) console.log(`   ✗ ${slug}: ${st.failed[slug].at(-1)!.join(" | ").slice(0, 400)}`);
+  for (const [slug, text] of r.issues) console.log(`   ! ${slug}: ${text}`);
 }
 
 const [cmd, ...args] = process.argv.slice(2);
@@ -151,21 +214,29 @@ if (cmd === "plan") {
   for (const [slug, p] of bad) console.log(`✗ ${slug}\n${p.map((x) => `   ${x}`).join("\n")}`);
   for (const [slug, text] of issues) console.log(`! ${slug}: ${text}`);
   console.log(`${ok.size} ok, ${bad.size} with problems`);
-} else if (cmd === "merge") {
-  const issues = json<Record<string, string>>(ISSUES, {});
+} else if (cmd === "review") {
   for (const b of args) {
-    const r = check(b);
-    let n = 0;
-    for (const [slug, g] of r.ok) {
-      if (r.issues.has(slug)) continue;
-      put(recipes.get(slug)!, g);
-      n++;
-    }
-    for (const [slug, text] of r.issues) issues[slug] = text;
-    console.log(`${b}: ${n} merged, ${r.issues.size} with an issue, ${r.bad.size} failed${r.bad.size ? `: ${[...r.bad.keys()].join(" ")}` : ""}`);
+    const { ok } = check(b);
+    writeFileSync(path.join(AGENT, "work", `${b}.review.txt`), `${[...ok].map(([slug, g]) => forReview(recipes.get(slug)!, g)).join("\n\n")}\n`);
+    console.log(`${b}: ${ok.size} to review`);
   }
-  save(ISSUES, issues);
+} else if (cmd === "settle") {
+  for (const b of args) settle(b);
   writeIndex();
+} else if (cmd === "rewrite") {
+  const st = state();
+  const again = Object.keys(st.failed).filter((s) => st.failed[s].length === 1 && !st.rewriting.includes(s));
+  const all = plan();
+  let k = Object.keys(all).filter((b) => b.startsWith("R")).length;
+  const made: string[] = [];
+  for (let i = 0; i < again.length; i += SIZE) {
+    const name = `R${String(++k).padStart(3, "0")}`;
+    all[name] = again.slice(i, i + SIZE);
+    made.push(name);
+  }
+  save(PLAN, all);
+  save(STATE, { ...st, rewriting: [...st.rewriting, ...again] });
+  console.log(`${again.length} recipes in ${made.join(" ") || "no batch"}`);
 } else if (cmd === "drop") {
   for (const s of args) put(recipes.get(s)!, null);
   writeIndex();
@@ -192,4 +263,4 @@ if (cmd === "plan") {
   const open = Object.entries(plan()).flatMap(([b, slugs]) => (slugs.every((s) => done(recipes.get(s)!)) ? [] : [`${b}(${slugs.filter((s) => !done(recipes.get(s)!)).length})`]));
   console.log(`${all.filter(done).length} / ${all.length} with guidance; open: ${open.join(" ") || "none"}`);
   if (args[0] === "list") console.log(all.filter((c) => !done(c)).map((c) => c.slug).join("\n"));
-} else throw new Error("plan | show | check | merge | drop | retry | read | status");
+} else throw new Error("plan | show | check | review | settle | rewrite | drop | retry | read | status");

@@ -23,6 +23,23 @@ const JARGON: Record<Locale, RegExp> = {
   en: /(?<!\p{L})(?:nappe|chiffonade|brunoise|mirepoix|confit|flamb[eé]|emulsi|concass[eé]|bouquet garni|papillote|spatchcock|macerate|sous vide|bloom|lardons?|cartouche|bard|baste|truss|dredge)\p{L}*/iu,
 };
 
+/** "Sen" only: the polite plural of the verbs kitchens use. The last three are also other words, so only at the end of a clause. */
+const FORMAL = /(?<!\p{L})(?:ekleyin|pişirin|karıştırın|eritin|doğrayın|bekletin|bırakın|kapatın|açın|dökün|sürün|serpin|yoğurun|çırpın|süzün|yıkayın|soyun|haşlayın|kavurun|kızartın|çevirin|yerleştirin|dizin|ısıtın|çıkarın|servis edin|yapın|kullanın|ayarlayın|dilimleyin|rendeleyin|dinlendirin|(?:koyun|alın|kesin)(?=\s*(?:[.,;:]|$)))(?!\p{L})/iu;
+
+/** Endings a first draft gets wrong: "suda bekle" (the cook waits in the water) and "Roka yıka" (no object ending). */
+const ENDINGS: [RegExp, string][] = [
+  [/(?:suda|sütte|tezg[âa]hta|buzdolabında|sıcaklığında|kasede|tepside|hazır)\s+bekle(?!\p{L})/iu, 'food is left: "beklet"'],
+  [/(?:^|[.;:]\s+)(?!(?:İyice|Güzelce|Sonra|Önce|İnce|Elinle|Hemen|Tekrar|Hafifçe|Suda|Birlikte|Kabaca|Nazikçe)\s)\p{Lu}\p{L}*[^ıiuü\s]\s+(?:yıka|soy|rendele|kıy)(?!\p{L})/u, 'the object needs its ending ("Rokayı yıka")'],
+];
+
+const words = (s: string, l: Locale) => lower(s, l).match(/\p{L}{3,}/gu) ?? [];
+/** True when `how` says nothing the headline doesn't. Very short steps have nothing to add. */
+function onlyRepeats(step: string, how: string[], l: Locale): boolean {
+  const own = new Set(words(step, l).map((w) => w.slice(0, 5)));
+  const said = words(how.map(rest).join(" "), l);
+  return own.size > 5 && said.length > 0 && said.filter((w) => !own.has(w.slice(0, 5))).length < 3;
+}
+
 const lower = (s: string, l: Locale) => s.toLocaleLowerCase(l);
 const all = (g: GuidanceText) => [...g.equipment, ...g.prep, ...g.steps.flatMap((s) => [...s.how, ...(s.cue ? [s.cue] : []), ...(s.rescue ? [s.rescue] : [])])];
 const marks = (s: string) => [...[...s.matchAll(WHOLE_AMOUNT)].map((m) => m[1]), ...placeholders(s).map((p) => `${p.ingredient}|${p.amount}`)].sort().join(",");
@@ -184,6 +201,12 @@ export function guidanceProblems(c: CatalogRecipe, raw: unknown, scaling: Recipe
       for (const m of text.matchAll(WHOLE_AMOUNT)) if ((c.ingredients[Number(m[1])]?.amount ?? null) === null) out.push(`${at}: ${m[0]}: no such ingredient, or it has no amount`);
       if (/\{\{|\}\}/.test(rest(text))) out.push(`${at}: broken placeholder`);
       out.push(...numberProblems(text, c, l, at, step, scaling));
+      const formal = l === "tr" ? FORMAL.exec(text) : null;
+      if (formal) out.push(`${at}: "${formal[0]}": say it to "sen"`);
+      if (l === "tr") for (const [re, why] of ENDINGS) {
+        const bad = re.exec(text);
+        if (bad) out.push(`${at}: "${bad[0].trim()}": ${why}`);
+      }
       const jargon = JARGON[l].exec(text);
       if (jargon) out.push(`${at}: "${jargon[0]}" isn't explained anywhere; say it in plain words`);
       for (const f of foreignIngredients(text, c, l)) out.push(`${at}: "${f}" isn't an ingredient of this recipe`);
@@ -196,6 +219,7 @@ export function guidanceProblems(c: CatalogRecipe, raw: unknown, scaling: Recipe
     g[l].equipment.forEach((x, i) => check(`equipment.${i}`, x, LIMITS.equipment[2], null));
     g[l].prep.forEach((x, i) => check(`prep.${i}`, x, LIMITS.prep[2], null));
     g[l].steps.forEach((s, i) => {
+      if (onlyRepeats(c.steps[i].text[l], s.how, l)) out.push(`${l}.steps.${i}.how: only repeats the headline; add what it leaves out (pan, heat, how big, how to stir, lid)`);
       s.how.forEach((x, n) => check(`steps.${i}.how.${n}`, x, LIMITS.how[2], i));
       if (s.cue) check(`steps.${i}.cue`, s.cue, LIMITS.cue, i);
       if (s.rescue) check(`steps.${i}.rescue`, s.rescue, LIMITS.rescue, i);
