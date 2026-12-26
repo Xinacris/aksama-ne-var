@@ -581,5 +581,69 @@
     "rescue": "Üstü çok çabuk koyulaşırsa kabı bir raf aşağı al."
    }
   ]
+ },
+ "f820ee0a-6ced-4635-9c8c-7e0d042752eb": {
+  "hash": "c19a2805a1314341",
+  "equipment": [
+   "Büyük karıştırma kabı",
+   "Izgara tavası (ya da ocak ızgarası)",
+   "Rende",
+   "Yağ fırçası",
+   "Maşa",
+   "Servis tabağı",
+   "Kesme tahtası ve bıçak"
+  ],
+  "prep": [
+   "Soğanı soy ve ince tarafından rendele.",
+   "Domatesleri yıka, kalın dilimler halinde kes.",
+   "Yeşil biberleri yıka ve kurula.",
+   "Ekmeği dilimle.",
+   "Kimyon, tuz, karabiber ve pul biberi elinin altına koy.",
+   "Zeytinyağını ve fırçayı ızgaranın yanına koy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Kıymayı büyük kaba koy; rendelenmiş soğanı, kimyonu, tuzu ve karabiberi üstüne ekle.",
+     "Sayacı 5 dakika için başlat ve elinle sıkıp katlayarak yoğur."
+    ],
+    "cue": "Harç ele yapışıyor, tek bir topak halinde kalkıyor.",
+    "rescue": "Harç dağılıyorsa biraz daha yoğur; ellerin kuruysa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Ellerini ıslat, harçtan bir parça al ve avuçlarınla uzun, ince bir köfte şekli ver.",
+     "Köfteleri tabağa diz; ellerin kurursa tekrar ıslat."
+    ],
+    "rescue": "Köfte elde dağılıyorsa ellerini ıslatıp yeniden sar."
+   },
+   {
+    "how": [
+     "Izgarayı orta ateşte ısıt, zeytinyağını fırçayla hafifçe üstüne sür.",
+     "Köfteleri ızgaraya aralıklı olarak diz."
+    ]
+   },
+   {
+    "how": [
+     "Alt yüzü pişince maşayla bir kez çevir.",
+     "Her yüzü pişene kadar çevirerek ızgarada tut."
+    ],
+    "rescue": "Köfte ızgaraya yapışıyorsa zorlama; alt yüzü pişince kendiliğinden ayrılır."
+   },
+   {
+    "how": [
+     "Biberleri ızgarada her tarafını çevir, kabuğu kararana kadar pişir.",
+     "Kararınca maşayla tabağa al."
+    ],
+    "cue": "Kabuklar siyahımsı kabarır, biberler yumuşar.",
+    "rescue": "Biber çabuk yanıyorsa ızgarayı biraz kıs."
+   },
+   {
+    "how": [
+     "Köfteleri sıcak servis tabağına al; yanına ekmek dilimlerini ve domatesi koy.",
+     "Közlenmiş biberleri yanına ekle, üstüne pul biberi serp."
+    ]
+   }
+  ]
  }
 }

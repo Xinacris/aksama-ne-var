@@ -786,5 +786,69 @@
     ]
    }
   ]
+ },
+ "df680c65-6c4a-4a03-9279-ad694e3d89a8": {
+  "hash": "5fd985715aa905cd",
+  "equipment": [
+   "Geniş tencere (kapaklı)",
+   "Büyük karıştırma kabı",
+   "Terbiye kasesi",
+   "Çırpıcı ya da çatal",
+   "Kepçe",
+   "Küçük tava",
+   "Süzgeç",
+   "Tahta kaşık",
+   "Rende"
+  ],
+  "prep": [
+   "Pirinci süzgece koy, soğuk suyla yıka, süzdür.",
+   "Soğanı soy, ince tarafından rendele.",
+   "Maydanozu yıka, ince kıy.",
+   "Limonu ikiye kes, suyunu sık, çekirdeklerini ayır.",
+   "Yumurtaları kırıp terbiye kasesine koy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Kıymayı büyük kaba koy, soğan, pirinç ve maydanozu üstüne serp.",
+     "Tuz ve karabiberi serp, elinle bastırıp katlayarak iyice yoğur.",
+     "Harçtan cevizden biraz büyük köfteler yuvarla."
+    ]
+   },
+   {
+    "how": [
+     "Geniş tencereye suyu koy, tuzu ekle ve kaynamaya bırak.",
+     "Köfteleri tek tek suya bırak; birbirine yapışmasınlar diye aralarında boşluk bırak."
+    ]
+   },
+   {
+    "how": [
+     "Ocağı kısık ateşe al, sayacı 20 dakika için başlat.",
+     "Su sadece hafifçe kaynasın; köfteler dağılmasın."
+    ]
+   },
+   {
+    "how": [
+     "Terbiye kasesinde yumurtaları ve limon suyunu çırp.",
+     "Unu serp, karıştır; sonra bir kepçe sıcak et suyunu ekleyip sürekli çırparak ılıt."
+    ],
+    "rescue": "Sıcak suyu çok hızlı dökersen yumurta topaklanır; yavaş ekle."
+   },
+   {
+    "how": [
+     "Ocağı kısık tut, terbiyeyi tencereye yavaşça dök.",
+     "Tahta kaşıkla sürekli karıştırarak sayacı 3 dakika için başlat; kaynamasına izin verme."
+    ],
+    "cue": "Çorba hafif koyulaşır, kaşığın arkasına ince bir tabaka halinde yapışır.",
+    "rescue": "Yumurta topaklanırsa ocağı hemen kapat ve çırpmaya devam et."
+   },
+   {
+    "how": [
+     "Küçük tavada {{10}} tereyağını kısık ateşte erit.",
+     "{{11}} kuru naneyi ekle, bir kez karıştır ve tavayı ocaktan al.",
+     "Çorbayı kaselere koy, naneli tereyağını üstüne gezdir."
+    ]
+   }
+  ]
  }
 }

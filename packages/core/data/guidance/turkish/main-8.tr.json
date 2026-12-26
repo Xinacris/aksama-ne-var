@@ -44,6 +44,69 @@
    }
   ]
  },
+ "0ed9a632-b707-4605-97fc-2c47ef734f1b": {
+  "hash": "b51d5083c2718517",
+  "equipment": [
+   "Izgara tavası ya da geniş tava",
+   "Rende",
+   "Kâse",
+   "Maşa ya da spatula",
+   "Kesme tahtası ve bıçak",
+   "Servis tabağı"
+  ],
+  "prep": [
+   "Soğanları soy.",
+   "Domatesleri yıka, dilimle.",
+   "Yeşil biberleri yıka ve kurula.",
+   "Maydanozu yıka, yaprakları ince kıy.",
+   "Tereyağını buzdolabından çıkar."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Soğanları rendenin en ince tarafına bastırarak rendele, lapa gibi olsun.",
+     "Rendelenen soğanı elinle hafifçe sık; suyunun bir kısmını dök."
+    ],
+    "cue": "Soğan neredeyse pürüzsüz bir lapa olur.",
+    "rescue": "Büyük parçalar kalırsa soğanı tekrar rendele."
+   },
+   {
+    "how": [
+     "Kıymayı büyük kaba koy, soğan, un, tuz ve karabiberi üstüne ekle.",
+     "Sayacı 5 dakika için başlat, elinle sıkıp katlayarak pürüzsüz olana kadar yoğur."
+    ],
+    "cue": "Harç pürüzsüz, ele yapışıyor ve dağılmadan duruyor.",
+    "rescue": "Harç hiç ele yapışmıyorsa çok kuru demektir; ellerini ıslat ve yoğurmaya devam et."
+   },
+   {
+    "how": [
+     "Ellerini ıslat, harçtan avuç içi büyüklüğünde bir parça al ve avuçlarının arasında yuvarla.",
+     "Hafifçe bastırarak yassılaştır; kalınlığı bir parmak kadar olsun."
+    ]
+   },
+   {
+    "how": [
+     "Izgara tavasını orta-yüksek ateşte ısıt, {{6}} tereyağını ekle ve köpürsün.",
+     "Köfteleri tavaya diz ve her iki yüzü pişene kadar çevirerek pişir."
+    ],
+    "rescue": "Tereyağı çabuk kararırsa ateşi kıs."
+   },
+   {
+    "how": [
+     "Köfteleri bir tabağa al, tereyağı tavada kalsın.",
+     "Biber ve domatesleri aynı tavada kısa süre çevirerek kavur."
+    ],
+    "cue": "Biberlerin kabuğu lekeli kararır, domatesin kenarları hafifçe kızarır."
+   },
+   {
+    "how": [
+     "Ocağı kısıp tavadaki tereyağına {{5}} pul biberi ekle, bir kez karıştır ve tavayı ocaktan al.",
+     "Köfteleri tabağa diz, biber ve domatesi yanına koy, biberli tereyağını üstüne gezdir.",
+     "Üzerine ince doğranmış maydanozu serp."
+    ]
+   }
+  ]
+ },
  "19a2c06e-3c65-45a0-a334-9583211216a8": {
   "hash": "383b6ad7204fa543",
   "equipment": [
@@ -955,6 +1018,70 @@
     "how": [
      "Fırın kabını orta rafa koy ve sayacı başlat.",
      "Fırından çıkarırken fırın eldiveni tak; kap çok sıcak olur."
+    ]
+   }
+  ]
+ },
+ "f3f28aa9-c4ba-405b-a891-4a7de1d0a856": {
+  "hash": "9235a4a61fbb13ba",
+  "equipment": [
+   "Büyük karıştırma kabı",
+   "Rende",
+   "Geniş tava, kapaklı (yaklaşık 28 cm)",
+   "Maşa ya da spatula",
+   "Tabak",
+   "Kesme tahtası ve bıçak"
+  ],
+  "prep": [
+   "Soğanı soy, ince tarafından rendele.",
+   "Arpacık soğanların kabuğunu soy.",
+   "Domatesi ikiye kes, kesik yüzünü rendenin iri tarafına sürterek rendele; kabuğunu at.",
+   "Maydanozu yıka, ince kıy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Kıymayı büyük kaba koy, soğanı ve galeta ununu üstüne serp.",
+     "Yumurtayı kır, tuz ve karabiberi ekle; elinle bastırıp katlayarak iyice yoğur.",
+     "Harçtan cevizden biraz küçük köfteler yuvarla."
+    ]
+   },
+   {
+    "how": [
+     "Tavayı orta-yüksek ateşe koy, {{5}} yağı ekle ve ısınmasını bekle.",
+     "Köfteleri yağa diz; her yüzü altın renk alana kadar çevirerek kızart, bir tabağa al."
+    ]
+   },
+   {
+    "how": [
+     "Arpacık soğanları aynı yağa ekle, ateşi orta yap.",
+     "Ara ara karıştır, sayacı 5 dakika için başlat; soğanlar renk alsın."
+    ],
+    "cue": "Soğanların kenarları hafif altın rengine döner, parlar."
+   },
+   {
+    "how": [
+     "{{6}} salçayı soğanların üstüne ekle.",
+     "Sayacı 1 dakika için başlat ve sürekli karıştır; salça yanmasın."
+    ],
+    "cue": "Salça yağla karışıp koyu kırmızıya döner, kokusu artar."
+   },
+   {
+    "how": [
+     "Rendelenmiş domatesi tavaya dök, spatulayla dibini sıyırarak karıştır.",
+     "Suyu ekle; sos kabarmaya başlayınca köfteleri sosun içine diz."
+    ]
+   },
+   {
+    "how": [
+     "Kapağını kapat, ocağı kısık ateşe al ve sayacı 25 dakika için başlat."
+    ],
+    "rescue": "Sos çok sulu kalırsa kapağı aç ve biraz daha bekle."
+   },
+   {
+    "how": [
+     "Ocaktan al, ince doğranmış maydanozu üstüne serp.",
+     "Hemen sıcak sıcak servis et."
     ]
    }
   ]

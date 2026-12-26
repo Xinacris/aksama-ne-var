@@ -126,6 +126,71 @@
    }
   ]
  },
+ "30b45b02-d160-48c8-8806-f12ed20495e9": {
+  "hash": "e1b0966c0afe7028",
+  "equipment": [
+   "Büyük karıştırma kabı",
+   "Süzgeç",
+   "Geniş tencere (kapaklı)",
+   "Küçük tava",
+   "Tahta kaşık",
+   "Servis kasesi",
+   "Rende"
+  ],
+  "prep": [
+   "Soğanı soy, ince tarafından rendele.",
+   "Yoğurdu buzdolabından çıkar.",
+   "Kuru nane, tuz ve karabiberi elinin altına koy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Bulguru bir kâseye koy, üstünü geçecek kadar soğuk su ekle.",
+     "Sayacı 15 dakika için başlat; bu sürede bulgur şişer.",
+     "Süresi dolunca süzgece dök, suyunu iyice süz."
+    ],
+    "cue": "Bulgur şişmiş, taneleri yumuşamış; avucunda sıkınca çok az su damlar."
+   },
+   {
+    "how": [
+     "Kıymayı büyük kaba koy, süzülmüş bulguru üstüne serp.",
+     "Rendelenmiş soğan, kuru nane, tuz ve karabiberi ekle; elinle bastırıp katlayarak iyice yoğur."
+    ]
+   },
+   {
+    "how": [
+     "Ellerini ıslat, harçtan bir parça al ve avuçlarında yuvarla.",
+     "Misket büyüklüğünde yuvarlak köfteler yap; bir tabağa diz."
+    ]
+   },
+   {
+    "how": [
+     "Geniş tencerede et suyunu orta-yüksek ateşte kaynat.",
+     "Kaynayan suya köfteleri tek tek bırak, aralarında boşluk olsun."
+    ]
+   },
+   {
+    "how": [
+     "Tencerenin kapağını kapat, ocağı kısık ateşe al ve sayacı 25 dakika için başlat."
+    ],
+    "rescue": "Kaynama çok sertse ateşi biraz kıs; köfteler dağılmasın."
+   },
+   {
+    "how": [
+     "Küçük tavada {{8}} tereyağını kısık ateşte erit.",
+     "{{7}} salçayı ve {{9}} pul biberi ekle, sayacı 1 dakika için başlat ve karıştır."
+    ],
+    "cue": "Tereyağı kırmızılaşır, pul biberin kokusu çıkar.",
+    "rescue": "Salça dibini tutarsa bir kaşık su ekle ve karıştır."
+   },
+   {
+    "how": [
+     "Yoğurdu servis kasesine koy, üstüne sıcak köfteleri al.",
+     "Tereyağlı salçayı köftelerin üstüne gezdir ve sıcak servis et."
+    ]
+   }
+  ]
+ },
  "4be8cb16-cd52-4217-865a-087a4add6bce": {
   "hash": "7954c1824297a34e",
   "equipment": [
