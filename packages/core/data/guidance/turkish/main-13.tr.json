@@ -218,6 +218,137 @@
    }
   ]
  },
+ "65b6fe1e-afb7-4dc4-80c4-4de454adbef1": {
+  "hash": "70d5ce341da82c90",
+  "equipment": [
+   "Derin, büyük tencere (kapaklı)",
+   "Kepçe",
+   "Kesme tahtası ve keskin bıçak",
+   "Çukur tabak",
+   "Kase"
+  ],
+  "prep": [
+   "Dana döşünü 4-5 parçaya ayır.",
+   "Soğanı soy, ikiye kes.",
+   "Havuçları soy, kalın parçalar halinde doğra.",
+   "Patatesleri soy, ikiye kes.",
+   "Pırasayı yıka, halka halka kes.",
+   "Maydanozu ince kıy.",
+   "Limonu dilimle."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Dana parçalarını derin tencerenin dibine tek kat olacak şekilde yerleştir.",
+     "Üzerlerini kapatacak kadar su dök, orta ateşte kaynamaya bırak."
+    ]
+   },
+   {
+    "how": [
+     "Yüzeyde biriken köpükleri kepçeyle sıyırarak al; kaynayan suyun içine geri karışmasın.",
+     "Ateşi kıs; kapağı yarım açık, kenarından buhar çıkacak şekilde bırak."
+    ],
+    "rescue": "Köpük taşacak gibi olursa ateşi biraz daha kıs."
+   },
+   {
+    "how": [
+     "Defne yapraklarını ve soğanı ekle.",
+     "Hafifçe kaynayan suda sayacı başlat; yumuşayana kadar pişir."
+    ],
+    "rescue": "Su sert kaynıyorsa et sertleşir; ateşi biraz kıs."
+   },
+   {
+    "how": [
+     "Havuç, patates ve pırasayı tencereye ekle.",
+     "Sayacı başlat ve sebzeler yumuşayana kadar pişir."
+    ],
+    "cue": "Havuca batırdığın çatal kolayca giriyor, patates ortasına kadar yumuşuyor.",
+    "rescue": "Patatesler dağılıyorsa ateşi kıs ve biraz bekle."
+   },
+   {
+    "how": [
+     "Tuz ve karabiberi ekle, karıştır.",
+     "Sebzeler yumuşayınca etleri ve sebzeleri kepçeyle çukur tabağa al."
+    ],
+    "cue": "Et çatalla kolayca ayrılıyor, sebzeler yumuşak."
+   },
+   {
+    "how": [
+     "Maydanozu serp, limon dilimlerini yanına koy.",
+     "Sıcak sıcak servis et; istersen pişirme suyundan bir kaseye alıp yanında iç."
+    ]
+   }
+  ]
+ },
+ "6facd6f0-cfde-4ed3-b597-ca86824d5f2e": {
+  "hash": "2f091839d3796c95",
+  "equipment": [
+   "Kenarlı fırın tepsisi",
+   "Alüminyum folyo",
+   "Kase",
+   "Kaşık",
+   "Keskin bıçak ve kesme tahtası",
+   "Fırın eldiveni"
+  ],
+  "prep": [
+   "Tereyağını önceden buzdolabından çıkar, oda sıcaklığına gelsin.",
+   "Biberiyeyi ince kıy.",
+   "Sarımsağı soy, ez.",
+   "Soğanı ve havucu soy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Fırını şimdi 180 dereceye ayarla, tepsi girene kadar ısınsın.",
+     "Kenarlı tepsiyi tezgâhta hazır tut."
+    ]
+   },
+   {
+    "how": [
+     "Kaseye ezilmiş sarımsağı, {{2}} zeytinyağını, {{5}} kekiği ve {{6}} paprikayı koy.",
+     "Tuz ve karabiberi ekle, karıştır.",
+     "Karışımı hindi göğsünün her yerine sür."
+    ],
+    "cue": "Karışım koyu kırmızı bir macun; göğsü tamamen kaplıyor."
+   },
+   {
+    "how": [
+     "{{1}} tereyağını ve kıyılmış biberiyeyi göğsün üstüne ekle.",
+     "Elinle göğsü yağla kapla, sayacı başlat ve 30 dakika oda sıcaklığında beklet."
+    ],
+    "cue": "Göğsün her yeri yağlı ve biberiyeli; tereyağı yumuşamış ve yayılmış.",
+    "rescue": "Tereyağı sertse elinin sıcağıyla yumuşatıp yay."
+   },
+   {
+    "how": [
+     "Soyulmuş soğan ve havucu iri parçalara doğrayıp tepsinin dibine yay.",
+     "Hindi göğsünü bu sebzelerin üstüne ortala, tavuk suyunu tepsinin kenarından yavaşça dök."
+    ]
+   },
+   {
+    "how": [
+     "Tepsiyi folyoyla ört.",
+     "Fırının orta rafına koy, sayacı başlat ve pişir."
+    ],
+    "rescue": "Folyo kenarlardan kalkıyorsa sıkıca bastır."
+   },
+   {
+    "how": [
+     "Folyoyu dikkatli aç, sıcak buhara dikkat et.",
+     "Tepsiyi yeniden fırına ver, sayacı başlat ve yüzeyi altın renk alana kadar pişir."
+    ],
+    "cue": "Yüzey altın sarısı, etin üstü hafifçe kızarmış.",
+    "rescue": "Yüzey çok koyulaşırsa tepsiyi folyoyla gevşekçe ört."
+   },
+   {
+    "how": [
+     "Tepsiyi fırından çıkar, sayacı başlat ve 10 dakika dinlendir.",
+     "Göğsü kalın dilimler halinde kes, sıcak servis et."
+    ],
+    "cue": "Dilimlerin içi beyaz, suyu berrak çıkıyor."
+   }
+  ]
+ },
  "835e21eb-202f-422f-aa82-acf9b8a39433": {
   "hash": "2ff3f56d22d35989",
   "equipment": [

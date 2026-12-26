@@ -467,6 +467,64 @@
    }
   ]
  },
+ "9545e5a5-78e4-4b49-a8ef-099e7efb7394": {
+  "hash": "05a91a80e8688fa4",
+  "equipment": [
+   "Kenarlı fırın tepsisi",
+   "Kase",
+   "Kaşık",
+   "Fırça (yoksa kaşık)",
+   "Keskin bıçak ve kesme tahtası",
+   "Fırın eldiveni"
+  ],
+  "prep": [
+   "Sarımsağı soy, ez.",
+   "Limonu sık, suyunu ayır."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Fırını şimdi 200 dereceye ayarla; tepsi girene kadar ısınsın."
+    ]
+   },
+   {
+    "how": [
+     "Kaseye {{1}} balı, {{2}} Dijon hardalını ve {{3}} zeytinyağını koy, ezilmiş sarımsağı ekle.",
+     "{{5}} limon suyunu ve {{6}} kekiği de ekle; kaşıkla iyice karıştır."
+    ],
+    "cue": "Sos parlak ve akışkan; bal ile hardal iyice karışmış."
+   },
+   {
+    "how": [
+     "Tavuk butlarını tuz ve karabiberle tatlandır, derileri yukarı bakacak şekilde tepsiye diz.",
+     "Sosun yarısını üzerlerine yay, sayacı başlat ve 20 dakika oda sıcaklığında beklet."
+    ],
+    "cue": "Butların üstü sosla parlıyor, derileri yukarı bakıyor.",
+    "rescue": "Butlar üst üste binerse sos eşit dağılmaz; aralarını aç."
+   },
+   {
+    "how": [
+     "Tepsiyi fırının orta rafına koy.",
+     "Sayacı başlat ve 40 dakika pişir."
+    ],
+    "rescue": "Sos çok koyulaşıp yanmaya başlarsa tepsinin üstünü folyoyla gevşekçe ört."
+   },
+   {
+    "how": [
+     "Fırın eldiveniyle tepsiyi çıkar; kalan sosu fırçayla butların üzerine sür.",
+     "Tepsiyi yeniden fırına koy, sayacı başlat ve 10 dakika pişir."
+    ],
+    "cue": "Deriler altın rengi ve gevrek görünüyor; sos butlara yapışıp koyulaşmış.",
+    "rescue": "Deri kararıp sos yanarsa tepsiyi fırının alt rafına indir."
+   },
+   {
+    "how": [
+     "Maydanozu ince kıy, butların üstüne serp.",
+     "Sıcak sıcak servis et."
+    ]
+   }
+  ]
+ },
  "95f4747f-71d6-4601-8c97-5fae40b5a357": {
   "hash": "a8e9dc6e62b58f62",
   "equipment": [
