@@ -319,6 +319,68 @@
    }
   ]
  },
+ "94953497-82f3-4b23-a713-afde15d88665": {
+  "hash": "4260f289f3831d3d",
+  "equipment": [
+   "Fırın tepsisi",
+   "Fırın kağıdı",
+   "Büyük kâse",
+   "Kaşık",
+   "Oklava",
+   "Fırça",
+   "Çatal"
+  ],
+  "prep": [
+   "Salamı ince doğra.",
+   "Mozzarellayı küp küp doğra.",
+   "Ricottayı süzgece al, suyu iyice akıtsın.",
+   "Parmesanı ince rendele.",
+   "Yumurtayı kâsede çırp."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Fırını şimdi aç, 220 dereceye ayarla; tepsi girene kadar ısınsın.",
+     "Fırın tepsisine fırın kağıdını serip kenarlarını bastır."
+    ]
+   },
+   {
+    "how": [
+     "Ricottayı, mozzarellayı, salamı ve parmesanı büyük kâseye koy.",
+     "Karabiberi ekle; kaşıkla yumuşak bir harç olana kadar karıştır."
+    ],
+    "cue": "Malzemeler birbirine karışmış, dağılmadan bir harç gibi toplanıyor."
+   },
+   {
+    "how": [
+     "Domates püresinin yarısını kâseye koy; {{6}} kekiği, bir tutam tuzu ve {{8}} zeytinyağını ekle.",
+     "Karıştır; domates püresinin kalan yarısını ayrı bir kenara al, servise kadar beklet."
+    ]
+   },
+   {
+    "how": [
+     "Hamuru ikiye böl; her parçayı oklavayla yaklaşık 25 cm'lik yuvarlak aç.",
+     "Yuvarlağın bir yarısına harcı ve sosu yay; kenardan boş bırak.",
+     "Boş yarıyı üstüne katla, kenarları elinle iyice bastırıp kapat; çatalla kıvrımlı yap."
+    ],
+    "cue": "Ay şeklinde kapalı, kenarları sıkıca kapanmış ve kıvrımlı.",
+    "rescue": "Kenar açılırsa bir damla su sürüp bastır; yoksa pişerken içi sızar."
+   },
+   {
+    "how": [
+     "Fırça ya da kaşıkla her iki kalzonun üstüne yumurtayı ince sür.",
+     "Tepsiyi fırının orta rafına koy ve sayacı 20 dakikaya kurup başlat."
+    ],
+    "rescue": "Üst çabuk koyulaşıyorsa tepsiyi bir kademe aşağı al."
+   },
+   {
+    "how": [
+     "Fırın eldiveniyle tepsiyi çıkar; kalzonlar çok sıcak.",
+     "Kısa bir süre tepsi üstünde dinlendir, sonra kalan sosla servis et."
+    ]
+   }
+  ]
+ },
  "c32d9e0c-7fdf-4e52-bed6-5b63b8f20822": {
   "hash": "04022ffd5fd0ea11",
   "equipment": [
@@ -449,6 +511,170 @@
      "Bol bol taze çekilmiş karabiber öğütüp üstüne serp; istersen {{5}} parmesanı da ekle ve sıcak servis yap."
     ],
     "cue": "Maydanozun yeşili ve karabiberin siyah noktaları makarnanın üstünde görünür."
+   }
+  ]
+ },
+ "fabeaf19-1699-44d8-bf1a-2865f160e104": {
+  "hash": "a4140d7ee24c78f2",
+  "equipment": [
+   "Büyük kâse",
+   "Yağlı kâse",
+   "Pizza tepsisi",
+   "Kesme bıçağı",
+   "Tahta kaşık",
+   "Temiz bez"
+  ],
+  "prep": [
+   "Mozzarellayı süz ve elinle parçala.",
+   "Fesleğen yapraklarını elinle koparıp ayır.",
+   "Suyu ılık tut: parmağını daldırınca sıcak ama rahatsız etmeyen olsun."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Büyük kâseye {{0}} unu, mayayı ve {{3}} şekeri koy, karıştır.",
+     "Tuzu da ekle; mayanın üstüne gelmemesi için unun kenarına koy.",
+     "{{2}} ılık suyu ve {{5}} zeytinyağını ekle, elinle karıştır.",
+     "Tezgâhta sayacı başlat ve 10 dakika yoğur; hamur pürüzsüz olsun."
+    ],
+    "cue": "Hamur pürüzsüz, elinize yapışmıyor ve gerilince esniyor.",
+    "rescue": "Hamur çok yapışkansa az az un serp; sertse bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Hamuru yağlı kâseye koy, bir kez çevirip yüzeyini yağla kaplat.",
+     "Kaseyi temiz bezle ört ve sıcak bir yere koy.",
+     "Sayacı 1 saat olarak başlat; hamur iki katına yakın kabarsın."
+    ],
+    "cue": "Hamur kabarmış, parmakla bastırınca hafifçe geri dönüyor.",
+    "rescue": "Hiç kabarmadıysa maya eski ya da su çok sıcaktı; baştan dene."
+   },
+   {
+    "how": [
+     "Hamuru iki eşit parçaya ayır, her birini ellerinle top yap.",
+     "Topları unu serpilmiş tepsiye birbirinden uzak diz.",
+     "Üstünü örtüp sayacı başlat ve 20 dakika dinlendir."
+    ],
+    "cue": "Toplar yumuşak; dokununca hemen çökmüyor ve kenarları hafif kabarık.",
+    "rescue": "Toplar yapışıyor ya da çöküyorsa tepsiye biraz daha un serp."
+   },
+   {
+    "how": [
+     "Fırını şimdi aç, en yüksek dereceye ayarla; orta rafta tepsi girene kadar ısınsın.",
+     "{{6}} domates püresini kâseye al ve bir tutam tuzla karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Unlu tezgâhta bir topu elinle ortasından bastır.",
+     "Parmaklarınla kenardan dışa doğru yay; yaklaşık 25 cm'lik ince bir daire olsun.",
+     "Kenarları biraz kalın bırak; hamur geri çekiliyorsa bir süre dinlendir, sonra tekrar yay."
+    ],
+    "cue": "Yayvan ve ince, kenarları biraz kabarık.",
+    "rescue": "Delik açılırsa hamurdan küçük bir parça koparıp üstüne bastır."
+   },
+   {
+    "how": [
+     "Hamurların üstüne sosu ince bir tabaka halinde yay.",
+     "Mozzarella parçalarını üstüne dağıt; iki pizzayı tek tepsiye sığdıramıyorsan sırayla pişir.",
+     "Tepsiyi orta rafa koy, sayacı başlat ve 10 dakika pişir."
+    ],
+    "cue": "Kenarlar kabarıp altın renk alır, mozzarella erir ve kabarcıklanır.",
+    "rescue": "Üst çok çabuk kararırsa tepsiyi bir kademe aşağı al."
+   },
+   {
+    "how": [
+     "Fırın eldiveniyle tepsiyi çıkar; kenarlar çok sıcak.",
+     "Fesleğen yapraklarını serp, üstüne bir damla zeytinyağı gezdir.",
+     "Hemen dilimle ve sıcak servis et."
+    ]
+   }
+  ]
+ },
+ "fe0db05a-c8da-494e-9b3d-24e5decb2918": {
+  "hash": "525b8a69b0b2ab2d",
+  "equipment": [
+   "Geniş tencere",
+   "Delikli kepçe",
+   "Süzgeç",
+   "Büyük karıştırma kabı",
+   "Tava",
+   "Fırın kabı (yaklaşık 20x30 cm)",
+   "Çatal",
+   "Fırın eldiveni"
+  ],
+  "prep": [
+   "Patatesleri iyice yıka; kabuklarıyla haşlanacağı için soyma.",
+   "Parmesanı ince rendele; yarısı hamura, kalanı üstüne gidecek.",
+   "Sarımsağı soy ve ez.",
+   "Fesleğeni yıka, yapraklarını koparıp ayır.",
+   "Mozzarellayı dilimle ve kağıt havluyla kurula."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Patatesleri kabuklarıyla tencereye koy, üstünü geçecek kadar su ekle ve haşla.",
+     "Çatal sorunsuz girince süz; sıcakken bez ya da kağıt havluyla tutarak kabuklarını soy.",
+     "Patatesleri çatalla ya da patates ezici ile pürüzsüz olana kadar ez."
+    ],
+    "cue": "Patatesler sıcak, topaksız ve pürüzsüz."
+   },
+   {
+    "how": [
+     "Ezilmiş patatesi geniş bir kaseye al, biraz soğumasını bekle.",
+     "{{1}} unu, yumurtayı, parmesanın yarısını ve bir tutam tuzu ekle.",
+     "Avuçlarınla yoğur; yumuşak, düzgün bir hamur olsun."
+    ],
+    "cue": "Hamur yumuşak, az yapışkan ve parçalanmadan bir top oluyor.",
+    "rescue": "Hamur kuru ve çatlıyorsa bir kaşık su ekle; yapışkansa az un serp."
+   },
+   {
+    "how": [
+     "Hamuru 4 parçaya böl; kullanmadığın kısım örtülü beklesin.",
+     "Bir parçayı elinle uzun çubuk haline getir.",
+     "Çubuğu yaklaşık 2 cm'lik parçalara kes ve her birini çatalla hafifçe çizgili yap."
+    ],
+    "cue": "Parçalar küçük ve birbirine yakın büyüklükte."
+   },
+   {
+    "how": [
+     "Tencerede tuzlu suyu kaynat.",
+     "Gnocchileri partiler halinde, birbirine değmeyecek şekilde suya kaydır.",
+     "Yüzeye çıkınca sayacı başlat ve 1 dakika daha pişir.",
+     "Delikli kepçeyle al ve süzgekte bırak."
+    ],
+    "rescue": "Hepsini bir anda atarsan su soğur, gnocchiler yapışır; partiler halinde at."
+   },
+   {
+    "how": [
+     "Tavayı orta ateşe koy, {{5}} zeytinyağını ısıt.",
+     "Sarımsağı ekle, kokusu çıkana kadar hızlıca çevir; kararmasın.",
+     "{{7}} domates püresini ekle, bir tutam tuz ve karabiberle tatlandır.",
+     "Ateşi kıs, sayacı başlat ve 10 dakika pişir; arada karıştır."
+    ],
+    "cue": "Sos biraz koyulaşır, kenarlarında ince kabarcıklar çıkar.",
+    "rescue": "Sarımsak kararırsa acılaşır; hemen domates püresini ekle ve ateşi kıs."
+   },
+   {
+    "how": [
+     "Fırını şimdi aç; rafı ortadaki seviyeye ayarla, kap girene kadar ısınsın.",
+     "Fırın kabının içini tereyağıyla yağla.",
+     "Gnocchileri sosun olduğu tavaya al, yavaşça karıştır ve kaba yay."
+    ]
+   },
+   {
+    "how": [
+     "Mozzarella dilimlerini gnocchinin üstüne tek kat diz.",
+     "Kalan parmesanı üstüne serp.",
+     "Kabı orta rafa koy ve sayacı başlat."
+    ],
+    "rescue": "Üst çabuk kararırsa kabı folyoyla gevşekçe ört."
+   },
+   {
+    "how": [
+     "Fırın eldiveniyle kabı dikkatle çıkar; içi çok sıcak.",
+     "Fesleğen yapraklarını üstüne serp ve hemen servis et."
+    ]
    }
   ]
  }
