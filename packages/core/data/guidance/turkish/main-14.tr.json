@@ -1,4 +1,64 @@
 {
+ "01579b6b-13fb-42f8-857d-a2620479a44b": {
+  "hash": "4770a6a07e484604",
+  "equipment": [
+   "Geniş, kapaklı tencere",
+   "Süzgeç",
+   "Tatlı kaşığı (kabakları oymak için)",
+   "Büyük kâse",
+   "Rende",
+   "Bıçak ve kesme tahtası",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Pirinci yıka, süzgeçte süz.",
+   "Soğanı soy, rendenin ince tarafında rendele.",
+   "Maydanozu yıka, ince kıy.",
+   "Domatesleri yıka, ince dilimle."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Kabakların iki ucunu bıçakla kes.",
+     "Tatlı kaşığını kabağın bir ucundan sokup içini oy; duvarı ince kalsın ama delinmesin.",
+     "Oyduğun kabak içini ince doğra, bir kâseye koy."
+    ],
+    "cue": "Kabakların içi boş, duvarları bütün."
+   },
+   {
+    "how": [
+     "Büyük kâseye kıymayı, rendelenmiş soğanı, pirinci, {{4}} salçayı ve {{5}} kuru naneyi koy.",
+     "Maydanozu, doğradığın kabak içini, tuzu ve karabiberi ekle; elinle iyice yoğur."
+    ],
+    "cue": "Harç tek parça, elinden yapışıp ayrılıyor."
+   },
+   {
+    "how": [
+     "Harcı kabakların içine kaşıkla doldur; ağzına kadar değil, biraz boşluk bırak ve ağzını kapatma.",
+     "Dolu kabakları tencereye yan yana, sıkıca diz."
+    ]
+   },
+   {
+    "how": [
+     "Domates dilimlerini kabakların arasına yerleştir.",
+     "{{8}} zeytinyağını ve {{9}} sıcak suyu tencereye dök."
+    ]
+   },
+   {
+    "how": [
+     "Kapağı kapat, ocağı kısık ateşe al.",
+     "Sayacı 35 dakika başlat."
+    ]
+   },
+   {
+    "how": [
+     "Kapağı aç, sayacı 10 dakika başlat; ocak kısık kalsın.",
+     "Sayaç bitince ocağı kapat, dolmaları yoğurtla birlikte ılık servis et."
+    ],
+    "cue": "Sos biraz azalmış; kabakların üstü hafif koyulaşmış."
+   }
+  ]
+ },
  "0c9e52a9-e119-4ca7-bcef-cbd3728fc6b9": {
   "hash": "5059f48fd1febdf3",
   "equipment": [
@@ -232,6 +292,68 @@
     "how": [
      "Tuzu ve pul biberi üstüne serp.",
      "Tavanın içinden, sıcakken servis et."
+    ]
+   }
+  ]
+ },
+ "d3fa32c0-b2dc-4f92-8e77-8c17649b373b": {
+  "hash": "c96326784ca1da34",
+  "equipment": [
+   "Geniş tencere",
+   "Kapak",
+   "Tahta kaşık",
+   "Bıçak ve kesme tahtası"
+  ],
+  "prep": [
+   "Kuzu etini bir lokmalık küpler halinde doğra.",
+   "Soğanı soy, ince doğra."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Erikleri musluk altında yıka, elinle sürterek kirini al.",
+     "Her eriği bıçakla boyuna çizip ikiye ayır, çekirdeğini çıkar."
+    ],
+    "cue": "Erik parçaları temiz, içlerinde çekirdek kalmamış."
+   },
+   {
+    "how": [
+     "Tencereyi orta ateşe koy, {{6}} yağı ekle ve ısınmasını bekle.",
+     "Kuzu etlerini tek kat yay, tuzu serp ve renk alana kadar kavur."
+    ],
+    "cue": "Etlerin yüzeyi kahverengi; suyu çekilmiş."
+   },
+   {
+    "how": [
+     "Soğanı tencereye ekle ve karıştır.",
+     "Sayacı 5 dakika başlat; ara ara karıştırarak soteleyip yumuşat."
+    ],
+    "cue": "Soğan yumuşadı, camsı; kahverengi değil."
+   },
+   {
+    "how": [
+     "{{3}} salçayı ve {{5}} pul biberi tencereye ekle.",
+     "Sayacı 1 dakika başlat; karıştırarak kavur."
+    ],
+    "cue": "Salça koyu kırmızıya döndü; pul biberin kokusu çıktı."
+   },
+   {
+    "how": [
+     "{{7}} suyu ekle ve orta ateşte kaynat.",
+     "Kaynayınca kapağını kapat, ateşi kıs ve sayacı 60 dakika başlat."
+    ]
+   },
+   {
+    "how": [
+     "Erikleri, {{4}} şekeri ve karabiberi tencereye ekle, karıştır.",
+     "Kapağını kapat ve kısık ateşte sayacı 25 dakika başlat."
+    ],
+    "cue": "Erikler yumuşadı, kabukları ayrılmaya başladı; sos koyulaştı."
+   },
+   {
+    "how": [
+     "Ocağı kapat, kaşıkla bir az sos alıp tadına bak.",
+     "Tuz eksikse bir tutam tuz ekle, karıştır ve sıcak servis et."
     ]
    }
   ]

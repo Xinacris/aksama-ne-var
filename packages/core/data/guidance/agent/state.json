@@ -52,7 +52,8 @@
   "B044",
   "B046",
   "B047",
-  "B045"
+  "B045",
+  "B048"
  ],
  "failed": {
   "dana-rosto": [
@@ -385,6 +386,8 @@
   "tavuk-kavurma": "TR step 6: \"Tavuğu tavaya geri al\": tavuk hiçbir adımda tavadan çıkarılmıyor; 4. ve 5. adımda hâlâ tavada, soğan ve salçalar \"tavuğun yanına\" ekleniyor. Yeni başlayan \"geri\" ne demek, nereden alacağını bilemez. Doğrusu: 3. adımın sonunda tavuğu bir tabağa al ve 6. adımda geri koy, ya da 6. adımı \"tavuğu tavada tutup defne yapraklarını ekle\" diye değiştir. EN step 6: \"Return the chicken to the pan\" aynı çelişkiyi taşıyor.",
   "etli-turlu": "TR step 3: \"Patatesleri ve havucu büyük parçalar halinde doğrayıp tencereye at.\": patates ve havuç için soyma adımı hiçbir yerde yok (PREP'te de yok); doğru olması: \"Patatesleri ve havucu soy, yıka, sonra büyük parçalar halinde doğrayıp tencereye at.\" | TR step 3: \"Kemer patlıcanı büyük küpler halinde doğra; kabağı halka halka kes, ikisini de tencereye ekle.\": patlıcan ve kabak için yıkama adımı yok; PREP'e \"Patlıcanı ve kabağı yıka\" eklenmeli. Taze fasulyenin uçlarını koparma adımı da yalnızca STEP 3 satırında geçiyor, PREP'e eklenmeli.",
   "etli-kuru-fasulye": "TR DONE AHEAD: \"bir gece bekletin\": \"siz\" form (-in) instead of \"sen\"; should be \"Fasulyeleri akşamdan bol suda ıslat, bir gece beklet.\"",
-  "etli-barbunya": "TR DONE AHEAD: \"bir gece bekletin\": \"siz\" form (-in) instead of \"sen\"; should be \"Barbunyaları akşamdan suda ıslat, bir gece beklet.\""
+  "etli-barbunya": "TR DONE AHEAD: \"bir gece bekletin\": \"siz\" form (-in) instead of \"sen\"; should be \"Barbunyaları akşamdan suda ıslat, bir gece beklet.\"",
+  "etli-ayva": "TR step 1: \"Dörde böldüğün ayvaları hemen kullan; bekletirsen kararırlar.\": the quince is cut at step 1 but only added at step 6, after about 50 minutes of browning and simmering, so a beginner would leave it sitting and it would darken. Right: say to cut the quince just before step 6 (or keep the quarters in water until then), and do not say to use it straight away. | EN step 1: \"Use the quarters straight away; they go brown if they wait.\": same wrong order as the Turkish line. The quince goes in at step 6, so the English must say to cut it just before step 6, or keep it in water until then.",
+  "etli-pazi-sarmasi": "TR PREP: \"Sıcak suyu ketılda ya da başka bir tencerede ısıt.\": \"ketılda\" is not a Turkish word (kettle is \"çaydanlık\"); right: \"Sıcak suyu çaydanlıkta ya da başka bir tencerede ısıt.\""
  }
 }

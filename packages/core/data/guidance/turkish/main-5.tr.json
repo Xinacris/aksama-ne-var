@@ -1,4 +1,71 @@
 {
+ "0fbaaa7a-1a65-4ec3-9969-632e86504ada": {
+  "hash": "c292dab63e237f32",
+  "equipment": [
+   "Geniş tencere",
+   "Kapak",
+   "Tahta kaşık",
+   "Süzgeç",
+   "Kâse (kayısıları ıslatmak için)",
+   "Bıçak ve kesme tahtası"
+  ],
+  "prep": [
+   "Kuzu etini bir lokmalık küpler halinde doğra.",
+   "Soğanı soy, ince doğra."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Kayısıları bir kâseye koy, üzerini geçecek kadar ılık su dök.",
+     "Sayacı 30 dakika başlat; kayısılar yumuşasın.",
+     "Süzgece dök, suyunu süz ve bir kenara ayır."
+    ],
+    "cue": "Kayısılar şişmiş ve dokununca yumuşak."
+   },
+   {
+    "how": [
+     "Tencereyi orta ateşe koy, {{3}} tereyağını ekle ve köpürene kadar bekle.",
+     "Kuzu etlerini tek kat yay, tuzu serp ve renk alana kadar kavur."
+    ],
+    "cue": "Etlerin yüzeyi kahverengi; tencerede su kalmamış."
+   },
+   {
+    "how": [
+     "Soğanı tencereye ekle ve karıştır.",
+     "Sayacı 5 dakika başlat; ara ara karıştırarak soteleyip yumuşat."
+    ],
+    "cue": "Soğan yumuşadı ve camsı; kahverengi değil."
+   },
+   {
+    "how": [
+     "{{4}} salçayı ekle, sayacı 1 dakika başlat ve karıştır.",
+     "{{7}} suyu ekle ve kaynamasını bekle.",
+     "Kaynayınca karabiberi serp."
+    ],
+    "cue": "Sos kaynıyor, yüzeyinde ince köpükler var; salça koyu renk almış."
+   },
+   {
+    "how": [
+     "Kapağı kapat, ateşi kısık ateşe al.",
+     "Sayacı 60 dakika başlat; kapağı kapalı tut."
+    ],
+    "rescue": "Su çok azalırsa bir kaşık su ekle ve kısık ateşte devam et."
+   },
+   {
+    "how": [
+     "Kayısıları, {{5}} pekmezi ve {{6}} tarçını tencereye ekle, karıştır.",
+     "Kapağı kapat ve sayacı 25 dakika başlat; kısık ateşte bırak."
+    ],
+    "cue": "Kayısılar koyu renk aldı; sos kıvamlı ve tatlı kokuyor."
+   },
+   {
+    "how": [
+     "Kaşıkla bir az yahniden alıp tadına bak.",
+     "Tuz eksikse bir tutam ekle, karıştır ve sıcak servis et."
+    ]
+   }
+  ]
+ },
  "111b1e2b-9ef1-455d-b673-e567d4648df6": {
   "hash": "e46995c697c5941a",
   "equipment": [
@@ -54,6 +121,73 @@
     "how": [
      "Maydanozu üstüne serp, sıcakken tabağa al.",
      "Yanına ekmek koy."
+    ]
+   }
+  ]
+ },
+ "1bafc698-5e55-4219-ae7e-9d5bcb71f9f5": {
+  "hash": "012bbc68950b0024",
+  "equipment": [
+   "Kapaklı geniş tencere",
+   "Süzgeç",
+   "Rende",
+   "Tahta kaşık",
+   "Bıçak ve kesme tahtası"
+  ],
+  "prep": [
+   "Dana etini bir lokmalık küpler halinde doğra.",
+   "Soğanı soy, ince doğra.",
+   "Domatesleri ikiye kes, kesik yüzünü rendenin iri tarafına sürt; kabuğu elinde kalır, at.",
+   "Maydanozu yıka, ince kıy; servise ayır."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Yaprakları kopar, sapını ellerinle ayırarak çiçeklere böl; her çiçek ceviz büyüklüğünde olsun.",
+     "Çiçekleri süzgece koy, musluk altında yıka ve süzülmeye bırak."
+    ],
+    "cue": "Süzgecin altından berrak su akıyor; çiçeklerin üstünde toprak kalmamış."
+   },
+   {
+    "how": [
+     "Tencereyi orta-yüksek ateşe koy, {{6}} yağı ekle ve ısınmasını bekle.",
+     "Dana etlerini tek kat yay; sığmıyorsa iki seferde kavur.",
+     "Karıştırmadan bekle, rengi alınca çevir; her yanı kahverengi olunca tuzu serp."
+    ],
+    "cue": "Etlerin her yanı kahverengi; dışarı çıkan su kuruyup gitmiş.",
+    "rescue": "Et kendi suyunun içinde haşlanıyorsa tencere kalabalıktır; yarısını ayırıp ayrı kavur."
+   },
+   {
+    "how": [
+     "Soğanı tencereye ekle ve karıştır.",
+     "Sayacı 5 dakika başlat; tahta kaşıkla karıştırarak soteleyip yumuşat."
+    ],
+    "cue": "Soğan yumuşadı ve camsı; kahverengi olmamış."
+   },
+   {
+    "how": [
+     "{{4}} salçayı, {{5}} toz kırmızı biberi ve rendelenmiş domatesi tencereye ekle.",
+     "Sayacı 3 dakika başlat; sürekli karıştırarak pişir."
+    ],
+    "cue": "Salça koyu kırmızıya döndü; kokusu sosa karıştı.",
+    "rescue": "Salça dibe yapışıyorsa bir kaşık su ekle ve kazıyarak karıştır."
+   },
+   {
+    "how": [
+     "{{7}} suyu ekle ve kaynamasını bekle.",
+     "Kaynayınca ateşi kıs, kapağını kapat ve sayacı 45 dakika başlat."
+    ]
+   },
+   {
+    "how": [
+     "Karnabahar çiçeklerini tencereye ekle, karabiberi serp ve kaşığı yavaş kullanarak karıştır.",
+     "Kapağını kapat, ateşi kısık tut ve sayacı 20 dakika başlat."
+    ],
+    "cue": "Çiçekler çatal ucuna yumuşakça giriyor; sos koyulaşmış."
+   },
+   {
+    "how": [
+     "Ocağı kapat, ince kıydığın maydanozu üstüne serp."
     ]
    }
   ]
