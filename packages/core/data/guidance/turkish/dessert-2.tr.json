@@ -115,6 +115,80 @@
    }
   ]
  },
+ "2275764b-3a32-4e24-a7ef-9fb1b4d7e628": {
+  "hash": "91b107d686864552",
+  "equipment": [
+   "Küçük tencere",
+   "Çırpma teli",
+   "Fırın tepsisi",
+   "Fırça",
+   "Bıçak"
+  ],
+  "prep": [
+   "{{1}} tereyağını ikiye böl; yarısını ayrı bir kapta eritip ılık tut, diğer yarısı ilk adımda eriyecek.",
+   "Yumurtaları ayrı bir kapta çırp.",
+   "{{3}} unu küçük bir kaseye ölç.",
+   "{{4}} şekeri ve vanilyayı yanına koy.",
+   "{{2}} sütü ölç ve tencerenin yanına koy.",
+   "Yufkaları kuruyup çatlamasın diye temiz bir bezle ört."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tereyağının diğer yarısını küçük tencereye koy ve orta ateşte erit.",
+     "Unu ekle, sayacı başlat ve çırpma teliyle sürekli karıştırarak kavur."
+    ],
+    "cue": "Un tereyağına karışmış, açık sarı renk almış ve kavrulmuş bir koku geliyor.",
+    "rescue": "Un topaklanırsa çırpma telini sürekli hareket ettir; koyu renge geçmeden ateşi kıs."
+   },
+   {
+    "how": [
+     "{{2}} sütü azar azar ekle; her eklemede çırpma teliyle karıştır.",
+     "Topak görürsen çırpma telini kap kenarına bastırarak ez."
+    ],
+    "cue": "Karışım süt gibi akıcı, pürüzsüz ve topaksız."
+   },
+   {
+    "how": [
+     "Şekeri ve vanilyayı ekle; ocağı kıs ve sayacı başlat.",
+     "Çırpma teliyle sık sık karıştır; koyulaşırken dibi yapışmasın."
+    ],
+    "cue": "Muhallebi kaşığın arkasını kaplıyor ve hemen süzülüp gitmiyor.",
+    "rescue": "Muhallebi hâlâ ince ise sayaç bitmeden ocaktan alma; biraz daha pişir."
+   },
+   {
+    "how": [
+     "Fırını şimdi aç, tepsi girene kadar ısınsın; rafı ortaya al.",
+     "Muhallebiyi ocaktan al, biraz soğumasını bekle.",
+     "Çırpılmış yumurtaları ince bir akışla yavaşça karıştır; topaklanmasın."
+    ],
+    "cue": "Karışım pürüzsüz, yumurta topağı yok.",
+    "rescue": "Yumurta topaklanırsa muhallebi fazla sıcaktı; çırpmaya hemen devam et."
+   },
+   {
+    "how": [
+     "Tepsinin tabanını ve kenarlarını fırçayla tereyağıyla yağla.",
+     "Yufkaların yarısını teker teker diz; her birini fırçayla eritilmiş tereyağıyla kapla."
+    ],
+    "rescue": "Yufka çatlarsa bir sonraki yufkayı çatlağın üstüne gelecek şekilde koy."
+   },
+   {
+    "how": [
+     "Muhallebinin yarısını yufkaların üstüne eşit yay.",
+     "Kalan yufkaları da tereyağıyla fırçalayarak kat kat diz; kalan muhallebiyi üstüne dök.",
+     "Tepsiyi fırının orta rafına koy ve sayacı başlat."
+    ],
+    "rescue": "Üst kısım çok hızla koyulaşırsa tepsiyi bir alt rafa indir."
+   },
+   {
+    "how": [
+     "Tepsiyi fırından çıkar ve sayacı başlat; böreği tepside dinlendir.",
+     "Sayaç bitince bıçakla dilimle ve ılık servis et."
+    ],
+    "cue": "Börek artık titremiyor; dilimlerken kesit düzgün kalıyor."
+   }
+  ]
+ },
  "642fa74b-cdd1-4229-9569-92b654f0e621": {
   "hash": "95beff3449cbaf08",
   "equipment": [
@@ -301,6 +375,73 @@
      "Sayaç bitince dilimleri servis tabağına al ve servis et."
     ],
     "cue": "Şerbet dilimlere iyice işlemiş; dilimler ıslak ve parlak görünüyor."
+   }
+  ]
+ },
+ "8f6444e2-ab56-4f0d-b276-614a8f4435df": {
+  "hash": "bc99201859a58854",
+  "equipment": [
+   "Kuru tava",
+   "Geniş tencere",
+   "Çırpma teli",
+   "Tahta kaşık",
+   "Servis kapları"
+  ],
+  "prep": [
+   "{{4}} cevizi kuru tavanın yanına ölç.",
+   "{{1}} nişastayı küçük bir kaseye ölç; suyu yanına koy.",
+   "{{2}} şekeri ve {{5}} tarçını ayrı kaplara ölç.",
+   "{{0}} üzüm suyunu ölçüp geniş tencerenin yanına koy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Cevizleri kuru tavaya koy, orta ateşte tavayı ara ara sallayarak kavur.",
+     "Sayacı başlat; kavrulunca cevizleri tabağa al, biraz soğumasını bekle, sonra elinle ya da bıçakla iri kır."
+    ],
+    "cue": "Cevizler hafif koyulaşmış, fındık gibi kokuyor.",
+    "rescue": "Cevizler çabuk kararırsa ateşi kıs ve sallamaya devam et."
+   },
+   {
+    "how": [
+     "Nişastayı kaseye al; ayırdığın suyu azar azar ekleyip çırpma teliyle pürüzsüz bir karışım yap.",
+     "Topaklar gidince şekeri ekleyip karıştır."
+    ],
+    "cue": "Karışım akıcı, topak yok."
+   },
+   {
+    "how": [
+     "Üzüm suyunu geniş tencereye koy ve ocağı yüksek ateşe al.",
+     "Kaynamaya başlayınca ateşi kısma; sıvı kaynar halde kalsın."
+    ],
+    "cue": "Yüzeyde kabarcıklar oluşuyor, sıvı kaynıyor."
+   },
+   {
+    "how": [
+     "Nişasta karışımını ince bir akışla kaynayan üzüm suyunun içine dök.",
+     "Tahta kaşıkla ya da çırpma teliyle hep karıştır; durmak topaklanmaya yol açar."
+    ],
+    "rescue": "Topaklar oluşursa ocağı biraz kıs ve çırpma telini hızlıca gezdir."
+   },
+   {
+    "how": [
+     "Ocağı kıs ve sayacı başlat.",
+     "Tahta kaşıkla dibi sıyırarak karıştır; kıvam alıncaya kadar devam et."
+    ],
+    "cue": "Muhallebi kaşığa kalın bir tabaka halinde yapışıyor ve yavaşça akıyor."
+   },
+   {
+    "how": [
+     "Muhallebiyi kaplara paylaştır.",
+     "Oda sıcaklığında soğumaya bırak; soğuyunca buzdolabına koy ve sayacı başlat."
+    ],
+    "cue": "Muhallebi soğuk ve kıvamlı; kaşıkla düzeltince yerinde kalıyor."
+   },
+   {
+    "how": [
+     "Cevizleri muhallebinin üstüne serp.",
+     "Tarçını da üstüne eşit serp ve soğuk servis yap."
+    ]
    }
   ]
  },

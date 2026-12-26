@@ -292,6 +292,142 @@
    }
   ]
  },
+ "81f3553d-d0d0-42de-ba99-577f45aacd2b": {
+  "hash": "718a34cda554e2f9",
+  "equipment": [
+   "Orta boy tencere",
+   "Kase",
+   "Çırpma teli",
+   "Tahta kaşık",
+   "Servis kapları"
+  ],
+  "prep": [
+   "{{2}} nişastayı küçük bir kaseye ölç.",
+   "Sudan nişastayı eritecek kadarını kaseye ayır; kalanını tencereye koy.",
+   "{{1}} şekeri ölç.",
+   "Antep fıstığını ince kıy, kenara al.",
+   "{{3}} gül suyunu ve {{4}} tarçını küçük kaplara ayır."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Nişastayı kaseye al; ayırdığın suyu azar azar ekleyip çırpma teliyle karıştır.",
+     "Topak kalmayınca kaseyi bir kenara koy."
+    ],
+    "cue": "Karışım akıcı, pürüzsüz ve topaksız."
+   },
+   {
+    "how": [
+     "Kalan suyu şekerle birlikte tencereye koy ve ocağı orta ateşe al.",
+     "Şeker eriyene kadar ara ara karıştır; kaynamaya başlayınca bir sonraki adıma geç."
+    ],
+    "cue": "Şeker tamamen eridi; sıvı berrak ve kabarcıklı, kaşıkta şeker tanesi kalmıyor."
+   },
+   {
+    "how": [
+     "Nişasta karışımını ince bir akışla kaynayan şerbetin içine dök; bir yandan çırpma teliyle sürekli karıştır.",
+     "Karıştırmayı bırakma, yoksa topaklanır."
+    ],
+    "cue": "Karışım kalınlaşmaya başlıyor ve çırpma telinin arkasında iz kalıyor."
+   },
+   {
+    "how": [
+     "Ocağı kıs ve sayacı başlat.",
+     "Tahta kaşıkla dibi sıyırarak karıştır; kıvam alana kadar devam et."
+    ],
+    "cue": "Muhallebi kaşığın arkasını kaplıyor ve yavaşça akıyor.",
+    "rescue": "Kıvam almadan ocaktan alırsan muhallebi sulu kalır; sayaç bitene kadar pişir."
+   },
+   {
+    "how": [
+     "Ocağı kapat ve tencereyi ocaktan al.",
+     "{{3}} gül suyunu ekle, tahta kaşıkla iyice karıştır.",
+     "Muhallebiyi servis kaplarına paylaştır."
+    ]
+   },
+   {
+    "how": [
+     "Kapları oda sıcaklığında soğumaya bırak.",
+     "Soğuyunca buzdolabına koy ve sayacı başlat."
+    ],
+    "cue": "Muhallebi tamamen soğuk ve kıvamlı; üstü düzgün duruyor."
+   },
+   {
+    "how": [
+     "Üstüne tarçını eşit serp.",
+     "Kıyılmış Antep fıstığını serpip servis yap."
+    ]
+   }
+  ]
+ },
+ "a2f97598-db0a-471f-b85f-41aee43a1d0b": {
+  "hash": "6f7000d2c8af94be",
+  "equipment": [
+   "Geniş karıştırma kabı",
+   "Tahta kaşık",
+   "Fırın tepsisi",
+   "Sığ tabak"
+  ],
+  "prep": [
+   "Tahin kavanozunu aç, üstteki yağı ve katıyı tahta kaşıkla iyice karıştır.",
+   "{{1}} şekeri ve {{4}} unu ayrı kaplara ölç.",
+   "{{2}} sıvı yağı ölç; yumurtayı ve vanilyayı yanına al.",
+   "{{5}} kabartma tozunu ve tuzu küçük bir kapta hazırla.",
+   "{{7}} susamı sığ tabağa dök."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tahini, şekeri ve yağı geniş kaba koy; tahta kaşıkla güçlü hareketlerle karıştır.",
+     "Kenarlardaki karışımı ortaya sıyırıp yeniden karıştır."
+    ],
+    "cue": "Karışım pürüzsüz ve kıvamlı; şeker taneleri görünmüyor."
+   },
+   {
+    "how": [
+     "Yumurtayı ayrı bir kaba kırıp karışıma ekle, hemen karıştır.",
+     "Vanilyayı da ekle ve karışım yumuşak ve parlak olana kadar karıştırmaya devam et."
+    ],
+    "cue": "Karışım yumuşak, parlak ve kaşıktan yavaşça akıyor."
+   },
+   {
+    "how": [
+     "Un, kabartma tozu ve tuzu azar azar ekle; tahta kaşıkla alttan üste karıştır.",
+     "Kuru kısımlar kaybolunca elinle yoğur; hamur kaseden tek parça olarak çıkmalı."
+    ],
+    "cue": "Hamur yumuşak, esnek ve parmakla bastırınca hafifçe geri geliyor."
+   },
+   {
+    "how": [
+     "Fırını şimdi aç, tepsi girene kadar ısınsın; rafı ortaya al.",
+     "Hamurdan ceviz büyüklüğünde parçalar koparıp avuçlarının arasında yuvarla.",
+     "Avuçların yapışıyorsa parmaklarını hafifçe ıslat, yuvarlamaya devam et."
+    ],
+    "cue": "Toplar düzgün, yuvarlak ve çatlaksız.",
+    "rescue": "Toplar dağılıyorsa hamuru elinle bir iki kez daha yoğur."
+   },
+   {
+    "how": [
+     "Topları susamlı tabağa koy; her tarafına susam yapışacak şekilde yuvarla.",
+     "Tepsiye birbirinden aralıklı olarak diz; pişerken yayılırlar."
+    ]
+   },
+   {
+    "how": [
+     "Tepsiyi fırının orta rafına koy.",
+     "Sayacı başlat ve kurabiyeleri pişir; sayaç bitene kadar fırın kapağını açma."
+    ],
+    "rescue": "Altları çok çabuk koyulaşıyorsa tepsiyi üst rafa al."
+   },
+   {
+    "how": [
+     "Kurabiyeleri tepside bırak; tepsi ocak üstünde ya da tezgahta dursun.",
+     "Sayacı başlat ve sertleşmelerini bekle; sayaç bitince servis yap."
+    ],
+    "cue": "Kurabiyelerin altı sertleşmiş; kenarları dolgun ve tabağa kolayca alınıyor."
+   }
+  ]
+ },
  "ad5441f6-ecfe-4111-a73a-557afd1e2d52": {
   "hash": "de93692b05ba76bf",
   "equipment": [
@@ -407,6 +543,64 @@
      "Şerbetin iyice çekilmesini bekle; tepsinin dibinde sıvı kalmasın.",
      "Dilimleri kes ve kaymağı yanına koyarak servis et."
     ]
+   }
+  ]
+ },
+ "e5bbd7c2-d7e2-467a-8767-838676244730": {
+  "hash": "58779536f5a2ebba",
+  "equipment": [
+   "Geniş tencere",
+   "Tahta kaşık",
+   "Kabuk soyucu",
+   "Kesme tahtası",
+   "Bıçak"
+  ],
+  "prep": [
+   "{{2}} şekeri ölç ve kenara koy.",
+   "Limonu sık, {{4}} limon suyunu küçük bir kaba ölç.",
+   "{{5}} tarçını ve karanfilleri tencerenin yanına al.",
+   "{{3}} suyu geniş tencereye ölç."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Elmaları ve armutları kabuk soyucuyla soy, sonra kesme tahtasında dörde böl.",
+     "Ortadaki sert çekirdek kısmını bıçakla kes; dörde bölünmüş parçaları ince dilimle."
+    ],
+    "rescue": "Armut ve elma hızla kararır; dilimleri hemen tencereye al."
+   },
+   {
+    "how": [
+     "Suyu, şekeri, karanfilleri ve tarçını tencereye koy.",
+     "Ocağı yüksek ateşe al ve kaynamasını bekle."
+    ]
+   },
+   {
+    "how": [
+     "Şeker eridiğinde elma ve armut dilimlerini tencereye ekle.",
+     "{{4}} limon suyunu da ekle ve tahta kaşıkla karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Ocağı kıs ve sayacı başlat.",
+     "Ara ara tahta kaşıkla karıştır; dilimler dibe yapışmasın."
+    ],
+    "cue": "Dilimler yumuşak, çatalla bastırınca kolayca giriyor; şerbet hafif renk almış.",
+    "rescue": "Şerbet çok hızla azalırsa ateşi biraz daha kıs ve bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Ocağı kapat, tencereyi ocaktan al.",
+     "Tencereyi açık bırak; buharı çıksın ve oda sıcaklığına kadar soğusun."
+    ]
+   },
+   {
+    "how": [
+     "Kompostoyu bir kaseye al, buzdolabına koy ve sayacı başlat.",
+     "Sayaç bitince soğuk servis yap."
+    ],
+    "cue": "Meyveler yumuşak, şerbet soğuk ve kaşıkla rahatça alınabiliyor."
    }
   ]
  }
