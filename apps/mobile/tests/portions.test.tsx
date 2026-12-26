@@ -124,4 +124,25 @@ describe("living alone (phone)", () => {
     await render(<Settings />);
     await fireEvent.press(within(screen.getByLabelText("Besin değerlerini göster")).getByRole("button", { name: "Açık" }));
   });
+
+  it("detailed instructions: checklist, how / cue / rescue under the step; short hides them; settings has the same choice", async () => {
+    await alone();
+    params({ id: "tavuk-sote" });
+    const page = await render(<Cooking />);
+    expect(await screen.findByText("Ocağı açmadan önce")).toBeTruthy();
+    const box = screen.getAllByRole("checkbox")[0];
+    await fireEvent.press(box);
+    expect(box.props.accessibilityState).toEqual({ checked: true });
+    expect(screen.getByText("Güvenli pişirme")).toBeTruthy();
+    await fireEvent.press(screen.getByRole("button", { name: /^(Yine de başla|Başla)$/ }));
+    await fireEvent.press(screen.getByRole("button", { name: "Sonraki" }));
+    expect(screen.getByText("Nasıl yapılır")).toBeTruthy();
+    await fireEvent.press(screen.getByRole("link", { name: /yüksek ateş/ }));
+    expect(screen.getByText(/güçlü bir cızırtı/)).toBeTruthy();
+    await fireEvent.press(screen.getByText("Kısa anlatım"));
+    expect(screen.queryByText("Nasıl yapılır")).toBeNull();
+    await page.unmount();
+    await render(<Settings />);
+    await fireEvent.press(screen.getByText("Detaylı anlatım"));
+  });
 });

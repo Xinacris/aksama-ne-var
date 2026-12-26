@@ -253,6 +253,8 @@ export function mentionsAmount(text: string, ingredients: readonly Pick<Ingredie
 
 export interface StepView {
   text: string;
+  /** People this step is cooked for (a step already begun keeps its own number). */
+  servings: number;
   /** Amounts in this step are the recipe's own ("Bu adımdaki ölçüler 4 kişilik tarife göre"). */
   baseAmounts: boolean;
   /** How to tell it's done, in the current language. */
@@ -310,7 +312,7 @@ function stepView(r: Recipe, i: number, cook: number, locale: Locale): { view: S
     const count = Math.ceil(cook / label.servingsPerBatch);
     const before = Math.ceil(r.servings / label.servingsPerBatch);
     return {
-      view: { text, baseAmounts, cue, approx: count !== before, batches: count > 1 ? { count, seconds: base } : null, durations },
+      view: { text, servings: cook, baseAmounts, cue, approx: count !== before, batches: count > 1 ? { count, seconds: base } : null, durations },
       deltaSeconds: (count - before) * base,
     };
   }
@@ -328,10 +330,10 @@ function stepView(r: Recipe, i: number, cook: number, locale: Locale): { view: S
         const again = findDurations(text);
         durations = again.length === durations.length ? again.map((x, n) => (n === main ? { ...x, seconds } : x)) : durations.map((x, n) => (n === main ? { ...x, seconds } : x));
       } else durations = durations.map((x, n) => (n === main ? { ...x, seconds } : x));
-      return { view: { text, baseAmounts, cue, approx: true, batches: null, durations }, deltaSeconds: seconds - base };
+      return { view: { text, servings: cook, baseAmounts, cue, approx: true, batches: null, durations }, deltaSeconds: seconds - base };
     }
   }
-  return { view: { text, baseAmounts, cue, approx: false, batches: null, durations }, deltaSeconds: 0 };
+  return { view: { text, servings: cook, baseAmounts, cue, approx: false, batches: null, durations }, deltaSeconds: 0 };
 }
 
 /** "2 parti × 6 dk". */

@@ -4,6 +4,7 @@ import { useState } from "react";
 import { UNITS, type Unit } from "@anv/core/data/models";
 import { INGREDIENT_CATALOG } from "@anv/core/data/seed/ingredients";
 import { SCALE_TYPES } from "@anv/core/data/seed/scalingDefaults";
+import type { Guidance } from "@anv/core/domain/guidance";
 import { templateBase, type RecipeScaling, type StepScaling } from "@anv/core/domain/scaling";
 import { t } from "@anv/core/i18n";
 import { newId } from "@anv/core/lib/id";
@@ -17,6 +18,7 @@ import { SelectField, TextArea, TextField } from "../ui/Field";
 import s from "./admin.module.css";
 import { adminApi } from "./api";
 import { blankIngredient, blankStep, slugFrom } from "./model";
+import { GuidanceFields, guidanceOf, guideForm, type GuideForm } from "./GuidanceFields";
 import { NutritionCheck } from "./NutritionCheck";
 import { a, type AdminKey } from "./strings";
 import { Original } from "./Suggestions";
@@ -24,6 +26,7 @@ import { Original } from "./Suggestions";
 export interface EditorStart {
   recipe: CatalogRecipe;
   scaling: RecipeScaling | null;
+  guidance?: Guidance | null;
   status: "draft" | "scheduled" | "live";
   publishAt: string | null;
   sourceUrl: string | null;
@@ -41,21 +44,25 @@ interface Form {
   ingredients: { k: string; v: Ing; type: string }[];
   steps: { k: string; v: Step; label: StepScaling }[];
   minServings: string;
+  /** Hand-written guidance; the steps' part is keyed like the steps, so moving one takes it along. */
+  guide: GuideForm;
 }
 
-const toForm = ({ recipe, scaling }: EditorStart): Form => {
-  const { ingredients, steps, ...r } = recipe;
+const toForm = ({ recipe, scaling, guidance }: EditorStart): Form => {
+  const { ingredients, steps: written, ...r } = recipe;
+  const steps = written.map((v, i) => ({ k: newId(), v, label: scaling?.steps?.[i] ?? {} }));
   return {
     r,
     ingredients: ingredients.map((v, i) => ({ k: newId(), v, type: scaling?.ingredients?.[i] ?? "" })),
-    steps: steps.map((v, i) => ({ k: newId(), v, label: scaling?.steps?.[i] ?? {} })),
+    steps,
+    guide: guideForm(guidance ?? null, steps.map((x) => x.k)),
     minServings: scaling?.minServings ? String(scaling.minServings) : "",
   };
 };
 
 const pair = (p: { tr: string; en: string } | null | undefined) => (p && (p.tr.trim() || p.en.trim()) ? p : null);
 
-export function fromForm(f: Form): { recipe: CatalogRecipe; scaling: RecipeScaling | null } {
+export function fromForm(f: Form): { recipe: CatalogRecipe; scaling: RecipeScaling | null; guidance: Guidance | null } {
   const recipe: CatalogRecipe = {
     ...f.r,
     slug: f.r.slug || slugFrom(f.r.title.en),
@@ -77,7 +84,7 @@ export function fromForm(f: Form): { recipe: CatalogRecipe; scaling: RecipeScali
     }),
   );
   const scaling = { ...(Object.keys(ingredients).length ? { ingredients } : {}), ...(Object.keys(steps).length ? { steps } : {}), ...(Number(f.minServings) ? { minServings: Number(f.minServings) } : {}) } as RecipeScaling;
-  return { recipe, scaling: Object.keys(scaling).length ? scaling : null };
+  return { recipe, scaling: Object.keys(scaling).length ? scaling : null, guidance: guidanceOf(f.guide, f.steps.map((x) => x.k), recipe) };
 }
 
 const num = (v: string) => (v.trim() === "" ? null : Number(v.replace(",", ".")));
@@ -103,11 +110,12 @@ export function Editor({ start, onClose }: { start: EditorStart; onClose: () => 
   async function save(action: "draft" | "schedule" | "now") {
     setBusy(true);
     setAsking(null);
-    const { recipe, scaling } = fromForm(f);
+    const { recipe, scaling, guidance } = fromForm(f);
     const r = await adminApi<{ item?: AdminAddition; problems?: string[] }>("POST", "catalog", {
       id: recipe.id,
       recipe,
       scaling,
+      guidance,
       action,
       publishAt: action === "schedule" ? `${day}T03:00:00.000Z` : null,
       sourceUrl: start.sourceUrl,
@@ -319,6 +327,8 @@ export function Editor({ start, onClose }: { start: EditorStart; onClose: () => 
           {a("addStep")}
         </Button>
       </section>
+
+      <GuidanceFields value={f.guide} keys={f.steps.map((x) => x.k)} onChange={(guide) => change({ guide })} />
 
       <NutritionCheck recipe={fromForm(f).recipe} />
 

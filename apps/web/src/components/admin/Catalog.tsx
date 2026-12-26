@@ -57,7 +57,7 @@ export function Catalog() {
                 <Button
                   size="sm"
                   variant="secondary"
-                  onClick={() => setEditing({ recipe: { ...blankRecipe(), ...i.recipe }, scaling: (i.scaling as EditorStart["scaling"]) ?? null, status: live ? "live" : i.status === "draft" ? "draft" : "scheduled", publishAt: i.publishAt, sourceUrl: i.sourceUrl, suggestionHash: i.suggestionHash, original: null, problems: [] })}
+                  onClick={() => setEditing({ recipe: { ...blankRecipe(), ...i.recipe }, scaling: (i.scaling as EditorStart["scaling"]) ?? null, guidance: (i.guidance as EditorStart["guidance"]) ?? null, status: live ? "live" : i.status === "draft" ? "draft" : "scheduled", publishAt: i.publishAt, sourceUrl: i.sourceUrl, suggestionHash: i.suggestionHash, original: null, problems: [] })}
                 >
                   {a("edit")}
                 </Button>

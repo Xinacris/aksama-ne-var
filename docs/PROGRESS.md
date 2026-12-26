@@ -138,7 +138,7 @@ Spec: PROMPT-v3.9.md (local only). Start commit `74bd281`.
 
 ## In progress
 
-- Phase 1 on branch `nutrition`.
+- Phase 1 merged `ca772b9`, live site 200. Phase 2 on branch `guidance-foundation`.
 
 ## Sabah notu
 

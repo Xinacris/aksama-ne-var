@@ -141,6 +141,25 @@ export function addToIdSet(store: Pick<KeyValueStore, "getItem" | "setItem"> | n
   return next;
 }
 
+/** "Detaylı anlatım / Kısa anlatım" while cooking (Round 3.9): detailed unless someone chose short. */
+export const GUIDANCE_KEY = "anv.guidance";
+
+export function readDetailed(store: Pick<KeyValueStore, "getItem"> | null | undefined): boolean {
+  try {
+    return store?.getItem(GUIDANCE_KEY) !== "short";
+  } catch {
+    return true;
+  }
+}
+
+export function writeDetailed(store: Pick<KeyValueStore, "setItem"> | null | undefined, detailed: boolean): void {
+  try {
+    store?.setItem(GUIDANCE_KEY, detailed ? "detailed" : "short");
+  } catch {
+    // storage unavailable: this visit only
+  }
+}
+
 /**
  * May recipe text go to an AI service? Asked before the first time (null = not asked yet);
  * changeable in Ayarlar. Without it, imports use the rule parser only.

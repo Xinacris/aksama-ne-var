@@ -1869,7 +1869,14 @@
     "nutrition": "Nutrition (1 serving)",
     "nutritionKeys": "Unmatched ingredients: {{x}}",
     "nutritionAmounts": "Amount missing or cannot be turned into a weight: {{x}}",
-    "nutritionServings": "Calculated once servings and ingredients are filled in."
+    "nutritionServings": "Calculated once servings and ingredients are filled in.",
+    "guidance": "Detailed instructions (optional)",
+    "guidanceNote": "If everything is empty, people see only the recipe's own steps. One item per line. For an amount, write the ingredient's position: {{ornek}} is the first ingredient's amount. Read it again when the recipe changes.",
+    "guideEquipment": "What you need",
+    "guidePrep": "Before the heat",
+    "guideHow": "Step {{n}}: how",
+    "guideCue": "Step {{n}}: how to tell",
+    "guideRescue": "Step {{n}}: if it goes wrong"
   },
   "video": {
     "noAmount": "amount not stated",
@@ -1956,5 +1963,22 @@
     "unknown": "Nutrition: it could not be calculated because the values of some ingredients are not known ({{names}}).",
     "setting": "Show nutrition values",
     "settingNote": "Approximate values for one serving, under the ingredients on the recipe page. When off, they appear nowhere."
+  },
+  "guidance": {
+    "title": "Cooking instructions",
+    "detailed": "Detailed",
+    "short": "Short",
+    "settingNote": "Detailed explains every step for someone who has never cooked: which pan, how much heat, how to tell it's done. Short shows only the recipe's own steps.",
+    "equipment": "What you need",
+    "prep": "Before you turn on the heat",
+    "prepFor": "{{dish}}: before you turn on the heat",
+    "how": "How to do it",
+    "cue": "How to tell it's ready",
+    "rescue": "If it goes wrong",
+    "safety": "Cooking safely",
+    "safetySource": "Source: {{name}}",
+    "heat": "Heat guide",
+    "heatNote": "Every hob is different: go by how the food looks and sounds, not by the number on the dial.",
+    "termHint": "Tap an underlined word to see what it means."
   }
 }

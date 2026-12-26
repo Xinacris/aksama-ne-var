@@ -178,6 +178,14 @@ describe("publishing", () => {
     expect((await post({ suggestionHash: HASH })).status).toBe(200);
     expect(calls.at(-1)).toMatchObject({ method: "PATCH", body: { status: "added" } });
   });
+  it("keeps hand-written guidance, and won't publish it half done", async () => {
+    const guidance = { hash: "0".repeat(16), tr: { equipment: ["Tava"], prep: [], steps: [] }, en: { equipment: ["Pan"], prep: [], steps: [] } };
+    const r = await post({ guidance });
+    expect(r.status).toBe(422);
+    expect((await r.json()).problems.some((p: string) => p.startsWith("guidance "))).toBe(true);
+    expect((await post({ guidance, action: "draft" })).status).toBe(200);
+    expect(sent()!.guidance).toEqual(guidance);
+  });
   it("won't start from a suggestion that was withdrawn meanwhile", async () => expect((await post({ suggestionHash: HASH })).status).toBe(410));
   it("says the database is down and leaves the draft with the owner", async () => {
     down = true;
@@ -238,19 +246,28 @@ describe("POST /api/suggestions", () => {
 });
 
 describe("GET /api/catalog", () => {
+  it("adds hand-written guidance to its recipe, and goes out without it when that can't be read", async () => {
+    const answer = (guidance: () => Response) => vi.fn(async (url: string) => (String(url).endsWith("/published_guidance") ? guidance() : new Response(JSON.stringify([{ recipe, scaling: null }]))));
+    const ask = async (g: () => Response) => (await (await createCatalogHandler({ env: () => ENV, fetch: answer(g) as unknown as typeof fetch, now: () => 0 })()).json()).recipes;
+    expect(await ask(() => new Response(JSON.stringify([{ id: recipe.id, guidance: { hash: "x" } }])))).toEqual([{ recipe, scaling: null, guidance: { hash: "x" } }]);
+    expect(await ask(() => new Response("x", { status: 404 }))).toEqual([{ recipe, scaling: null }]);
+  });
   it("returns what is out, asks at most every ten seconds, and falls back to its last answer", async () => {
     let now = 0;
     let fail = false;
-    const fetchFn = vi.fn(async () => (fail ? new Response("x", { status: 500 }) : new Response(JSON.stringify([{ recipe, scaling: null, publish_at: "x", source_url: "SECRET" }]))));
+    const rounds = () => fetchFn.mock.calls.filter(([url]) => String(url).endsWith("/published_catalog")).length;
+    const fetchFn = vi.fn(async (...[]: [string]) => (fail ? new Response("x", { status: 500 }) : new Response(JSON.stringify([{ recipe, scaling: null, publish_at: "x", source_url: "SECRET" }]))));
     const get = createCatalogHandler({ env: () => ENV, fetch: fetchFn as unknown as typeof fetch, now: () => now });
     const first = await (await get()).text();
     expect(first).not.toContain("SECRET");
     expect(JSON.parse(first).recipes.length).toBe(1);
     await get();
-    expect(fetchFn).toHaveBeenCalledTimes(1);
+    expect(rounds()).toBe(1);
+    expect(fetchFn).toHaveBeenCalledTimes(2); // the recipes and their guidance
     now = 61_000;
     fail = true;
     expect(await (await get()).text()).toBe(first);
+    expect(rounds()).toBe(2);
     expect(await (await createCatalogHandler({ env: () => ({}), fetch: fetchFn as unknown as typeof fetch, now: () => 0 })()).json()).toEqual({ recipes: null });
   });
 });

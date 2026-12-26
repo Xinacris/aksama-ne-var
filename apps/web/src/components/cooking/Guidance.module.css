@@ -1,0 +1,147 @@
+.switch {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.label {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--sand-text);
+}
+.quiet {
+  margin: 0;
+  font-size: 14px;
+  color: var(--ink2);
+}
+/* The step itself is the headline; this stays readable from a step back. */
+.step {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+}
+.how {
+  margin: 0;
+  padding-left: 1.4em;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.how,
+.block p {
+  font-size: 20px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+.how li::marker {
+  font-weight: 700;
+  color: var(--ink2);
+}
+.block p {
+  margin: 4px 0 0;
+}
+.term {
+  display: inline;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: inherit;
+  text-decoration: underline dotted;
+  text-decoration-color: var(--ink2);
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 2px;
+  cursor: pointer;
+}
+.termText {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.5;
+}
+.heat + .heat {
+  margin-top: 16px;
+}
+.heat .termText {
+  margin-top: 4px;
+}
+.heat ~ .quiet {
+  margin-top: 16px;
+}
+.checks {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+}
+.check {
+  display: flex;
+  align-items: flex-start;
+  gap: 4px;
+  padding: 2px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 18px;
+  line-height: 1.45;
+}
+.check:last-child {
+  border-bottom: 0;
+}
+.check > span {
+  padding: 8px 0;
+}
+/* A wet finger needs more than the box itself. */
+.box {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+}
+.box input {
+  width: 26px;
+  height: 26px;
+  margin: 0;
+  accent-color: var(--ink);
+}
+.ticked {
+  color: var(--ink2);
+  text-decoration: line-through;
+}
+.safety {
+  background: var(--sand-soft);
+  border-radius: 18px;
+  padding: 14px 16px;
+}
+.notes {
+  margin: 8px 0 0;
+  padding-left: 1.2em;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+.source,
+.link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 15px;
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.link {
+  align-self: flex-start;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-weight: 600;
+}
+@media (min-width: 768px) {
+  .how,
+  .block p {
+    font-size: 24px;
+  }
+}

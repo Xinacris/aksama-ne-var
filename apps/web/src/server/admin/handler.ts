@@ -1,7 +1,7 @@
 import { timingSafeEqual } from "node:crypto";
 import { z } from "zod";
 import { ledgerInputSchema, parseLedgerCsv } from "@anv/core/domain/ledger";
-import { additionProblems } from "@anv/core/recipes/additions";
+import { additionProblems } from "@anv/core/recipes/additionProblems";
 import type { CatalogRecipe } from "@anv/core/recipes/schema";
 import { suggestionRecipeSchema, type SuggestionRecipe } from "@anv/core/services/suggestions";
 import type { DailyLimiter } from "@/server/import/rateLimit";
@@ -35,6 +35,7 @@ export interface AdminAddition {
   id: string;
   recipe: CatalogRecipe;
   scaling: unknown;
+  guidance: unknown;
   status: "draft" | "scheduled" | "published";
   publishAt: string | null;
   sourceUrl: string | null;
@@ -63,6 +64,7 @@ const saveSchema = z
     id: uuid,
     recipe: z.record(z.string(), z.unknown()),
     scaling: z.record(z.string(), z.unknown()).nullable(),
+    guidance: z.record(z.string(), z.unknown()).nullable().default(null),
     action: z.enum(["draft", "schedule", "now"]),
     publishAt: z.string().datetime({ offset: true }).nullable(),
     sourceUrl: z.string().regex(/^https?:\/\//).max(500).nullable(),
@@ -90,7 +92,7 @@ export function groupSuggestions(rows: Row[]): AdminSuggestion[] {
   return [...by.values()];
 }
 
-const addition = (r: Row): AdminAddition => ({ id: String(r.id), recipe: r.recipe as CatalogRecipe, scaling: r.scaling ?? null, status: r.status as AdminAddition["status"], publishAt: (r.publish_at as string | null) ?? null, sourceUrl: (r.source_url as string | null) ?? null, suggestionHash: (r.suggestion_hash as string | null) ?? null });
+const addition = (r: Row): AdminAddition => ({ id: String(r.id), recipe: r.recipe as CatalogRecipe, scaling: r.scaling ?? null, guidance: r.guidance ?? null, status: r.status as AdminAddition["status"], publishAt: (r.publish_at as string | null) ?? null, sourceUrl: (r.source_url as string | null) ?? null, suggestionHash: (r.suggestion_hash as string | null) ?? null });
 const ledgerRow = (r: Row) => ({ id: r.id, date: r.date, platform: r.platform, item: r.item, type: r.type, gross: Number(r.gross), net: Number(r.net), currency: r.currency, source: r.source, category: r.category ?? null });
 
 const LEDGER = "id,date,platform,item,type,gross,net,currency,source,category";
@@ -116,7 +118,7 @@ export interface VideoSetup {
   ads: boolean;
   purchases: boolean;
 }
-const ADDITION = "id,recipe,scaling,status,publish_at,source_url,suggestion_hash";
+const ADDITION = "id,recipe,scaling,guidance,status,publish_at,source_url,suggestion_hash";
 
 /**
  * Everything under /admin/api. One door: apart from signing in, nothing runs before the database has
@@ -230,7 +232,7 @@ export async function handleAdmin(req: Request, path: string[], deps: AdminDeps)
       const scaling = p.data.scaling && Object.keys(p.data.scaling).length ? p.data.scaling : null;
       const all = await additions();
       const before = all.find((a) => a.id === id);
-      const problems = additionProblems(recipe, scaling, all.map((a) => ({ id: a.id, slug: a.recipe.slug, titles: [a.recipe.title?.tr, a.recipe.title?.en].filter((x): x is string => !!x) })));
+      const problems = additionProblems(recipe, scaling, all.map((a) => ({ id: a.id, slug: a.recipe.slug, titles: [a.recipe.title?.tr, a.recipe.title?.en].filter((x): x is string => !!x) })), p.data.guidance);
       if (suggestionHash) {
         const originals = await suggestionRows(`&content_hash=eq.${suggestionHash}`);
         if (!originals.length && !before) return json({ error: "gone" }, 410);
@@ -246,6 +248,7 @@ export async function handleAdmin(req: Request, path: string[], deps: AdminDeps)
         slug: action === "draft" && all.some((a) => a.id !== id && a.recipe.slug === slug) ? `taslak-${id}` : slug,
         recipe,
         scaling,
+        guidance: p.data.guidance,
         status: { draft: "draft", schedule: "scheduled", now: "published" }[action],
         // Correcting a recipe that is already out doesn't change its date.
         publish_at: action === "draft" ? null : action === "schedule" ? publishAt : live ? before.publishAt : deps.now().toISOString(),

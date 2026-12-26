@@ -1869,7 +1869,14 @@
     "nutrition": "Besin değerleri (1 porsiyon)",
     "nutritionKeys": "Eşleşmeyen malzemeler: {{x}}",
     "nutritionAmounts": "Miktarı eksik ya da tartıya çevrilemeyen: {{x}}",
-    "nutritionServings": "Porsiyon sayısı ve malzemeler girilince hesaplanır."
+    "nutritionServings": "Porsiyon sayısı ve malzemeler girilince hesaplanır.",
+    "guidance": "Detaylı anlatım (isteğe bağlı)",
+    "guidanceNote": "Hepsi boşsa kullanıcı yalnızca tarifin kendi adımlarını görür. Her satır ayrı bir madde. Miktar yerine malzemenin sırasını yaz: {{ornek}} ilk malzemenin miktarı. Tarif değişirse anlatımı da gözden geçir.",
+    "guideEquipment": "Gerekenler",
+    "guidePrep": "Ocağı açmadan önce",
+    "guideHow": "{{n}}. adım: nasıl yapılır",
+    "guideCue": "{{n}}. adım: olduğunu nasıl anlarsın",
+    "guideRescue": "{{n}}. adım: ters giderse"
   },
   "video": {
     "noAmount": "miktar belirtilmemiş",
@@ -1956,5 +1963,22 @@
     "unknown": "Besin değerleri: Değeri bilinmeyen malzeme olduğu için hesaplanamadı ({{names}}).",
     "setting": "Besin değerlerini göster",
     "settingNote": "Tarif sayfasında, malzemelerin altında bir porsiyonun yaklaşık değerleri. Kapalıyken hiçbir yerde görünmez."
+  },
+  "guidance": {
+    "title": "Pişirirken anlatım",
+    "detailed": "Detaylı anlatım",
+    "short": "Kısa anlatım",
+    "settingNote": "Detaylı anlatım her adımı hiç yemek yapmamış biri için açar: hangi tencere, hangi ateş, nasıl anlaşılır. Kısa anlatımda yalnızca tarifin kendi adımları görünür.",
+    "equipment": "Gerekenler",
+    "prep": "Ocağı açmadan önce",
+    "prepFor": "{{dish}}: ocağı açmadan önce",
+    "how": "Nasıl yapılır",
+    "cue": "Olduğunu nasıl anlarsın",
+    "rescue": "Ters giderse",
+    "safety": "Güvenli pişirme",
+    "safetySource": "Kaynak: {{name}}",
+    "heat": "Ateş rehberi",
+    "heatNote": "Her ocak farklıdır: düğmedeki sayıya değil, yemeğin sesine ve görüntüsüne bak.",
+    "termHint": "Altı çizili kelimelere dokun, ne demek olduğunu gör."
   }
 }

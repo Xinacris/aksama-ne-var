@@ -285,6 +285,7 @@
 }
 .navBtn {
   flex: 1;
+  min-width: 0;
   min-height: 64px;
   font-size: 18px;
 }
@@ -313,4 +314,14 @@
   font-size: 16px;
   line-height: 1.45;
   color: var(--ink2);
+}
+/* The smallest phone at large text: what fits beside each other keeps fitting. */
+@media (max-width: 300px) {
+  .nav {
+    gap: 6px;
+  }
+  .navBtn {
+    padding-inline: 8px;
+    font-size: 16px;
+  }
 }

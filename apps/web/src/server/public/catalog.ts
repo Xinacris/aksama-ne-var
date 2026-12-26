@@ -14,7 +14,12 @@ export function createCatalogHandler(deps: { env: () => DbEnv; fetch: typeof fet
     if (!recipes && db) {
       try {
         const rows = (await db.rpc("published_catalog", {})) as { recipe: unknown; scaling: unknown }[];
-        recipes = rows.map((r) => ({ recipe: r.recipe, scaling: r.scaling ?? null }));
+        // Hand-written guidance is extra: without it the recipes still go out.
+        const guidance = new Map(((await db.rpc("published_guidance", {}).catch(() => [])) as { id: string; guidance: unknown }[]).map((g) => [g.id, g.guidance]));
+        recipes = rows.map((r) => {
+          const g = guidance.get((r.recipe as { id?: string } | null)?.id ?? "");
+          return { recipe: r.recipe, scaling: r.scaling ?? null, ...(g ? { guidance: g } : {}) };
+        });
         last = { at: deps.now(), recipes };
       } catch {
         console.error("[catalog] additions could not be read");

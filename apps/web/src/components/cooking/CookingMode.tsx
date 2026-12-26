@@ -18,6 +18,7 @@ import { StepNotes } from "../StepNotes";
 import { Dialog } from "../ui/Dialog";
 import { EmptyState } from "../ui/Misc";
 import { ServingsStepper } from "../ui/ServingsStepper";
+import { GuidancePrep, GuidanceStep, GuidanceSwitch, useDetailed, useGuidance } from "./Guidance";
 import s from "./CookingMode.module.css";
 
 export interface CookingExtras {
@@ -149,6 +150,9 @@ function PrepScreen({ session, target }: { session: CookingSession; target: Cook
   // Layout effect: the heading has the focus as soon as it is on the screen, not a moment later.
   useLayoutEffect(() => headRef.current?.focus(), []);
   const question = tr("portions.ask");
+  const byId = recipesMap(state.rawRecipes);
+  const guidance = useGuidance(recipes.map((r) => byId.get(r.id)));
+  const detailed = useDetailed();
 
   return (
     <div className={s.body}>
@@ -257,6 +261,13 @@ function PrepScreen({ session, target }: { session: CookingSession; target: Cook
 
       {missing.count === 0 && <p className={s.muted}>{tr("cook.nothingMissing")}</p>}
 
+      {guidance.size > 0 && (
+        <>
+          <GuidanceSwitch />
+          {detailed && <GuidancePrep dishes={recipes} raw={byId} guidance={guidance} />}
+        </>
+      )}
+
       <div className={s.nav}>
         <Button size="xl" block onClick={() => updateCooking(session.id, { phase: "steps" })}>
           {missing.count ? tr("cook.startAnyway") : tr("cook.start")}
@@ -301,7 +312,7 @@ function IngredientsSheet({ recipes, session, target }: { recipes: ScaledRecipe[
 /** One step per screen; dish tabs for menus, each dish keeping its own step. */
 function StepsScreen({ session, recipes, target, extras }: { session: CookingSession; recipes: ScaledRecipe[]; target: CookTarget; extras: CookingExtras }) {
   const updateCooking = useApp((x) => x.updateCooking);
-  const rawRecipes = useApp((x) => x.recipes);
+  const rawRecipes = useApp((x) => x.rawRecipes);
   const finishCooking = useApp((x) => x.finishCooking);
   const dishIndex = Math.min(session.dishIndex, recipes.length - 1);
   const recipe = recipes[dishIndex];
@@ -311,6 +322,12 @@ function StepsScreen({ session, recipes, target, extras }: { session: CookingSes
   const headRef = useRef<HTMLHeadingElement>(null);
   const [dir, setDir] = useState<"next" | "prev" | null>(null);
   const touch = useRef<{ x: number; y: number } | null>(null);
+  const byId = recipesMap(rawRecipes);
+  const guidance = useGuidance(recipes.map((r) => byId.get(r.id)));
+  const guide = guidance.get(recipe.id);
+  const raw = byId.get(recipe.id);
+  const detailed = useDetailed();
+  const view = stepViewOf(recipe, step);
 
   // Focus the step on every change so screen readers read it and keys keep working.
   useEffect(() => {
@@ -406,8 +423,14 @@ function StepsScreen({ session, recipes, target, extras }: { session: CookingSes
             {tr("cook.step", { n: step + 1, total: recipe.steps.length })}
           </h1>
           <p className={s.stepText}>{recipe.steps[step]}</p>
-          <StepNotes view={stepViewOf(recipe, step) ?? undefined} base={recipesMap(rawRecipes).get(recipe.id)?.servings ?? recipe.servings} className={s.stepNote} />
+          <StepNotes view={view && guide && detailed ? { ...view, cue: null } : (view ?? undefined)} base={raw?.servings ?? recipe.servings} className={s.stepNote} />
           {extras.stepActions?.({ session, recipes, recipe, step })}
+          {guide && raw && (
+            <>
+              {detailed && <GuidanceStep raw={raw} text={guide} step={step} view={view} />}
+              <GuidanceSwitch />
+            </>
+          )}
         </div>
       </section>
 

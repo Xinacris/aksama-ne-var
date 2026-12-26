@@ -1,4 +1,4 @@
-import { additionProblems } from "@anv/core/recipes/additions";
+import { additionProblems } from "@anv/core/recipes/additionProblems";
 import { systemPrompt } from "@anv/core/recipes/generate";
 import { CATEGORIES, CUISINES, MEAL_SLOTS, defaultLeftover, normalizeDishName, type CatalogRecipe } from "@anv/core/recipes/schema";
 import { UNITS } from "@anv/core/data/models";
