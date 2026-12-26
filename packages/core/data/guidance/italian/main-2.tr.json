@@ -69,6 +69,90 @@
    }
   ]
  },
+ "3d8e4560-3f28-4a15-a232-bbddb6fa0c0b": {
+  "hash": "2d11490e2282016a",
+  "equipment": [
+   "Büyük tencere",
+   "Geniş tava",
+   "Oklava",
+   "Keskin bıçak ya da hamur kesici",
+   "Kesme tahtası",
+   "Süzgeç",
+   "Delikli kaşık",
+   "Naylon sargı (streç film)",
+   "Kaşık",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Yumurtaları buzdolabından önceden çıkar, oda sıcaklığına gelsinler.",
+   "Ispanağın sapını ayır, yapraklarını yıka.",
+   "Ricottanın suyunu iyice süz.",
+   "Parmesanı ince rendele.",
+   "Muskatı taze rendele.",
+   "Adaçayının yapraklarını saplarından ayır."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Unu tezgâha yığın yapıp ortasına büyük bir çukur aç.",
+     "Yumurtaları çukura kır, bir tutam tuz ekle ve çatalla çırpıp unu yavaş yavaş içine çek."
+    ],
+    "cue": "Hamur ufalanıp küçük parçalar halinde toplanmaya başlar."
+   },
+   {
+    "how": [
+     "Hamuru avuçlarınla itip katlayarak yoğurmaya başla; sayacı başlat.",
+     "Çok yapışırsa biraz un serp, ama fazla unu ekleme."
+    ],
+    "cue": "Hamur parlak ve pürüzsüz, bastırınca geri döner."
+   },
+   {
+    "how": [
+     "Hamuru yuvarlak bir top yap ve naylonla sıkıca sar.",
+     "Tezgâhta oda sıcaklığında bırak ve sayacı başlat."
+    ],
+    "cue": "Hamur gevşemiş; parmakla bastırınca çukur kalır."
+   },
+   {
+    "how": [
+     "Büyük tencerede suyu kaynat, ıspanağı at ve sayacı başlat.",
+     "Süzgece al, soğuk suyun altında soğut.",
+     "Ellerinle sıkıp suyunu iyice al, tahtada ince ince kıy."
+    ],
+    "cue": "Ispanak parlak yeşil ve yumuşak; sıkınca elinde su kalmıyor."
+   },
+   {
+    "how": [
+     "Ispanağı bir kaseye al; ricotta ve parmesanı ekle.",
+     "Muskat, bir tutam tuz ve karabiberi ekleyip kaşıkla iyice karıştır."
+    ],
+    "cue": "Harç yumuşak, topaksız ve kaşığın üstünde durabiliyor."
+   },
+   {
+    "how": [
+     "Hamuru oklavayla ince aç.",
+     "Hamurun yarısına kaşıkla harçtan aralıklı küçük yığınlar koy.",
+     "Kenarlarını suyla ıslat, öbür yarısını üstüne kapat ve yığınların etrafına bastırarak kapat.",
+     "Bıçakla ya da hamur kesiciyle raviolileri kes."
+    ]
+   },
+   {
+    "how": [
+     "Büyük tencerede tuzlu suyu kaynat ve raviolileri nazikçe at.",
+     "Sayacı başlat; bitince delikli kaşıkla al ve süzgece koy."
+    ]
+   },
+   {
+    "how": [
+     "Geniş tavada tereyağını adaçayı yapraklarıyla kısık ateşte ısıt.",
+     "Tereyağı köpürüp fındık rengine dönene kadar tavayı ara ara salla.",
+     "Raviolileri tavaya al, sosta nazikçe çevir ve sıcak servis et."
+    ],
+    "cue": "Tereyağı fındık gibi kokuyor, adaçayı yaprakları koyulaşıp gevreklemiş.",
+    "rescue": "Tereyağı kararıp siyaha dönüyorsa ateşi kıs ve tavayı ocaktan al."
+   }
+  ]
+ },
  "53ebc3c6-d0a1-4ea3-a185-e59b56c9cafb": {
   "hash": "5b18ff83e3921acf",
   "equipment": [
@@ -315,6 +399,70 @@
      "Sayacı başlat ve lazanya dinlensin; sonra dilimle ve servis yap."
     ],
     "cue": "Kestiğinde katlar ayrılmıyor, dilimler düzgün duruyor."
+   }
+  ]
+ },
+ "6ee698d7-1a04-472d-ba9a-19e07dd31da4": {
+  "hash": "51d6353f1aff489b",
+  "equipment": [
+   "Kapaklı yapışmaz tava",
+   "Büyük karıştırma kabı",
+   "Çatal ya da çırpıcı",
+   "Rende",
+   "Keskin bıçak ve kesme tahtası",
+   "Tahta kaşık",
+   "Spatula"
+  ],
+  "prep": [
+   "Kabakları yıka.",
+   "Soğanı soy.",
+   "Yumurtaları buzdolabından önceden çıkar, oda sıcaklığına gelsinler.",
+   "Parmesanı ince ince rendele.",
+   "Mozzarellayı küçük küpler halinde doğra.",
+   "Maydanozu yıka, kurula ve ince kıy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Kabakları ikiye bölüp her yarımı ince yarım ay dilimlere kes.",
+     "Soğanı tahtaya yatır ve ince ince doğra."
+    ],
+    "cue": "Kabak dilimleri ince ve eşit, soğan küçük parçalar halinde."
+   },
+   {
+    "how": [
+     "Tavayı orta ateşe koy, zeytinyağını yay ve ısınmasını bekle.",
+     "Soğanı ekle, sayacı başlat ve tahta kaşıkla ara ara karıştır."
+    ],
+    "cue": "Soğan yumuşar ve camsı görünür, rengi kahverengiye dönmez."
+   },
+   {
+    "how": [
+     "Kabakları tavaya ekle ve bir tutam tuz ile karabiber serp.",
+     "Dilimleri tek kat yay, sayacı başlat ve kenarları altın renk alana kadar ara ara çevir."
+    ],
+    "cue": "Dilimlerin kenarları altın sarısı, ortası yumuşak."
+   },
+   {
+    "how": [
+     "Yumurtaları büyük kaseye kır ve sarısı beyazına tamamen karışana kadar çırp.",
+     "Parmesanı, maydanozu, bir tutam tuzu ve karabiberi ekleyip karıştır."
+    ],
+    "cue": "Karışım tek renk, çizgisiz ve sıvı."
+   },
+   {
+    "how": [
+     "Yumurta karışımını tavaya yavaşça dök.",
+     "Sebzeleri eşit yay ve mozzarella küplerini üstüne serp.",
+     "Ateşi kıs."
+    ]
+   },
+   {
+    "how": [
+     "Kapağı kapat, sayacı başlat ve pişerken kapağı açma.",
+     "Ortası sertleşince tabağa kaydırıp dilimle ve sıcak servis et."
+    ],
+    "rescue": "Ortası hâlâ akıyorsa kapağı kapalı tutup biraz daha bekle; kesmek için acele etme."
    }
   ]
  },

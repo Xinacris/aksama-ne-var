@@ -95,7 +95,8 @@
    "A chopping board and a sharp knife",
    "Kitchen paper",
    "A large bowl",
-   "A wooden spoon"
+   "A wooden spoon",
+   "A grater"
   ],
   "prep": [
    "Pick the basil leaves off the stalks.",
@@ -328,7 +329,9 @@
    "Spoon",
    "Rolling pin",
    "Pastry brush",
-   "Fork"
+   "Fork",
+   "A grater",
+   "A sieve"
   ],
   "prep": [
    "Finely dice the salami.",
@@ -377,6 +380,75 @@
     "how": [
      "Take the tray out with oven gloves; the calzones are very hot.",
      "Let them rest on the tray for a little while, then serve with the rest of the sauce."
+    ]
+   }
+  ]
+ },
+ "a60d37da-63ac-4945-ab13-d2660fd55727": {
+  "hash": "419ab91b38169867",
+  "equipment": [
+   "Large pan",
+   "Wide frying pan",
+   "Sieve",
+   "Wooden spoon",
+   "Sharp knife and chopping board",
+   "Grater",
+   "Lemon squeezer",
+   "Ladle"
+  ],
+  "prep": [
+   "Peel the garlic.",
+   "Wash and dry the lemon.",
+   "Wash the dill, dry it and chop it finely.",
+   "Finely grate the parmesan and split it in two."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Cut the salmon into small cubes on the board.",
+     "Scatter a pinch of salt and pepper over the cubes and set them aside.",
+     "Finely chop the garlic; grate the lemon zest, then squeeze out its juice."
+    ]
+   },
+   {
+    "how": [
+     "Bring a large pan of well-salted water to the boil and add the tagliatelle.",
+     "Cook it until al dente: bite one strand, it should be tender with a slight bite.",
+     "Before draining, set a ladleful of the cooking water aside, then drain."
+    ]
+   },
+   {
+    "how": [
+     "Melt the butter in the wide pan over a medium heat.",
+     "Add the garlic, start the timer and stir with the wooden spoon."
+    ],
+    "cue": "The garlic smells strongly and is pale gold, not brown."
+   },
+   {
+    "how": [
+     "Put the salmon cubes into the pan in one layer.",
+     "Start the timer and turn them gently; the outside should turn pale and the middle stay slightly pink."
+    ],
+    "cue": "The outside of the cubes is pale and the middle is still a little pink."
+   },
+   {
+    "how": [
+     "Turn the heat down to low.",
+     "Pour in the cream and the lemon juice and stir.",
+     "Start the timer and stir now and then while the sauce simmers and thickens slightly."
+    ]
+   },
+   {
+    "how": [
+     "Add the drained pasta to the sauce and toss with a wooden spoon until it is coated.",
+     "Loosen with a little of the reserved cooking water, stir in half the parmesan and toss once more."
+    ],
+    "cue": "The sauce clings to the pasta and runs slowly off the spoon."
+   },
+   {
+    "how": [
+     "Scatter the dill over the pasta.",
+     "Add the rest of the parmesan, sprinkle black pepper on top and serve straight away."
     ]
    }
   ]
@@ -514,6 +586,77 @@
    }
   ]
  },
+ "cc338963-95ef-4a2f-9f79-793599508034": {
+  "hash": "cdefbade3b2de1a2",
+  "equipment": [
+   "Wide frying pan",
+   "Large saucepan",
+   "Whisk",
+   "Wooden spoon",
+   "Sharp knife and chopping board",
+   "Deep bowls",
+   "Spoon for serving",
+   "A grater"
+  ],
+  "prep": [
+   "Peel the garlic.",
+   "Measure the polenta, water and milk and set them out beside the hob.",
+   "Split the butter in two: half for the mushrooms, the rest for the end of the polenta.",
+   "Finely grate the parmesan and split it in two."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Wipe the mushrooms with a damp piece of kitchen paper; don't put them under water, they soak it up.",
+     "Slice the mushrooms.",
+     "Finely chop the garlic and pull the thyme leaves off their stems."
+    ]
+   },
+   {
+    "how": [
+     "Put the wide pan on medium-high heat, add the olive oil and half the butter and wait until the butter melts.",
+     "Add the mushrooms, start the timer and stir now and then until the liquid has gone and the edges are brown."
+    ],
+    "cue": "No liquid is left in the pan and the mushroom edges are browned."
+   },
+   {
+    "how": [
+     "Add the garlic and thyme leaves, start the timer and stir for one more minute.",
+     "Season with salt and pepper, then move the pan to the side of the hob."
+    ],
+    "cue": "The garlic smells sweet and the mushrooms look glossy."
+   },
+   {
+    "how": [
+     "Put the water, milk and a pinch of salt into the large saucepan.",
+     "Turn up the heat and wait until big bubbles break the surface and it boils."
+    ],
+    "cue": "The liquid is bubbling hard across the whole surface."
+   },
+   {
+    "how": [
+     "Turn the heat down. Sprinkle in the cornmeal slowly with one hand while whisking constantly with the other.",
+     "Start the timer and stir often as it cooks, so it doesn't stick to the base.",
+     "If you see lumps, break them up with the whisk straight away."
+    ],
+    "cue": "The polenta is thick, runs slowly off the spoon and nothing is sticking to the base.",
+    "rescue": "If it becomes too thick, stir in a spoonful of hot water."
+   },
+   {
+    "how": [
+     "Take the pan off the heat.",
+     "Stir in the rest of the butter and half the parmesan with a wooden spoon."
+    ],
+    "cue": "The polenta is glossy, soft and creamy."
+   },
+   {
+    "how": [
+     "Spoon the polenta into the deep bowls and spread it out a little.",
+     "Top with the mushrooms, the rest of the parmesan and the thyme leaves."
+    ]
+   }
+  ]
+ },
  "fabeaf19-1699-44d8-bf1a-2865f160e104": {
   "hash": "a4140d7ee24c78f2",
   "equipment": [
@@ -601,7 +744,8 @@
    "Frying pan",
    "Ovenproof dish (about 20x30 cm)",
    "Fork",
-   "Oven gloves"
+   "Oven gloves",
+   "A grater"
   ],
   "prep": [
    "Wash the potatoes well; don't peel them, they boil in their skins.",

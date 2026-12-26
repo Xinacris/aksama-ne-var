@@ -9,7 +9,8 @@
    "Büyük karıştırma kabı",
    "Çatal",
    "Tahta kaşık",
-   "Patates ezici"
+   "Patates ezici",
+   "Rende"
   ],
   "prep": [
    "Patatesleri iyice yıka; kabuklarıyla haşlanacağı için soyma.",
@@ -95,7 +96,8 @@
    "Küçük tava",
    "Fırın tepsisi",
    "Tahta kaşık",
-   "Kesme tahtası"
+   "Kesme tahtası",
+   "Rende"
   ],
   "prep": [
    "Ispanağı iyice yıka, sap kısımlarını ayır.",
@@ -399,6 +401,77 @@
    }
   ]
  },
+ "682649aa-7b05-4c8e-88b9-6d65e176598a": {
+  "hash": "5a7a2fc69756491a",
+  "equipment": [
+   "Derin fırın tepsisi",
+   "Keskin bıçak ve kesme tahtası",
+   "Küçük kase",
+   "Kaşık",
+   "Kağıt havlu",
+   "Folyo",
+   "Süzgeç"
+  ],
+  "prep": [
+   "Kuzunun fazla yağını kes.",
+   "Sarımsak dişlerini soy; yarısını ince dilimle, kalanını ince doğra.",
+   "Biberiyenin yapraklarını saplarından ayır.",
+   "Patatesleri yıka, soy ve dört parça doğra.",
+   "Beyaz şarabı ölçüp hazır tut.",
+   "Zeytinyağını ayır: büyük kısmı etin, kalanı patatesin için."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Fırını şimdi aç ve 200 dereceye ayarla; tepsi girene kadar ısınsın.",
+     "Fırının rafını ortaya al.",
+     "Kuzu butunu kağıt havluyla her yanından bastırarak kurula."
+    ]
+   },
+   {
+    "how": [
+     "Etin her yanına keskin bıçakla küçük yarıklar aç.",
+     "Her yarığa sarımsak dilimi ve biberiye yaprağı sok."
+    ],
+    "cue": "Yarıkların içinde sarımsak dilimleri ve biberiye yaprakları görünür."
+   },
+   {
+    "how": [
+     "Küçük kasede zeytinyağının ayırdığın kısmını, ince doğranmış sarımsağı, tuzu ve karabiberi karıştır.",
+     "Bu karışımı etin her yanına sür; altına ve kenarlarına da ulaştır."
+    ]
+   },
+   {
+    "how": [
+     "Patates parçalarını fırın tepsisine yay.",
+     "Kalan zeytinyağını ve bir tutam tuzu ekleyip patatesleri elinle karıştır.",
+     "Tepsinin ortasında kuzuyu koyacak kadar boş yer bırak."
+    ]
+   },
+   {
+    "how": [
+     "Kuzu butunu patateslerin arasındaki boş yere yerleştir.",
+     "Beyaz şarabı kenardan tepsiye dök; etin üstüne dökme ki baharatı yıkanmasın.",
+     "Tepsiyi fırının ortasına koy ve sayacı başlat."
+    ],
+    "rescue": "Tepsi kuruyup patatesler yanmaya başlarsa bir kaşık sıcak su ekle."
+   },
+   {
+    "how": [
+     "Pişerken fırın eldiveni tak ve fırını iki kez aç.",
+     "Her açışta tepsideki suyu kaşıkla alıp etin üzerine gezdir."
+    ]
+   },
+   {
+    "how": [
+     "Eti fırın eldiveniyle çıkar, folyoyla gevşekçe ört ve sayacı başlat; et bu sırada dinlenir.",
+     "Tepsideki suyu süzgeçten geçirip sos olarak küçük kaselerde servise koy.",
+     "Eti dilimle ve patateslerle birlikte servis et."
+    ],
+    "cue": "Eti dilimlerken suyu çok akmaz; dilimler dağılmadan düzgün durur."
+   }
+  ]
+ },
  "68d2a569-d5c6-4b5f-8fce-b90ae0b1a5b4": {
   "hash": "0bfe17a43e7c5130",
   "equipment": [
@@ -459,6 +532,82 @@
      "Tepsiyi çıkar; peynir çok sıcak olduğu için kenardan tut.",
      "Pizza bıçağıyla hemen dilimle ve sıcak servis et."
     ]
+   }
+  ]
+ },
+ "694644b1-bef8-4ffe-913c-f3c8f76a5846": {
+  "hash": "dbf536080803ce0c",
+  "equipment": [
+   "Geniş tava",
+   "Ayrı tencere (sebze suyu için)",
+   "Tahta kaşık",
+   "Kepçe",
+   "Üç sığ kase ya da tabak",
+   "Geniş tabak",
+   "Derin tava ya da tencere (kızartma için)",
+   "Delikli kaşık",
+   "Kağıt havlu",
+   "Rende"
+  ],
+  "prep": [
+   "Soğanı soy ve çok ince doğra.",
+   "Parmesanı ince ince rendele.",
+   "Mozzarellayı küçük küpler halinde doğra.",
+   "Yumurtaları bir kasede çırp.",
+   "Tereyağını ikiye böl: yarısı pirinç için, kalan yarısı en sonda."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Sebze suyunu ayrı bir tencerede ocakta kaynat.",
+     "Kaynayınca ateşi kıs; sıcak kalsın, pirince kepçe kepçe ekleyeceksin."
+    ]
+   },
+   {
+    "how": [
+     "Geniş tavada tereyağının yarısını orta ateşte erit, soğanı ekle ve yumuşayana kadar karıştır.",
+     "Pirinci ekle ve taneler parlayana kadar tahta kaşıkla çevir."
+    ],
+    "cue": "Soğan yumuşamış, pirinç taneleri kenarları parlak görünür."
+   },
+   {
+    "how": [
+     "Pirinci bir kepçe sıcak sebze suyuyla besle ve karıştır.",
+     "Su emilince bir kepçe daha ekle; bu işi tekrarla ve sayacı başlat.",
+     "Pirinç dişe hafif sert ama yumuşak olunca hazır."
+    ],
+    "cue": "Sıvı kremsi bir kıvama gelir; pirinç tanesi dişe hafif direnç verir.",
+    "rescue": "Pirinç hâlâ sert kaldıysa sıcak sebze suyundan eklemeye devam et."
+   },
+   {
+    "how": [
+     "Ocaktan al, kalan tereyağını ve parmesanı ekleyip tahta kaşıkla karıştır.",
+     "Pilavı geniş bir tabağa yay ve oda sıcaklığına gelene kadar soğumaya bırak."
+    ],
+    "cue": "Pilav soğumuş; dokununca sıcak değil ve elinde toplanacak kadar sıkı."
+   },
+   {
+    "how": [
+     "Ellerini biraz ıslat; pilavdan ceviz büyüklüğünde bir parça al.",
+     "Avucunda yuvarla, ortasına mozzarella küpü koy ve pilavı üstüne kapatarak top yap."
+    ],
+    "cue": "Top sıkı, dağılmıyor ve ortasında mozzarella görünmüyor.",
+    "rescue": "Top dağılıyorsa pilav hâlâ sıcaktır; biraz daha soğumasını bekle."
+   },
+   {
+    "how": [
+     "Çırpılmış yumurtayı bir sığ kaseye koy; unu ve galeta ununu ayrı sığ tabaklara dök.",
+     "Her topu önce unda, sonra yumurtada, en son galeta ununda yuvarla."
+    ],
+    "rescue": "Galeta unu tutmuyorsa topu yumurtaya bir kez daha batır."
+   },
+   {
+    "how": [
+     "Derin tavaya kızartma yağını koy ve orta-yüksek ateşte ısınmasını bekle.",
+     "Topları gruplar halinde, birbirine değmeden yağa bırak ve sayacı başlat.",
+     "Altın rengi olunca delikli kaşıkla al, kağıt havlunun üstüne koy ve sıcak servis et."
+    ],
+    "rescue": "Toplar hızla kararıyorsa ateşi biraz kıs; içi ısınmadan dışı kararmasın."
    }
   ]
  },
@@ -594,6 +743,76 @@
    }
   ]
  },
+ "a4f5c4ab-b7ce-4944-84c4-56e72b714e1b": {
+  "hash": "598adf22c81096ee",
+  "equipment": [
+   "Büyük tencere",
+   "Geniş tava",
+   "Süzgeç",
+   "Delikli kaşık",
+   "Tahta kaşık",
+   "Kepçe",
+   "Rende",
+   "Keskin bıçak ve kesme tahtası"
+  ],
+  "prep": [
+   "Sarımsağın dişlerini soy.",
+   "Limonu yıka ve kurula.",
+   "Zeytinyağını ve pul biberi ölçüp ocağın yanına koy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Brokolinin çiçeklerini sapından koparıp ayır; küçük parçalar olsun.",
+     "Sapların dış kabuğunu soy ve ince dilimle.",
+     "Sarımsağı ince doğra; limonun sarı kabuğunu ince rendeyle rendele, beyaz kısmı acıdır, rendeye girmesin."
+    ]
+   },
+   {
+    "how": [
+     "Büyük tencereye bol su koy, tuzla ve kaynat.",
+     "Kaynayınca brokoliyi at ve sayacı başlat.",
+     "Bitince delikli kaşıkla süzgece al; suyu tencerede bırak, makarna için kullanacaksın."
+    ],
+    "cue": "Brokoli parlak yeşil; çatalın ucu girerken hafif direnç var."
+   },
+   {
+    "how": [
+     "Makarnayı aynı suya at ve suyun yeniden kaynamasını bekle.",
+     "Sayacı başlat; paket süresinden iki dakika eksik pişir.",
+     "Süzmeden önce kepçeyle pişirme suyundan iki kepçe alıp kenara koy."
+    ],
+    "cue": "Makarnadan bir parça ısır: yumuşak ama dişte hafif bir direnç var."
+   },
+   {
+    "how": [
+     "Geniş tavaya zeytinyağını, sarımsağı ve pul biberi koy; kısık ateşte ısıt.",
+     "Sayacı başlat ve ara ara karıştır; sarımsak kokmaya başlasın ama kızarmasın."
+    ],
+    "cue": "Yağ hafif kırmızımsı, sarımsak yumuşak ve kokusu tatlı."
+   },
+   {
+    "how": [
+     "Brokoliyi tavaya ekle ve sayacı başlat.",
+     "Tahta kaşıkla brokoliyi hafifçe ez ki yağ ve sarımsakla bağlansın."
+    ],
+    "cue": "Brokolinin parçaları yumuşamış, yağla parlıyor."
+   },
+   {
+    "how": [
+     "Makarnayı süzüp tavaya al.",
+     "Ayırdığın pişirme suyunu ekle ve iyice karıştır; limon kabuğu rendesini de ekle ve bir kez çevir."
+    ],
+    "cue": "Makarnalar parlak, sos kremsi ve makarnalara yapışıyor."
+   },
+   {
+    "how": [
+     "Parmesanı makarnanın üstüne ince ince rendele.",
+     "Tuz ve karabiberle tatlandır, bir kez karıştır ve sıcak servis et."
+    ]
+   }
+  ]
+ },
  "b96879db-0efb-4a89-b54d-ba3b6fe3083c": {
   "hash": "a5f380a0d1a89634",
   "equipment": [
@@ -680,7 +899,8 @@
    "Orta boy tencere",
    "Kağıt havlu",
    "Tahta kaşık",
-   "Fırın kabı (yaklaşık 25x30 cm)"
+   "Fırın kabı (yaklaşık 25x30 cm)",
+   "Rende"
   ],
   "prep": [
    "Patlıcanları yıka, uçlarını kes ve uzunlamasına ince dilimle.",

@@ -95,7 +95,8 @@
    "Kesme tahtası ve keskin bıçak",
    "Kağıt havlu",
    "Büyük kase",
-   "Tahta kaşık"
+   "Tahta kaşık",
+   "Rende"
   ],
   "prep": [
    "Fesleğenin yapraklarını sapından ayır.",
@@ -328,7 +329,9 @@
    "Kaşık",
    "Oklava",
    "Fırça",
-   "Çatal"
+   "Çatal",
+   "Rende",
+   "Süzgeç"
   ],
   "prep": [
    "Salamı ince doğra.",
@@ -377,6 +380,75 @@
     "how": [
      "Fırın eldiveniyle tepsiyi çıkar; kalzonlar çok sıcak.",
      "Kısa bir süre tepsi üstünde dinlendir, sonra kalan sosla servis et."
+    ]
+   }
+  ]
+ },
+ "a60d37da-63ac-4945-ab13-d2660fd55727": {
+  "hash": "419ab91b38169867",
+  "equipment": [
+   "Büyük tencere",
+   "Geniş tava",
+   "Süzgeç",
+   "Tahta kaşık",
+   "Keskin bıçak ve kesme tahtası",
+   "Rende",
+   "Limon sıkacağı",
+   "Kepçe"
+  ],
+  "prep": [
+   "Sarımsağın dişlerini soy.",
+   "Limonu yıka ve kurula.",
+   "Dereotunu yıka, kurula ve ince kıy.",
+   "Parmesanı ince ince rendele ve ikiye ayır."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Somonu kesme tahtasında küçük küpler halinde doğra.",
+     "Küplerin üstüne bir tutam tuz ve karabiber serp; bir kenara bırak.",
+     "Sarımsağı ince doğra; limonun kabuğunu rendele, sonra suyunu sık."
+    ]
+   },
+   {
+    "how": [
+     "Büyük tencerede bol tuzlu suyu kaynat ve tagliatelleri at.",
+     "Paket süresine göre pişir; bir tanesini ısırıp dişte hafif direnç olunca tamam.",
+     "Süzmeden önce bir kepçe pişirme suyunu kenara ayır, sonra süz."
+    ]
+   },
+   {
+    "how": [
+     "Geniş tavada tereyağını orta ateşte eritmeye başla.",
+     "Sarımsağı ekle, sayacı başlat ve tahta kaşıkla karıştır."
+    ],
+    "cue": "Sarımsak kokuyor, rengi hafif sarı; kahverengi olmamış."
+   },
+   {
+    "how": [
+     "Somon küplerini tavaya tek kat dök.",
+     "Sayacı başlat; küpleri nazikçe çevir. Dışı beyazlaşsın, ortası hafif pembe kalsın."
+    ],
+    "cue": "Küplerin dış kısmı beyazlaşmış, ortası hâlâ hafif pembe."
+   },
+   {
+    "how": [
+     "Ateşi kıs.",
+     "Kremayı ve limon suyunu tavaya dök, karıştır.",
+     "Sayacı başlat; sos kaynarken ara ara karıştır ve hafifçe koyulaşmasını bekle."
+    ]
+   },
+   {
+    "how": [
+     "Süzülmüş makarnayı sosa ekle, tahta kaşıkla sosla kaplanana kadar karıştır.",
+     "Ayırdığın pişirme suyundan ekleyip sosu gevşet, parmesanın yarısını ekle ve bir kez daha karıştır."
+    ],
+    "cue": "Sos makarnalara yapışıyor ve kaşıktan yavaşça akıyor."
+   },
+   {
+    "how": [
+     "Dereotunu makarnanın üstüne serp.",
+     "Kalan parmesanı ekle, üstüne karabiber serp ve hemen sıcak servis et."
     ]
    }
   ]
@@ -514,6 +586,77 @@
    }
   ]
  },
+ "cc338963-95ef-4a2f-9f79-793599508034": {
+  "hash": "cdefbade3b2de1a2",
+  "equipment": [
+   "Geniş tava",
+   "Büyük tencere",
+   "Çırpıcı",
+   "Tahta kaşık",
+   "Keskin bıçak ve kesme tahtası",
+   "Derin tabaklar",
+   "Servis kaşığı",
+   "Rende"
+  ],
+  "prep": [
+   "Sarımsağın dişlerini soy.",
+   "Polentayı, suyu ve sütü ölçüp ocağın yanına hazır tut.",
+   "Tereyağını ikiye böl: yarısı mantar için, kalan yarısı polentanın sonunda.",
+   "Parmesanı ince ince rendele ve ikiye ayır."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Mantarların kirini nemli bir kağıt havluyla sil; suya tutma, su çeker.",
+     "Mantarları dilimle.",
+     "Sarımsağı ince doğra; kekik yapraklarını saplarından çekip ayır."
+    ]
+   },
+   {
+    "how": [
+     "Geniş tavayı orta-yüksek ateşe koy, zeytinyağı ve tereyağının yarısını ekle, eriyip ısınmasını bekle.",
+     "Mantarları ekle, sayacı başlat ve ara ara karıştır; suyu çekip kenarları kızarınca hazır."
+    ],
+    "cue": "Mantarların suyu kalmamış, kenarları kahverengi."
+   },
+   {
+    "how": [
+     "Sarımsağı ve kekik yapraklarını ekle, sayacı başlat ve bir dakika karıştır.",
+     "Tuz ve karabiberle tatlandır, tavayı ocağın kenarına al."
+    ],
+    "cue": "Sarımsağın kokusu tatlı, mantarlar parlak görünüyor."
+   },
+   {
+    "how": [
+     "Büyük tencereye suyu, sütü ve bir tutam tuzu koy.",
+     "Ocağı yükselt ve kenarlarında büyük kabarcıklar çıkıp kaynayana kadar bekle."
+    ],
+    "cue": "Sıvının yüzeyinde büyük kabarcıklar var."
+   },
+   {
+    "how": [
+     "Ateşi kıs. Mısır ununu bir elinle yavaş yavaş serp; öbür elinle sürekli çırp.",
+     "Sayacı başlat ve sık sık karıştırarak pişir; dibine yapışmasın.",
+     "Topak olursa çırpıcıyla hemen dağıt."
+    ],
+    "cue": "Polenta koyulaşmış, kaşıktan yavaşça akıyor ve dibinde yapışma yok.",
+    "rescue": "Çok koyulaşırsa bir kaşık sıcak su ekleyip karıştır."
+   },
+   {
+    "how": [
+     "Ocaktan al.",
+     "Kalan tereyağını ve parmesanın yarısını ekle, tahta kaşıkla karıştır."
+    ],
+    "cue": "Polenta parlak, yumuşak ve kremsi."
+   },
+   {
+    "how": [
+     "Polentayı kaşıkla derin tabaklara al ve düzgünce yay.",
+     "Mantarları, kalan parmesanı ve kekik yapraklarını üstüne serp."
+    ]
+   }
+  ]
+ },
  "fabeaf19-1699-44d8-bf1a-2865f160e104": {
   "hash": "a4140d7ee24c78f2",
   "equipment": [
@@ -601,7 +744,8 @@
    "Tava",
    "Fırın kabı (yaklaşık 20x30 cm)",
    "Çatal",
-   "Fırın eldiveni"
+   "Fırın eldiveni",
+   "Rende"
   ],
   "prep": [
    "Patatesleri iyice yıka; kabuklarıyla haşlanacağı için soyma.",

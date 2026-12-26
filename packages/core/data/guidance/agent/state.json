@@ -25,7 +25,8 @@
   "R003",
   "B019",
   "B020",
-  "B021"
+  "B021",
+  "B023"
  ],
  "failed": {
   "dana-rosto": [
@@ -325,6 +326,11 @@
   "firinda-lazanya": "TR step 4: \"kapağı yarı açık halde\": the EQUIPMENT list has no lid, but step 4 and its sub-lines (\"kapağı yarım aç\") need one for the sauce pot. Add \"Geniş tencereye uyan kapak\" to EQUIPMENT. | TR step 3: \"500 ml passatayı dök\" (and \"passatayı ekle\"): passata is never explained, and the INGREDIENTS line calls the same item \"Domates püresi 500 ml\". Use the name from the ingredient list (\"domates püresi\") in the writer's lines, or explain passata once.",
   "mantarli-risotto": "TR step 7: \"kapağını kapatarak\" and sub-line \"Kapağını kapat\": EQUIPMENT lists no lid, so a beginner cannot do this step. Add \"Tencereye uyan kapak\" to EQUIPMENT.",
   "sebzeli-lazanya": "TR step 3: \"500 ml passatayı ekle\": passata is never explained, and the INGREDIENTS line calls the same item \"Domates püresi 500 ml\". Use \"domates püresi\" in this line, or explain passata once.",
-  "ispanakli-ricotta-cannelloni": "TR step 5: \"500 ml passatayı fırın kabının tabanına yay\": passata is never explained, and the INGREDIENTS line calls the same item \"Domates püresi 500 ml\". Use \"domates püresi\" in this line, or explain passata once."
+  "ispanakli-ricotta-cannelloni": "TR step 5: \"500 ml passatayı fırın kabının tabanına yay\": passata is never explained, and the INGREDIENTS line calls the same item \"Domates püresi 500 ml\". Use \"domates püresi\" in this line, or explain passata once.",
+  "polenta-mantar-soslu": "TR step 1 (PREP): \"Parmesanı ince ince rendele\": the recipe needs a grater, but EQUIPMENT has no grater (rende). Add 'Rende' to EQUIPMENT.",
+  "ravioli-ispanakli": "TR step 5 (PREP): \"Parmesanı ince rendele\" and \"Muskatı taze rendele\": both need a grater, but EQUIPMENT has no grater (rende). Add 'Rende' to EQUIPMENT.",
+  "orecchiette-brokoli": "TR step 3: \"iki kepçe pişirme suyunu ayır\" (STEP says two ladlefuls) vs the line 'kepçeyle pişirme suyundan ayırıp kenara koy' (EN line: 'lift out a ladleful'). The line gives one ladleful, so a beginner sets aside only one and step 6 ('iki kepçe') fails. The line must say two ladlefuls.",
+  "caprese-salatasi": "PREP: \"Mozzarellayı süzgeçte iyice süz\": the line needs a sieve (süzgeç), but EQUIPMENT has no sieve. Add 'Süzgeç' to EQUIPMENT.",
+  "roka-parmesan-salatasi": "TR step 3: \"Limonun sarı kabuğunu ince rendeyle rendele\": the line needs a grater, but EQUIPMENT has no grater (rende). Add 'Rende' to EQUIPMENT."
  }
 }
