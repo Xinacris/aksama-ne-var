@@ -20,7 +20,8 @@
   "B014",
   "B016",
   "B015",
-  "B017"
+  "B017",
+  "B018"
  ],
  "failed": {
   "dana-rosto": [
@@ -246,6 +247,12 @@
    [
     "TR step 6: \"Kaynamaya başlayınca sayacı başlat, sonra soyup ikiye kes\": the timer starts at the boil and the eggs are peeled straight after, so they come out raw inside. Right: wait until the 9 minutes are up, then cool in cold water, peel and halve. EN step 6 (\"Once it boils, start the timer, then peel and halve the eggs\") has the same fault."
    ]
+  ],
+  "torta-della-nonna": [
+   [
+    "TR step 3: \"Yağlı kağıt ve ağırlık koyup 15 dakika kör pişir\": nothing tells the cook to take the baking paper and weights out after the 15 minutes, yet step 4 says to pour the custard into the shell. A beginner would pour the custard onto the weights. Right: add a line such as \"Ağırlıkları ve yağlı kağıdı çıkar\" before the custard step.",
+    "EN step 3: \"Line with baking paper, add weights and blind bake for 15 minutes\": the same gap. No line removes the paper and weights before the custard goes in (step 6 pours it into the baked shell). Right: add \"Take out the weights and paper\" after the blind bake."
+   ]
   ]
  },
  "rewriting": [
@@ -292,6 +299,8 @@
  "overruled": {
   "dolgulu-hindi": "TR step 6: \"Tepsiyi fırına geri koy\": tepsi 5. adımda zaten fırına konmuştu ve adım tepsinin çıkarıldığını söylemiyor; okuyan kişi tepsiyi fırından çıkarıp mı yoksa içeride mi bırakacağını bilemez. Tepsinin fırından çıkarılıp suyunun gezdirilip geri konulduğu açıkça yazılmalı. Aynı sorun EN step 6 satırında da var (\"Put it back in the oven\").",
   "pakora": "TR step 4: \"Her parça hamura bulansın\": wrong word. \"Bulansın\" means turn cloudy, not get coated. Right: \"Her parça hamura bulaşsın; fazla hamur kaseye damlasın.\"",
-  "opor-ayam": "TR step 1: \"Kırmızı soğan 2 (kabaca doğranmış)\" vs \"Soğanı, sarımsağı, zencefili ve limon otunu ince kıyıp\": the INGREDIENTS line says the onion is already roughly chopped, but STEP 1 asks to finely chop it and PREP does not chop it. Pick one: make the ingredient line say the onion is finely chopped, or let PREP say to chop it finely. | EN step 1: \"Red onion 2 (roughly chopped)\" vs \"Finely chop the onion, garlic, ginger and lemongrass\": the INGREDIENTS line says roughly chopped, the step says finely chop. Make both say the same (finely chopped) so the beginner knows what to do."
+  "opor-ayam": "TR step 1: \"Kırmızı soğan 2 (kabaca doğranmış)\" vs \"Soğanı, sarımsağı, zencefili ve limon otunu ince kıyıp\": the INGREDIENTS line says the onion is already roughly chopped, but STEP 1 asks to finely chop it and PREP does not chop it. Pick one: make the ingredient line say the onion is finely chopped, or let PREP say to chop it finely. | EN step 1: \"Red onion 2 (roughly chopped)\" vs \"Finely chop the onion, garlic, ginger and lemongrass\": the INGREDIENTS line says roughly chopped, the step says finely chop. Make both say the same (finely chopped) so the beginner knows what to do.",
+  "sop-buntut": "EN step 7: \"Scatter the spring onion over the top by the pinch, then serve hot.\": \"by the pinch\" is a word-for-word translation of \"tutam tutam\"; a native speaker would say \"a pinch at a time\" instead.",
+  "affogato": "EN step 5: \"Scatter the chopped chocolate and hazelnuts over the glasses by the pinch, so they cover the top.\": same translation artifact as \"tutam tutam\"; right would be \"a pinch at a time\"."
  }
 }
