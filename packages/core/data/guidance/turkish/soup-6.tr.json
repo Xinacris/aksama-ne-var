@@ -860,6 +860,159 @@
    }
   ]
  },
+ "b3ae581b-7055-47c2-b0b2-5feff4ad164a": {
+  "hash": "1050793545de82b1",
+  "equipment": [
+   "Büyük tencere",
+   "Kepçe",
+   "Kâse",
+   "Tahta kaşık",
+   "Oklava",
+   "Küçük tava",
+   "Keskin bıçak ve kesme tahtası"
+  ],
+  "prep": [
+   "Yoğurdu dolaptan çıkar, oda sıcaklığına gelsin.",
+   "Hamur için unu ve yumurtayı yanına ayır.",
+   "Suyu ölçüp tencereye koy.",
+   "Pirinci ve kuru naneyi tezgâha çıkar."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Unu bir kâseye koy, ortasını çukurlaştır; yumurtayı ve tuzu ekle.",
+     "Üstüne biraz su dökerek elinle yoğur; sert ve pürüzsüz bir hamur olsun.",
+     "Üstünü örtüp dinlenmeye bırak ve sayacı başlat."
+    ],
+    "cue": "Hamur elinde yapışmayan, sert ve pürüzsüz bir top.",
+    "rescue": "Hamur çatlıyorsa az su, yapışkansa biraz un ekle."
+   },
+   {
+    "how": [
+     "Hamuru unlu tezgâhta oklavayla ince aç.",
+     "Küçük kareler ya da şeritler halinde kes."
+    ],
+    "cue": "Hamur kâğıt kadar ince; kareler tırnak büyüklüğünde."
+   },
+   {
+    "how": [
+     "Suyu ocakta kaynat.",
+     "Kaynayınca {{3}} pirinci ekle ve karıştır.",
+     "Sayacı başlat; ara sıra karıştır, pirinç dibe yapışmasın."
+    ],
+    "cue": "Pirinç taneleri şişmiş ve yumuşamaya başlamış; sıvı hafif bulanık.",
+    "rescue": "Pirinç dibe yapışıyorsa kepçeyle karıştır."
+   },
+   {
+    "how": [
+     "Hamur parçalarını birer birer tencereye at, yapışmasın diye.",
+     "Sayacı başlat; ara sıra karıştır."
+    ],
+    "rescue": "Hamur parçaları dibe yapışıyorsa kepçeyle ayır."
+   },
+   {
+    "how": [
+     "{{0}} yoğurdu kâseye al, bir kepçe sıcak çorbayı üstüne dökerek çırp.",
+     "Yoğurdu tencereye geri dök, karıştır ve ocağı en kısık ateşte tut.",
+     "Sayacı başlat; kaynamasın, yüzeyde kabarcık görürsen ateşi kıs."
+    ],
+    "cue": "Çorba pürüzsüz, kremsi; yüzeyde kabarcık yok.",
+    "rescue": "Yoğurt kaynayıp ayrıştıysa ocağı hemen kapat ve çırp."
+   },
+   {
+    "how": [
+     "Küçük tavada {{5}} tereyağını eritip köpürmesini bekle.",
+     "{{6}} kuru naneyi ve pul biberi ekle; sayacı başlat ve tavada bekle."
+    ],
+    "cue": "Tereyağı kırmızımsı, kuru nane kokusu çıkıyor.",
+    "rescue": "Nane ya da biber kararırsa tavayı hemen ocaktan al."
+   },
+   {
+    "how": [
+     "Çorbayı kâselere kepçeyle, her birine eşit miktarda koy.",
+     "Nane yağını her kâsenin üstüne yavaşça gezdir ki çorbanın üstünde yüzsün.",
+     "Hemen, sıcakken servis et."
+    ],
+    "cue": "Üstünde kırmızı biberli nane yağı parlıyor, çorba kremsi ve sıcak."
+   }
+  ]
+ },
+ "bd0d6729-1977-4665-85aa-679f8a28efdd": {
+  "hash": "4fb2bfbba7b64487",
+  "equipment": [
+   "Tencere",
+   "Blender (çubuk ya da normal)",
+   "Tahta kaşık",
+   "Keskin bıçak ve kesme tahtası",
+   "Soyacak",
+   "Kağıt havlu"
+  ],
+  "prep": [
+   "Soğanı ve patatesi soy.",
+   "Tereyağını, unu ve kremayı ölçüp yanına koy.",
+   "Suyu ölçüp ayrı bir kapta hazır tut.",
+   "Dereotunu yıka ve kurula.",
+   "Bulyon küpünü, tuzu ve karabiberi tezgâha çıkar."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Çiçeklerin sapını koparıp içindeki sarı tozlukları parmağınla çek ve at.",
+     "Çiçekleri bir kâse suyla çalkala.",
+     "Kağıt havluya al, kurula."
+    ],
+    "cue": "Çiçekler temiz ve içi boş; kağıt havlu neredeyse hiç ıslanmadı."
+   },
+   {
+    "how": [
+     "Kabağı ve patatesi yaklaşık 1 cm'lik küpler yap.",
+     "Soğanı daha ince küpler yap, hızlı yumuşasın."
+    ],
+    "cue": "Kabak ve patates küpleri birbirine yakın büyüklükte, tahtada ayrı yığınlar."
+   },
+   {
+    "how": [
+     "{{4}} tereyağını tencereye koy, orta ateşte erit.",
+     "Soğanı ekle, karıştır ve sayacı başlat.",
+     "Sayacı bitince kabağı ve patatesi ekle, ara sıra karıştır."
+    ],
+    "cue": "Soğan yumuşar, kenarları camsı olur; kahverengi olmaz.",
+    "rescue": "Dibi tutmaya başlarsa bir kaşık su ekle ve kaşıkla sıyır."
+   },
+   {
+    "how": [
+     "{{5}} unu serp ve sayacı başlat; durmadan karıştır, un topaklanmasın.",
+     "Suyu yavaş yavaş dök, bulyon küpünü ekle; dibini kaşıkla sıyırarak karıştır."
+    ],
+    "cue": "Karışım pürüzsüz, yüzeyde kuru un kalmadı.",
+    "rescue": "Un topaklandıysa pes etme, blenderden geçince düzelir."
+   },
+   {
+    "how": [
+     "Çiçekleri tahtaya al, iri parçalar halinde doğra ve tencereye ekle.",
+     "Ateşi kısık yap, sayacı başlat; ara sıra karıştır."
+    ],
+    "cue": "Çiçekler solmuş, kabak parçaları çatala kolayca giriyor."
+   },
+   {
+    "how": [
+     "Ocağı kapatıp blenderin ucunu çorbaya daldır, pürüzsüz olana kadar çalıştır.",
+     "Kremayı, tuzu ve karabiberi ekle; karıştır ve tadına bak.",
+     "Ocağı kısık ateşe al, sayacı başlat; kaynatmadan ısınsın."
+    ],
+    "cue": "Pürüzsüz ve krema gibi; kenarlarda buhar var, kabarcık yok.",
+    "rescue": "Kaynamaya başlarsa ocağı hemen kıs ve karıştır."
+   },
+   {
+    "how": [
+     "Dereotunu ince ince kıy; yaprakları ve ince sapları birlikte.",
+     "Çorbayı kâselere al, üstüne dereotu serp.",
+     "Sıcak servis et."
+    ],
+    "cue": "Yeşil dereotu üstte, kâsede sıcak kremalı çorba."
+   }
+  ]
+ },
  "d6d0e6f7-a346-4f0c-9b93-138aae1b1f83": {
   "hash": "0268c9034cdc725f",
   "equipment": [

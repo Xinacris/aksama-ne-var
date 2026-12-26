@@ -100,7 +100,8 @@
   "B093",
   "B090",
   "B098",
-  "B095"
+  "B095",
+  "B094"
  ],
  "failed": {
   "dana-rosto": [
@@ -504,7 +505,8 @@
   "tavuklu-domates-corbasi": "TR step 2: \"tava kalabalıktır\": the vessel is the wide pot (tencere, as in the STEP, EQUIPMENT and the EN line). Say \"tencere çok doludur\" so a beginner does not look for a frying pan.",
   "kuskuslu-tavuk-corbasi": "TR step 3: \"Suyu süzgeçten geçirip tencereye geri dök\": the stock is still in the same pot, so the beginner has no empty vessel to strain into. Say to pour the stock through the süzgeç into a kâse (or the second pot) and then return it to the pot.",
   "sutlu-pirinc-corbasi": "TR step 5: \"Nanalı tereyağını her kâsenin üzerine eşit gezdir.\": wrong word form (vowel harmony). It should be \"naneli tereyağını\" (or \"nane yağını\").",
-  "patlicanli-yogurt-corbasi": "TR step 4: \"blenderi tencerenin dibine sokup yavaş yavaş çalıştır\": only works with a stick blender, but EQUIPMENT also allows a normal blender, which cannot go into the pot. A beginner with a jug blender would be stuck. Either drop the normal blender from EQUIPMENT or say to pour the soup into the jug in batches and blend, then return it to the pot."
+  "patlicanli-yogurt-corbasi": "TR step 4: \"blenderi tencerenin dibine sokup yavaş yavaş çalıştır\": only works with a stick blender, but EQUIPMENT also allows a normal blender, which cannot go into the pot. A beginner with a jug blender would be stuck. Either drop the normal blender from EQUIPMENT or say to pour the soup into the jug in batches and blend, then return it to the pot.",
+  "ekmek-asi-corbasi": "TR step 6: \"Küçük tavada tereyağını kısık ateşte eritip\": step 2 (\"50 g tereyağını ... ekleyip\") already puts the whole 50 g of butter into the pot, so no butter is left for this drizzle and a beginner gets stuck. Right: step 2 should keep part of the butter aside and step 6 should say to melt that reserved butter, or the INGREDIENTS amount must cover both uses."
  },
  "repaired": {
   "palamut-izgara": "en.prep.1: an amount written out (\"Squeeze one lemon and keep the juice; slice the other for se…\"); use {{n}}",

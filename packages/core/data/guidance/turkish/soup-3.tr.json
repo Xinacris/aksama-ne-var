@@ -1,4 +1,82 @@
 {
+ "1ee25ed4-860a-44de-bb3e-3ef8480f222f": {
+  "hash": "881de16dd5538a29",
+  "equipment": [
+   "Büyük tencere",
+   "Kâse (iki tane)",
+   "Kepçe",
+   "Tahta kaşık",
+   "Süzgeç",
+   "Rende",
+   "Küçük tava"
+  ],
+  "prep": [
+   "Soğanı soy, rendenin ince tarafından rendele.",
+   "Haşlanmış nohudu süzgeçten geçirip suyunu süz.",
+   "Yumurtaları birini hamur, birini yoğurt için olacak şekilde ayrı kâselere kır.",
+   "Suyu ölçüp hazır tut.",
+   "Kuru naneyi ve pul biberi tezgâha çıkar."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Unu tezgâha koy, ortasını çukurlaştır; yumurtayı, tuzu ve biraz suyu ekle.",
+     "Elinle yoğur; sert ve pürüzsüz olunca bir kenara al.",
+     "Üstünü ört, sayacı başlat; dinlensin."
+    ],
+    "cue": "Hamur elinde yapışmayan, sert ve pürüzsüz bir top.",
+    "rescue": "Çok kuruysa biraz su, çok yapışkansa biraz un ekle."
+   },
+   {
+    "how": [
+     "Kıymayı kâseye al, rendelenmiş soğanı, karabiberi ve tuzu ekle; elinle yoğur.",
+     "Hamurdan ceviz büyüklüğünden biraz büyük parçalar kopar, avucunda düzleştir.",
+     "Ortasına az kıyma koy, kenarlarını kapatıp küçük bir top yap."
+    ],
+    "cue": "Yuvalar pürüzsüz ve küçük toplar; içinde kıyma kapalı.",
+    "rescue": "Hamur yapışıyorsa elini biraz ıslat."
+   },
+   {
+    "how": [
+     "Tencereye kalan suyu koy, tuzunu at ve ocakta kaynat.",
+     "Yuvaları tek tek suya bırak; ocağı kısık ateşe al ve sayacı başlat."
+    ],
+    "rescue": "Yuvalar dibe yapışıyorsa tahta kaşıkla nazikçe ayır."
+   },
+   {
+    "how": [
+     "Süzülmüş nohutları ekle, karıştır.",
+     "Sayacı başlat; kısık ateşte kaynamaya devam etsin."
+    ],
+    "cue": "Nohutlar sıcak ve yumuşak; yuvalar dağılmadan yüzmeye başladı.",
+    "rescue": "Nohutlar dibe yapışıyorsa tahta kaşıkla karıştır."
+   },
+   {
+    "how": [
+     "{{6}} yoğurdu kâseye al, kalan yumurtayla iyice çırp.",
+     "Sıcak çorbadan bir kepçe ekleyip karıştır, sonra tencereye dök.",
+     "Yavaş ateşte sayacı başlat ve karıştırarak ısıt; kaynamasın."
+    ],
+    "cue": "Çorba kremsi ve pürüzsüz; yüzeyde kabarcık yok.",
+    "rescue": "Yoğurt kaynayıp ayrıştıysa ocağı hemen kıs ve çırp."
+   },
+   {
+    "how": [
+     "Küçük tavada {{7}} tereyağını eritip {{8}} kuru naneyi ve pul biberi ekle.",
+     "Sayacı başlat ve karıştırarak bekle; sonra yağı çorbanın üstüne gezdir."
+    ],
+    "cue": "Tereyağı köpürüp nane kokusu çıkıyor; yağ kırmızımsı oluyor.",
+    "rescue": "Nane kararırsa tavayı hemen ocaktan al."
+   },
+   {
+    "how": [
+     "Tuzunu kontrol et; gerekirse az tuz ekle.",
+     "Kâselere al ve sıcak servis et."
+    ],
+    "cue": "Çorba kremsi ve sıcak; üstünde nane yağı yüzüyor."
+   }
+  ]
+ },
  "3996926d-2d8f-4e9d-8693-6ca2e161c459": {
   "hash": "7a80e5c936da123d",
   "equipment": [
@@ -121,6 +199,83 @@
    }
   ]
  },
+ "409359d5-6c40-4b42-b213-889017edf71c": {
+  "hash": "cc1899c8245d9a44",
+  "equipment": [
+   "Derin tencere",
+   "Blender (çubuk ya da normal)",
+   "Tahta kaşık",
+   "Keskin bıçak ve kesme tahtası",
+   "Kağıt havlu"
+  ],
+  "prep": [
+   "Tereyağını, unu ve kremayı ölçüp tencerenin yanına koy.",
+   "Suyu ölçüp ayrı bir kapta hazır tut.",
+   "Bulyon küpünü, tuzu ve karabiberi tezgâha çıkar.",
+   "Kestaneler hazır soyulmuş gelir; kabuğu kalmış ya da soyulmamış parça varsa ayıkla."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Mantarları nemli kağıt havluyla sil, kalın dilimler halinde kes.",
+     "Soğanı soy, ince ince doğra.",
+     "Kestaneleri bezelye büyüklüğünde parçalara böl."
+    ],
+    "cue": "Tezgâhta mantar dilimleri, ince soğan ve küçük kestane parçaları hazır."
+   },
+   {
+    "how": [
+     "Tencereyi orta ateşe koy, {{3}} tereyağını ekle ve erimesini bekle.",
+     "Soğanı ekle, tahta kaşıkla karıştır ve sayacı başlat."
+    ],
+    "cue": "Soğan yumuşar, kenarları camsı parlar; kahverengi olmaz.",
+    "rescue": "Soğan hızla kararıyorsa ateşi kıs ve bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Mantarları ekle ve karıştır.",
+     "İlk başta çok su salarlar; bu normal, ateşi değiştirme.",
+     "Sayacı başlat; sular çekilene kadar ara sıra karıştır."
+    ],
+    "cue": "Tencerede su kalmaz, mantarlar küçülür ve cızırdamaya başlar.",
+    "rescue": "Hâlâ sulu duruyorsa bekle ve karıştırmaya devam et."
+   },
+   {
+    "how": [
+     "{{4}} unu serp ve sayacı başlat; durmadan karıştır ki un topaklanmasın.",
+     "Suyu yavaş yavaş dök, dibini kaşıkla sıyırarak karıştır.",
+     "Bulyon küpünü ve kestaneleri ekle, karıştır."
+    ],
+    "cue": "Sıvı pürüzsüz akıyor, dipte un topağı kalmamış.",
+    "rescue": "Un topaklandıysa dert etme, blenderdan geçince kaybolur."
+   },
+   {
+    "how": [
+     "Ateşi kıs ve sayacı başlat; çorba hafifçe kaynasın, şiddetle kaynamasın.",
+     "Ara sıra dibini karıştır."
+    ],
+    "cue": "Mantar ve kestane yumuşamış; çatal kolayca giriyor.",
+    "rescue": "Çok köpürüp taşıyorsa ateşi biraz daha kıs."
+   },
+   {
+    "how": [
+     "Ocağı kapatıp blenderin ucunu çorbaya tam daldır, pürüzsüz olana kadar çalıştır.",
+     "Kremayı ekle, tuz ve karabiberi azar azar serp, tadına bak.",
+     "Ocağı kısık ateşe al, sayacı başlat; kaynatmadan ısınsın."
+    ],
+    "cue": "Çorba pürüzsüz, kaşıktan krema gibi akıyor; kenarlarda buhar var, kabarcık yok.",
+    "rescue": "Kaynamaya başladıysa hemen ocaktan al ve karıştır."
+   },
+   {
+    "how": [
+     "Kekiğin yapraklarını sapından çekerek ayır.",
+     "Çorbayı kâselere koy, kekik yapraklarını üstüne serp.",
+     "Sıcak sıcak servis et."
+    ],
+    "cue": "Üstünde kekik yaprakları yüzüyor, kâsenin kenarından buhar çıkıyor."
+   }
+  ]
+ },
  "48efd84c-85be-4c2d-a4ba-ac34fcd1c72a": {
   "hash": "4e073ec10f0c93ed",
   "equipment": [
@@ -189,6 +344,73 @@
      "Çorbayı sıcak sıcak kaselere al.",
      "Limon dilimleriyle servis yap."
     ]
+   }
+  ]
+ },
+ "61aaec9d-ec86-465f-8e50-806fa9d195af": {
+  "hash": "800bfbc81276a3cc",
+  "equipment": [
+   "Fırın tepsisi",
+   "Fırın eldiveni",
+   "Büyük tencere",
+   "Blender (çubuk ya da normal)",
+   "Soyacak",
+   "Keskin bıçak ve kesme tahtası",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Soğanı soy, dörde böl.",
+   "Maydanozu yıka, kurula ve ince kıy.",
+   "Sebze suyunu ölçüp hazır tut.",
+   "Pul biberi küçük bir tabağa koy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Fırını 200°C'ye şimdi ayarla, ısınsın.",
+     "Havuç, patates ve kereviz kökünü soyup yaklaşık 2 cm'lik küpler halinde doğra; kereviz kökü sert, dikkatli ol.",
+     "Sarımsak dişlerini ayır, kabuklarını üstünde bırak."
+    ],
+    "cue": "Küpler kabaca eşit boyda; sarımsaklar kabuklu ve tek tek ayrılmış."
+   },
+   {
+    "how": [
+     "{{5}} zeytinyağını sebzelerin üstüne gezdir, tuzu ve karabiberi serp.",
+     "{{7}} kekiği de ekle ve elinle ya da kaşıkla iyice karıştır.",
+     "Sebzeleri fırın tepsisine yay."
+    ],
+    "cue": "Her parça yağla parlıyor, kekik her yere yapışmış."
+   },
+   {
+    "how": [
+     "Sarımsakları da tepsinin arasına yerleştir.",
+     "Tepsiyi fırının ortasına koy ve sayacı başlat.",
+     "Yarısında tepsiyi bir kez çevir ki sebzeler eşit kızarsın."
+    ],
+    "cue": "Sebzelerin kenarları altın sarısı; sarımsaklar yumuşak ve sıkınca çıkıyor.",
+    "rescue": "Kenarlar çok çabuk kararıyorsa tepsinin üstünü folyoyla gevşekçe ört."
+   },
+   {
+    "how": [
+     "Fırın eldiveniyle tepsiyi çıkar; sarımsakların dişlerini kabuklarından sıkarak çıkar, kabukları at.",
+     "Sebzeleri ve tepsideki suyu tencereye al, {{6}} sebze suyunu ekle.",
+     "Ocağı orta ateşe al, kaynayınca sayacı başlat."
+    ],
+    "cue": "Sebzeler suda yumuşamış, tencerede kaynayan bir sıvı var."
+   },
+   {
+    "how": [
+     "Ocağı kapat, blenderi çorbaya daldırıp pürüzsüz olana kadar çalıştır.",
+     "Çok kalınsa bir kaşık su ekle, tuz ve karabiberi azar azar koyup tadına bak."
+    ],
+    "cue": "Pürüzsüz ve kıvamlı; kaşıktan yavaşça süzülüyor."
+   },
+   {
+    "how": [
+     "Çorbayı kâselere al.",
+     "Üstüne pul biber ve ince doğranmış maydanozu serp; sıcak servis et."
+    ],
+    "cue": "Maydanozun yeşili ve pul biberin kırmızısı üstte görünüyor."
    }
   ]
  },

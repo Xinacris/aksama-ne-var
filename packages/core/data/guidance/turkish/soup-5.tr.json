@@ -184,6 +184,83 @@
    }
   ]
  },
+ "20fef07e-bbd3-4e37-9b87-62cac29fc19e": {
+  "hash": "b5f9076b211fefc7",
+  "equipment": [
+   "Büyük tencere",
+   "Süzgeç",
+   "Kepçe",
+   "Tahta kaşık",
+   "Oklava",
+   "Keskin bıçak ve kesme tahtası",
+   "Streç film"
+  ],
+  "prep": [
+   "Bütün tavuğu yıka.",
+   "Soğanı soy, ikiye böl.",
+   "Havucu soy, parça parça kes.",
+   "Maydanozu yıka, kurula ve ince kıy.",
+   "Hamur için unu, yumurtayı ve ılık suyu yanına hazırla."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tavuğu büyük tencereye koy, {{4}} suyu üstüne dök.",
+     "Ocağı yüksek ateşe al; kaynayınca kepçeyle yüzeydeki köpüğü al."
+    ],
+    "cue": "Yüzeyde köpük toplanıyor; kepçeyle alınca su temiz kalıyor.",
+    "rescue": "Köpük taşacak gibi olursa ateşi biraz kıs."
+   },
+   {
+    "how": [
+     "Soğanı, havucu ve defne yapraklarını tencereye at.",
+     "Ateşi kısık yap ve sayacı başlat; sıvı hafifçe kaynasın, şiddetle kaynamasın."
+    ],
+    "rescue": "Sıvı çok hızlı kaynıyorsa ateşi biraz daha kıs."
+   },
+   {
+    "how": [
+     "Tavuğu çıkarıp soğumaya bırak.",
+     "Etini kemiklerinden ayır, küçük parçalara böl.",
+     "Suyu süzgeçten geçirip tencereye geri dök."
+    ],
+    "cue": "Et kemikten kolayca ayrılıyor; süzgecin altında sarı, berrak bir su kalıyor."
+   },
+   {
+    "how": [
+     "Unu, yumurtayı, tuzu ve ılık suyu bir kâseye koyup elinle yoğur; sert bir hamur olsun.",
+     "Hamuru streçle sar, dinlenmeye bırak ve sayacı başlat."
+    ],
+    "cue": "Hamur elinde yapışmayan, pürüzsüz ve sert bir top.",
+    "rescue": "Hamur çok kuruysa az su, çok yapışkansa biraz un ekle."
+   },
+   {
+    "how": [
+     "Hamuru unlu tezgâhta oklavayla çok ince aç.",
+     "Üstüne un serp, gevşek bir rulo yap.",
+     "Rulo halindeki hamuru şerit şerit kes."
+    ],
+    "cue": "Hamur çok ince, tezgâhın deseni görünecek kadar; şeritler birbirine yapışmıyor."
+   },
+   {
+    "how": [
+     "Suyu yeniden ocağa koy ve kaynat.",
+     "Kaynayınca kesme makarnaları tek tek ekle, sayacı başlat.",
+     "Ara sıra karıştır; makarnalar birbirine yapışmasın."
+    ],
+    "cue": "Makarnalar yüzeye çıkıp yumuşamış; ısırınca kolayca çiğneniyor.",
+    "rescue": "Makarnalar birbirine yapıştıysa tahta kaşıkla ayır."
+   },
+   {
+    "how": [
+     "Didilmiş tavuk etini tencereye geri koy, karıştır ve ısınmasını bekle.",
+     "{{8}} tereyağını ekle, tuz ve karabiberle tatlandır.",
+     "Maydanozu serp ve sıcak servis et."
+    ],
+    "cue": "Tereyağı eriyip çorbanın üstünde parlıyor; et ve makarna sıcak."
+   }
+  ]
+ },
  "43b0aa04-ffae-461d-b72a-e34b5023c614": {
   "hash": "4c46614f8b3e07db",
   "equipment": [

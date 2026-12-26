@@ -419,6 +419,71 @@
    }
   ]
  },
+ "5a572e49-6d0f-405b-9e0b-a3badeffb892": {
+  "hash": "5f4ee9fe2293f64a",
+  "equipment": [
+   "Tencere",
+   "Kâse",
+   "Tahta kaşık",
+   "Blender (çubuk ya da normal)",
+   "Soyacak",
+   "Keskin bıçak ve kesme tahtası"
+  ],
+  "prep": [
+   "Patatesi soy.",
+   "{{4}} mısır ununu kâseye al, {{5}} soğuk suyla topak kalmayana kadar karıştır.",
+   "Süzme yoğurdu, kuru naneyi ve pul biberi servis için yanına koy.",
+   "{{3}} sebze suyunu ölçüp hazır tut."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Pırasanın koyu yeşil yapraklarını at; sadece beyaz ve açık yeşil kısmı kullan.",
+     "Pırasayı iyice yıka; yaprakların arasını parmağınla açarak kumu çıkar.",
+     "Halka halka doğra; patatesi küp küp doğra."
+    ],
+    "cue": "Pırasa halkaları temiz ve ince; patates küpleri yakın boyda."
+   },
+   {
+    "how": [
+     "Tencereyi kısık ateşe koy, {{2}} tereyağını ekle ve erimesini bekle.",
+     "Pırasa halkalarını ekle, tahta kaşıkla karıştır ve sayacı başlat; ara sıra karıştır."
+    ],
+    "cue": "Pırasa halkaları yumuşamış ve parlıyor; kahverengi olmamış.",
+    "rescue": "Pırasa kararmaya başlarsa ateşi daha da kıs."
+   },
+   {
+    "how": [
+     "Patates küplerini ekle, karıştır.",
+     "{{3}} sebze suyunu dök, ateşi orta yap; kaynayınca sayacı başlat."
+    ],
+    "cue": "Patates küpleri çatala kolayca giriyor; sıvı kaynıyor.",
+    "rescue": "Patates dibe yapışıyorsa daha sık karıştır."
+   },
+   {
+    "how": [
+     "Mısır unu karışımını çorbaya yavaş yavaş dök.",
+     "Sürekli karıştırarak sayacı başlat ve kaynamaya devam etsin."
+    ],
+    "cue": "Çorba kalınlaşmaya başlamış; tahta kaşıktan yavaşça akıyor, topak yok.",
+    "rescue": "Topak olursa sorun değil; blenderden geçince kaybolur."
+   },
+   {
+    "how": [
+     "Ocağı kapat, blenderi çorbaya daldırıp pürüzsüz olana kadar çalıştır.",
+     "Tuzu ve karabiberi azar azar ekle, tadına bak."
+    ],
+    "cue": "Krem gibi pürüzsüz, kaşıktan yavaşça akıyor."
+   },
+   {
+    "how": [
+     "Çorbayı kâselere al.",
+     "Üstüne süzme yoğurdu eşit paylaştır, kuru naneyi ve pul biberi serp, servis et."
+    ],
+    "cue": "Yoğurdun beyazı, nanenin yeşili ve pul biberin kırmızısı üstte görünüyor."
+   }
+  ]
+ },
  "5ecf89cf-08a0-4a59-9d5f-090b89009e70": {
   "hash": "237c09197e456205",
   "equipment": [

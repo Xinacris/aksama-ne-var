@@ -620,6 +620,74 @@
    }
   ]
  },
+ "e2b68c1c-fa29-4ebd-847b-3bd0a95e71ca": {
+  "hash": "8ec1dbcf419aa873",
+  "equipment": [
+   "Fırın tepsisi (kenarlı)",
+   "Fırın eldiveni",
+   "Tencere",
+   "Blender (çubuk ya da normal)",
+   "Tahta kaşık",
+   "Keskin bıçak ve kesme tahtası"
+  ],
+  "prep": [
+   "Domatesleri yıka ve ikiye kes.",
+   "Soğanı soy, kalın dilimler halinde kes.",
+   "Sarımsakların kabuğunu soy.",
+   "Zeytinyağını iki yere ayır: yarısı tepsiye, yarısı tencereye.",
+   "Sebze suyunu ölçüp ayrı tut.",
+   "Fesleğen yapraklarını yıka, kurula ve ince kıy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Fırını 200°C'ye şimdi ayarla; tepsi girene kadar ısınsın.",
+     "Domatesleri, soğanı ve sarımsakları tepsiye tek kat diz.",
+     "Zeytinyağının yarısını üstüne gezdir, tuz serp."
+    ],
+    "cue": "Tepsi tek kat, sebzeler yağla parlıyor, tuz her yere serpilmiş."
+   },
+   {
+    "how": [
+     "Tepsiyi fırının ortasına koy ve sayacı başlat.",
+     "Sayaç bitene kadar fırını açma, ısı kaçmasın."
+    ],
+    "cue": "Domates kabukları çatlamış, kenarlarında koyu kahverengi lekeler var.",
+    "rescue": "Kenarları çok çabuk kararıyorsa tepsiyi bir kez çevir."
+   },
+   {
+    "how": [
+     "Tencereyi orta ateşe koy, kalan yağı ekle ve ısınmasını bekle.",
+     "Domates salçasını ekle, sayacı başlat ve tahta kaşıkla çevir."
+    ],
+    "cue": "Salça yağda eriyip koyu kırmızı ve parlak oldu.",
+    "rescue": "Dibi yanmaya başlarsa tencereyi hemen ocaktan al."
+   },
+   {
+    "how": [
+     "Fırın eldiveniyle tepsiyi çıkar; sebzeleri ve tepsideki suyu tencereye kaydır.",
+     "{{5}} sebze suyunu ekle, ateşi kıs ve sayacı başlat."
+    ],
+    "cue": "Sebzeler yumuşamış, tencerede hafif kaynayan bir sıvı var.",
+    "rescue": "Sos çok koyu kaldıysa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Ocağı kapat, blenderi çorbaya daldırıp pürüzsüz olana kadar çalıştır.",
+     "Tuzu, karabiberi ve şekeri azar azar ekle, her seferinde karıştırıp tadına bak."
+    ],
+    "cue": "Koyu kırmızı, pürüzsüz ve kaşıktan yavaşça akıyor.",
+    "rescue": "Çok koyuysa biraz sıcak su ekle."
+   },
+   {
+    "how": [
+     "Çorbayı kâselere al.",
+     "Kıyılmış taze fesleğeni üstüne serp ve sıcak servis et."
+    ],
+    "cue": "Üstünde yeşil fesleğen, kâsede buharı tüten sıcak çorba."
+   }
+  ]
+ },
  "fabd3ffa-1d52-43e7-9ce8-6d34402d09f6": {
   "hash": "182872d0b162d4ec",
   "equipment": [
