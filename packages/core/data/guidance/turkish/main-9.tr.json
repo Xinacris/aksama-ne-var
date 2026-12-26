@@ -54,6 +54,82 @@
    }
   ]
  },
+ "1d4ec993-7d67-402b-8096-8840a413a62b": {
+  "hash": "cf856cae9149e13a",
+  "equipment": [
+   "Büyük tencere",
+   "Süzgeç",
+   "Kâse",
+   "Küçük tava",
+   "Çırpma teli",
+   "Kaşık",
+   "Fırın kabı",
+   "Fırın eldiveni"
+  ],
+  "prep": [
+   "Yoğurdu buzdolabından önceden çıkar, oda sıcaklığına gelsin.",
+   "Sarımsağı soy ve ez.",
+   "Fırın kabının içini tereyağının küçük bir parçasıyla yağla."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tencereye suyu koy, tuzu ekle ve yüksek ateşte kaynamasını bekle.",
+     "Kaynayınca yüzeyde iri ve sürekli kabarcıklar çıkar; mantıları atmaya hazır ol."
+    ],
+    "cue": "Yüzeyde iri ve sürekli kabarcıklar var."
+   },
+   {
+    "how": [
+     "Mantıları birer birer kaynayan suya at ki birbirine yapışmasın; bir kez karıştır.",
+     "Sayacı başlat; sayaç bitince süzgece dök ve iyice süz."
+    ],
+    "cue": "Mantılar yumuşak ve suyun üstüne çıkmış; hamurları yapışkan değil."
+   },
+   {
+    "how": [
+     "Yoğurdu kâseye al; ezilmiş sarımsak ve bir tutam tuzu ekle.",
+     "Çırpma teliyle pürüzsüz oluncaya kadar çırp."
+    ],
+    "cue": "Yoğurt pürüzsüz, topağı yok ve sarımsak kokusu yayılmış."
+   },
+   {
+    "how": [
+     "Küçük tavada tereyağını orta ateşte erit; biber salçasını ekle.",
+     "Sayacı başlat ve sürekli karıştır."
+    ],
+    "cue": "Yağ kırmızıya döner, salça parlar ve kokusu çıkar.",
+    "rescue": "Salça kararırsa acılaşır; baştan yap."
+   },
+   {
+    "how": [
+     "Mantıları süzgecten fırın kabına, tek kat olacak şekilde yay.",
+     "Yoğurtlu karışımı mantıların üstüne kaşıkla dök ve düzgünce yay; mantılar tamamen kaplansın.",
+     "Fırını şimdi 180°C'ye ayarla; tepsi girene kadar ısınsın."
+    ],
+    "cue": "Mantılar yoğurtla tamamen kaplı."
+   },
+   {
+    "how": [
+     "Biber salçalı tereyağını kaşıkla üstüne dök.",
+     "Kuru naneyi ve pul biberi parmak aralarında ovuşturup üstüne serp."
+    ]
+   },
+   {
+    "how": [
+     "Fırının orta rafına koy ve sayacı başlat.",
+     "Sayaç bitene kadar fırını açma; üstü kızarıp kenarları kabarana kadar orta rafta kalsın."
+    ],
+    "rescue": "Üstü çok erken koyulaşırsa kabı bir raf aşağı al."
+   },
+   {
+    "how": [
+     "Fırın eldiveniyle kabı çıkar ve biraz beklet; içi çok sıcak olabilir.",
+     "Sıcak sıcak kaşıkla tabaklara al ve servis et."
+    ]
+   }
+  ]
+ },
  "33002a32-feb6-40c2-9e7d-49a7c44aeafc": {
   "hash": "45658e3a14345546",
   "equipment": [

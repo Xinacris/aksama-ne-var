@@ -195,6 +195,85 @@
    }
   ]
  },
+ "32006886-304c-4dd7-a1a9-7b46b8f7153f": {
+  "hash": "d587f129fb1d76ad",
+  "equipment": [
+   "Büyük kâse (hamur ve harç için)",
+   "Oklava",
+   "Bıçak ya da hamur kesici",
+   "Büyük tencere",
+   "Süzgeç",
+   "Küçük tava",
+   "Kâse (yoğurt için)",
+   "Çırpma teli",
+   "Streç film",
+   "Rende"
+  ],
+  "prep": [
+   "Soğanı soy, rendenin ince tarafıyla rendele; suyunu avucunla sıkıp fazlasını dök.",
+   "Sarımsağı soy ve ez.",
+   "Yoğurdu buzdolabından önceden çıkar, oda sıcaklığına gelsin.",
+   "Kuru nane ve pul biberi küçük bir tabağa ayır, ocağın yanında hazır tut."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Unu büyük kâseye koy; ortasına açıp yumurtayı, tuzu ve suyu dök.",
+     "Önce parmak uçlarınla karıştır; hamur sertleşince avucunla yoğur, kuruysa az su ekle.",
+     "Hamuru avucunun altıyla ileri itip katlayarak yoğur; pürüzsüz bir topak olsun."
+    ],
+    "cue": "Hamur sert, pürüzsüz ve parlak; kenarı yapışmıyor, parmak izi kalmıyor.",
+    "rescue": "Hamur çatlıyorsa az su ekleyip yoğurmaya devam et."
+   },
+   {
+    "how": [
+     "Hamuru top gibi yuvarla ve streç filmle sıkıca sar.",
+     "Sayacı başlat; bu sürede hamuru açmaya kalkma."
+    ],
+    "cue": "Hamur gevşemiş, dokununca yumuşak; açarken geri büzülmüyor.",
+    "rescue": "Açarken geri çekiliyorsa dinlenmesi bitmemiştir; biraz daha bekle."
+   },
+   {
+    "how": [
+     "Kıymayı büyük kâseye koy; üstüne rendelenmiş soğanı, tuzu ve karabiberi ekle.",
+     "Elinle sıkıp katlayarak yoğur; harç tek renk, yapışkan ve iyice karışmış olsun."
+    ],
+    "cue": "Harç tek bir yumuşak topak gibi; avuçta dağılmıyor."
+   },
+   {
+    "how": [
+     "Hamuru oklavayla kâğıt kadar ince aç; yapışırsa az un serpip açmaya devam et.",
+     "Keserken bıçağı dik tut ki kareler düzgün çıksın; kenardaki fazla hamuru ayır.",
+     "Her kareye bir tutam harç koy; köşeleri üstte toplayıp parmaklarınla sıkıca bastır."
+    ],
+    "cue": "Mantılar küçük, köşeleri birleşmiş ve hepsi yaklaşık aynı boyda.",
+    "rescue": "Köşeler açılıyorsa hamurun kenarını ıslatıp bastır."
+   },
+   {
+    "how": [
+     "Büyük tencereye su koy, tuzu ekle ve kaynamasını bekle.",
+     "Mantıları yavaşça kaynayan suya at; birbirine yapışmasın diye bir kez karıştır.",
+     "Kaynamaya geri gelince sayacı başlat ve ateşi kıs ki su taşmasın."
+    ]
+   },
+   {
+    "how": [
+     "Yoğurdu çırparak yumuşat; ezilmiş sarımsağı ve bir tutam tuzu ekle, pürüzsüz oluncaya kadar karıştır.",
+     "Küçük tavada tereyağını orta ateşte erit; köpürünce sayacı başlat.",
+     "Sayaç bitince pul biberi ve kuru naneyi at, bir kez çevir ve tavayı hemen ocaktan al."
+    ],
+    "cue": "Tereyağı kırmızıya dönmüş ve pul biberle parlıyor; nane kokusu çıkıyor.",
+    "rescue": "Pul biber kararırsa yağ acılaşır; tavayı ocaktan al ve yeniden yap."
+   },
+   {
+    "how": [
+     "Mantıları süzgece dökerek iyice süz.",
+     "Yoğurdu servis tabağına yay; sıcak mantıları üstüne koy.",
+     "Tereyağlı pul biber sosunu kaşıkla gezdirip hemen servis et."
+    ]
+   }
+  ]
+ },
  "340c0656-7076-4135-9efa-c130cff71ee2": {
   "hash": "4f90ec91be1fcdbd",
   "equipment": [
@@ -545,6 +624,82 @@
     ],
     "cue": "Yağ kırmızıya döner ve biber kokar.",
     "rescue": "Pul biber karardıysa tavayı hemen ocaktan al; yağ acılaşabilir."
+   }
+  ]
+ },
+ "c6a736af-f0bf-4b97-8617-d9e1d8a0e988": {
+  "hash": "f4bbafb8a90c5414",
+  "equipment": [
+   "Büyük karıştırma kabı",
+   "Elek",
+   "Kaşık",
+   "Çatal",
+   "Kâse (iç harç için)",
+   "Fırın tepsisi",
+   "Fırça",
+   "Temiz bez ya da streç film",
+   "Rende"
+  ],
+  "prep": [
+   "Unu elekten geçirip büyük kaba koy.",
+   "Suyu ılıt: parmağını batırdığında ne sıcak ne soğuk hissettirmeli.",
+   "Beyaz peyniri çatalla ez; kaşarı rendele.",
+   "Maydanozu ince kıy.",
+   "Tereyağını küçük kapta eritip kenara al."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Yoğurdu kaşıkla yumuşatıp unun üstüne yay; maya ve tuzu da ekleyip parmak uçlarınla unu ufalayarak karıştır.",
+     "Suyu ve {{5}} zeytinyağını ekle; önce kaşıkla karıştır.",
+     "Elinle bastırıp katlayarak yoğur; kenara yapışanı avucunla sıyır."
+    ],
+    "cue": "Hamur pürüzsüz ve yumuşak; bastırınca geri kalkıyor.",
+    "rescue": "Hâlâ çok yapışkansa biraz un serp ve yoğurmaya devam et."
+   },
+   {
+    "how": [
+     "Hamuru yuvarla, kâsenin içine koy; üstünü bezle ört.",
+     "Ilık bir köşeye koy ve sayacı başlat; sayaç bitene kadar hamura dokunma."
+    ],
+    "cue": "Hamur kabarmış ve yumuşak; parmağınla bastırınca yavaşça geri gelir.",
+    "rescue": "Kabarmadıysa daha ılık bir yere al ve bekle."
+   },
+   {
+    "how": [
+     "Ezilmiş beyaz peyniri ve rendelenmiş kaşarı kâsede elinle karıştır.",
+     "Maydanozu ve karabiberi ekleyip bir kez daha karıştır; harç bir arada kalsın."
+    ]
+   },
+   {
+    "how": [
+     "Her parçayı elinle bastırıp yassılaştır; ortası ince, kenarları kalın olsun.",
+     "Yassı parçayı iki ucu sivri, uzunca bir pide şekline getir.",
+     "Fırını şimdi 230°C'ye ayarla; ısınsın, pideler hazır olunca girsin."
+    ],
+    "cue": "Hamur yassı ve oval; kenarı ortasından kalın duruyor."
+   },
+   {
+    "how": [
+     "Harcı hamurun ortasına, kenardan bir parmak içeride kalacak şekilde yay.",
+     "Kenarları içe doğru katlayıp parmaklarınla sıkıca kapat; her köşeyi bastır.",
+     "Yüzeyini eritilmiş tereyağıyla fırçayla ince sür."
+    ],
+    "rescue": "Kenar açılırsa parmağını suya batırıp yeniden bastır."
+   },
+   {
+    "how": [
+     "Pideleri tepsiye aralarında boşluk kalacak şekilde diz; tepsiyi fırının orta rafına koy.",
+     "Sayacı başlat ve sayaç bitene kadar fırının kapağını açma."
+    ],
+    "cue": "Kenarlar altın sarısı, altı kahverengi; peynir kabarıp köpürmüş.",
+    "rescue": "Üstü çok koyulaşırsa tepsiyi bir raf aşağı al."
+   },
+   {
+    "how": [
+     "Fırın eldiveniyle tepsiyi çıkar; pideleri hemen tabağa al.",
+     "Üstlerine biraz daha tereyağı fırçala ve sıcak servis et."
+    ]
    }
   ]
  },
