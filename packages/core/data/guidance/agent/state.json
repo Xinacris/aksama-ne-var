@@ -33,7 +33,8 @@
   "B027",
   "B026",
   "B028",
-  "R004"
+  "R004",
+  "B030"
  ],
  "failed": {
   "dana-rosto": [
@@ -348,6 +349,8 @@
   "flan": "TR PREP: \"Limonu yıka, kurula ve soyacakla sarı kabuğunu ince soy.\": INGREDIENTS says the lemon is \"Sadece kabuğu rendelenmiş\" (zest, grated), but PREP tells the cook to peel thin strips with a peeler, and EQUIPMENT has no grater. Right: PREP should grate the yellow zest with the rende, and Rende should be added to EQUIPMENT (EN PREP \"peel off the yellow skin in thin strips with a peeler\" has the same mismatch).",
   "escalivada-ile-tavuk": "TR step 3: \"Sarımsak, sirke, tuz ve kalan yağla\": \"kalan yağ\" ne kadar? Sebzelere 4 yemek kaşığı ayrıldıktan sonra kalan 2 yemek kaşığı, tavuk için ayrılmış yağla aynı. Step 4 (\"2 yemek kaşığı yağla\") ve READY/ısıtma satırı yağı yeniden kullanıyor, yani tavuk için yağ kalmıyor. Doğrusu: harca hangi yağ miktarının gittiğini açıkça yaz; tavuk için ayrılan 2 yemek kaşığı yağın harca gitmemesi gerekir.",
   "ensalada-mixta": "TR step 6: \"ağzı açık kalmasın\": Türkçede kullanılmayan, anlamı belirsiz bir cümle. Doğrusu: \"Sosu kaşıkla yavaşça gezdir, bekletmeden hemen sofraya götür.\"",
-  "penne-alla-vodka": "TR step 7: \"Penneyi kaynayan tuzlu suya at\": makarna için büyük tencerede tuzlu suyu kaynatmak hiçbir adımda söylenmiyor, EQUIPMENT'ta sadece tencere var. Yeni başlayan kişi adım 7'ye geldiğinde su hazır olmuyor. Doğrusu: adım 6 civarında ya da adım 7'nin başında \"Büyük tencereye bol tuzlu su koy ve kaynat\" gibi bir satır eklemek. | EN step 7: \"Put the penne into the boiling salted water\": nobody says to fill the large pan with salted water and bring it to the boil before this step. Right: add a line such as \"Fill the large pan with plenty of salted water and bring it to the boil\" before step 7."
+  "penne-alla-vodka": "TR step 7: \"Penneyi kaynayan tuzlu suya at\": makarna için büyük tencerede tuzlu suyu kaynatmak hiçbir adımda söylenmiyor, EQUIPMENT'ta sadece tencere var. Yeni başlayan kişi adım 7'ye geldiğinde su hazır olmuyor. Doğrusu: adım 6 civarında ya da adım 7'nin başında \"Büyük tencereye bol tuzlu su koy ve kaynat\" gibi bir satır eklemek. | EN step 7: \"Put the penne into the boiling salted water\": nobody says to fill the large pan with salted water and bring it to the boil before this step. Right: add a line such as \"Fill the large pan with plenty of salted water and bring it to the boil\" before step 7.",
+  "irmik-helvasi": "TR step 1: \"Süt, bir su bardağı su ve şekeri\": the step uses 1 cup of water, but the INGREDIENTS line has no water. Add \"Su 1 su bardağı\" (EN: Water 1 cup (200 ml)) to INGREDIENTS.",
+  "revani": "TR step 1: \"İki su bardağı şekeri 2,5 su bardağı su ve limonla\": the step uses 2.5 cups of water, but the INGREDIENTS line has no water. Add \"Su 2,5 su bardağı\" (EN: Water 2.5 cups (500 ml)) to INGREDIENTS."
  }
 }
