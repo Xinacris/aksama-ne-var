@@ -136,6 +136,81 @@
    }
   ]
  },
+ "261775b5-6f86-46bc-8e16-c2f44f4daecf": {
+  "hash": "9eadfa0824f32e6c",
+  "equipment": [
+   "Büyük, kapaklı tencere (yaklaşık 4 litrelik)",
+   "İkinci küçük tencere ya da geniş tava",
+   "Kepçe",
+   "Süzgeç",
+   "Tahta kaşık",
+   "Büyük kap (suyu süzmek için)",
+   "Tabak",
+   "Kesme tahtası ve keskin bıçak"
+  ],
+  "prep": [
+   "Tavuk butlarının derisini çıkar.",
+   "Soğanı soy ve ince doğra.",
+   "Havucu soy, küçük küp doğra.",
+   "Kerevizi yıka, küçük küp doğra.",
+   "Maydanozu yıka, yaprakları ince kıy.",
+   "Limonu ikiye kes, suyunu sık ve bir kenara koy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tavuk butlarını tencereye koy, {{1}} suyu dök.",
+     "Tavuk bulyon küpünü ekle ve karıştır; küp suda tamamen erisin."
+    ],
+    "cue": "Tavuk butları suyun altında kalmış."
+   },
+   {
+    "how": [
+     "Tencereyi orta-yüksek ateşe koy; kaynayınca çıkan köpüğü kepçeyle al.",
+     "Ateşi kıs, sayacı başlat ve 30 dakika kısık ateşte pişir."
+    ]
+   },
+   {
+    "how": [
+     "Tavuk butlarını tabağa al ve soğumasını bekle.",
+     "Suyu süzgeçten geçirip büyük bir kaba süz, sonra tencereye geri dök.",
+     "Tavuk soğuyunca etlerini kemiklerinden ayır ve küçük parçalar halinde doğra."
+    ],
+    "cue": "Et kemikten kolayca ayrılıyor ve parçalar lokma büyüklüğünde."
+   },
+   {
+    "how": [
+     "Başka bir tencerede {{3}} tereyağını ve {{4}} zeytinyağını ekle, eriyip ısınmasını bekle.",
+     "Soğanı, havucu ve kerevizi ekle; sayacı başlat ve 5 dakika ara ara karıştırarak kavur."
+    ],
+    "cue": "Sebzeler yumuşamış, soğan şeffaflaşmış ve parlak; kahverengi olmamış."
+   },
+   {
+    "how": [
+     "Kavrulan sebzeleri tavuk suyunun olduğu tencereye ekle.",
+     "Doğradığın tavuk etini ve {{8}} kuskusu ekle.",
+     "Ocağı orta ateşe al, sayacı başlat ve 10 dakika pişir; arada bir karıştır."
+    ],
+    "cue": "Kuskus şişmiş, taneler yumuşamış; çorba biraz koyulaşmış.",
+    "rescue": "Kuskus suyu çok emerse biraz sıcak su ekle."
+   },
+   {
+    "how": [
+     "Yumurtayı kâseye kır, limon suyunu ekle ve iyice çırp.",
+     "Tencereden bir kepçe çorba al; çırparak yumurtaya yavaşça karıştır.",
+     "Yumurtalı karışımı tencereye yavaşça dök ve sürekli karıştır."
+    ],
+    "rescue": "Kepçeyi hızlı dökersen yumurta topaklanır; sıcak çorbayı azar azar ekle."
+   },
+   {
+    "how": [
+     "Ateşi çok kıs; tuzu ve karabiberi ekle, karıştır.",
+     "Çorba kaynamasın, sadece ısınsın.",
+     "Çorbayı kâselere al ve üstüne maydanozu serp."
+    ]
+   }
+  ]
+ },
  "269ec5a4-c864-4f24-9c49-5e761adfd7a2": {
   "hash": "420090056aa911b1",
   "equipment": [
@@ -852,6 +927,79 @@
      "Karabiberi üstüne serp, kepçeyle kaselere al ve sıcak servis et."
     ],
     "cue": "Nane kokusu çıkar, çorba kırmızımsı bir renk alır."
+   }
+  ]
+ },
+ "f568ae99-9dc7-4a09-afbf-09d32d930204": {
+  "hash": "3f3630397cf64abd",
+  "equipment": [
+   "Kapaklı, derin tencere (yaklaşık 4 litrelik)",
+   "Tahta kaşık",
+   "Kepçe",
+   "Kâse",
+   "Süzgeç",
+   "Kesme tahtası ve keskin bıçak"
+  ],
+  "prep": [
+   "Soğanı ve havucu soy.",
+   "Salçayı, pul biberi, kuru naneyi, tuzu ve karabiberi tezgâha çıkar.",
+   "Limonu dilim dilim kes, servise ayır."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Kuzu etini kesme tahtasında yaklaşık 2 cm'lik küpler halinde doğra.",
+     "Soğanı ve havucu yaklaşık 1 cm'lik küpler halinde doğra.",
+     "Mercimeği süzgece koy, soğuk suyun altında elinle karıştırarak yıka."
+    ],
+    "cue": "Süzgecin altından akan su artık bulanık değil, berrak."
+   },
+   {
+    "how": [
+     "Tencereyi orta ateşe koy, {{5}} tereyağını ekle ve erit.",
+     "Kuzu etini tek kat olacak şekilde tencereye yay; üst üste yığma.",
+     "Sayacı başlat ve 10 dakika kavur; arada bir karıştırarak her yanı renklendir."
+    ],
+    "cue": "Etin her yanı kahverengi, tencerenin dibinde kızarmış bir tabaka oluşmuş.",
+    "rescue": "Et suyunu salıp haşlanıyorsa tencere çok dolu demektir; yarısını tabağa al, sonra geri koy."
+   },
+   {
+    "how": [
+     "Soğanı ve havucu tencereye ekle, etle karıştır.",
+     "Sayacı başlat ve 5 dakika daha kavur; ara ara karıştır."
+    ],
+    "cue": "Soğan yumuşamış, kenarları camsı parlıyor; havuç hafif yumuşamış.",
+    "rescue": "Dibi tutmaya başlarsa ateşi kıs, bir kaşık su ekle ve kazıyarak karıştır."
+   },
+   {
+    "how": [
+     "{{4}} domates salçasını ekle.",
+     "Tahta kaşıkla iyice karıştır; salça yağa karışıp kızarsın.",
+     "Sayacı başlat ve 1 dakika kavur."
+    ],
+    "cue": "Salça koyu kırmızıya dönmüş, yağ rengini almış ve kokusu çıkmış."
+   },
+   {
+    "how": [
+     "{{1}} mercimeği ve {{6}} suyu ekle, karıştır.",
+     "Kaynayınca ateşi kıs ve kapağı aralık bırakarak ört.",
+     "Sayacı başlat; 40 dakika kısık ateşte pişir, arada bir dibini karıştır."
+    ],
+    "rescue": "Koyulaşıp dibi tutmaya başladıysa ateşi biraz daha kıs ve bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "{{7}} pul biberi ve {{8}} kuru naneyi ekle, karıştır.",
+     "Tuzu ve karabiberi ekle; tadına bakıp gerekirse biraz daha tuz at.",
+     "Sayacı başlat ve kısık ateşte 5 dakika daha kaynat."
+    ],
+    "cue": "Çorbanın üstünde kırmızımsı yağ parıltıları var ve nane kokusu gelmiş."
+   },
+   {
+    "how": [
+     "Ocağı kapat, çorbayı kepçeyle kâselere al.",
+     "Limon dilimlerini yanına koy; isteyen sıksın."
+    ]
    }
   ]
  },
