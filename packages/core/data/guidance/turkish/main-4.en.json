@@ -53,6 +53,74 @@
    }
   ]
  },
+ "438f4aa4-8da4-4c24-a1d3-6769a6bf7c1d": {
+  "hash": "1d5eb32b1a00b1e7",
+  "equipment": [
+   "An oven tray",
+   "A large pan",
+   "A medium pan",
+   "A wooden spoon",
+   "A whisk",
+   "A grater"
+  ],
+  "prep": [
+   "Peel the onion and cut it in half.",
+   "Grate the kashar cheese.",
+   "Wash the parsley and chop it finely."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Switch the oven on to 200°C now so it is hot when the tray goes in.",
+     "Lay the aubergines on the tray and start the timer."
+    ],
+    "cue": "The skins are blackened and the flesh gives when you press it."
+   },
+   {
+    "how": [
+     "Once the aubergines have cooled a little, peel off the skins with your fingers and throw away the burnt bits.",
+     "Mash the flesh with a fork, then add the butter, salt and black pepper and beat with a whisk until smooth."
+    ],
+    "cue": "The purée is smooth and holds its shape on a spoon."
+   },
+   {
+    "how": [
+     "Put the pan on the hob and make sure the chicken is fully covered by the liquid.",
+     "Keep the heat low so the liquid barely simmers, not boils, and start the timer."
+    ],
+    "rescue": "If it boils hard, the chicken turns rubbery: turn the heat down a bit more."
+   },
+   {
+    "how": [
+     "Lift the chicken out while it's hot and pull the strands apart with two forks.",
+     "Pour the reserved cooking liquid into a bowl; you'll use it for the sauce."
+    ]
+   },
+   {
+    "how": [
+     "Put the pan on medium heat and wait until the butter has fully melted.",
+     "Add the flour and keep stirring so it turns golden without sticking."
+    ],
+    "cue": "The flour is golden and smells toasty.",
+    "rescue": "If the flour darkens too fast, turn the heat down and keep stirring."
+   },
+   {
+    "how": [
+     "Add the milk little by little, whisking after each addition.",
+     "Stir in the reserved cooking liquid and keep stirring until the sauce thickens.",
+     "Fold in the shredded chicken and the kashar cheese, and stir until the cheese has melted."
+    ],
+    "cue": "The sauce coats the back of a spoon, and a finger drawn through it leaves a line.",
+    "rescue": "If lumps form, turn the heat down and keep whisking; they will dissolve."
+   },
+   {
+    "how": [
+     "Spread the aubergine purée over a wide plate.",
+     "Spoon the chicken sauce over it and scatter the parsley on top."
+    ]
+   }
+  ]
+ },
  "7a2cdd55-38e8-4b99-8a9d-0da31307866b": {
   "hash": "da5753f3af850cff",
   "equipment": [
@@ -165,6 +233,71 @@
     "how": [
      "Melt {{4}} of butter in a small pan over low heat, then stir in {{5}} of chilli flakes.",
      "Drizzle the butter sauce over the lamb, scatter the parsley and serve warm."
+    ]
+   }
+  ]
+ },
+ "e85beaf7-9cdc-48ed-9a8b-4279833701e8": {
+  "hash": "b3788722b5c8ab0e",
+  "equipment": [
+   "A wide frying pan",
+   "A sharp knife and a chopping board",
+   "A wooden spoon",
+   "A plate",
+   "A dry frying pan"
+  ],
+  "prep": [
+   "Cut the beef fillet into very thin strips.",
+   "Dice the tomatoes into small cubes.",
+   "Set out the pepper paste, with the sumac beside it."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Put the strips on a plate and sprinkle {{6}} of cumin over them.",
+     "Add the salt and black pepper and toss with your hands so every strip is coated."
+    ],
+    "cue": "Every strip is coated with the spices, with no dry patches."
+   },
+   {
+    "how": [
+     "Peel the onion and chop it finely.",
+     "Take the stalks off the peppers and slice them into rings."
+    ]
+   },
+   {
+    "how": [
+     "Heat the pan until very hot and add {{1}} of oil.",
+     "Lay the strips in batches without crowding the pan, and start the timer.",
+     "When a batch has lost its juice, move it to a plate and cook the next batch the same way."
+    ],
+    "rescue": "If the meat is steaming in its own juice, the batch is too big: cook less at a time."
+   },
+   {
+    "how": [
+     "Add the onion and peppers to the same pan.",
+     "Start the timer and stir for 6 minutes, until the onion has softened."
+    ],
+    "cue": "The onion looks glassy and the peppers are soft and shiny."
+   },
+   {
+    "how": [
+     "Turn the heat down, add the tomatoes and {{5}} of pepper paste, and stir.",
+     "Start the timer and stir now and then for 10 minutes."
+    ],
+    "cue": "The tomatoes have melted into a thick red sauce with oil at the edges.",
+    "rescue": "If it dries out, add a spoonful of water."
+   },
+   {
+    "how": [
+     "Tip the beef and its juices back into the pan and stir.",
+     "Sprinkle over {{7}} of sumac, then taste and check the salt."
+    ]
+   },
+   {
+    "how": [
+     "Warm the lavash in a dry pan on both sides so it stays soft.",
+     "Put the mixture down the middle, fold in the sides and roll tightly."
     ]
    }
   ]

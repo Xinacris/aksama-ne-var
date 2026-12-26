@@ -53,6 +53,74 @@
    }
   ]
  },
+ "438f4aa4-8da4-4c24-a1d3-6769a6bf7c1d": {
+  "hash": "1d5eb32b1a00b1e7",
+  "equipment": [
+   "Fırın tepsisi",
+   "Büyük tencere",
+   "Orta boy tencere",
+   "Tahta kaşık",
+   "Çırpıcı",
+   "Rende"
+  ],
+  "prep": [
+   "Soğanı soy, ikiye kes.",
+   "Kaşar peynirini rende.",
+   "Maydanozu yıka, ince kıy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Fırını şimdi 200 dereceye aç; tepsi girene kadar ısınsın.",
+     "Patlıcanları tepsiye diz ve sayacı başlat."
+    ],
+    "cue": "Kabukları kararmış, dokununca yumuşak ve çöküyor."
+   },
+   {
+    "how": [
+     "Patlıcanlar biraz soğuyunca kabuklarını elinle sıyır; kararmış parçaları at.",
+     "Yumuşak içini çatalla ez, tereyağını, tuzu ve karabiberi ekleyip çırpıcıyla pürüzsüz çırp."
+    ],
+    "cue": "Püre pürüzsüz, kaşıkta duruyor."
+   },
+   {
+    "how": [
+     "Tencereyi ocağa koy; tavuğun tamamen suyun altında kalmasına dikkat et.",
+     "Ateşi kıs; suda yalnızca küçük kabarcıklar olsun, fokurdamasın; sayacı başlat."
+    ],
+    "rescue": "Su şiddetli kaynarsa et lastikleşir; ateşi biraz daha kıs."
+   },
+   {
+    "how": [
+     "Tavuğu çıkarıp sıcakken iki çatalla lifleri ayır.",
+     "Pişirme suyunun ayırdığın kısmını bir kâseye al; sosta kullanacaksın."
+    ]
+   },
+   {
+    "how": [
+     "Tencereyi orta ateşe koy ve tereyağının tamamen eridiğine bak.",
+     "Unu ekleyip sürekli karıştır; un altın rengi alsın, dibe yapışmasın."
+    ],
+    "cue": "Un altın sarısı, fırın kokusu gibi kokuyor.",
+    "rescue": "Un çok hızlı kararıyorsa ateşi kıs ve durmadan karıştır."
+   },
+   {
+    "how": [
+     "Sütü azar azar ekle, her eklemeden sonra çırp.",
+     "Ayırdığın pişirme suyunu da koy, sos kıvam alana kadar karıştır.",
+     "Tavuk liflerini ve kaşarı ekle, kaşar eriyene kadar karıştır."
+    ],
+    "cue": "Sos kaşığın arkasını kaplıyor; parmağınla çizince iz kalıyor.",
+    "rescue": "Sos topaklanırsa ateşi kıs ve çırpmaya devam et; topaklar çözülür."
+   },
+   {
+    "how": [
+     "Patlıcan püresini geniş bir tabağa yay.",
+     "Tavuklu sosu püreye dök, üstüne maydanozu serp."
+    ]
+   }
+  ]
+ },
  "7a2cdd55-38e8-4b99-8a9d-0da31307866b": {
   "hash": "da5753f3af850cff",
   "equipment": [
@@ -165,6 +233,71 @@
     "how": [
      "{{4}} tereyağını küçük tavada kısık ateşte eritip {{5}} pul biberi ekle.",
      "Tereyağlı sosu etin üstüne gezdir; maydanozu serpip sıcak servis et."
+    ]
+   }
+  ]
+ },
+ "e85beaf7-9cdc-48ed-9a8b-4279833701e8": {
+  "hash": "b3788722b5c8ab0e",
+  "equipment": [
+   "Geniş tava",
+   "Keskin bıçak ve kesme tahtası",
+   "Tahta kaşık",
+   "Tabak",
+   "Kuru tava"
+  ],
+  "prep": [
+   "Dana bonfileyi çok ince şeritler halinde kes.",
+   "Domatesleri küp küp doğra.",
+   "Biber salçasını tezgâha çıkar, sumağı yanına koy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Et şeritlerini tabağa al, {{6}} kimyonu serp.",
+     "Tuzu ve karabiberi de ekleyip elinle karıştır; her şerit baharatla kaplansın."
+    ],
+    "cue": "Şeritlerin hepsi baharatla kaplı, kuru yer kalmamış."
+   },
+   {
+    "how": [
+     "Soğanı soy ve ince ince doğra.",
+     "Biberlerin saplarını al, halka halka kes."
+    ]
+   },
+   {
+    "how": [
+     "Tavayı yüksek ateşte çok ısıt, {{1}} yağı ekle.",
+     "Et şeritlerini partiler halinde, sıkışmadan diz ve sayacı başlat.",
+     "Bir parti suyunu çekince tabağa al; sonraki partiyi aynı tavada yap."
+    ],
+    "rescue": "Et tavada haşlanıyorsa parti çok büyüktür; daha az koy."
+   },
+   {
+    "how": [
+     "Soğan ve biberleri aynı tavaya ekle.",
+     "Sayacı başlat ve soğan yumuşayana kadar 6 dakika karıştır."
+    ],
+    "cue": "Soğan şeffaflaşmış, biberler yumuşak ve parlak."
+   },
+   {
+    "how": [
+     "Ateşi kıs, domatesleri ve {{5}} biber salçasını ekle, karıştır.",
+     "Sayacı başlat ve 10 dakika boyunca arada karıştırarak pişir."
+    ],
+    "cue": "Domatesler dağılmış, yağı kenarda görünen koyu kırmızı bir sos.",
+    "rescue": "Sos kuruyorsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Tabaktaki etleri birikmiş suyuyla birlikte tavaya geri dök, karıştır.",
+     "{{7}} sumağı serp ve tadına bakarak tuzunu kontrol et."
+    ]
+   },
+   {
+    "how": [
+     "Lavaşları kuru tavada iki yüzünü de hafifçe ısıt; yumuşak kalsınlar.",
+     "Harcı ortasına koy, kenarlarını içe katla ve sıkıca sar."
     ]
    }
   ]

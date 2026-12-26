@@ -175,5 +175,78 @@
     ]
    }
   ]
+ },
+ "fa25dd62-e0b8-4a04-ad21-934f08120db8": {
+  "hash": "3f86dd6c8ad5fac0",
+  "equipment": [
+   "Çömlek (kapaklı, fırına dayanıklı)",
+   "Geniş tava",
+   "Tahta kaşık",
+   "Keskin bıçak ve kesme tahtası"
+  ],
+  "prep": [
+   "Kuzu etinin fazla yağlarını kesip at.",
+   "Patatesleri soy, kalın ve iri parçalar halinde kes.",
+   "Havuçları soy, kalın halkalar halinde kes.",
+   "Soğanı soy, ince doğra.",
+   "Sivri biberleri yıka, iri parçalara kes.",
+   "Domatesleri yıka, küp küp doğra.",
+   "Sarımsakları soy, bıçağın yassı yüzüyle ez."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Etin üstüne tuzu ve karabiberi serp.",
+     "Kekiği parmaklarının arasında ufalayıp ekle, elinle karıştır.",
+     "Üstünü örtüp bir kenara al."
+    ],
+    "cue": "Her parçanın yüzü baharatla kaplı, kuru yer kalmamış."
+   },
+   {
+    "how": [
+     "Geniş tavayı orta ateşe koy, {{8}} tereyağını ekle ve erit.",
+     "Etleri tavaya çok sık koyma, aralarında boşluk olsun.",
+     "Ara sıra çevirerek her tarafı kavur."
+    ],
+    "cue": "Etin dış yüzü kahverengi, parçalar tavadan rahatça ayrılıyor.",
+    "rescue": "Et suyunu salıp haşlanıyorsa tava kalabalıktır; daha az et koy."
+   },
+   {
+    "how": [
+     "Soğanı ve ezilmiş sarımsağı tavaya ekle, tahta kaşıkla karıştır.",
+     "Soğan yumuşayınca ateşi kıs ve {{6}} salçayı ekleyip bir kez karıştır.",
+     "Fırını şimdi 180 dereceye aç; çömlek girene kadar ısınsın."
+    ],
+    "cue": "Soğan şeffaflaşmış ve yumuşamış, kenarları parlıyor.",
+    "rescue": "Soğan kararmaya başlarsa ateşi kıs ve bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Çömleğin dibine patates ve havuçları diz.",
+     "Üstüne biberleri ve sotelediğin eti yerleştir.",
+     "En üste domates küplerini serp."
+    ]
+   },
+   {
+    "how": [
+     "{{10}} suyu çömleğin kenarından yavaşça dök; üstteki domatesler yerinden oynamasın.",
+     "Kapağını tam oturacak şekilde kapat."
+    ]
+   },
+   {
+    "how": [
+     "Çömleği ısınmış fırının orta rafına koy.",
+     "Kapağını kapalı bırak ve sayacı başlat."
+    ],
+    "rescue": "Pişerken kapağı açıp bakma; buhar kaçar ve et kurur."
+   },
+   {
+    "how": [
+     "Fırından çıkarırken eldiven tak; çömlek çok sıcaktır.",
+     "Kapağı kenarından aç ki buhar yüzüne gelmesin, sosun kıvam aldığına bak."
+    ],
+    "rescue": "Sos hâlâ çok sulu ise kapağı açık bırakıp biraz daha bekle."
+   }
+  ]
  }
 }

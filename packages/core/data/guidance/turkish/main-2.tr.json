@@ -57,5 +57,81 @@
     ]
    }
   ]
+ },
+ "fff5e4a0-e945-4733-99bf-0b9f5defb4fd": {
+  "hash": "5d8ce1b67016d272",
+  "equipment": [
+   "Küçük ekmek kalıbı ya da fırın kalıbı",
+   "Folyo",
+   "Kâse",
+   "Rende",
+   "Keskin bıçak ve kesme tahtası",
+   "Tava",
+   "Fırın eldiveni"
+  ],
+  "prep": [
+   "Soğanı soy, rendenin ince tarafıyla rendele.",
+   "Sarımsakları soy, bıçağın yassı yüzüyle ez.",
+   "Domatesleri dilimle."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Butları uzunlamasına ince dilimlere ayır.",
+     "Dilimlerin kalınlığı eşit olsun ki hepsi aynı anda pişsin."
+    ],
+    "cue": "Dilimler ince, kenarları düz, kemik kalıntısı yok."
+   },
+   {
+    "how": [
+     "Sıkılan suyu dök, posayı bir kâseye al.",
+     "Posanın üstüne {{3}} yoğurdu, {{4}} zeytinyağını, {{5}} paprikayı, {{6}} kimyonu ve sarımsağı ekle.",
+     "Tuzu ve karabiberi de koyup karıştır."
+    ],
+    "cue": "Marine pürüzsüz ve koyu, yoğurt ayrışmamış."
+   },
+   {
+    "how": [
+     "Dilimleri marineye tek tek bulaştır, her dilimin iki yüzü de kaplansın.",
+     "Kâseyi kapatıp buzdolabına koy ve sayacı başlat."
+    ],
+    "cue": "Her dilimin iki yüzü de marineyle kaplı, kuru yer yok."
+   },
+   {
+    "how": [
+     "Fırını şimdi 200 dereceye aç; kalıp girene kadar ısınsın.",
+     "Dilimleri kalıbın içine katman katman diz, kalıbı doldur.",
+     "Folyoyu kalıbın kenarlarına sıkıca sar ve sayacı başlat."
+    ]
+   },
+   {
+    "how": [
+     "Folyoyu dikkatle aç; çıkan buhar sıcaktır, yüzünü uzak tut.",
+     "Kalıbı fırında bırak ve sayacı başlat."
+    ],
+    "cue": "Üst yüzü altın sarısı, kenarları hafif kızarmış."
+   },
+   {
+    "how": [
+     "Fırın eldiveniyle kalıbı çıkar, eti tahtaya ters çevirip boşalt.",
+     "Biraz beklet, sonra keskin bıçakla ince dilimler halinde kes."
+    ],
+    "rescue": "Et sıcakken kesilirse dağılır; biraz daha bekle."
+   },
+   {
+    "how": [
+     "Tavayı ısıt, biraz yağ ekle.",
+     "Dilimleri tek kat diz, iki yüzü de altın rengi alana kadar çevirerek kızart."
+    ],
+    "cue": "Dilimlerin kenarları altın sarısı, yüzü kahverengi.",
+    "rescue": "Dilimler yapışıyorsa zorlama; biraz bekle, kabuk tutunca kendiliğinden ayrılır."
+   },
+   {
+    "how": [
+     "Pideleri kuru tavada iki yüzünü hafifçe ısıt.",
+     "Tavuğu pidenin ortasına koy, domates dilimlerini üstüne diz."
+    ]
+   }
+  ]
  }
 }

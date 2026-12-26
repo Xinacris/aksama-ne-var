@@ -151,6 +151,66 @@
    }
   ]
  },
+ "9634e3af-8dfc-4846-9506-0d5ace22d298": {
+  "hash": "dcfa385cdcf22798",
+  "equipment": [
+   "Izgara ya da geniş, kanallı ızgara tavası",
+   "Kâse (marine için)",
+   "Kağıt havlu",
+   "Keskin bıçak ve kesme tahtası",
+   "Servis tabağı"
+  ],
+  "prep": [
+   "Limonlardan birini ikiye kesip suyunu sık, bir kâseye al.",
+   "Diğer limonu servis için dilimle.",
+   "Sarımsakları soy, bıçağın yassı yüzüyle ez.",
+   "Maydanozu yıka, ince kıy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Kanatların sivri uçlarını bıçakla kes ve at.",
+     "Kanatları kağıt havluyla iyice kurula."
+    ],
+    "cue": "Kanatların derisi kuru, parmağına ıslaklık bulaşmıyor."
+   },
+   {
+    "how": [
+     "Bir kâseye {{1}} zeytinyağını koy.",
+     "Ezilmiş sarımsağı, limonun suyunu, {{4}} paprikayı, {{5}} pul biberi ve {{6}} kimyonu ekle.",
+     "Tuzu ve karabiberi de koyup iyice çırp."
+    ],
+    "rescue": "Yağ ve limon suyu ayrışır; bu normal. Kanatlara sürmeden önce bir kez daha çırp."
+   },
+   {
+    "how": [
+     "Kanatları marineye tek tek batırıp her yerine sür.",
+     "Kâseyi örtüp buzdolabına koy ve sayacı başlat."
+    ],
+    "cue": "Kanatların her yerinde marine var, parlak ve kırmızımsı."
+   },
+   {
+    "how": [
+     "Izgarayı ya da ızgara tavasını orta-yüksek ateşe koy.",
+     "Yüzeyi iyice ısınana kadar bekle; soğuk ızgaraya kanat yapışır."
+    ],
+    "cue": "Yüzeye damlattığın su hemen cızırdıyor."
+   },
+   {
+    "how": [
+     "Kanatları ızgaraya tek kat olacak şekilde diz.",
+     "Sayacı başlat ve 20 dakika boyunca arada bir çevirerek pişir."
+    ],
+    "rescue": "Kanat ızgaraya yapışıyorsa zorlama; biraz bekle, kabuk tutunca kendiliğinden ayrılır."
+   },
+   {
+    "how": [
+     "Kanatları ızgaradan tabağa al.",
+     "Üstüne maydanozu serp, limon dilimlerini yanına koy."
+    ]
+   }
+  ]
+ },
  "a2cd509c-64be-4055-8ef3-4b74f6e4997f": {
   "hash": "eae461fb7088450f",
   "equipment": [
@@ -212,6 +272,66 @@
     "how": [
      "Şişleri pilavın ya da bulgurun üstüne koy.",
      "Sıcak sıcak servis et."
+    ]
+   }
+  ]
+ },
+ "b112eeae-b6b4-48a6-b582-543396f837bc": {
+  "hash": "3c1ace49711898b5",
+  "equipment": [
+   "Kâse (marine için)",
+   "Geniş tava (yaklaşık 28 cm)",
+   "Tahta kaşık",
+   "Keskin bıçak ve kesme tahtası",
+   "Servis tabağı"
+  ],
+  "prep": [
+   "Sarımsakları soy, bıçağın yassı yüzüyle ez.",
+   "Limonu ikiye kesip suyunu sık.",
+   "Domatesi halka halka dilimle."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Butların kemiklerinde et kaldıysa bıçağın ucuyla sıyırıp kemiği çıkar.",
+     "Etleri iri kareler halinde kes; her parça bir lokma kadar olsun."
+    ],
+    "cue": "Parçalar birbirine yakın büyüklükte, bir lokma kadar."
+   },
+   {
+    "how": [
+     "Kâseye {{1}} yoğurdu ve {{2}} zeytinyağını koy, iyice karıştır.",
+     "Ezilmiş sarımsağı, {{4}} paprikayı, {{5}} kimyonu ve {{6}} kekiği ekle.",
+     "Limonun suyunu, tuzu ve karabiberi de ekleyip karıştır."
+    ],
+    "cue": "Marine pürüzsüz ve kremsi, baharatlar eşit dağılmış."
+   },
+   {
+    "how": [
+     "Tavuk parçalarını marineye at, her birinin üstü kaplansın.",
+     "Kaseyi üstünü örtüp buzdolabına koy ve sayacı başlat."
+    ],
+    "cue": "Her parçanın üstü krem gibi bir tabakayla kaplı."
+   },
+   {
+    "how": [
+     "Geniş tavayı orta ateşe koy ve ısınmasını bekle.",
+     "Marineli tavuk parçalarını tavaya tek kat yay; üst üste binmesin."
+    ],
+    "cue": "Parçalar tavaya değer değmez cızırdıyor.",
+    "rescue": "Üst üste binen parçalar kızarmaz, buharda pişer; aralarında boşluk bırak."
+   },
+   {
+    "how": [
+     "Kapağını kapatıp ateşi kıs ve sayacı başlat.",
+     "Arada bir tahta kaşıkla parçaları çevir ki her yüzü kızarsın."
+    ],
+    "rescue": "Parçalar yapışıyorsa zorlama; biraz bekle, kabuk tutunca kendiliğinden ayrılır."
+   },
+   {
+    "how": [
+     "Pirzolaları tabağa al.",
+     "Sumağı pirzolaların üstüne elinle ince bir tabaka halinde serp, domates dilimlerini yanına koy."
     ]
    }
   ]
