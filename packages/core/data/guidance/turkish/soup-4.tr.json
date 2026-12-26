@@ -151,6 +151,133 @@
    }
   ]
  },
+ "34d78ad8-4fcf-4468-a418-80f6f46028e9": {
+  "hash": "793dbae511d3e7b9",
+  "equipment": [
+   "Büyük kâse",
+   "Çırpıcı",
+   "Kesme tahtası ve keskin bıçak",
+   "Tahta kaşık",
+   "Servis kâseleri"
+  ],
+  "prep": [
+   "Salatalığı yıka, küçük küpler halinde doğra.",
+   "Sarımsağı soy.",
+   "Dereotunu yıka ve ince kıy.",
+   "Suyu buzdolabında soğut."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Yoğurdu büyük bir kâseye koy.",
+     "Çırpıcıyla pürüzsüz olana kadar çırp; topak kalmasın."
+    ],
+    "cue": "Yoğurt pürüzsüz, kaşıktan düzgünce akıyor."
+   },
+   {
+    "how": [
+     "Sarımsağı bir tutam tuzla kesme tahtasında ez; bıçağın yassı yüzünü kullan.",
+     "Ezdiğin sarımsağı yoğurda ekle, karıştır."
+    ]
+   },
+   {
+    "how": [
+     "{{3}} soğuk suyu azar azar ekle.",
+     "Her eklemede çırp; kıvam kalın ama dökülebilir olsun."
+    ],
+    "cue": "Kaşıkla döküldüğünde yavaşça akıyor, kalın ama sulu değil.",
+    "rescue": "Çok kalın olursa biraz daha soğuk su ekle."
+   },
+   {
+    "how": [
+     "Salatalığı ve dereotunu yoğurda ekle, karıştır.",
+     "{{5}} kuru naneyi ve tuzu ekle, karıştır, tadına bak."
+    ]
+   },
+   {
+    "how": [
+     "Kâseyi kapatıp buzdolabına koy.",
+     "Sayacı başlat ve çorba iyice soğuyana kadar bekle."
+    ],
+    "cue": "Çorba iyice soğumuş, tatlar birbirine karışmış."
+   },
+   {
+    "how": [
+     "Çorbayı servis kâselerine dök.",
+     "{{6}} zeytinyağını üstüne gezdir, birkaç buz küpü at ve hemen servis et."
+    ]
+   }
+  ]
+ },
+ "386eb462-86f5-4a04-9659-837d83f542d3": {
+  "hash": "137ead4f5a850a8b",
+  "equipment": [
+   "Geniş tencere",
+   "Süzgeç",
+   "Tahta kaşık",
+   "Kepçe",
+   "Kesme tahtası ve keskin bıçak",
+   "Rende"
+  ],
+  "prep": [
+   "Soğanı ve sarımsakları soy.",
+   "Domatesleri yıka, ikiye kes ve iri tarafında rendele; kabukları at.",
+   "Pirinci yıka ve süzgeçte süz.",
+   "Maydanozu yıka ve ince kıy.",
+   "Limonu ikiye kes ve suyunu sık."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Kalamar halkalarını süzgece koy ve musluk altında yıka.",
+     "Soğanı ince doğra; sarımsakları bıçağın yassı yüzüyle ez.",
+     "Süzgeci kenara koy; halkalar süzülsün."
+    ],
+    "cue": "Halkalar temiz, altından su damlıyor."
+   },
+   {
+    "how": [
+     "Geniş tencerede orta ateşte {{1}} zeytinyağını ısıt.",
+     "Soğanı ekle; yumuşayıp camsı olana kadar karıştır.",
+     "Sarımsağı ekle, kokusu çıkana kadar karıştır."
+    ],
+    "cue": "Mutfakta sarımsak kokusu yayılır, soğan yumuşak.",
+    "rescue": "Sarımsak kahverengiye dönerse acılaşır; ateşi hemen kıs."
+   },
+   {
+    "how": [
+     "Rendelenmiş domatesi ekle ve karıştır.",
+     "{{7}} pul biberi de at, bir kez çevir.",
+     "Suyu büyük ölçüde uçup sos koyulaşana kadar orta ateşte karıştırarak pişir."
+    ],
+    "cue": "Sos koyu kırmızı, kaşıktan yavaş yavaş akıyor.",
+    "rescue": "Hâlâ çok sulu ise biraz daha karıştırarak pişir."
+   },
+   {
+    "how": [
+     "{{6}} suyu ekle ve kaynat.",
+     "Kaynayınca pirinci ekle ve karıştır.",
+     "Ateşi kıs, sayacı başlat; ara sıra karıştır."
+    ],
+    "cue": "Pirinç taneleri yumuşar, sıvı biraz koyulaşır.",
+    "rescue": "Pirinç dibe yapışmaya başlarsa karıştır ve ateşi biraz daha kıs."
+   },
+   {
+    "how": [
+     "Kalamar halkalarını tencereye ekle.",
+     "Ateşi kıs, sayacı başlat ve karıştırarak pişir."
+    ],
+    "rescue": "Fazla pişirirsen kalamar lastik gibi sertleşir."
+   },
+   {
+    "how": [
+     "Tuzu ve karabiberi azar azar ekle; her seferinde tadına bak.",
+     "Maydanozu ve limon suyunu ekle, karıştır.",
+     "Sıcak servis et."
+    ]
+   }
+  ]
+ },
  "411b9f61-8040-49a6-9735-d387e206b7c8": {
   "hash": "4ab0259946d318ad",
   "equipment": [
@@ -313,6 +440,72 @@
    }
   ]
  },
+ "804e6fc9-c92c-4c0b-a6b6-43623ef9210d": {
+  "hash": "ac2b5a73e9e4ae77",
+  "equipment": [
+   "Geniş tencere",
+   "Küçük tencere",
+   "Tahta kaşık",
+   "Kepçe",
+   "Kesme tahtası ve keskin bıçak"
+  ],
+  "prep": [
+   "Soğanı, havucu ve patatesi soy.",
+   "Limonu ikiye kes ve suyunu sık; servise ayır.",
+   "Dereotunu yıka ve ince kıy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Somonun derisini ayır: bir ucundan tut, bıçağı derinin ve etin arasından kaydırarak çek.",
+     "Somonu küp küp doğra; parçalar yaklaşık 2 cm olsun.",
+     "Patates ve havucu aynı boyda küp yap, soğanı ince kıy."
+    ],
+    "cue": "Sebze küpleri birbirine yakın boyda, somon küpleri dağılmadan duruyor."
+   },
+   {
+    "how": [
+     "Geniş tencerede {{1}} zeytinyağını orta ateşte ısıt.",
+     "Soğanı ekle; yumuşayana kadar karıştır.",
+     "Havucu ve patatesi ekle, birlikte bir süre çevir."
+    ],
+    "cue": "Soğan yumuşar, kenarları camsı parlar; kahverengi olmaz.",
+    "rescue": "Soğan çabuk kararırsa ateşi kıs ve bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "{{5}} sebze suyunu dök, ateşi yükselterek kaynatmaya başla.",
+     "Kaynayınca ateşi kıs, sayacı başlat.",
+     "Ara sıra karıştır, dibi tutmasın."
+    ],
+    "cue": "Havuca batırdığın çatal kolayca giriyor; sebzeler yumuşak.",
+    "rescue": "Köpürüp taşacak gibi olursa ateşi biraz daha kıs."
+   },
+   {
+    "how": [
+     "Küçük tencerede {{6}} tereyağını erit, {{7}} unu ekle.",
+     "Pürüzsüz bir karışım olana kadar sürekli karıştır.",
+     "Çorbadan bir kepçe sıcak sıvıyı yavaş yavaş ekle, karıştır; sonra hepsini büyük tencereye geri dök."
+    ],
+    "cue": "Karışım yumuşak bir macun gibi, topak yok.",
+    "rescue": "Topaklandıysa biraz daha sıcak çorba ekleyip karıştır."
+   },
+   {
+    "how": [
+     "Somon küplerini ekle, ateşi kısık tut.",
+     "Sayacı başlat; kaynamasına izin verme, nazikçe karıştır."
+    ],
+    "rescue": "Çorba kaynarsa somon dağılır; ateşi daha da kıs."
+   },
+   {
+    "how": [
+     "Limon suyunu ve dereotunu ekle, karıştır.",
+     "Tuzu ve karabiberi azar azar ekle; her seferinde tadına bak.",
+     "Hemen sıcak servis et."
+    ]
+   }
+  ]
+ },
  "90095581-3ce7-4f10-a606-b539529dbf5f": {
   "hash": "98ac6cc5fdec8389",
   "equipment": [
@@ -442,6 +635,71 @@
     "how": [
      "Çorbayı sıcak sıcak kaselere al.",
      "Limon dilimlerini yanına koy; isteyen sıkar."
+    ]
+   }
+  ]
+ },
+ "b7c56ff0-4c22-4c7e-854a-d2c75f51e90f": {
+  "hash": "7d2d29b05b796c64",
+  "equipment": [
+   "Tencere",
+   "Soyacak",
+   "Kesme tahtası ve keskin bıçak",
+   "Tahta kaşık",
+   "Blender"
+  ],
+  "prep": [
+   "Patatesleri ve soğanı soy.",
+   "Dereotunu yıka ve ikiye ayır: yarısı çorbaya, yarısı en sonda ince kıyılacak."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Patatesleri küçük küpler halinde doğra; birlikte yumuşaması için aynı boyda olsunlar.",
+     "Soğanı ince kıy."
+    ]
+   },
+   {
+    "how": [
+     "Tencerede {{2}} tereyağını ve {{3}} zeytinyağını orta ateşte ısıt.",
+     "Soğanı ekle; yumuşayana kadar karıştır."
+    ],
+    "cue": "Tereyağı eridi, soğan şeffaflaşıp yumuşadı.",
+    "rescue": "Soğan kararırsa ateşi kıs."
+   },
+   {
+    "how": [
+     "Patatesleri ekle, sayacı başlat.",
+     "Karıştırarak kavur; yağ patateslerin etrafını sarsın."
+    ],
+    "cue": "Patateslerin kenarları hafif sararmış, yağda parlıyor.",
+    "rescue": "Patatesler tencereye yapışıyorsa ateşi kıs."
+   },
+   {
+    "how": [
+     "{{4}} sebze suyunu dök; kaynayınca ateşi kıs.",
+     "Sayacı başlat; ara sıra karıştır, patatesler dibe yapışmasın."
+    ],
+    "cue": "Patatesler çatalla kolayca ezilir."
+   },
+   {
+    "how": [
+     "Dereotunun yarısını ekle, karıştır.",
+     "Blenderi çorbaya tam daldır, pürüzsüz olana kadar çalıştır; çıkarmadan önce kapat."
+    ],
+    "cue": "Çorba kadifemsi pürüzsüz, kaşıktan yavaşça akıyor."
+   },
+   {
+    "how": [
+     "{{5}} sütü ekle, karıştırarak ısıt; kaynamasın.",
+     "{{8}} karabiberi, tuzu ve {{7}} limon suyunu ekle, karıştır ve tadına bak."
+    ],
+    "rescue": "Kaynarsa süt ayrılır; ateşi kıs."
+   },
+   {
+    "how": [
+     "Kalan dereotunu ince kıy; sadece yapraklarını kullan, saplarını at.",
+     "Çorbanın üstüne serp, sıcak servis et."
     ]
    }
   ]

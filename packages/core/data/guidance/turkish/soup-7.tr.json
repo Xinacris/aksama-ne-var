@@ -1,4 +1,75 @@
 {
+ "43bf5303-4556-4001-a06b-2c808f200fcb": {
+  "hash": "3316ca7eed954cc2",
+  "equipment": [
+   "Geniş tencere",
+   "Kesme tahtası ve oklava",
+   "Tahta kaşık",
+   "Çırpıcı",
+   "Kâse",
+   "Kepçe"
+  ],
+  "prep": [
+   "Sütü ölç.",
+   "Yumurtayı ayrı bir kaseye kır."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Cevizlerin yarısını kesme tahtasında oklavayla ince ufak et.",
+     "Kalan yarısını iri parçalar halinde kır."
+    ],
+    "cue": "Bir yarısı toz gibi ince, öteki yarısı iri parça."
+   },
+   {
+    "how": [
+     "Geniş tencerede orta ateşte {{1}} tereyağını erit.",
+     "{{2}} unu ekle, sayacı başlat.",
+     "Sürekli karıştır; un kokusu çıkana kadar kavur."
+    ],
+    "cue": "Un açık sarıya döner, bisküvi gibi kokar.",
+    "rescue": "Un koyu renk alırsa ateşi kıs; durmadan karıştır."
+   },
+   {
+    "how": [
+     "{{3}} tavuk suyunu azar azar ekle, sürekli çırp.",
+     "Kenarlarını da çırp; topak kalmasın.",
+     "Cevizlerin hepsini ekle ve karıştır."
+    ],
+    "cue": "Çorba pürüzsüz, topak yok.",
+    "rescue": "Topak oluşursa durmadan çırpmaya devam et."
+   },
+   {
+    "how": [
+     "Ateşi kıs ve sayacı başlat.",
+     "Ara sıra karıştır, dibi tutmasın."
+    ],
+    "cue": "Çorba kıvam almış, kaşıktan ince bir akışla iner.",
+    "rescue": "Çok koyu olursa biraz sıcak su ekle."
+   },
+   {
+    "how": [
+     "{{4}} sütü kâseye koy, yumurtayı ekle ve çırp.",
+     "Tencereden bir kepçe sıcak çorba alıp kâseye yavaş yavaş ekle, karıştır.",
+     "Karışımı tencereye geri dök."
+    ],
+    "rescue": "Sıcak çorbayı hızla eklersen yumurta topaklanır; yavaş ekle."
+   },
+   {
+    "how": [
+     "Çorbayı kısık ateşte, kaynatmadan ısıt.",
+     "Az tuz ve {{6}} kuru naneyi ekle, karıştır."
+    ],
+    "rescue": "Kaynarsa yumurta topaklanır; ateşi hemen kıs."
+   },
+   {
+    "how": [
+     "Çorbayı kepçeyle kâselere eşit paylaştır, kâselerin üstünde boşluk bırak.",
+     "Üstüne {{7}} pul biberi serp; sıcak servis et."
+    ]
+   }
+  ]
+ },
  "6c128084-c1a8-433b-a33d-cc80382b9552": {
   "hash": "6030f9367f9b91d2",
   "equipment": [

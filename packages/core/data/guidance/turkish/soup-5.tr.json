@@ -125,6 +125,67 @@
    }
   ]
  },
+ "5cefdd51-7828-4a36-af37-90c396c582a9": {
+  "hash": "b2fa3fc49437b230",
+  "equipment": [
+   "Blender",
+   "Kesme tahtası ve keskin bıçak",
+   "Kâse",
+   "Kepçe"
+  ],
+  "prep": [
+   "Domateslerin kabuğunu soy: kaynar suya at, kabuklar kalkınca soğuk suya al ve elinle sıyır.",
+   "Yeşil biberlerin sapını ve çekirdeklerini çıkar.",
+   "Bayat ekmeğin kabuklarını kes.",
+   "Sarımsağı soy.",
+   "Naneyi yıka ve ince kıy; servise ayır."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Domatesleri ve yeşil biberleri kesme tahtasında kabaca doğra; büyük parçalar yeterli."
+    ]
+   },
+   {
+    "how": [
+     "Ekmek dilimlerini bir kâse suya batır.",
+     "Sayacı başlat ve ekmeğin yumuşamasını bekle.",
+     "Süre bitince elinle iyice sık, suyunu tamamen dök."
+    ],
+    "cue": "Ekmek su gibi yumuşak, dokununca dağılacak gibi.",
+    "rescue": "Fazla suyu sıkmazsan çorba ağır olur; iyice sık."
+   },
+   {
+    "how": [
+     "Domates, biber, sarımsak, sıkılmış ekmek, {{4}} zeytinyağı ve {{5}} sirkeyi blendere koy.",
+     "Bir tutam tuz ekle, pürüzsüz olana kadar blenderla."
+    ],
+    "cue": "Koyu kırmızı, pürüzsüz bir karışım."
+   },
+   {
+    "how": [
+     "{{6}} soğuk suyu ekle, yeniden blenderla.",
+     "Tuzunu kontrol et; gerekirse az tuz ekleyip tadına bak."
+    ],
+    "cue": "Çorba pürüzsüz, kaşıktan rahatça akıyor.",
+    "rescue": "Kalın kalırsa biraz daha soğuk su ekle."
+   },
+   {
+    "how": [
+     "Çorbayı kâseye al.",
+     "Buzdolabına koy ve sayacı başlat; soğusun."
+    ],
+    "cue": "Çorba iyice soğuk, kıvamı yerine oturmuş."
+   },
+   {
+    "how": [
+     "Çorbayı kepçeyle kâselere eşit paylaştır.",
+     "Doğranmış naneyi yüzeye yay; ortada yığmak yerine.",
+     "Soğuk servis et."
+    ]
+   }
+  ]
+ },
  "67124f17-3f4d-4250-b769-72e807637a23": {
   "hash": "f6e211b59e491da1",
   "equipment": [
@@ -306,6 +367,76 @@
     "how": [
      "Tuzu ekle, tadına bak, kuru naneyi serpip karıştır.",
      "Çorbayı kepçeyle tabaklara al; her tabağa limon sıkarak sıcak servis et."
+    ]
+   }
+  ]
+ },
+ "9a4f5c52-0c1d-4275-a09a-50e976a112be": {
+  "hash": "f477c41acec03d86",
+  "equipment": [
+   "Tencere",
+   "Rende",
+   "Küçük tava",
+   "Kesme tahtası ve keskin bıçak",
+   "Tahta kaşık",
+   "Kâse",
+   "Kepçe"
+  ],
+  "prep": [
+   "Domatesleri yıka.",
+   "Soğanı soy ve ince doğra."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Domatesleri rendenin iri tarafında rendele; kabukları elinde kalır, onları at.",
+     "Rendelenmiş domatesi kenara al."
+    ]
+   },
+   {
+    "how": [
+     "Tencerede {{3}} zeytinyağını orta ateşte ısıt.",
+     "Soğanı ekle; yumuşayana kadar karıştır."
+    ],
+    "cue": "Soğan şeffaflaşmış ve yumuşamış.",
+    "rescue": "Kararırsa ateşi kıs."
+   },
+   {
+    "how": [
+     "{{4}} domates salçasını ve {{5}} biber salçasını ekle.",
+     "Sayacı başlat; bir dakika karıştırarak kavur."
+    ],
+    "cue": "Salça kokusu çıkar ve yağda parlak kırmızı olur.",
+    "rescue": "Salça yanarsa acılaşır; ateşi kıs."
+   },
+   {
+    "how": [
+     "Rendelenmiş domatesi ve {{6}} sebze suyunu ekle, kaynat.",
+     "Kaynayınca {{1}} bulguru serp, sayacı başlat ve karıştırarak pişir."
+    ],
+    "cue": "Bulgur taneleri yumuşamış, çorba kıvam tutmaya başlamış.",
+    "rescue": "Dibi tutarsa karıştır ve ateşi kıs."
+   },
+   {
+    "how": [
+     "Tuzu ve {{9}} pul biberi ekle, karıştır.",
+     "Bulgur kıvam alınca ocağı kapat."
+    ],
+    "cue": "Çorba kaşıkta biraz ağır akıyor, bulgurlar dolgun."
+   },
+   {
+    "how": [
+     "Küçük tavada {{7}} tereyağını erit.",
+     "{{8}} kuru naneyi ekle, sayacı başlat; cızırdayıp kokusu çıkana kadar bekle."
+    ],
+    "cue": "Nane tereyağında cızırdar ve kokusu mutfağa yayılır.",
+    "rescue": "Nane yanarsa acı olur; ateşi kıs."
+   },
+   {
+    "how": [
+     "Çorbayı kepçeyle kâselere eşit paylaştır.",
+     "Naneli tereyağını kaşıkla çorbanın ortasına gezdir; kenarlara yayılsın.",
+     "Sıcak servis et."
     ]
    }
   ]

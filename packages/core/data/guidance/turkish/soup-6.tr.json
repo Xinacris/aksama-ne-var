@@ -536,6 +536,75 @@
    }
   ]
  },
+ "b33db53d-bd27-4f90-bb5d-9001fa641c4c": {
+  "hash": "fc42ef79ad59d065",
+  "equipment": [
+   "Tencere",
+   "Küçük tava",
+   "Soyacak",
+   "Kesme tahtası ve keskin bıçak",
+   "Blender",
+   "Tahta kaşık",
+   "Kağıt havlu"
+  ],
+  "prep": [
+   "Patatesleri soy.",
+   "Ekmeğin kabuğunu kes ve küp küp doğra."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Pırasaların beyaz kısımlarını ayır; kumu kalmasın diye suda iyice yıka.",
+     "Beyaz kısımları halka halka kes."
+    ],
+    "cue": "Halkalar temiz ve beyaz."
+   },
+   {
+    "how": [
+     "Soyulmuş patatesleri küp küp doğra; yaklaşık 2 cm'lik küpler olsun.",
+     "Küpleri kenara koy."
+    ]
+   },
+   {
+    "how": [
+     "Tencerede {{2}} tereyağını ve {{3}} zeytinyağını orta ateşte erit.",
+     "Pırasaları ekle, sayacı başlat; kısık ateşte kahverengi olmadan yumuşasınlar."
+    ],
+    "cue": "Pırasalar yumuşamış, rengi açık yeşil.",
+    "rescue": "Kahverengileşmeye başlarsa ateşi kıs ve bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Patatesleri ekleyip karıştır.",
+     "{{4}} sebze suyunu dök; kaynayınca sayacı başlat ve kısık ateşte pişir."
+    ],
+    "cue": "Patatesler çatalla kolayca ezilir.",
+    "rescue": "Köpük çıkarsa tahta kaşıkla al."
+   },
+   {
+    "how": [
+     "Blenderi çorbaya daldır, pürüzsüz olana kadar çalıştır; çıkarmadan önce kapat.",
+     "{{5}} kremayı ekle, karıştır; tuz ve {{7}} karabiberi at."
+    ],
+    "cue": "Çorba pürüzsüz ve krem renkli."
+   },
+   {
+    "how": [
+     "Küçük tavada az zeytinyağını orta ateşte ısıt.",
+     "Ekmek küplerini ekle, sayacı başlat ve sık sık çevir.",
+     "Altın sarısı olunca kağıt havluya al."
+    ],
+    "cue": "Küpler altın sarısı ve kenarları çıtır.",
+    "rescue": "Çabuk kararırsa ateşi kıs."
+   },
+   {
+    "how": [
+     "Çorbayı sıcak kâselere al.",
+     "Kızarmış ekmek küplerini üstüne serp ve hemen servis et."
+    ]
+   }
+  ]
+ },
  "d6d0e6f7-a346-4f0c-9b93-138aae1b1f83": {
   "hash": "0268c9034cdc725f",
   "equipment": [

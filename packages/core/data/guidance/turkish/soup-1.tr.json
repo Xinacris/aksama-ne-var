@@ -1,4 +1,73 @@
 {
+ "09dc91f7-c838-4469-8099-2626d6cda076": {
+  "hash": "325f0a81e56002dd",
+  "equipment": [
+   "Geniş tencere",
+   "Cımbız",
+   "Kesme tahtası ve keskin bıçak",
+   "Tahta kaşık",
+   "Kepçe",
+   "Çırpıcı"
+  ],
+  "prep": [
+   "Soğanı ve havucu soy.",
+   "Pirinci soğuk suyla yıka, suyunu iyice süz.",
+   "Limonu ikiye kes ve suyunu sık.",
+   "Dereotunu yıka ve ince kıy.",
+   "Yumurtaları küçük bir kaseye kır."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Levrek filetolarının kalan kılçıklarını cımbızla tek tek çek.",
+     "Levrekleri iri parçalara kes.",
+     "Havucu küp küp doğra, aynı boyda olsun."
+    ],
+    "cue": "Filetonun üstünde parmağını gezdirdiğinde kılçık hissedilmiyor."
+   },
+   {
+    "how": [
+     "Geniş tencerede {{1}} zeytinyağını orta ateşte ısıt.",
+     "Soğanı ve havucu ekle; yumuşayana kadar karıştır."
+    ],
+    "cue": "Soğan şeffaflaşır, havucun kenarı yumuşar.",
+    "rescue": "Soğan kararırsa ateşi kıs."
+   },
+   {
+    "how": [
+     "{{5}} suyu ekle ve kaynat.",
+     "Kaynayınca pirinci ekle, karıştır.",
+     "Ateşi kıs, sayacı başlat; ara sıra karıştır."
+    ],
+    "cue": "Pirinç yumuşar, çorba hafif kıvamlanır.",
+    "rescue": "Dibi tutarsa karıştır ve ateşi kıs."
+   },
+   {
+    "how": [
+     "Levrek parçalarını çorbaya tek tek ekle.",
+     "Ateşi kısık tut, sayacı başlat.",
+     "Kaynamasına izin verme; levrek parçaları dağılmasın."
+    ],
+    "rescue": "Çorba kaynarsa levrek parçalanır; ateşi daha da kıs."
+   },
+   {
+    "how": [
+     "Yumurtaları limon suyuyla köpürene kadar çırp.",
+     "Çorbadan bir kepçe sıcak sıvıyı yavaş yavaş yumurtaya ekleyip çırp.",
+     "Karışımı tencereye geri dök ve hemen karıştır."
+    ],
+    "cue": "Karışım açık sarı ve köpüklü.",
+    "rescue": "Sıcak sıvıyı hızla eklersen yumurta pişip topaklanır; yavaş ekle."
+   },
+   {
+    "how": [
+     "Ocağı kapat, çorbayı kaynatmadan karıştır.",
+     "Tuzu ve karabiberi çok az at, karıştır.",
+     "Dereotunu serp ve hemen servis et."
+    ]
+   }
+  ]
+ },
  "1357891c-8f2c-4ca5-bd6f-744a0f8b359c": {
   "hash": "2dcb8adbed3de827",
   "equipment": [
