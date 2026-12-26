@@ -1,4 +1,87 @@
 {
+ "128d1113-96f7-4341-b7f2-54277cdfa543": {
+  "hash": "4c0bf4dab1d95aa6",
+  "equipment": [
+   "A medium pot (for blanching)",
+   "A large pot (for the soup)",
+   "A sieve",
+   "A blender (stick or normal)",
+   "A small frying pan",
+   "A whisk",
+   "A wooden spoon",
+   "Gloves",
+   "A ladle",
+   "Bowls"
+  ],
+  "prep": [
+   "Rinse the Baldo rice in cold water and put it in the sieve.",
+   "Peel the onion and chop it finely.",
+   "Split the butter in two: half for the onion, half for the mint butter at the end.",
+   "Take the yoghurt out of the fridge early so it is at room temperature.",
+   "Measure the dried mint and the chilli flakes and put them by the stove."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Put the gloves on and wash the leaves one by one under cold running water.",
+     "Pull the stalks off from the bottom of each leaf.",
+     "Chop the leaves roughly on the board."
+    ],
+    "cue": "No stalks left, and the leaves are clean and roughly chopped.",
+    "rescue": "Without gloves, don't hold the leaves bare-handed for long; they can make your hands itch."
+   },
+   {
+    "how": [
+     "Bring {{1}} of water to the boil in the medium pot.",
+     "Once it boils, drop in the nettles, start the timer and push them under with the wooden spoon.",
+     "Tip into the sieve, rinse under cold water and drain well."
+    ],
+    "cue": "The leaves have turned bright dark green and gone soft.",
+    "rescue": "The hot water can scald you; keep your hand away from the steam when you drain them."
+   },
+   {
+    "how": [
+     "Put the large pot on medium heat, add half of the butter and melt it.",
+     "Add the onion and stir with the wooden spoon.",
+     "Start the timer and stir now and then so the onion doesn't colour."
+    ],
+    "cue": "The onion is soft and glassy, still pale.",
+    "rescue": "If the onion darkens, turn the heat down and add a spoonful of water."
+   },
+   {
+    "how": [
+     "Put {{5}} of vegetable stock and the drained nettles into the blender and blend until smooth.",
+     "Pour the green mixture into the pot and add {{2}} of rice.",
+     "Turn the heat down to low, start the timer and stir now and then."
+    ],
+    "cue": "The rice is soft and the soup is green and thick.",
+    "rescue": "If the soup gets too thick, stir in a little hot water."
+   },
+   {
+    "how": [
+     "Whisk {{6}} of yoghurt with the egg in a bowl until smooth.",
+     "Stir in a ladleful of the hot soup, then slowly pour the mixture back into the pot.",
+     "Keep the heat low and don't let the soup boil again."
+    ],
+    "rescue": "If it boils, the egg sauce curdles: take the pan off the heat and stir constantly."
+   },
+   {
+    "how": [
+     "Melt the rest of the butter in a small pan over low heat.",
+     "Add {{8}} of dried mint and {{9}} of chilli flakes, start the timer and stir all the time.",
+     "When the timer goes, take the pan off the heat."
+    ],
+    "cue": "The butter has turned reddish and smells of mint.",
+    "rescue": "If the chilli burns, the butter turns bitter: take the pan off the heat straight away."
+   },
+   {
+    "how": [
+     "Turn off the heat under the large pot, then add salt and black pepper little by little and taste.",
+     "Ladle the soup into bowls and drizzle the mint butter over the top."
+    ]
+   }
+  ]
+ },
  "b2b9e681-d9a8-4b16-a9c9-f4b63f9b0758": {
   "hash": "041a5c0fc43a26b3",
   "equipment": [
@@ -54,6 +137,146 @@
     "how": [
      "Ladle the soup into bowls while it is hot.",
      "Put the lemon slices beside the bowls; people squeeze them in."
+    ]
+   }
+  ]
+ },
+ "c67e2903-45c6-483b-b602-36807c9e0479": {
+  "hash": "362cee68f793e244",
+  "equipment": [
+   "A medium pot with a lid",
+   "A blender (stick or normal)",
+   "A peeler",
+   "A chopping board",
+   "A sharp knife",
+   "A wooden spoon",
+   "A ladle",
+   "Bowls",
+   "A lemon squeezer"
+  ],
+  "prep": [
+   "Peel the carrot, potato and onion.",
+   "Cut the lemon in half, squeeze out the juice and set it aside."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Cut the carrot and potato into cubes of about 1 cm.",
+     "Chop the onion finely in small pieces so it blends in easily."
+    ],
+    "cue": "The carrot cubes are about the same size and the onion pieces are fine.",
+    "rescue": "If the carrot pieces are big, they take longer to soften; cut them smaller."
+   },
+   {
+    "how": [
+     "Put the pot on medium heat and add {{3}} of olive oil to warm.",
+     "Add the onion and stir with the wooden spoon.",
+     "Start the timer and stir until the onion is soft and its colour stays pale."
+    ],
+    "cue": "The onion is soft and glassy; it doesn't turn brown.",
+    "rescue": "If the onion starts to darken, turn the heat down and add a spoonful of water."
+   },
+   {
+    "how": [
+     "Add the carrot and potato to the pot.",
+     "Add {{4}} of butter and {{5}} of ground cumin, and stir.",
+     "Start the timer and stir the vegetables now and then so they don't stick."
+    ],
+    "cue": "The vegetables are coated in oil and smell of cumin.",
+    "rescue": "If the bottom starts to catch, add a spoonful of water."
+   },
+   {
+    "how": [
+     "Pour in {{6}} of vegetable stock.",
+     "Once it boils, turn the heat down and start the timer.",
+     "Stir now and then and let the carrots soften completely."
+    ],
+    "cue": "A fork goes into the carrot easily and the pieces break apart.",
+    "rescue": "Skim off any foam with the ladle."
+   },
+   {
+    "how": [
+     "Turn off the heat, put the blender into the soup and blend until smooth.",
+     "Add {{7}} of cream and stir.",
+     "Add salt and black pepper little by little and taste."
+    ],
+    "cue": "The cream has mixed in and the soup is smooth and pours evenly.",
+    "rescue": "If the soup is too thick, stir in some hot water."
+   },
+   {
+    "how": [
+     "Stir in the lemon juice you squeezed and mix once.",
+     "Ladle into bowls and serve straight away."
+    ]
+   }
+  ]
+ },
+ "cf1e0b97-f2b7-43ae-bca6-2d985e7cc0f4": {
+  "hash": "8f98c2f0e76e347c",
+  "equipment": [
+   "A medium pot with a lid",
+   "A blender (stick or normal)",
+   "A chopping board",
+   "A sharp knife",
+   "A peeler",
+   "A wooden spoon",
+   "A ladle",
+   "Bowls"
+  ],
+  "prep": [
+   "Peel the onion and chop it finely.",
+   "Wash the dill, dry it and chop it finely.",
+   "Cut the lemon in half, squeeze out the juice and set it aside.",
+   "Put the yoghurt in a bowl and leave it there until serving."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Peel the beetroot, carrot and potato.",
+     "Cut each one into cubes of about 1 cm."
+    ],
+    "cue": "The cubes are about the same size; the beetroot is dark purple and the carrot is vivid."
+   },
+   {
+    "how": [
+     "Put the pot on medium heat and add {{4}} of olive oil to warm.",
+     "Add the onion and stir with the wooden spoon.",
+     "Start the timer and stir until the onion is soft and see-through."
+    ],
+    "cue": "The onion is soft, shiny and see-through; it isn't brown.",
+    "rescue": "If the onion starts to darken, turn the heat down and add a spoonful of water."
+   },
+   {
+    "how": [
+     "Add the chopped beetroot, carrot and potato to the pot and stir once.",
+     "Stir now and then so the vegetables get coated in oil.",
+     "Start the timer."
+    ],
+    "cue": "The vegetables are coated in oil and the beetroot has deepened and turned glossy.",
+    "rescue": "If the bottom catches, add a spoonful of water and scrape it with the spoon."
+   },
+   {
+    "how": [
+     "Pour in {{5}} of vegetable stock.",
+     "Bring to the boil, then turn the heat down to low, put the lid on and start the timer.",
+     "Check now and then until the vegetables are soft."
+    ],
+    "cue": "The potato and carrot squash easily with a fork.",
+    "rescue": "If it boils over, leave the lid slightly open and turn the heat down."
+   },
+   {
+    "how": [
+     "Turn off the heat, put the blender into the soup and blend until smooth.",
+     "If it's too thick, stir in some hot water.",
+     "Add salt and black pepper little by little, then stir in the lemon juice."
+    ],
+    "cue": "The soup is smooth and pours from the ladle evenly."
+   },
+   {
+    "how": [
+     "Ladle the soup into bowls.",
+     "Spoon the yoghurt on top of each bowl.",
+     "Scatter the chopped dill over the yoghurt."
     ]
    }
   ]

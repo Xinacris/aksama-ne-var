@@ -1,0 +1,70 @@
+{
+ "2d6de24e-cc41-42bb-9ce1-5232183d4deb": {
+  "hash": "b06ba2af7e189923",
+  "equipment": [
+   "Geniş tencere (kapaklı)",
+   "Süzgeç",
+   "Kesme tahtası",
+   "Keskin bıçak",
+   "Tahta kaşık",
+   "Kepçe",
+   "Kaseler"
+  ],
+  "prep": [
+   "Baldo pirinci soğuk suda yıka ve süzgece al.",
+   "Soğanı soy, ince doğra.",
+   "Dereotunu yıka, kurula ve ince kıy.",
+   "Limonu dilimle, servise ayır."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Hamsiyi bir elinle tut, başını parmaklarınla koparıp iç organlarını dışarı çek.",
+     "Temizlediğin hamsileri soğuk suyun altında yıka.",
+     "Süzgece al ve süzülmesi için kenara koy."
+    ],
+    "cue": "Karınlarında iç organ kalmamış; alttan akan su berrak."
+   },
+   {
+    "how": [
+     "Geniş tencereyi orta ateşe koy, {{3}} zeytinyağını ekle ve ısınsın.",
+     "Soğanı ekle, tahta kaşıkla karıştır.",
+     "Sayacı başlat; soğan şeffaflaşana kadar ara ara karıştır, koyulaşmasın."
+    ],
+    "cue": "Soğan yumuşar, kenarları camsı parlar; rengi koyulaşmaz.",
+    "rescue": "Soğan koyulaşmaya başlarsa ateşi kıs ve bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Yıkayıp süzdüğün pirinci tencereye at.",
+     "Tahta kaşıkla sürekli karıştır ki taneler yağa bulansın.",
+     "Sayacı başlat."
+    ],
+    "cue": "Pirinç taneleri yağla parlıyor, kenarları saydamlaşmaya başlamış."
+   },
+   {
+    "how": [
+     "{{4}} suyu tencereye dök.",
+     "Tuzu ekle, {{6}} pul biberi serp ve karıştır.",
+     "Kaynayınca ateşi kıs, sayacı başlat."
+    ],
+    "cue": "Su kısık ateşte yavaşça kabarıyor; pul biberin kokusu yükseliyor.",
+    "rescue": "Su çok hızlı kaynıyorsa ateşi biraz daha kıs."
+   },
+   {
+    "how": [
+     "Hamsileri tek tek, yavaşça tencereye yerleştir; üst üste yığma.",
+     "Karıştırmaya çalışma, hamsi dağılır; sayacı başlat ve kısık ateşte bekle."
+    ],
+    "rescue": "Çorba taşacak gibi olursa ateşi biraz daha kıs."
+   },
+   {
+    "how": [
+     "Ocağı kapat, karabiberi serp ve ince kıyılmış dereotunu ekle.",
+     "Bir kez nazikçe karıştır.",
+     "Çorbayı kepçeyle kaselere al; limon dilimlerini kenara koy."
+    ]
+   }
+  ]
+ }
+}
