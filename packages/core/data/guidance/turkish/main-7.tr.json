@@ -1,4 +1,69 @@
 {
+ "046a08c0-91c6-41e9-a09f-29c1736f8c7f": {
+  "hash": "5ef5bb916cc465b5",
+  "equipment": [
+   "Büyük kapaklı tencere (yaklaşık 3 litre)",
+   "Geniş tava (yaklaşık 28 cm)",
+   "Süzgeç",
+   "Tahta kaşık",
+   "Kesme tahtası ve bıçak"
+  ],
+  "prep": [
+   "Soğanı soy, küp doğra.",
+   "Pastırmayı ince dilimle."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Islattığın fasulyeleri süzgeçte süz, tencereye al ve üzerini geçecek kadar su ekle.",
+     "Ocağı yüksek ateşe koy; kaynayınca sayacı başlat.",
+     "Sayaç bitince fasulyeleri lavaboda süzgece dök, musluk altında bir kez çalkala ve tencereye geri koy."
+    ],
+    "cue": "Fasulyelerin kabukları kabarmış ve dökülen su bulanık.",
+    "rescue": "Su tencereden taşıyorsa ocağı biraz kıs."
+   },
+   {
+    "how": [
+     "Üzerine {{6}} taze su ekle.",
+     "Kapağı yarı açık bırak, kısık ateşte sayacı başlat ve ara sıra karıştır."
+    ],
+    "cue": "Fasulyeler yumuşamış; kaşıkla bastırınca kolayca ezilir.",
+    "rescue": "Üstleri suyun üzerine çıktıysa biraz sıcak su ekle."
+   },
+   {
+    "how": [
+     "Ayrı tavayı orta ateşe koy, {{3}} tereyağını ekle ve erimesini bekle.",
+     "Soğanı tavaya at, sayacı başlat ve karıştır."
+    ],
+    "cue": "Soğan yumuşadı ve tereyağıyla birlikte parlıyor."
+   },
+   {
+    "how": [
+     "Pastırma dilimlerini tavaya ekle.",
+     "Karıştırarak kavur; sayacı başlat ve yağını çıkarmasını bekle."
+    ],
+    "cue": "Pastırmanın kenarları kızarmış, tavada yağ birikmiş.",
+    "rescue": "Pastırma yapışıyorsa ateşi biraz kıs."
+   },
+   {
+    "how": [
+     "{{4}} domates salçasını ve {{5}} biber salçasını ekle.",
+     "Hemen karıştırarak sayacı başlat; salça dibe yapışmasın."
+    ],
+    "cue": "Salça yağla iyice karışmış, rengi koyulaşmış ve kokusu çıkmış.",
+    "rescue": "Salça tavada kararmaya başlarsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Salçalı pastırma karışımını fasulyelerin üzerine dök ve karıştır.",
+     "Kapağı yarı açık tutarak sayacı başlat ve pişmeye devam et.",
+     "Sayaç bitince tadına bak; pastırma tuzlu olduğu için tuzu azar azar ekle ve sıcak servis et."
+    ],
+    "cue": "Fasulyeler koyu bir sosa bulanmış; sos kaşıktan yavaşça akıyor.",
+    "rescue": "Sos çok sulu kalırsa kapağı tamamen aç ve ateşi biraz artır."
+   }
+  ]
+ },
  "09241381-be98-40c0-8a1d-589607332d38": {
   "hash": "1f8aa133993fb3df",
   "equipment": [
@@ -176,6 +241,67 @@
     "how": [
      "Köfteleri sıcakken tabağa al; yanına domates dilimlerini ve biberleri koy.",
      "Yoğurdu küçük kaseye koy ve sofraya birlikte getir."
+    ]
+   }
+  ]
+ },
+ "3177c0b0-4cb4-42c5-95dd-ef586f734cfb": {
+  "hash": "619daa87df521a9b",
+  "equipment": [
+   "Geniş tava (yaklaşık 28 cm)",
+   "Tahta kaşık",
+   "Kağıt havlu",
+   "Kesme tahtası ve keskin bıçak",
+   "Servis tabağı"
+  ],
+  "prep": [
+   "Soğanı soy, ince yarım ay şeklinde doğra.",
+   "Maydanozu yıka, ince kıy.",
+   "Limonu dilim dilim kes, servise ayır.",
+   "Tereyağını buzdolabından çıkar, kenarda beklet."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Ciğerleri kağıt havluyla kurula; ıslak ciğer tavada sıçrar, kızarmaz.",
+     "Zarını ucundan tutup çek, sonra 2 cm'lik küpler halinde doğra."
+    ],
+    "cue": "Küpler aynı boyda, yüzeyinde zar kalmamış."
+   },
+   {
+    "how": [
+     "Ciğer küplerini tuz ve karabiberle tatlandır.",
+     "Elinle ya da kaşıkla çevirip her küpe biraz tuz ve karabiber değsin."
+    ]
+   },
+   {
+    "how": [
+     "Geniş tavayı kısık ateşe koy, {{3}} yağı ekle.",
+     "Soğanı tavaya at; tahta kaşıkla ara sıra karıştır, sayacı başlat."
+    ],
+    "cue": "Soğan yumuşadı, kenarları cam gibi parlıyor; kahverengi olmadı.",
+    "rescue": "Soğan hızla kararıyorsa ateşi biraz daha kıs ve bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Ateşi orta-yükseğe al.",
+     "Ciğer küplerini ve {{2}} tereyağını ekle.",
+     "Sık sık karıştırarak kavur; sayacı başlat."
+    ],
+    "cue": "Küplerin dış yüzü kahverengi, tereyağı eriyip ciğere karışmış."
+   },
+   {
+    "how": [
+     "Üzerine {{4}} pul biberi serp, karıştır.",
+     "Sayacı başlat; ara sıra karıştır.",
+     "Bir küpü ikiye kesip içine bak; hâlâ pembeyse biraz daha kavur."
+    ]
+   },
+   {
+    "how": [
+     "Tavayı ocaktan al.",
+     "Maydanozu ciğerin üstüne serp.",
+     "Limon dilimleriyle birlikte sıcak sıcak servis et."
     ]
    }
   ]

@@ -39,7 +39,7 @@ const LANGS = ["tr", "en"] as const;
 type Staged = { tr: GuidanceText; en: GuidanceText; issue?: string };
 
 /** failed: why, one list per try. rewriting: already in an R batch. skipped: failed twice, stays without guidance. */
-type State = { settled: string[]; failed: Record<string, string[][]>; rewriting: string[]; skipped: string[]; overruled?: Record<string, string> };
+type State = { settled: string[]; failed: Record<string, string[][]>; rewriting: string[]; skipped: string[]; repaired?: Record<string, string>; overruled?: Record<string, string> };
 const state = () => json<State>(STATE, { settled: [], failed: {}, rewriting: [], skipped: [] });
 
 const recipes = new Map<string, CatalogRecipe>();
@@ -255,6 +255,25 @@ if (cmd === "plan") {
 } else if (cmd === "settle") {
   settle(args[0], args.slice(1));
   writeIndex();
+} else if (cmd === "put") {
+  // Text repaired by hand after its batch was settled, or held back by an issue that has since been fixed in the recipe.
+  const [batch, ...slugs] = args;
+  const { ok, bad } = check(batch);
+  const st = state();
+  const issues = json<Record<string, string>>(ISSUES, {});
+  for (const slug of slugs) {
+    if (!ok.has(slug)) throw new Error(`${slug}: ${bad.get(slug)?.join(" | ") ?? "not in this batch"}`);
+    put(recipes.get(slug)!, ok.get(slug)!);
+    const why = issues[slug] ?? st.failed[slug]?.at(-1)?.join(" | ");
+    if (why) st.repaired = { ...st.repaired, [slug]: why };
+    delete st.failed[slug];
+    delete issues[slug];
+    st.skipped = st.skipped.filter((x) => x !== slug);
+  }
+  save(STATE, st);
+  save(ISSUES, issues);
+  writeIndex();
+  console.log(`${slugs.length} put in from ${batch}`);
 } else if (cmd === "rewrite") {
   const st = state();
   const again = Object.keys(st.failed).filter((s) => st.failed[s].length === 1 && !st.rewriting.includes(s));

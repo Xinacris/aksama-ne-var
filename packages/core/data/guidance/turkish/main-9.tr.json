@@ -54,6 +54,78 @@
    }
   ]
  },
+ "1d093eea-c4d2-4555-89a9-4c99b6349e8f": {
+  "hash": "a480f75931415e05",
+  "equipment": [
+   "Geniş tencere (yaklaşık 28 cm), kapaklı",
+   "Tahta kaşık",
+   "Süzgeç",
+   "Kesme tahtası ve keskin bıçak",
+   "Sarımsak ezici ya da bıçağın yassı yüzü",
+   "Küçük kâse"
+  ],
+  "prep": [
+   "Soğanı soy.",
+   "Sarımsak dişlerini soy ve ez."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Karalahananın kalın damarlarını bıçakla ayır.",
+     "Yaprakları ince şeritler halinde kes.",
+     "Bol suda iyice yıkayıp süzgeçte süz."
+    ],
+    "rescue": "Yapraklar arasında kum olabilir; suyu değiştirip bir kez daha yıka."
+   },
+   {
+    "how": [
+     "Soğanı ince doğra ve bir kenara al."
+    ]
+   },
+   {
+    "how": [
+     "Geniş tencereye {{2}} tereyağını ve {{3}} zeytinyağını koy, orta ateşte ısıt.",
+     "Soğanı ekle; sayacı başlat ve tahta kaşıkla karıştır."
+    ],
+    "cue": "Soğan yumuşamış, parlak ve kenarları hafif saydam."
+   },
+   {
+    "how": [
+     "Karalahanayı tencereye koy, tuzu serp.",
+     "Orta ateşte karıştırarak sayacı başlat; yaprakların solmasını izle."
+    ],
+    "cue": "Yapraklar koyu yeşil ve solmuş, hacmi küçülmüş."
+   },
+   {
+    "how": [
+     "Kapağı kapat ve ocağı kısık ateşe al.",
+     "Sayacı başlat; arada bir karıştırıp dibinin tutmasını engelle."
+    ],
+    "cue": "Yapraklar iyice yumuşamış, kolayca ezilir; tencerede su toplanmış.",
+    "rescue": "Dibi tutmaya başlarsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Kapağı aç, ezilmiş sarımsağı ve {{5}} pul biberi ekle.",
+     "Sayacı başlat ve karıştırarak kavur."
+    ],
+    "cue": "Sarımsağın kokusu tencereye yayılmış; pul biber yapraklara dağılmış."
+   },
+   {
+    "how": [
+     "Kapağı açık bırak ve karıştırmaya devam et.",
+     "Suyu tamamen buharlaşana kadar kavur; dibi tutmasın diye ara ara karıştır."
+    ],
+    "cue": "Tencerenin dibinde su kalmamış, yapraklar kuru ve parlak görünüyor."
+   },
+   {
+    "how": [
+     "Yoğurdu kaşıkla bir kâseye al ve pürüzsüz olana kadar karıştır.",
+     "Kavurmayı tabağa al; yoğurt ayrı kâsede yanında dursun."
+    ]
+   }
+  ]
+ },
  "1d4ec993-7d67-402b-8096-8840a413a62b": {
   "hash": "cf856cae9149e13a",
   "equipment": [
@@ -676,6 +748,71 @@
      "Maydanozu elinle kabaca ufalayıp üstüne serp.",
      "Tepsi çok sıcaktır; tutarken fırın eldiveni tak."
     ]
+   }
+  ]
+ },
+ "f0a17287-8dfa-42c4-86a6-f9c634ba8697": {
+  "hash": "2431a96a4867509e",
+  "equipment": [
+   "Büyük kapaklı tencere (yaklaşık 3 litre)",
+   "Geniş tava (yaklaşık 28 cm)",
+   "Süzgeç",
+   "Tahta kaşık",
+   "Kesme tahtası ve bıçak"
+  ],
+  "prep": [
+   "Soğanı soy, küp doğra.",
+   "Sucuğu ince dilimle."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Islattığın fasulyeleri süzgeçte süz, tencereye al ve üzerini geçecek kadar su ekle.",
+     "Ocağı yüksek ateşe koy; kaynayınca sayacı başlat.",
+     "Sayaç bitince fasulyeleri lavaboda süzgece dök, musluk altında bir kez çalkala ve tencereye geri koy."
+    ],
+    "cue": "Fasulyelerin kabukları kabarmış ve dökülen su bulanık.",
+    "rescue": "Su tencereden taşıyorsa ocağı biraz kıs."
+   },
+   {
+    "how": [
+     "Üzerine {{6}} taze su ekle.",
+     "Kapağı yarı açık bırak, kısık ateşte sayacı başlat ve ara sıra karıştır."
+    ],
+    "cue": "Fasulyeler yumuşamış; kaşıkla bastırınca kolayca ezilir.",
+    "rescue": "Üstleri suyun üzerine çıktıysa biraz sıcak su ekle."
+   },
+   {
+    "how": [
+     "Ayrı tavayı orta ateşe koy, {{3}} yağı ekle ve ısınmasını bekle.",
+     "Soğanı tavaya at, sayacı başlat ve tahta kaşıkla karıştır."
+    ],
+    "cue": "Soğan yumuşadı ve cam gibi parlıyor."
+   },
+   {
+    "how": [
+     "Sucuk dilimlerini tavaya ekle.",
+     "Karıştırarak kavur; sayacı başlat ve yağını salmasını bekle."
+    ],
+    "cue": "Sucuğun kenarları kızarmış, tavada kırmızı yağ birikmiş.",
+    "rescue": "Sucuk yapışıyorsa ateşi biraz kıs."
+   },
+   {
+    "how": [
+     "{{4}} domates salçasını ve {{5}} biber salçasını ekle.",
+     "Hemen karıştırarak sayacı başlat; salça dibe yapışmasın."
+    ],
+    "cue": "Salça yağla iyice karışmış, rengi koyulaşmış ve kokusu çıkmış.",
+    "rescue": "Salça tavada kararmaya başlarsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Salçalı sucuk karışımını fasulyelerin üzerine dök ve karıştır.",
+     "Kapağı yarı açık tutarak sayacı başlat ve pişmeye devam et.",
+     "Sayaç bitince tadına bak; sucuk tuzlu olduğu için tuzu azar azar ekle ve sıcak servis et."
+    ],
+    "cue": "Fasulyeler koyu bir sosa bulanmış; kaşıktan yavaşça akıyor.",
+    "rescue": "Sos çok sulu kalırsa kapağı tamamen aç ve ateşi biraz artır."
    }
   ]
  },
