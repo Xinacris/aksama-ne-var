@@ -5,7 +5,8 @@
   "B002",
   "B001",
   "B003",
-  "B004"
+  "B004",
+  "B006"
  ],
  "failed": {
   "dana-rosto": [
@@ -79,6 +80,26 @@
    [
     "TR step 1: \"ezilmiş sarımsağın yarısını\": the first bullet uses crushed garlic, but no line asks for the garlic to be crushed. The only crushing instruction comes in step 3 (\"kalan sarımsağı\"). Add to PREP: crush the garlic and keep half for the croutons and half for the dressing.",
     "EN step 1: \"half the crushed garlic\": same problem. The garlic is used crushed in the first bullet before any line crushes it."
+   ]
+  ],
+  "cottage-pie": [
+   [
+    "TR step 6: \"Ateşi kıs, kapağını ört\": kapaklı kısık ateşte sos koyulaşmaz, hemen sulanır; READY WHEN (\"Sos koyulaşır\") ile çelişir. Doğrusu: kapağı açık ya da aralık bırakıp kısık ateşte pişirmek."
+   ]
+  ],
+  "sunday-roast": [
+   [
+    "TR step 8: \"Tepsideki suları ve soğanı tencereye al\": soğan hiçbir adımda tepsiye ya da yağa eklenmiyor (step 4 yalnızca et ve patatesi tepsiye koyuyor), yani tepsideki soğan yok. Doğrusu: soğanı küçük tencerede tereyağıyla step 8'de kendi başına kavurmak, tepsi sularını ise ayrıca eklemek."
+   ]
+  ],
+  "fish-pie": [
+   [
+    "TR step 2: \"Büyük bir tencerede kalan tereyağını eritip\": aynı büyük tencerede hâlâ patates püresi duruyor ve ekipman listesi sos için \"geniş tencere\" diyor. Doğrusu: püreyi başka bir kaba almak ve sos için geniş tencereyi kullanmak, adımdaki \"büyük\" de \"geniş\" olmalı."
+   ]
+  ],
+  "full-english": [
+   [
+    "TR step 6: \"Kalan tereyağı ve yağla tavada yumurtaları sahanda pişir\": mantarlar step 3'ten beri aynı geniş tavada duruyor ve hiçbir yerde tavadan alınmaları söylenmiyor. Doğrusu: step 3'ün sonunda mantarları bir tabağa alıp tavayı boşaltmak, sonra yumurtayı pişirmek."
    ]
   ]
  },
