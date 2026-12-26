@@ -59,7 +59,8 @@
   "B052",
   "B051",
   "B053",
-  "B054"
+  "B054",
+  "B055"
  ],
  "failed": {
   "dana-rosto": [
@@ -400,6 +401,7 @@
   "zeytinyagli-brokoli": "TR step 7: \"kapağını yarı açık bırak\" ile \"kapağı açık bırakarak\" çelişiyor; ikisi de aynı adımda. Tek bir durum yazılmalı, ör. \"kapağı açık bırak\".",
   "firinda-kofte-patates": "TR step 3: \"2 yemek kaşığı yağla karıştırıp\" (başlık) ile \"yağın üçte ikisini serp\" (alt satır) aynı işi iki farklı yerde anlatıyor; yağın nerede karıştırılacağı belli değil. 3 yemek kaşığı yağın 1 yemek kaşığı hiç kullanılmıyor. Ör. \"Patates dilimlerini tepsiye yay; üstüne kalan tuzu ve 3 yemek kaşığı yağın tamamını serp, elinle bulaştır.\" gibi tek bir yol yazılmalı.",
   "dalyan-kofte": "TR step 4: \"Harcın ortasında küçük çukurlar aç\" yapılamıyor, çünkü STEP 3'te harcın üstü patates, domates ve biber dilimleriyle tamamen kaplandı. Çukurların nasıl açılacağı yazılmalı, ör. \"Sebze dilimlerinden birkaçını kenara al, harçta çukur aç, yumurtayı kır, dilimleri geri yerleştir.\"",
-  "lahmacun": "TR step 4: \"kalınlığı parmağının eklemi kadar olsun\" (EN step 4 says the same, \"as thick as your finger joint\"): contradicts READY WHEN \"Hamur kâğıt kadar ince\" (paper thin) and STEP 4 \"ince, yuvarlak bir yufka\". A finger-joint thickness is far too thick for lahmacun. Right: roll it as thin as paper, and drop the finger-joint line. | EN step 4: \"Sprinkle the parsley and the red pepper, then switch the oven on...\": the Turkish line has no such action. It puts raw parsley and red pepper on the dough before baking, while EN step 6 and its bullet say the parsley goes on the hot lahmacun after baking. Right: keep only the oven line here. | EN step 1 READY WHEN: \"as stretchy as an earlobe\" reads like a literal translation of \"kulak memesi gibi esnek\". Right: say \"smooth and soft, and it springs back when pressed\", which the Turkish line already says."
+  "lahmacun": "TR step 4: \"kalınlığı parmağının eklemi kadar olsun\" (EN step 4 says the same, \"as thick as your finger joint\"): contradicts READY WHEN \"Hamur kâğıt kadar ince\" (paper thin) and STEP 4 \"ince, yuvarlak bir yufka\". A finger-joint thickness is far too thick for lahmacun. Right: roll it as thin as paper, and drop the finger-joint line. | EN step 4: \"Sprinkle the parsley and the red pepper, then switch the oven on...\": the Turkish line has no such action. It puts raw parsley and red pepper on the dough before baking, while EN step 6 and its bullet say the parsley goes on the hot lahmacun after baking. Right: keep only the oven line here. | EN step 1 READY WHEN: \"as stretchy as an earlobe\" reads like a literal translation of \"kulak memesi gibi esnek\". Right: say \"smooth and soft, and it springs back when pressed\", which the Turkish line already says.",
+  "kiremitte-tavuk": "TR step 4: \"Limonun kalan yarısının suyunu tepsinin üstüne sık.\": Malzemede limonun bir yarısının suyu sıkılıyor, diğer yarısı dilimlenip servise ayrılıyor (INGREDIENTS ve PREP satırları); bu satır o ikinci yarıyı da sıkmaya yönlendiriyor. Doğrusu: yalnızca bir yarımın suyu tepsiye sıkılsın, diğer yarı dilim olarak servis için bekletilsin."
  }
 }

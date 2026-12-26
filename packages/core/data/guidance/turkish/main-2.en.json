@@ -1,4 +1,69 @@
 {
+ "1604b00e-e8bf-417a-a400-6cb27ce207db": {
+  "hash": "b2f8ae220afd34de",
+  "equipment": [
+   "A baking tray",
+   "A frying pan",
+   "A wooden spoon",
+   "A fork",
+   "A pastry brush",
+   "A small bowl"
+  ],
+  "prep": [
+   "Peel the onion and chop it finely.",
+   "Crack the egg into a small bowl and beat it with a fork."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Turn the oven to 200 degrees now so it is hot when the tray goes in."
+    ]
+   },
+   {
+    "how": [
+     "Put the pan on medium heat, melt the butter and add the onion.",
+     "Stir now and then and fry for 4 minutes; start the timer."
+    ],
+    "cue": "The onion is soft and glossy, not brown."
+   },
+   {
+    "how": [
+     "Add the minced lamb and break it up with the wooden spoon as you stir.",
+     "Add the salt, black pepper and paprika and fry for 10 minutes; start the timer."
+    ]
+   },
+   {
+    "how": [
+     "Take the filling off the heat and spread it on a wide plate so it cools faster.",
+     "Wait until it feels cool when you touch it."
+    ]
+   },
+   {
+    "how": [
+     "Put one piece of the puff pastry in the baking tray.",
+     "Spread the cooled filling evenly over it, leaving a 1 cm border at the edges."
+    ]
+   },
+   {
+    "how": [
+     "Lay the second sheet over the filling and press the edges together to seal.",
+     "Prick the top a few times with a fork so steam can escape."
+    ]
+   },
+   {
+    "how": [
+     "Brush the beaten egg over the top, then scatter the sesame on it.",
+     "Put the tray in the hot oven and start the timer."
+    ]
+   },
+   {
+    "how": [
+     "Take the tray out with oven gloves, let it rest a little and cut it into slices.",
+     "Serve warm."
+    ]
+   }
+  ]
+ },
  "55902d12-14c6-4241-87ca-8c45884305b6": {
   "hash": "2b96b6137a28997f",
   "equipment": [
@@ -134,6 +199,145 @@
      "When the timer goes off, lift the rolls onto a plate and serve them warm or cold."
     ],
     "cue": "The rolls have set and hold their shape when lifted."
+   }
+  ]
+ },
+ "be6c9dd3-09ae-4626-9613-d36cb5e652c2": {
+  "hash": "77a6517530e81981",
+  "equipment": [
+   "A large mixing bowl",
+   "A medium bowl (for the spinach)",
+   "A rolling pin",
+   "A wide frying pan",
+   "A wooden spoon",
+   "A pastry brush (for the butter)"
+  ],
+  "prep": [
+   "Wash the spinach well, pull off the thick stalks and chop it finely.",
+   "Peel the onion and chop it finely.",
+   "Crumble the white cheese with your fingers.",
+   "Split the butter in two: some for frying the onion, the rest for brushing on at the end."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Pour the oil over the flour and salt and rub it in with your fingers until it looks like crumbs.",
+     "Add the water little by little and knead into a soft dough."
+    ],
+    "cue": "The dough is soft and smooth and holds its shape in your hand.",
+    "rescue": "If it is too stiff, add a spoonful of water and knead a little more."
+   },
+   {
+    "how": [
+     "Cover the bowl and leave the dough to rest for 30 minutes; start the timer."
+    ],
+    "cue": "When the time is up the dough is springy; a press of your finger slowly bounces back."
+   },
+   {
+    "how": [
+     "Heat the pan over medium heat, melt some of the butter and add the onion.",
+     "Stir now and then and fry for 3 minutes; start the timer."
+    ],
+    "cue": "The onion has softened and looks glossy, not brown."
+   },
+   {
+    "how": [
+     "Add the spinach to the pan and stir it through the onion.",
+     "Keep the heat medium, stir now and then and cook for 5 minutes until the water has gone; start the timer."
+    ],
+    "cue": "No water is left in the pan and the spinach is dark green and smaller."
+   },
+   {
+    "how": [
+     "Squeeze the spinach in small balls in your hand over a bowl so the water drains away.",
+     "Add the white cheese and black pepper and stir with a spoon until well mixed."
+    ]
+   },
+   {
+    "how": [
+     "Press each piece flat in your hand, then roll it thin with the rolling pin, working from the edges to the middle.",
+     "Spread the filling over one half of each round, leave a 1 cm border, fold the other half over and press the edges shut with your fingers."
+    ]
+   },
+   {
+    "how": [
+     "Heat the pan over medium heat and put the gözleme in.",
+     "When one side turns golden, flip it and cook the other side until golden too."
+    ],
+    "cue": "Both sides have golden spots and the dough looks cooked through."
+   },
+   {
+    "how": [
+     "Melt the rest of the butter in a small pan and brush it over the hot gözlemes.",
+     "Serve hot."
+    ]
+   }
+  ]
+ },
+ "ebbefe01-dfc6-4097-b238-437c63078681": {
+  "hash": "23d9383d689094e9",
+  "equipment": [
+   "A baking tray",
+   "A large bowl",
+   "A medium bowl",
+   "A whisk or fork",
+   "A pastry brush",
+   "A small pan",
+   "A grater"
+  ],
+  "prep": [
+   "Grate the kaşar cheese.",
+   "Wash the parsley and chop it finely."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Turn the oven to 180 degrees now so it is hot when the tray goes in.",
+     "Melt the butter in a small pan on low heat and take it off as soon as it has melted, so it doesn't burn."
+    ]
+   },
+   {
+    "how": [
+     "Crack the eggs into a bowl, add the milk and beat with a whisk or fork until smooth.",
+     "Stir in the black pepper and salt."
+    ],
+    "cue": "The mixture is pale yellow, smooth and runny, with no streaks of egg white."
+   },
+   {
+    "how": [
+     "Crumble the white cheese with your fingers, then add the kaşar and parsley and mix with your hands."
+    ],
+    "cue": "The filling has green flecks of parsley and the cheese is spread evenly through it."
+   },
+   {
+    "how": [
+     "Lay half the sheets one by one in the bottom of the tray, letting the edges hang over the sides.",
+     "Brush each sheet with the melted butter, making sure the corners get some too."
+    ]
+   },
+   {
+    "how": [
+     "Spread the cheese filling over the sheets with a spoon, so it doesn't pile up in one spot.",
+     "Lay the other sheets on top one at a time and brush each one with butter."
+    ]
+   },
+   {
+    "how": [
+     "Pour the milk and egg mixture slowly over one end of the surface.",
+     "Smooth the top with a spoon so the liquid spreads evenly."
+    ]
+   },
+   {
+    "how": [
+     "Drizzle the rest of the melted butter over the top, so it reaches every part.",
+     "Put the tray on the middle shelf of the oven and start the timer."
+    ]
+   },
+   {
+    "how": [
+     "Take the tray out with oven gloves, let it rest for a moment and slice it.",
+     "Serve warm or hot."
+    ]
    }
   ]
  },
