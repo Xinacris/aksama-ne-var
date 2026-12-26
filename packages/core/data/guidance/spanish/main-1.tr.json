@@ -1,4 +1,86 @@
 {
+ "1ccb37f2-2d04-427f-ad1b-ec2b192f4896": {
+  "hash": "eb6a196a4ecf06fe",
+  "equipment": [
+   "Paella tavası (yoksa geniş, derin bir tava)",
+   "Tencere (tavuk suyu için)",
+   "Keskin bıçak",
+   "Kesme tahtası",
+   "Rende",
+   "Tahta kaşık",
+   "Mutfak folyosu",
+   "Tabak"
+  ],
+  "prep": [
+   "Soğanı soy ve ince doğra.",
+   "Biberin sapını ve çekirdeğini çıkar, küp küp doğra.",
+   "Domatesleri ikiye kes; kesik yüzünü rendenin iri tarafına sürt, kabuğu at.",
+   "Sarımsağı soy ve ince doğra.",
+   "Maydanozun yapraklarını ince kıy.",
+   "Limonu yıka, dilim dilim kes.",
+   "Karidesin kabuğunu soy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Karidesleri sırtından boydan bir kesikle aç, siyah damarını ucuyla çıkar.",
+     "Kalamarları yaklaşık 1 cm'lik halkalar halinde kes.",
+     "Midyeleri akan suyun altında kabuklarını ovalayarak yıka; açık kalanları at."
+    ],
+    "cue": "Karidesler sırtı açık, kalamarlar halka halinde, midyelerin hepsi kapalı."
+   },
+   {
+    "how": [
+     "Ayrı bir tencerede {{4}} tavuk suyunu ocağa koy; kapağı yarı kapalı tutarak kaynat.",
+     "{{9}} safranı suyun içine at, birkaç kez karıştır; ocağı kısıp sıcak tut."
+    ]
+   },
+   {
+    "how": [
+     "Paella tavasına {{10}} zeytinyağını koy, orta-yüksek ateşte ısıt.",
+     "Kalamar halkalarını tek kat diz; hızlıca kavur, çok uzun pişirirsen sertleşir.",
+     "Kavrulan kalamarları bir tabağa al."
+    ],
+    "cue": "Kalamarlar beyazlaşmış ve hafifçe kıvrılmış."
+   },
+   {
+    "how": [
+     "Aynı tavada ateşi orta yap, soğanı ve biberi ekle; sayacı başlat.",
+     "Ara ara karıştırarak 5 dakika soteyle."
+    ],
+    "cue": "Soğan şeffaf, biber yumuşamış.",
+    "rescue": "Dibi kararırsa bir kaşık su ekle ve dibini tahta kaşıkla sıyır."
+   },
+   {
+    "how": [
+     "Sarımsağı ve rendelenmiş domatesi ekle; domatesin suyu çekilene kadar pişir.",
+     "{{0}} pirinci ekle, tanelerin yağla kaplanana kadar karıştır."
+    ],
+    "cue": "Sos koyulaşmış; pirinç taneleri parlıyor."
+   },
+   {
+    "how": [
+     "Sıcak safranlı tavuk suyunu pirincin üzerine yavaşça dök.",
+     "Bir tutam tuzla tadına bak; eksikse biraz daha ekle, kaynayınca ateşi kıs."
+    ],
+    "cue": "Pirinç suyla kaplanmış, kenarlarda kabarcık var."
+   },
+   {
+    "how": [
+     "Karidesleri ve midyeleri pirincin üstüne diz; tabakta kalan kalamarları da ekle.",
+     "Üzerini folyoyla ört, sayacı başlat ve 15 dakika pişir."
+    ],
+    "rescue": "Pirinç hâlâ sert ve sıvı çekilmişse bir kaşık sıcak su ekle, folyoyu yeniden ört."
+   },
+   {
+    "how": [
+     "Ateşi kapatıp sayacı başlat ve 5 dakika dinlendir.",
+     "Limon dilimlerini kenara koy, maydanozu üstüne serpip servis et."
+    ],
+    "cue": "Sıvı kalmamış, pirinç tanelerinin üstü kuru; midyeler açılmış."
+   }
+  ]
+ },
  "22ee5385-5cf3-4f71-8038-389860bb1a6b": {
   "hash": "2b8b5fea40a99e46",
   "equipment": [
@@ -60,6 +142,90 @@
     "how": [
      "Tuzu ve karabiberi tadına bakarak ayarla.",
      "Sıcak servis et."
+    ]
+   }
+  ]
+ },
+ "30e3da10-c5e0-4de2-8e9f-8d1a3283b99a": {
+  "hash": "8cbbb50e80f7ee72",
+  "equipment": [
+   "Paella tavası (yoksa geniş, derin bir tava)",
+   "Tencere (tavuk suyu için)",
+   "Keskin bıçak",
+   "Kesme tahtası",
+   "Rende",
+   "Tahta kaşık",
+   "Temiz bez",
+   "Tabak"
+  ],
+  "prep": [
+   "Tavuk butunu kemiksiz olarak 4 parçaya kes.",
+   "Soğanı soy ve ince doğra.",
+   "Biberin sapını ve çekirdeğini çıkar, küp küp doğra.",
+   "Domatesleri ikiye kes; kesik yüzünü rendenin iri tarafına sürt, kabuğu elinde kalınca at.",
+   "Sarımsağı soy ve ince doğra.",
+   "Maydanozun yapraklarını ince kıy.",
+   "Limonu yıka, dilim dilim kes."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tavuk parçalarını bir kaseye al; bir tutam tuz ve {{9}} füme kırmızı biberi serp, iyice karıştır.",
+     "{{2}} tavuk suyunu ayrı bir tencerede kaynat; kaynayınca ateşi kısıp sıcak tut."
+    ],
+    "cue": "Her tavuk parçası füme biberle kızıla boyanmış."
+   },
+   {
+    "how": [
+     "Paella tavasına {{8}} zeytinyağını koy, orta-yüksek ateşte ısıt.",
+     "Tavuk parçalarını tek kat diz; bir yüzü altın renk alana kadar kavur, çevirip diğer yüzünü de kavur.",
+     "Kızaran tavuğu bir tabağa al."
+    ],
+    "cue": "Parçaların her yüzü altın renk.",
+    "rescue": "Tavuk tavaya yapışıp kopuyorsa biraz daha bekle; kabuk oluşunca kendiliğinden ayrılır."
+   },
+   {
+    "how": [
+     "Aynı tavada ateşi orta yap, soğanı ve biberi ekle; sayacı başlat.",
+     "Ara ara karıştırarak 5 dakika soteyle."
+    ],
+    "cue": "Soğan şeffaf ve yumuşak, biber hafif diri.",
+    "rescue": "Dibi kararmaya başlarsa bir kaşık su ekle ve tahta kaşıkla sıyır."
+   },
+   {
+    "how": [
+     "Sarımsağı ekle, sayacı başlat ve 1 dakika karıştırarak kokusu çıksın.",
+     "Rendelenmiş domatesleri ekle; suyu çekilene kadar ara ara karıştırarak pişir."
+    ],
+    "cue": "Domates koyulaşmış, sos kıvamında; kenarlarında yağ parlıyor.",
+    "rescue": "Sarımsak kararırsa acılaşır; kararmaya başladıysa domatesi hemen ekle."
+   },
+   {
+    "how": [
+     "{{1}} pirinci tavaya ekle.",
+     "Tanelerin her biri yağla parlayana kadar tahta kaşıkla karıştır."
+    ],
+    "cue": "Pirinç taneleri yağla parlıyor."
+   },
+   {
+    "how": [
+     "Tavuğu pirincin üstüne geri koy.",
+     "{{7}} safranı sıcak tavuk suyunun içinde ez, sonra suyu tavaya dök.",
+     "Tuzunu ayarla: tadına bak, gerekirse bir tutam daha ekle. Kaynayınca ateşi kıs, sayacı başlat ve 15 dakika pişir."
+    ],
+    "rescue": "Pirinç hâlâ sert ve su çekilmişse bir kaşık sıcak su ekle."
+   },
+   {
+    "how": [
+     "Bezelyeleri pirincin üstüne serpiştir; ateşi kapat.",
+     "Tavayı temiz bir bezle ört, sayacı başlat ve 10 dakika dinlendir."
+    ],
+    "cue": "Bezelyeler ısınmış, pirincin üstünde su kalmamış, yüzey kuru."
+   },
+   {
+    "how": [
+     "Limon dilimlerini tavanın kenarına koy.",
+     "İnce kıyılmış maydanozu üstüne serp ve sıcak sıcak servis et."
     ]
    }
   ]
@@ -249,6 +415,80 @@
    }
   ]
  },
+ "58dadcde-022f-410d-a9e3-98813d950a8e": {
+  "hash": "4de1d649fb25a9b5",
+  "equipment": [
+   "Geniş tava (yaklaşık 26 cm)",
+   "Süzgeç",
+   "Küçük kap (yağ için)",
+   "Büyük kase",
+   "Çatal",
+   "Düz tabak (ters çevirmek için)",
+   "Keskin bıçak",
+   "Kesme tahtası"
+  ],
+  "prep": [
+   "Soğanı soy ve ince doğra.",
+   "Yumurtaları buzdolabından önceden çıkar; oda sıcaklığına gelsinler."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Patatesleri tahta üzerinde sabit tut; önce bir yüzünü düzleştirip dilimle.",
+     "Bütün dilimler aynı kalınlıkta olsun; ince olanlar dağılır, kalınlar ortasında çiğ kalır."
+    ],
+    "cue": "Dilimler düzgün ve aynı kalınlıkta."
+   },
+   {
+    "how": [
+     "Geniş tavaya {{3}} zeytinyağını koy, kısık ateşte ısıt.",
+     "Patates ve soğanı tavaya ekle; sayacı başlat ve 20 dakika kısık ateşte, sık sık karıştırarak pişir."
+    ],
+    "cue": "Patates yumuşak; çatal hiç zorlanmadan giriyor, rengi hâlâ açık."
+   },
+   {
+    "how": [
+     "Tavadaki patates ve soğanı süzgece al; yağ altta duran küçük kaba süzülsün.",
+     "Kaptaki yağın bir kısmını ayrı bir kaba koy; kalanını bir kenara bırak."
+    ]
+   },
+   {
+    "how": [
+     "Yumurtaları büyük kaseye kır; bir tutam tuz ve karabiberle çatalla çırp.",
+     "Süzgeçteki patates ve soğanı yumurtaya ekle; karıştır, sayacı başlat ve 10 dakika dinlendir."
+    ],
+    "cue": "Patates ve soğan yumurtaya bulanmış, hepsi sarı."
+   },
+   {
+    "how": [
+     "Tavaya ayırdığın yağı koy ve kısık ateşte ısıt; yağ ısınınca tavayı döndürerek yüzeyi yağla kapla.",
+     "Yumurta karışımını yavaşça tavaya dök, çatalla yüzeyi bir kez düzleştir ve alt kısmı altın rengi alana kadar kısık ateşte bekle."
+    ],
+    "cue": "Omletin alt kısmı altın renk, kenarları sertleşmiş, ortası hâlâ yumuşak.",
+    "rescue": "Alt kısmı çok hızlı kararıyorsa tavayı bir an ocaktan kaldır."
+   },
+   {
+    "how": [
+     "Düz tabağı tavanın üstüne kapat.",
+     "Tavayı ve tabağı birlikte ters çevir; omlet tabağa düşsün, sonra omleti yavaşça tekrar tavaya kaydır."
+    ],
+    "rescue": "Omlet tabağa yapışırsa kenarını bir bıçakla gezdir ve tekrar dene."
+   },
+   {
+    "how": [
+     "Omletin kenarlarını çatalla içeri doğru topla.",
+     "Sayacı başlat; ortası hafifçe sıkılaşana kadar pişirmeye devam et."
+    ],
+    "rescue": "Ortası hâlâ çok akıyorsa biraz daha bekle; ateşi yükseltme."
+   },
+   {
+    "how": [
+     "Omleti tabağa al ve dilimlere ayır.",
+     "Oda sıcaklığında ya da ılık olarak servis et."
+    ]
+   }
+  ]
+ },
  "99ec9490-a22d-47d1-b83b-9e8fb5631ec5": {
   "hash": "98bc106e6bd18c82",
   "equipment": [
@@ -318,6 +558,80 @@
     "how": [
      "Maydanozu köftelerin üstüne serp ve sıcak servis et."
     ]
+   }
+  ]
+ },
+ "b9822517-444d-474f-af83-51968045a7eb": {
+  "hash": "62ec83f21bed07de",
+  "equipment": [
+   "Geniş, kapaklı tencere (yaklaşık 28 cm)",
+   "Tahta kaşık",
+   "Maşa",
+   "Keskin bıçak",
+   "Kesme tahtası",
+   "Tabak"
+  ],
+  "prep": [
+   "Soğanı soy ve ince doğra.",
+   "Havucu soy ve kabaca doğra.",
+   "Sarımsakları soy; bıçağın yassı yüzüyle ez."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Baget parçalarını kağıt havluyla kurula.",
+     "Her yüzüne tuz ve karabiber serp, elinle hafifçe bastır."
+    ]
+   },
+   {
+    "how": [
+     "Geniş tencerede {{10}} zeytinyağını orta-yüksek ateşte ısıt.",
+     "Baget parçalarını tencereye diz; her yüzü kızarana kadar çevirerek kavur, sonra tabağa al."
+    ],
+    "cue": "Parçaların her yüzü koyu altın renk ve kabuk tutmuş.",
+    "rescue": "Parça yapışıyorsa zorlamadan bekle; kabuk oluşunca kendiliğinden ayrılır."
+   },
+   {
+    "how": [
+     "Ateşi orta yap; soğanı, havucu ve sarımsağı tencereye ekle, sayacı başlat.",
+     "Ara ara karıştırarak 5 dakika soteyle."
+    ],
+    "cue": "Soğan şeffaflaşmış, havuç yumuşamaya başlamış.",
+    "rescue": "Dibi kararırsa bir kaşık su ekle ve kaşıkla sıyır."
+   },
+   {
+    "how": [
+     "{{5}} salçayı ekle; sayacı başlat ve 1 dakika karıştır.",
+     "Ardından {{6}} toz kırmızı biberi ve {{7}} kekiği ekle, bir kez karıştır."
+    ],
+    "cue": "Salça koyu kırmızı ve parlak; mutfağa biber kokusu yayılmış."
+   },
+   {
+    "how": [
+     "Birayı (ya da yerine kullandığın karışımı) tencereye dök; tahta kaşıkla dibindeki kahverengi parçaları kazı.",
+     "Ateşi biraz artır, sayacı başlat ve 2 dakika kaynat."
+    ],
+    "cue": "Bira köpürmüş, sos koyu renk ve tencere dibi temiz.",
+    "rescue": "Dibindeki kahverengi parçalar hâlâ yapışıksa biraz daha karıştır."
+   },
+   {
+    "how": [
+     "Tavuk parçalarını derisi yukarı gelecek şekilde tencereye geri diz; defne yapraklarını da aralarına koy.",
+     "{{9}} suyu tencerenin kenarından yavaşça dök, sonra bir kez karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Kapağını kapatıp ateşi kıs; sayacı başlat ve 40 dakika kısık ateşte pişir."
+    ],
+    "rescue": "Sos çok azalır ve tencerenin dibi kururken bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Tavuk parçalarını tabağa al, defne yapraklarını çıkarıp at.",
+     "Kapağı açık bırakarak sos biraz koyulaşana kadar kaynat, sonra tavuğun üzerine dök."
+    ],
+    "cue": "Sos biraz koyulaşmış; kaşığın arkasında ince bir tabaka kalıyor."
    }
   ]
  },
@@ -524,6 +838,153 @@
    {
     "how": [
      "Maydanozu üstüne serp, sıcakken servis et."
+    ]
+   }
+  ]
+ },
+ "ddd33322-0d91-4fdd-909c-73c63c3d6b7a": {
+  "hash": "c5c26970b9e699ac",
+  "equipment": [
+   "Geniş tava (yaklaşık 28 cm), kapaklı",
+   "Keskin bıçak",
+   "Kesme tahtası",
+   "Tahta kaşık",
+   "Maşa",
+   "Kağıt havlu",
+   "Tabak"
+  ],
+  "prep": [
+   "Sarımsakları soy ve ince dilimle.",
+   "Tavuk butunu 6 parçaya kes; derisi üzerinde kalsın.",
+   "Maydanozu yıka, yapraklarını ince kıy.",
+   "Limonu yıka, dilim dilim kes."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tavuk parçalarını kağıt havluyla kurula.",
+     "Her parçanın her yüzüne tuz ve karabiber serp; elinle hafifçe bastır."
+    ]
+   },
+   {
+    "how": [
+     "Geniş tavaya {{2}} zeytinyağını koy, orta ateşte ısıt.",
+     "Tavuğu derisi aşağı gelecek şekilde tek kat diz; sayacı başlat ve derisi altın renk alana kadar 10 dakika kavur."
+    ],
+    "cue": "Derisi altın rengi, çıtır görünüyor.",
+    "rescue": "Tavuk yapışıp kopuyorsa biraz daha bekle; deri kendiliğinden ayrılır."
+   },
+   {
+    "how": [
+     "Maşayla tavuğu tek tek çevir ve sayacı başlat; yağ sıçrarsa tavanın kapağını yarı kapalı tut."
+    ],
+    "cue": "Diğer yüz de altın renk almış."
+   },
+   {
+    "how": [
+     "Sarımsak dilimlerini tavuğun etrafına, yağa ekle; sayacı başlat.",
+     "Sık sık karıştırarak 2 dakika soteyle; sarımsak kokusu çıkınca tamam."
+    ],
+    "cue": "Sarımsak altın renge yakın, kokusu mutfağa yayılıyor.",
+    "rescue": "Sarımsak kararırsa acılaşır; ateşi kıs ve hemen karıştır."
+   },
+   {
+    "how": [
+     "{{3}} pul biberi tavanın üstüne serp.",
+     "Kapağını kapat, ateşi kısık ateşe al; sayacı başlat ve 15 dakika pişir."
+    ]
+   },
+   {
+    "how": [
+     "Tavuk parçalarını tavanın bir kenarına it; ekmek dilimlerini sarımsaklı yağa koy.",
+     "İki yüzü de altın renk alana kadar kızart, sonra bir tabağa al."
+    ],
+    "cue": "Ekmek iki yüzü de altın rengi, yağı çekmiş.",
+    "rescue": "Ekmek çabuk kararıyorsa ocağı biraz kıs; sonra devam et."
+   },
+   {
+    "how": [
+     "Tavuk parçalarını sarımsaklı yağla birlikte tabağa al.",
+     "Üstüne maydanozu serp; limon dilimleri ve kızarmış ekmekle yanında servis et."
+    ]
+   }
+  ]
+ },
+ "ddf5522f-9a75-457b-b27f-d881ff0bbe84": {
+  "hash": "14976be1ec2a3685",
+  "equipment": [
+   "Paella tavası (yoksa geniş, derin bir tava)",
+   "Tencere (sebze suyu için)",
+   "Keskin bıçak",
+   "Kesme tahtası",
+   "Rende",
+   "Tahta kaşık",
+   "Temiz bez"
+  ],
+  "prep": [
+   "Biberin sapını ve çekirdeğini çıkar, küp küp doğra.",
+   "Soğanı soy ve ince doğra.",
+   "Sarımsağı soy ve ince doğra.",
+   "Domatesleri ikiye kes; kesik yüzünü rendenin iri tarafına sürt, kabuğu at.",
+   "Limonu yıka, dilim dilim kes.",
+   "Maydanozu yıka ve ince kıy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Enginarların sert dış yapraklarını elinle kopar; yumuşak kısma gelince dur.",
+     "Fasulyenin iki ucunu elinle çekerek kopar; kalan kısmı 3 cm'lik parçalara kes.",
+     "{{7}} sebze suyunu ayrı bir tencerede kaynat; kaynayınca ateşi kısıp sıcak tut."
+    ]
+   },
+   {
+    "how": [
+     "Paella tavasına {{9}} zeytinyağını koy, orta ateşte ısıt.",
+     "Enginar ve fasulyeyi ekle; sayacı başlat ve 5 dakika hafifçe kavur."
+    ],
+    "cue": "Enginarların kenarları hafif altın rengi, fasulyeler parlıyor."
+   },
+   {
+    "how": [
+     "Biberi ve soğanı ekle; sayacı başlat.",
+     "Ara ara karıştırarak 5 dakika soteyle, soğan yumuşasın."
+    ],
+    "cue": "Soğan yumuşak ve camsı, biber hafif diri.",
+    "rescue": "Dibi kararırsa bir kaşık su ekle ve kaşıkla sıyır."
+   },
+   {
+    "how": [
+     "Sarımsağı ekle ve kokusu çıkana kadar karıştır.",
+     "Rendelenmiş domatesi ekle; suyu çekilene kadar pişir."
+    ],
+    "cue": "Domates koyulaşmış; tavada sulu kısım kalmamış."
+   },
+   {
+    "how": [
+     "{{0}} pirinci ekle; tanelerin hepsi yağla kaplanana kadar karıştır.",
+     "{{8}} safranı birkaç kaşık sıcak sebze suyunda ezip karıştır; sonra safranlı suyu tavaya ekle.",
+     "Kalan sıcak sebze suyunu da tavaya dök ve bir tutam tuzla tadına bak."
+    ]
+   },
+   {
+    "how": [
+     "{{10}} füme kırmızı biberi tavanın üstüne serp.",
+     "Kaynayınca ateşi kıs, sayacı başlat ve kısık ateşte 15 dakika pişir."
+    ],
+    "cue": "Pirincin üstünde su kalmamış, kenarlarında hafif bir kabuk oluşmuş.",
+    "rescue": "Su çabuk çekilip pirinç sert kalırsa bir kaşık sıcak su ekle."
+   },
+   {
+    "how": [
+     "Ateşi kapat; tavayı temiz bir bezle ört.",
+     "Sayacı başlat ve 10 dakika dinlendir."
+    ],
+    "cue": "Pirinç tane tane, üstü kuru ve sıcak."
+   },
+   {
+    "how": [
+     "Limon dilimlerini tavanın kenarına ya da tabağa yerleştir.",
+     "İnce kıyılmış maydanozu üstüne serpip servis et."
     ]
    }
   ]
