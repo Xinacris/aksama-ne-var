@@ -137,6 +137,69 @@
    }
   ]
  },
+ "1f6d2efb-4ae7-4ac2-b98b-b7c83514863f": {
+  "hash": "8356b16b57bdff4f",
+  "equipment": [
+   "Geniş, kapaklı tencere (yaklaşık 3 litrelik)",
+   "Keskin bıçak",
+   "Kesme tahtası",
+   "Tahta kaşık",
+   "Kepçe",
+   "Küçük kâse",
+   "Çırpma teli",
+   "Süzgeç"
+  ],
+  "prep": [
+   "Pirinci soğuk suda yıka, süzgeçte süz.",
+   "Limonu ikiye kes, suyunu sık ve küçük kâseye al."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Lahananın sapını kes, yaprakları ince şeritler halinde doğra.",
+     "Soğanı, havucu ve patatesi soy; nohut büyüklüğünde küpler halinde doğra."
+    ]
+   },
+   {
+    "how": [
+     "Tencereyi orta ateşe koy, {{5}} zeytinyağını ısıt.",
+     "Soğanı ve havucu ekle, tahta kaşıkla karıştır; sayacı başlat.",
+     "Ara ara karıştır; renk almasınlar."
+    ],
+    "cue": "Soğan yumuşayıp camsı olur, havuç da yumuşamaya başlar."
+   },
+   {
+    "how": [
+     "Lahanayı, patatesi ve pirinci tencereye ekle.",
+     "Sürekli karıştır; sayacı başlat.",
+     "Lahana solup küçülünce bir sonraki adıma geç."
+    ],
+    "cue": "Lahana solmuş, pirinç taneleri parlamaya başlamış."
+   },
+   {
+    "how": [
+     "Sebze suyunu dök, karıştır.",
+     "Kaynamaya bırak; kaynayınca ateşi kıs ve sayacı başlat.",
+     "Kapağı yarım ört, arada bir karıştır."
+    ],
+    "cue": "Pirinç ve patates çatalla kolayca ezilir hâle gelmiş."
+   },
+   {
+    "how": [
+     "Yumurtayı kâseye kır, limon suyuyla çırp.",
+     "Kepçeyle sıcak çorbadan bir kepçe al, yumurtaya yavaş yavaş ekleyip çırp.",
+     "Karışımı tencereye geri dök, karıştır; ocağı kısık tut, tekrar kaynatma."
+    ],
+    "rescue": "Yumurta pütürlenirse ocağı kapat ve hızlıca çırp."
+   },
+   {
+    "how": [
+     "Bir tutam tuz ve bir tutam karabiber at; {{9}} kuru naneyi ve {{10}} pul biberi ekle, karıştır.",
+     "Sıcak servis et."
+    ]
+   }
+  ]
+ },
  "415941a6-b8b5-4045-9f66-881df85873ab": {
   "hash": "3d4198020e0377a6",
   "equipment": [
@@ -305,6 +368,72 @@
      "Tuzu ve karabiberi azar azar ekle, tadına bak."
     ],
     "cue": "Çorba açık yeşil ve kremsi bir renk alır."
+   }
+  ]
+ },
+ "c04870c1-d66d-45b9-bfa4-fbd27dd60d66": {
+  "hash": "0113425496ebdf00",
+  "equipment": [
+   "Kapaklı, derin tencere (yaklaşık 3 litrelik)",
+   "Küçük tava",
+   "Küçük kâse",
+   "Çırpma teli",
+   "Tahta kaşık",
+   "Kepçe",
+   "Keskin bıçak",
+   "Kesme tahtası"
+  ],
+  "prep": [
+   "Tereyağını ayır: üçte ikisi çorba için, üçte biri sonda kullanılacak.",
+   "Soğanı soy, ince doğra.",
+   "Yoğurdu buzdolabından önceden çıkar; oda sıcaklığına gelsin."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Çorba için ayırdığın tereyağını tencerede orta ateşte erit.",
+     "Soğanı ekle, tahta kaşıkla karıştır ve sayacı başlat.",
+     "Ara sıra karıştır; soğan renk almadan yumuşasın."
+    ],
+    "cue": "Soğan yumuşar ve camsı görünür; kenarları kahverengi olmaz."
+   },
+   {
+    "how": [
+     "Yulafı ve {{3}} unu ekle, tahta kaşıkla kısa süre karıştır.",
+     "Yulaflar tereyağını çekene kadar, ara ara karıştırarak kavur."
+    ],
+    "cue": "Yulaflar yağı emmiş, kuru ve kavrulmuş kokusu gelir."
+   },
+   {
+    "how": [
+     "Sebze suyunu azar azar dök; her dökümde sürekli karıştır, topaklanmasın.",
+     "Kaynayınca ateşi kıs, sayacı başlat.",
+     "Kapağı yarım aç, arada bir karıştır."
+    ],
+    "cue": "Yulaflar şişip yumuşamış, çorba kremsi bir kıvama gelmiş."
+   },
+   {
+    "how": [
+     "Yoğurdu küçük kâseye koy, çırpma teliyle pürüzsüz çırp.",
+     "Kepçeyle bir kepçe sıcak çorba al, yoğurdun üstüne azar azar ekleyip karıştır.",
+     "Karışımı tencereye dök; ocağı kısık tutup karıştır, kaynatma."
+    ],
+    "cue": "Çorba pütürsüz ve kremsi; yoğurt içinde kayboldu.",
+    "rescue": "Yoğurt kaynarsa ayrışır; ocağı hemen kapat, karıştır."
+   },
+   {
+    "how": [
+     "Kalan tereyağını küçük tavada orta ateşte kızdır.",
+     "{{6}} kuru naneyi ve {{7}} pul biberi ekle; sayacı başlat ve 30 saniye çevir.",
+     "Yağlı karışımı çorbanın üstüne gezdir."
+    ],
+    "cue": "Tereyağı köpürür, nane ve biber kokusu yükselir."
+   },
+   {
+    "how": [
+     "Tuzu ve karabiberi azar azar ekle, karıştır.",
+     "Tadına bak; sıcak kâselere al ve servis et."
+    ]
    }
   ]
  },

@@ -393,6 +393,132 @@
    }
   ]
  },
+ "aa795f46-7fee-4fe5-878d-1e20049c227e": {
+  "hash": "6fb58658b17eb33c",
+  "equipment": [
+   "Orta boy tencere (kestaneler için)",
+   "Geniş tencere (çorba için)",
+   "Küçük tava (kruton için)",
+   "Çubuk blender (yoksa normal blender)",
+   "Keskin bıçak",
+   "Kesme tahtası",
+   "Tahta kaşık",
+   "Kepçe",
+   "Kağıt havlu"
+  ],
+  "prep": [
+   "Tereyağını ayır: üçte ikisi çorba için, üçte biri kruton için.",
+   "Soğanı soy, ince doğra.",
+   "Havucu ve patatesi soy, küp doğra.",
+   "Bayat ekmeği küp doğra; küçük zar gibi olsun."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Her kestanenin düz yüzüne keskin bıçakla çapraz bir çizik at; ısınınca kabuk açılır.",
+     "Kestaneleri orta boy tencereye koy, üstünü geçecek kadar su ekle; kaynayınca sayacı başlat.",
+     "Kestaneleri süzüp hâlâ sıcakken, kabuğunu ve ince zarını parmaklarınla soy."
+    ],
+    "cue": "Kabuk açılmış ve kolayca ayrılıyor; iç kısmı sarı ve yumuşak.",
+    "rescue": "Kabuk yapışıyorsa kestane sıcakken soymaya devam et; soğuyunca çok zorlaşır."
+   },
+   {
+    "how": [
+     "Çorba için ayırdığın tereyağını geniş tencerede orta ateşte erit.",
+     "Soğanı, havucu ve patatesi ekle, tahta kaşıkla karıştır; sayacı başlat.",
+     "Ara ara karıştır, dibi tutmasın."
+    ],
+    "cue": "Soğan yumuşayıp parlar; havuç ve patates kenarlarından yumuşamaya başlar."
+   },
+   {
+    "how": [
+     "Sebze suyunu dök, soyduğun kestaneleri de ekle; karıştır.",
+     "Ateşi kıs, kapağı yarım aç, sayacı başlat."
+    ],
+    "cue": "Kestane ve patates çatalla kolayca girer; sıvı hafifçe fokurdar."
+   },
+   {
+    "how": [
+     "Tencereyi ocaktan al.",
+     "Çubuk blenderi çorbaya tam daldır, yukarı aşağı oynatarak pürüzsüz olana kadar çalıştır.",
+     "Blenderi çıkarmadan önce kapat, sıçramasın."
+    ],
+    "cue": "Kepçeden akan çorbada tane ya da lif kalmaz."
+   },
+   {
+    "how": [
+     "Sütü ve kremayı çorbaya ekle, karıştır.",
+     "Ocağı kısık yakıp ısıt; kenarlarında ince buhar çıkınca dur.",
+     "Tuzu ve karabiberi azar azar at, tadına bak."
+    ],
+    "cue": "Kenarlarda ince buhar var, yüzeyde kabarcık yok.",
+    "rescue": "Kaynarsa krema ayrılabilir; ocağı kapat ve blenderi bir kez daha çalıştır."
+   },
+   {
+    "how": [
+     "Kalan tereyağını küçük tavada orta ateşte erit.",
+     "Ekmek küplerini ekle, tahta kaşıkla çevir; sayacı başlat.",
+     "Altın rengi alınca hemen kağıt havluya al."
+    ],
+    "rescue": "Tava çok sıcaksa küpler hızla kararır; ateşi biraz kıs."
+   }
+  ]
+ },
+ "b84695f1-a38e-4559-b8a2-8e935a9268ba": {
+  "hash": "40f91184d6124d78",
+  "equipment": [
+   "Geniş tencere (yaklaşık 3 litrelik)",
+   "Küçük tava",
+   "Küçük kâse",
+   "Çırpma teli",
+   "Kepçe",
+   "Tahta kaşık",
+   "Keskin bıçak"
+  ],
+  "prep": [
+   "Sarımsakları soy, bıçağın yassı yüzüyle ez.",
+   "Yoğurdu buzdolabından önceden çıkar; oda sıcaklığına gelsin."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Yoğurdu küçük kâseye koy.",
+     "Ezdiğin sarımsağı ve bir tutam tuzu ekle.",
+     "Çırpma teliyle pürüzsüz olana kadar çırp."
+    ],
+    "cue": "Yoğurt pürüzsüz, sarımsak kokusu hafifçe yükselmiş."
+   },
+   {
+    "how": [
+     "Et suyunu geniş tencereye dök, ocağı yak.",
+     "Yüzeyde büyük kabarcıklar çıkana kadar bekle."
+    ],
+    "cue": "Yüzeyde büyük kabarcıklar çıkar, et suyu kaynıyor."
+   },
+   {
+    "how": [
+     "Mantıları kaynayan et suyuna tek tek at.",
+     "Birbirine yapışmasın diye hemen ilk anda bir kez karıştır.",
+     "Sayacı başlat; kaynamaya devam etsin."
+    ],
+    "cue": "Mantılar şişmiş, hamuru yumuşamış ve yüzeye çıkmış."
+   },
+   {
+    "how": [
+     "{{4}} tereyağını küçük tavada kısık ateşte erit.",
+     "{{5}} kuru naneyi ve {{6}} pul biberi ekle; sayacı başlat ve 30 saniye çevir."
+    ],
+    "cue": "Tereyağı köpürür, nane ve biber kokusu yükselir."
+   },
+   {
+    "how": [
+     "Mantıları kepçeyle sıcak kâselere eşit paylaştır.",
+     "Her kâseye yoğurdu bir kaşıkla ekle.",
+     "Tereyağlı nane sosunu üstüne gezdir ve sıcak servis et."
+    ]
+   }
+  ]
+ },
  "bd43c03a-9f86-4958-841e-5c655255ec4f": {
   "hash": "a2eb6de9aa8c9aa5",
   "equipment": [

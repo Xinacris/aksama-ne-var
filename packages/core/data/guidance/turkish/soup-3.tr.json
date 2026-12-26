@@ -1,4 +1,68 @@
 {
+ "3996926d-2d8f-4e9d-8693-6ca2e161c459": {
+  "hash": "7a80e5c936da123d",
+  "equipment": [
+   "Geniş, kapaklı tencere (yaklaşık 3 litrelik)",
+   "Çubuk blender (yoksa normal blender)",
+   "Tahta kaşık",
+   "Kepçe",
+   "Keskin bıçak",
+   "Kesme tahtası",
+   "Küçük kâse"
+  ],
+  "prep": [
+   "Sütü bir kaba ölçüp kenara al.",
+   "Limonu ikiye kes, suyunu sık ve küçük kâseye al.",
+   "Frenk soğanını yıka, ince kıy; servis için bir tabağa ayır."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Yer elmalarının ince kabuğunu bıçağın sırtıyla kazı, sonra suyun altında yıka.",
+     "Yıkadığın yer elmalarını bir kağıt kalınlığında ince dilimle.",
+     "Patatesi soy, küçük küpler halinde doğra; soğanı soy, ince doğra."
+    ]
+   },
+   {
+    "how": [
+     "Geniş tencereyi orta ateşe koy, {{3}} tereyağını erit.",
+     "Soğanı ekle, tahta kaşıkla karıştır; sayacı başlat.",
+     "Yumuşayana kadar ara ara karıştır; kenarları kahverengi olmasın."
+    ],
+    "cue": "Soğan yumuşar ve camsı görünür."
+   },
+   {
+    "how": [
+     "Yer elmasını ve patatesi tencereye ekle.",
+     "Tahta kaşıkla sürekli karıştır; sayacı başlat."
+    ],
+    "cue": "Dilimler yağla parlar, hafifçe saydamlaşır."
+   },
+   {
+    "how": [
+     "Sebze suyunu dök, karıştır.",
+     "Ateşi kıs, kapağı ört; sayacı başlat.",
+     "Arada bir dibini karıştır."
+    ],
+    "cue": "Yer elması ve patates çatalla kolayca ezilir hâle gelir."
+   },
+   {
+    "how": [
+     "Tencereyi ocaktan al, çubuk blenderi çorbaya daldırıp pürüzsüz olana kadar çalıştır.",
+     "Tencereyi tekrar kısık ateşe koy, sütü ekle ve ısıt; kaynamasın."
+    ],
+    "cue": "Kenarlarda ince buhar çıkar, kabarcık görünmez.",
+    "rescue": "Kaynamaya başlarsa hemen ocaktan al ve karıştır."
+   },
+   {
+    "how": [
+     "Tuzu ve karabiberi azar azar ekle, karıştır, tadına bak.",
+     "Limon suyunu azar azar ekle, tadına bakarak ayarla.",
+     "Kâselere al, üstüne frenk soğanını serp."
+    ]
+   }
+  ]
+ },
  "7f52b925-5935-49ba-b61f-441d5d8489ec": {
   "hash": "b80362a2e6becaa6",
   "equipment": [
@@ -190,7 +254,7 @@
    },
    {
     "how": [
-     "Çırparken sıcak çorbadan bir kepçe yavaş yavaş ekle; yumurta topaklanmasın.",
+     "Yumurtayı limon suyuyla çırp; çırparken sıcak çorbadan bir kepçe yavaş yavaş ekle; yumurta topaklanmasın.",
      "Karışımı tencereye dök, ocağı çok kısık tut ve karıştırarak ısıt; kaynamasın.",
      "Didiklediğin eti ekle; dereotu ve karabiberi kasenin üstüne serpip servis et."
     ],
