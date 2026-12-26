@@ -70,5 +70,77 @@
     ]
    }
   ]
+ },
+ "dd5f1b73-0464-46ad-b35a-b00b6ccd935f": {
+  "hash": "c03220e8cf438984",
+  "equipment": [
+   "Geniş, kapaklı, kalın tabanlı tencere",
+   "Kâse (marine için)",
+   "Rende",
+   "Kesme tahtası ve keskin bıçak",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Soğanı soy, ince doğra.",
+   "Zencefili rendele; sarımsağın kabuğunu soyup rendele.",
+   "Tavuk butlarını lokma büyüklüğünde parçalara ayır.",
+   "Kakuleyi bıçağın düz yüzüyle hafifçe ez.",
+   "Garam masalanın yarısını ayrı bir kâseye koy; kalanı sonra kullanılacak.",
+   "Kişnişi yıka ve ince doğra."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tavuk parçalarını yoğurdun içinde elinle iyice ovalayarak her yere bulaştır.",
+     "Kâseyi kapatıp buzdolabına koy ve sayacı başlat."
+    ],
+    "cue": "Her tavuk parçası yoğurtla kaplanmış; yoğurt tavuğa yapışıyor."
+   },
+   {
+    "how": [
+     "Geniş tencereyi orta ateşe koy, {{7}} sade yağı ekle ve ısınmasını bekle.",
+     "Soğanı ekle, tahta kaşıkla sık sık karıştır ki dibi tutmasın."
+    ],
+    "cue": "Soğan altın sarısı, kenarları parlak ve yumuşak.",
+    "rescue": "Soğan kahverengiye dönmeye başlarsa ateşi kıs ve bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Sarımsağı, zencefili, kakuleyi ve tarçını ekle; hemen karıştır ki yanmasın.",
+     "Sık sık çevirmeye devam et; kokusu tatlı ve baharatlı çıkacak."
+    ],
+    "cue": "Mutfak sarımsak ve tarçın kokuyor, karışım yağda parlıyor.",
+    "rescue": "Sarımsak kararırsa ateşi kıs; kararmış sarımsak acı olur."
+   },
+   {
+    "how": [
+     "Marine tavuğu yoğurdu ile birlikte tencereye yay.",
+     "Ateşi yükselt ve tavuk dibe yapışmasın diye sık sık karıştır."
+    ],
+    "cue": "Tavuğun dış yüzeyi beyazlaşmış; yoğurt kısılmış ve yapışkan bir sos olmuş.",
+    "rescue": "Yoğurt yağdan ayrılırsa bir kaşık su ekle ve karıştır."
+   },
+   {
+    "how": [
+     "Öğütülmüş bademi ve biraz suyu ekleyip iyice karıştır; badem topaklanmasın.",
+     "Kapağı kapat, ateşi kıs ve sayacı başlat; ara sıra kapağı kaldırıp dibini karıştır."
+    ],
+    "rescue": "Sos kuruyup dibe yapışıyorsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Kremayı ekleyip karıştır, kapağı yarı açık bırak ve sayacı başlat.",
+     "Kalan garam masalayı ve tuzu ekle, tadına bak; eksik varsa azar azar ekle."
+    ],
+    "cue": "Krema sosa karışmış, sos kremsi ve kıvamlı; yüzeyde ayrılmış yağ yok.",
+    "rescue": "Krema ayrılıp yağı yüzeye çıkarsa ateşi kıs ve karıştır."
+   },
+   {
+    "how": [
+     "Kişnişi üstüne serp.",
+     "Pilav ya da naanla hemen servis et."
+    ]
+   }
+  ]
  }
 }

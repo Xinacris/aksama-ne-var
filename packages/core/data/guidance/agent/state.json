@@ -12,7 +12,8 @@
   "B008",
   "B010",
   "B009",
-  "R001"
+  "R001",
+  "B011"
  ],
  "failed": {
   "dana-rosto": [
@@ -182,6 +183,16 @@
     "TR step 4: \"Yumurta beyazı bulutlanır, ortası hâlâ hafifçe titrer\" (READY WHEN): the sign of doneness leaves the yolk wobbling, but the same step's bullet tells pregnant women, young children, older people and people with a weak immune system to cook until the yolk is set too. For those eaters the READY WHEN contradicts the step. It should say that for them the yolk must be firm, and keep the wobbling-yolk sign only for the general case.",
     "EN step 4: \"The white turns cloudy and the middle still wobbles a little.\" (READY WHEN): same contradiction as the TR line. Given the vulnerable-group instruction, a beginner in that group is told the runny yolk is done. Right: state that for those eaters the yolk must be set, and keep the wobbling sign for everyone else."
    ]
+  ],
+  "potage-parmentier": [
+   [
+    "TR step 1: \"Pırasayı boyuna ikiye kes\": this bullet comes after \"ince halka halinde doğra\" (slice into rings), so a beginner would slice the leek first and then try to halve it lengthways. Halving and checking for grit has to happen before slicing into rings, e.g. \"Pırasaların sert uçlarını kes, boyuna ikiye kes, katları arasına bakıp yıka; sonra ince halka halinde doğra.\""
+   ]
+  ],
+  "tavuk-tikka-masala": [
+   [
+    "TR step 6: \"kapağı yarı açık bırak\": EQUIPMENT lists no lid (\"Geniş, kalın tabanlı tava · Kâse · Rende · Kesme tahtası ve keskin bıçak · Tahta kaşık\"), so the lid instruction contradicts the equipment list. Either add \"Kapak\" to EQUIPMENT or replace it with something the beginner can do without a lid, such as \"ara ara karıştırarak\"."
+   ]
   ]
  },
  "rewriting": [
@@ -204,7 +215,17 @@
   "fish-pie",
   "full-english",
   "clam-chowder",
-  "sticky-toffee-pudding"
+  "sticky-toffee-pudding",
+  "fish-and-chips",
+  "coban-turtasi",
+  "creme-br-lee",
+  "clafoutis",
+  "crepes-suzette",
+  "ile-flottante",
+  "gratin-dauphinois",
+  "fransiz-sogan-corbasi",
+  "vichyssoise",
+  "soupe-au-pistou"
  ],
  "skipped": [
   "firinda-butun-tavuk",
