@@ -278,6 +278,67 @@
    }
   ]
  },
+ "61da3703-c4d3-4648-84b4-63da11349e58": {
+  "hash": "53e76dfe4e4dc962",
+  "equipment": [
+   "Geniş tencere, kapaklı",
+   "Tahta kaşık",
+   "Keskin bıçak ve kesme tahtası",
+   "Büyük kase (soğuk su için)",
+   "Süzgeç",
+   "Limon sıkacağı"
+  ],
+  "prep": [
+   "Soğanı soy.",
+   "Dereotunu yıka, yapraklarını ince kıy; sapları at.",
+   "Limonun diğer yarısını dilimle, servise ayır."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Enginarların sert dış yapraklarını aşağıdan koparıp at.",
+     "Sap uçlarını bıçakla kes; dibindeki kararmış kısımları sıyır.",
+     "Limonu sık, suyunu soğuk suyla dolu kaseye ekle; enginarları hemen bu suya at."
+    ]
+   },
+   {
+    "how": [
+     "Soğanı ince doğra.",
+     "Geniş tencereyi orta ateşe koy, yağın yarısını ısıt.",
+     "Soğanı ekleyip yumuşayana kadar ara ara karıştırarak kavur."
+    ],
+    "cue": "Soğan yumuşak ve parlak, kahverengi olmamış."
+   },
+   {
+    "how": [
+     "Kıymayı ekle, tahta kaşıkla dağıt.",
+     "Suyu uçup rengi değişene kadar ara ara karıştırarak kavur; sayacı başlat."
+    ],
+    "cue": "Kıyma kahverengi ve kırıntılı; tavada su kalmamış."
+   },
+   {
+    "how": [
+     "Salçayı kıymanın içine ekle; rengi koyulaşana kadar bir süre kavur.",
+     "Tuz ve karabiberi azar azar serp, her seferinde tadına bak."
+    ]
+   },
+   {
+    "how": [
+     "Enginarları süzgece al, suyunu süzdürdükten sonra kıymanın üstüne düzgünce diz.",
+     "Kalan yağı enginarların üstüne gezdir.",
+     "Suyu ekle, kapağını kapat, ateşi kıs ve sayacı başlat."
+    ],
+    "rescue": "Dibi tutmaya başlarsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Ocağı kapat ve kıyılmış dereotunu üstüne serp.",
+     "Limon dilimlerini yanına koy, sıcak servis et."
+    ],
+    "cue": "Enginarlar yumuşak, yaprakları kolayca ayrılıyor."
+   }
+  ]
+ },
  "7975cdf5-3df6-41bf-962e-32100a1dfdbc": {
   "hash": "ead6db0363790537",
   "equipment": [
@@ -902,6 +963,69 @@
      "Fırından çıkınca ılık ya da soğuk servis et."
     ],
     "rescue": "Üstü çok çabuk koyulaşırsa kabı bir raf aşağı al."
+   }
+  ]
+ },
+ "eb52feac-0143-45fd-b079-e0e90a63b703": {
+  "hash": "32b2209ef9088792",
+  "equipment": [
+   "Geniş tencere, kapaklı",
+   "Tahta kaşık",
+   "Keskin bıçak ve kesme tahtası",
+   "Süzgeç",
+   "Rende",
+   "Sarımsak ezgisi (yoksa bıçağın yassı yüzü)"
+  ],
+  "prep": [
+   "Soğanı ve sarımsağı soy.",
+   "Domatesi yıka, rendenin iri tarafında rendele; kabuğu elinde kalırsa at."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Her fasulyenin sapını elinle kır, kopan ucu at.",
+     "Fasulyeleri ortadan ikiye böl; çok uzunsa bir kez daha böl.",
+     "Musluk altında iyice yıka, süzgeçte kenarda bırak."
+    ]
+   },
+   {
+    "how": [
+     "Soğanı ikiye kes, ince doğra; sarımsağı sarımsak ezgisinden geçir.",
+     "Tencereyi orta ateşe koy, {{6}} zeytinyağını ısıt ve soğan ile sarımsağı ekle.",
+     "Sayacı başlat ve ara ara karıştırarak sotele."
+    ],
+    "cue": "Soğan yumuşar, sarımsak kokusu çıkar; kahverengi olmaz."
+   },
+   {
+    "how": [
+     "Kıymayı ekle, tahta kaşıkla parçalara ayır.",
+     "Suyu çekilene kadar ara ara karıştır; pembelik kalmasın."
+    ],
+    "cue": "Su kalmamış, kıyma kahverengi ve dağınık."
+   },
+   {
+    "how": [
+     "Salçayı ekle, yağda bir kez çevir.",
+     "Rendelediğin domatesi dök, karıştır ve sayacı başlat.",
+     "Ara ara karıştırarak kavur."
+    ],
+    "cue": "Sos koyu kırmızıya döner, kenarında yağ görünür."
+   },
+   {
+    "how": [
+     "Fasulyeleri sosun içine ekle, iyice karıştır ki hepsinin üstü sosla kaplansın.",
+     "Tuz, karabiber ve pul biberi serp, suyu ekle ve karıştır.",
+     "Kapağını kapat, ateşi kıs ve sayacı başlat."
+    ],
+    "rescue": "Su çok çabuk azalırsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Ocağı kapat, kapağını kapalı bırak ve sayacı başlat.",
+     "Bu sürede fasulyeler sosu emer, kıvam oturur.",
+     "Servisten önce ılık ya da oda sıcaklığına gelsin."
+    ],
+    "cue": "Fasulyeler yumuşak ama dağılmamış; sos kıvamlı."
    }
   ]
  },

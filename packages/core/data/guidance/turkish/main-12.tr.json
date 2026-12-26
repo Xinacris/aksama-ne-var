@@ -1,4 +1,74 @@
 {
+ "0157c9ab-8bfd-4feb-ba06-f489f3e2b6eb": {
+  "hash": "107f96bd340de649",
+  "equipment": [
+   "Geniş tava, kapaklı (yaklaşık 28 cm)",
+   "Süzgeç",
+   "Keskin bıçak ve kesme tahtası",
+   "Rende",
+   "Sarımsak ezgisi (yoksa bıçağın yassı yüzü)",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Soğanı soy, ince doğra.",
+   "Sarımsağı soy ve ezgiden geçir.",
+   "Domatesi yıka, rendele; kabuğu elinde kalırsa at."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Patlıcanın kabuğunu tamamen soy; halkaları yaklaşık 1 cm kalınlığında kes.",
+     "Biberlerin saplarını bıçağın ucuyla çevresinden çıkar, sonra uzunlamasına ikiye kes."
+    ]
+   },
+   {
+    "how": [
+     "Tavayı orta ateşe koy ve yağın kızmasını bekle.",
+     "Patlıcan halkalarını tek kat halinde diz, çevirerek iki yüzünü de kızart.",
+     "Altın renk alınca süzgece al, yağı süzülsün."
+    ],
+    "cue": "İki yüzü altın sarısı ve yumuşak.",
+    "rescue": "Yağ çok çabuk biterse biraz yağ ekle."
+   },
+   {
+    "how": [
+     "Patlıcanları çıkardığın yağa soğanı ve biberi ekle.",
+     "Ateşi orta tut, sayacı başlat ve ara ara karıştırarak sotele."
+    ],
+    "cue": "Soğan yumuşak ve parlak, biber hafif yumuşamış."
+   },
+   {
+    "how": [
+     "Kıymayı ekle, tahta kaşıkla parçalara ayır.",
+     "Rengi değişene kadar pişir; pembeliği kalmasın.",
+     "Sarımsağı ve salçayı ekle, sayacı başlat ve ara ara karıştırarak kavur."
+    ],
+    "cue": "Sarımsak kokusu çıkar, salça koyu renk alır."
+   },
+   {
+    "how": [
+     "Rendelediğin domatesi dök, karıştır.",
+     "Kuru naneyi avucunda ufalayarak ekle; tuz ve karabiberi serp.",
+     "Suyu ekle ve iyice karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Patlıcan halkalarını sosun üstüne tek kat halinde yerleştir.",
+     "Kapağını kapat, ateşi kıs ve sayacı başlat."
+    ],
+    "rescue": "Sos çok kuruyorsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Çatalı patlıcana sok; kolayca giriyorsa ocağı kapat.",
+     "Kapağı kapalı beklet ve sayacı başlat.",
+     "Sıcak servis et."
+    ],
+    "cue": "Patlıcan yumuşak, sos kıvam almış ve koyulaşmış."
+   }
+  ]
+ },
  "08515d16-960a-4522-9869-ef77db680bc7": {
   "hash": "4aa90bc68ae5f1d2",
   "equipment": [
@@ -132,6 +202,67 @@
      "Kalan zeytinyağını, limon suyunu ve dereotunu ekle; karıştır.",
      "Soğumasını bekle, sonra servis et."
     ]
+   }
+  ]
+ },
+ "27351bd6-b58b-4b73-a357-93a28cc54a4d": {
+  "hash": "6f500a38cbbee434",
+  "equipment": [
+   "Tencere, kapaklı",
+   "Tahta kaşık",
+   "Keskin bıçak ve kesme tahtası",
+   "Soyacak",
+   "Rende"
+  ],
+  "prep": [
+   "Soğanı soy, ince doğra.",
+   "Maydanozu yıka, yapraklarını ince kıy; sapları at.",
+   "Domatesi yıka, rendele; kabuğu elinde kalırsa at."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Kereviz kökünün kalın kabuğunu soyacakla soy; çatlaklarındaki toprağı da sıyır.",
+     "Kökü yaklaşık 1 cm'lik küpler halinde doğra.",
+     "Havucu soy ve kerevizle aynı boyda küp küp kes."
+    ]
+   },
+   {
+    "how": [
+     "Tencereyi orta ateşe koy, {{6}} zeytinyağını ısıt.",
+     "Soğanı ekle, sayacı başlat ve ara ara karıştırarak sotele."
+    ],
+    "cue": "Soğan yumuşar ve parlar; kahverengi olmaz."
+   },
+   {
+    "how": [
+     "Kıymayı tencereye ekle, tahta kaşıkla parçala.",
+     "Rengi değişene kadar ara ara karıştır; pembeliği kalmasın.",
+     "{{7}} kimyonu serp ve bir kez karıştır."
+    ],
+    "cue": "Kıyma kahverengi ve kırıntılı, pembelik kalmamış."
+   },
+   {
+    "how": [
+     "Havucu ve kerevizi tencereye ekle, karıştır.",
+     "Salçayı ekle, sayacı başlat ve sürekli karıştırarak kavur."
+    ],
+    "cue": "Salça koyulaşır ve sebzeler biraz yumuşar."
+   },
+   {
+    "how": [
+     "Domatesi ekle, karıştır.",
+     "Tuz ve karabiberi serp; suyu ekle.",
+     "Kapağını kapat, ateşi kıs ve sayacı başlat."
+    ],
+    "rescue": "Su çok çabuk çekiliyorsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Ocağı kapat, ince kıydığın maydanozu tencereye ekle ve karıştır.",
+     "Kapağını kapalı tutup sayacı başlat; bu sürede dinlenir."
+    ],
+    "cue": "Kereviz yumuşak, sos kıvamlı ve maydanoz yeşil."
    }
   ]
  },

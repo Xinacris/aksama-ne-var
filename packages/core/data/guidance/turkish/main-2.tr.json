@@ -338,6 +338,74 @@
    }
   ]
  },
+ "9c682f23-fb2a-4764-b1f7-3e5c55e1dbc6": {
+  "hash": "c558a0392368d335",
+  "equipment": [
+   "Geniş tencere, kapaklı",
+   "Tahta kaşık",
+   "Keskin bıçak ve kesme tahtası",
+   "Rende"
+  ],
+  "prep": [
+   "Soğanı ve havucu soy.",
+   "Domatesi yıka, rendenin iri tarafında rendele; kabuğu elinde kalırsa at.",
+   "Yoğurdu buzdolabından çıkar, servis kasesine koy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Lahanayı boyuna ikiye kes, sert sapı iki yarımdan da çıkar.",
+     "Yaprakları bir parmaktan ince şeritler halinde doğra.",
+     "Soğan ve havucuyu yaklaşık 1 cm'lik küpler halinde doğra."
+    ]
+   },
+   {
+    "how": [
+     "Geniş tencereyi orta ateşe koy, {{6}} sıvı yağı ve {{7}} tereyağını ekle; tereyağı erisin.",
+     "Soğanı ekle, tahta kaşıkla sotele ve sayacı başlat.",
+     "Ara ara karıştır; soğan kararmasın."
+    ],
+    "cue": "Soğan yumuşar ve kenarları parlar; kahverengi olmaz.",
+    "rescue": "Soğan çabuk kararıyorsa ateşi kıs ve bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Kıymayı ekle, tahta kaşıkla dağıt ve parçalarını ayır.",
+     "Pembeliği gidene kadar ara ara karıştırarak pişir."
+    ],
+    "cue": "Kıyma dağılmış, kahverengi ve kırıntılı."
+   },
+   {
+    "how": [
+     "Havucu ekle, bir kez karıştır.",
+     "Salçayı ve rendelenmiş domatesi ekle, sayacı başlat.",
+     "Sık sık karıştırarak kavur."
+    ],
+    "cue": "Salça koyu renk alır; sosun kenarında yağ görünür."
+   },
+   {
+    "how": [
+     "Lahana çok gelirse yarısını ekle, solunca kalanını ekle.",
+     "Tuzu, karabiberi ve pul biberi serp, iyice karıştır.",
+     "Suyu ekle ve kapağını kapat."
+    ]
+   },
+   {
+    "how": [
+     "Ateşi kıs, kapağı kapalı tut ve sayacı başlat.",
+     "Ara ara kapağı kaldırıp karıştır; dibi tutmasın."
+    ],
+    "rescue": "Sıvı azalıp dibi tutmaya başlarsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Ocağı kapat, tencereyi kapağı kapalı şekilde beklet ve sayacı başlat.",
+     "Süre dolunca yoğurdu yanına koyup sıcak servis et."
+    ],
+    "cue": "Lahana yumuşak, sos koyulaşmış."
+   }
+  ]
+ },
  "be6c9dd3-09ae-4626-9613-d36cb5e652c2": {
   "hash": "77a6517530e81981",
   "equipment": [
@@ -407,6 +475,66 @@
      "Kalan tereyağını küçük bir tencerede eritip gözlemelerin üstüne fırçayla sür.",
      "Sıcak sıcak servis et."
     ]
+   }
+  ]
+ },
+ "ca2a8739-e2e5-49d6-a56b-777884564ebe": {
+  "hash": "7b42ac6436d0ce08",
+  "equipment": [
+   "Geniş tencere, kapaklı",
+   "Tahta kaşık",
+   "Keskin bıçak ve kesme tahtası",
+   "Rende"
+  ],
+  "prep": [
+   "Soğanı ve havucu soy.",
+   "Dereotunu yıka, yapraklarını ince kıy; sapları at.",
+   "Yoğurdu buzdolabından çıkar, servis kasesine koy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Soğanı ve havucu yaklaşık 1 cm'lik küpler halinde doğra.",
+     "Domatesleri yıka, rendenin iri tarafında rendele; kabuğu elinde kalırsa at."
+    ]
+   },
+   {
+    "how": [
+     "Tencereyi orta ateşe koy, {{6}} sıvı yağı ısıt.",
+     "Soğanı ve havucu ekle, sotele ve sayacı başlat.",
+     "Ara ara karıştır; soğan kararmasın."
+    ],
+    "cue": "Soğan parlak ve yumuşak, havuç hâlâ dişli.",
+    "rescue": "Soğan kararmaya başlarsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Kıymayı tencereye ekle, tahta kaşıkla parçalara ayır.",
+     "Pembeliği gidene kadar ara ara karıştırarak pişir."
+    ],
+    "cue": "Kıyma kahverengi ve kırıntılı olur."
+   },
+   {
+    "how": [
+     "Salçayı ekle, yağda bir kez çevir.",
+     "Rendelediğin domatesi dök, sayacı başlat ve ara ara karıştırarak kavur."
+    ],
+    "cue": "Sos koyulaşır, kenarında yağ görünür."
+   },
+   {
+    "how": [
+     "Bezelyeleri ekle, tuz ve karabiberi serp, karıştır.",
+     "Suyu ekle, kapağını kapat.",
+     "Ateşi kıs ve sayacı başlat."
+    ],
+    "rescue": "Su çok azalırsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Ocağı kapat, dereotunu tencereye serp ve karıştır.",
+     "Yoğurdu yanına koyup servis et."
+    ],
+    "cue": "Dereotu yeşil ve kokulu."
    }
   ]
  },
