@@ -325,6 +325,76 @@
    }
   ]
  },
+ "8fdcb47b-59be-4848-8304-b9c258e8df2a": {
+  "hash": "0d890bbe3b860002",
+  "equipment": [
+   "Kapaklı geniş tencere",
+   "Süzgeç",
+   "Kesme tahtası",
+   "Keskin bıçak",
+   "Tahta kaşık",
+   "Tabak (servis için)"
+  ],
+  "prep": [
+   "Soğanı soy.",
+   "Domates ve biberleri yıka.",
+   "Limonu sık, suyunu ayrı bir kaseye al.",
+   "Dereotunu yıka, ince kıy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Hamsileri süzgecin içinde soğuk suyla tek tek yıka; karnında iç organ kalmasın.",
+     "Süzgeci birkaç kez salla ki su tamamen süzülsün."
+    ],
+    "cue": "Yıkanan su berrak akıyor; hamsilerin karnında koyu renkli iç kalmıyor."
+   },
+   {
+    "how": [
+     "Soğanı halka halka doğra; hepsi aynı kalınlıkta olsun ki birlikte pişsin.",
+     "Domatesleri kalın dilimler halinde kes.",
+     "Biberleri uzunlamasına ikiye kes."
+    ],
+    "cue": "Soğan halka halka, domates dilim dilim, biber ikiye bölünmüş."
+   },
+   {
+    "how": [
+     "Geniş tencerenin dibine soğan, domates ve biberleri düzgünce yay.",
+     "Zeytinyağını üstüne gezdir.",
+     "Tuzu ve pul biberi üstüne serp."
+    ],
+    "cue": "Sebzeler tencerenin dibini kaplamış, yağ parlıyor."
+   },
+   {
+    "how": [
+     "Hamsileri sebzelerin üstüne sıra sıra diz.",
+     "Suyu tencerenin kenarından yavaşça dök, hamsilerin üstüne dökme."
+    ],
+    "cue": "Hamsiler sıra sıra sebzelerin üstünde; tencerenin dibinde biraz su var.",
+    "rescue": "Hamsiler üst üste binerse altta kalanlar iyi pişmeyebilir; tek kat olsun."
+   },
+   {
+    "how": [
+     "Kapağı kapatıp ocağı orta-kısık ateşe al ve sayacı başlat.",
+     "Kapağı açma; buharın hamsileri pişirmesine bırak."
+    ],
+    "rescue": "Tencere kuruyorsa ateşi biraz kıs; dibi yanmasın."
+   },
+   {
+    "how": [
+     "Kapağı aç, limon suyunu ve dereotunu üstüne gezdir.",
+     "Sayacı başlat ve tencereyi ocakta, kısık ateşte sıcak tut."
+    ],
+    "cue": "Limon ve dereotu kokusu yayılmış; tencerede az sıvı kalmış."
+   },
+   {
+    "how": [
+     "Hamsileri ve sebzeleri kaşıkla sıcak tabaklara ayır.",
+     "Hemen servis et."
+    ]
+   }
+  ]
+ },
  "9e7bb288-832f-42f1-a3a2-6356a27c58c0": {
   "hash": "72dc56a054dbecac",
   "equipment": [
@@ -388,6 +458,65 @@
      "Sıcak servis ederken yoğurdu yanına koy."
     ],
     "cue": "Bulgur dinlenince suyunu tamamen çekmiş; tanesi yumuşak ama dağılmamış."
+   }
+  ]
+ },
+ "b6ec39cd-a6d3-44dc-8009-863fa7c9a983": {
+  "hash": "94edcbb67ed30742",
+  "equipment": [
+   "Izgara tavası ya da ızgara",
+   "Keskin bıçak",
+   "Kesme tahtası",
+   "Kağıt havlu",
+   "Küçük kase",
+   "Yağ fırçası (yoksa kaşık)",
+   "Maşa"
+  ],
+  "prep": [
+   "Limonun yarısını dilimle, diğer yarısını sık.",
+   "Sarımsağı soy ve ez.",
+   "Maydanozu yıka, ince kıy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Çipuraları soğuk suyla yıka ve kağıt havluyla iyice kurula.",
+     "Yanlarına derin olmayan çentikler at, içlerine tuz serp."
+    ],
+    "cue": "Balıkların içi tuzla kaplı, yanlarında çentik izleri var."
+   },
+   {
+    "how": [
+     "Küçük kâsede sarımsağı, zeytinyağının çoğunu, kekiği ve pul biberi karıştır; azıcık yağı sona ayır.",
+     "Karabiberi ve limonun sıkılmış suyunu ekleyip iyice karıştır."
+    ],
+    "cue": "Karışım yağlı; pul biber ve kekik karışımın içinde dağılmış."
+   },
+   {
+    "how": [
+     "Hazırladığın sarımsaklı karışımı balıkların içine ve üstüne fırçayla sür.",
+     "Karınlarına limon dilimlerini ve maydanozu yerleştir, sayacı başlat ve balıkları bu sürede dinlendir."
+    ],
+    "cue": "Balıkların içi ve dışı karışımla kaplı; karınlarında limon ve maydanoz duruyor."
+   },
+   {
+    "how": [
+     "Izgarayı iyice ısıt, yağla ve ocak orta ateşte olsun.",
+     "Balıkları ızgaraya diz ve sayacı başlat."
+    ],
+    "rescue": "Balık ızgaraya yapışıyorsa zorlama; biraz bekle, ayrılınca çevir."
+   },
+   {
+    "how": [
+     "Derisi ızgaradan kolayca ayrılmaya başlayınca çevir.",
+     "Balığı sürekli yerinden oynatma."
+    ]
+   },
+   {
+    "how": [
+     "Balıkları tabağa al ve kalan zeytinyağını üstüne gezdir.",
+     "Limon dilimleriyle birlikte sıcak servis yap."
+    ]
    }
   ]
  },

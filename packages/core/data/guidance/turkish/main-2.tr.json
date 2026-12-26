@@ -64,6 +64,75 @@
    }
   ]
  },
+ "3709219b-e9a0-43df-870b-ee9a802b3c3c": {
+  "hash": "2a5f6585508f8379",
+  "equipment": [
+   "Geniş tava",
+   "Spatula",
+   "Tabak (mısır unu için)",
+   "Kağıt havlu serili tabak",
+   "Kağıt havlu",
+   "Keskin bıçak",
+   "Kesme tahtası"
+  ],
+  "prep": [
+   "Mısır ununu bir tabağa koy.",
+   "Kırmızı soğanı soy, ince halka doğra.",
+   "Maydanozu yıka, ince kıy.",
+   "Limonu dilim dilim kes."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Alabalıkların karnını ve yanlarını kontrol et; kalmış pul ya da iç organı parmağınla temizle.",
+     "Soğuk suyla yıka ve kağıt havluyla iyice kurula."
+    ],
+    "cue": "Balıklarda pul ya da iç organ kalmamış, dokununca kuru."
+   },
+   {
+    "how": [
+     "Tuzu ve karabiberi alabalıkların her yerine azar azar serp.",
+     "Mısır ununa bulayıp fazlasını silkele."
+    ],
+    "cue": "Her iki yüzü ince bir un tabakasıyla kaplı."
+   },
+   {
+    "how": [
+     "Geniş tavaya ayçiçek yağını koy ve orta-yüksek ateşte ısıt.",
+     "Yağın iyice ısınmasını bekle; kenarlarda hafif dalgalanmaya başlamalı."
+    ],
+    "cue": "Yağ tavada ince bir tabaka halinde, kenarlarında hafif dalgalar var."
+   },
+   {
+    "how": [
+     "Balıkları kendinden uzağa doğru yavaşça tavaya bırak.",
+     "Sayacı başlat ve alt yüzü kızarana kadar kıpırdatma."
+    ],
+    "rescue": "Balık tavaya yapışıyorsa zorlama; alt yüzü kızarınca kendiliğinden ayrılır."
+   },
+   {
+    "how": [
+     "Spatulayla dikkatle çevir.",
+     "Sayacı başlat, diğer yüzünü kızart ve sonra kağıt havlu serili tabağa al."
+    ],
+    "rescue": "Balık tavaya yapıştıysa spatulayı altına kaydır; zorla koparma."
+   },
+   {
+    "how": [
+     "Tavadaki kızartma yağını dikkatle bir kaba dök.",
+     "Balıkları servis tabağına al; aynı tavada tereyağını kısık ateşte erit ve kaşıkla üstlerine gezdir."
+    ],
+    "cue": "Tereyağı erimiş, hafifçe köpürmüş ve sarı renkte.",
+    "rescue": "Tereyağı koyu kahverengiye dönerse tadı acılaşır; ocağı hemen kapat."
+   },
+   {
+    "how": [
+     "Kırmızı soğanı, maydanozu ve limon dilimlerini alabalıkların yanına koy.",
+     "Hemen servis et, balık soğumadan."
+    ]
+   }
+  ]
+ },
  "55902d12-14c6-4241-87ca-8c45884305b6": {
   "hash": "2b96b6137a28997f",
   "equipment": [
@@ -127,6 +196,73 @@
     "how": [
      "Ocaktan al ve ılınmasını bekle.",
      "Ilık ya da soğuk olarak tabağa al, sosunu üstüne gezdir."
+    ]
+   }
+  ]
+ },
+ "99351715-deea-4486-9e92-1233d8fc134d": {
+  "hash": "efecf63c3c9a6890",
+  "equipment": [
+   "Fırın tepsisi",
+   "Yağlı kağıt",
+   "Soyacak",
+   "Keskin bıçak",
+   "Kesme tahtası",
+   "Küçük kase",
+   "Kağıt havlu"
+  ],
+  "prep": [
+   "Patatesleri soy, ince dilimle.",
+   "Limonun yarısını dilim dilim kes, diğer yarısını sık.",
+   "Sarımsağı soy ve ez.",
+   "Tereyağını küp küp kes.",
+   "Dereotunu yıka, ince kıy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Fırını şimdi 200 dereceye ayarla, tepsi girene kadar ısınsın.",
+     "Fırın tepsisine yağlı kağıdı ser."
+    ]
+   },
+   {
+    "how": [
+     "Patates dilimlerini bir kasede tuz ve zeytinyağının bir kısmıyla karıştır.",
+     "Patatesleri tepsiye tek kat olacak şekilde yay, üst üste binmesin."
+    ],
+    "cue": "Her dilim tepside tek kat, yağla parlıyor."
+   },
+   {
+    "how": [
+     "Tepsiyi fırının orta rafına koy ve sayacı başlat.",
+     "Fırın kapısını sık sık açma, ısı kaçar."
+    ],
+    "cue": "Patateslerin kenarları sararmaya başlamış; çatal kolayca giriyor ama ortası hâlâ sert.",
+    "rescue": "Patatesler hâlâ sertse tepsiyi fırında biraz daha bırak."
+   },
+   {
+    "how": [
+     "Küçük kasede ezilmiş sarımsağı, kalan zeytinyağını, kekiği, tuzu ve karabiberi karıştır.",
+     "Karışımı somonların iki yüzüne sür."
+    ],
+    "cue": "Somonların yüzü kırmızımsı ve yağlı, kekik ve sarımsak yapışmış."
+   },
+   {
+    "how": [
+     "Ön pişmiş patatesleri fırın eldiveniyle fırından çıkar, tepsiyi tezgâha koy.",
+     "Somonları patateslerin üstüne yerleştir; limon dilimlerini ve tereyağı küplerini aralara ve yanlara koy."
+    ],
+    "cue": "Somonlar patateslerin üstünde, limon ve tereyağı parçaları aralarında."
+   },
+   {
+    "how": [
+     "Tepsiyi fırının orta rafına geri koy ve sayacı başlat."
+    ]
+   },
+   {
+    "how": [
+     "Fırından çıkan somonların üstüne limon suyunu sık.",
+     "Dereotunu serp ve sıcak servis et."
     ]
    }
   ]

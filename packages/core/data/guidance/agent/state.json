@@ -61,7 +61,8 @@
   "B053",
   "B054",
   "B055",
-  "B058"
+  "B058",
+  "B056"
  ],
  "failed": {
   "dana-rosto": [
@@ -298,6 +299,11 @@
    [
     "TR step 7: \"Penneyi paket süresine göre al dente haşlayıp süzün, sosun içine ekleyin. Bir kepçe pişirme suyuyla gevşetip karıştırın.\" and line \"Süzüp sosa ekle; bir kepçe pişirme suyuyla sosu gevşetip karıştır.\": the cooking water is never set aside before draining, so after the penne is drained there is no water left to loosen the sauce. Right: say to keep a ladle of the pasta water before draining, as the other recipes in this batch do (\"Süzmeden önce bir kepçe pişirme suyu ayırın\")."
    ]
+  ],
+  "palamut-izgara": [
+   [
+    "en.prep.1: an amount written out (\"Squeeze one lemon and keep the juice; slice the other for se…\"); use {{n}}"
+   ]
   ]
  },
  "rewriting": [
@@ -405,6 +411,9 @@
   "lahmacun": "TR step 4: \"kalınlığı parmağının eklemi kadar olsun\" (EN step 4 says the same, \"as thick as your finger joint\"): contradicts READY WHEN \"Hamur kâğıt kadar ince\" (paper thin) and STEP 4 \"ince, yuvarlak bir yufka\". A finger-joint thickness is far too thick for lahmacun. Right: roll it as thin as paper, and drop the finger-joint line. | EN step 4: \"Sprinkle the parsley and the red pepper, then switch the oven on...\": the Turkish line has no such action. It puts raw parsley and red pepper on the dough before baking, while EN step 6 and its bullet say the parsley goes on the hot lahmacun after baking. Right: keep only the oven line here. | EN step 1 READY WHEN: \"as stretchy as an earlobe\" reads like a literal translation of \"kulak memesi gibi esnek\". Right: say \"smooth and soft, and it springs back when pressed\", which the Turkish line already says.",
   "kiremitte-tavuk": "TR step 4: \"Limonun kalan yarısının suyunu tepsinin üstüne sık.\": Malzemede limonun bir yarısının suyu sıkılıyor, diğer yarısı dilimlenip servise ayrılıyor (INGREDIENTS ve PREP satırları); bu satır o ikinci yarıyı da sıkmaya yönlendiriyor. Doğrusu: yalnızca bir yarımın suyu tepsiye sıkılsın, diğer yarı dilim olarak servis için bekletilsin.",
   "peynirli-makarna": "TR step 4: \"kaşarın kalan yarısını\": PREP puts half the kaşar in a separate bowl, but no step ever adds the first half, so \"the rest\" has no clear meaning. Say which cheese goes in here (the reserved half, or the whole 100 g) and match the EN line.",
-  "etli-bulgur-pilavi": "TR step 2: \"ateşi kısıp salça ve pul biberi öyle ekle\": the main line adds the paste and the chilli together, but this fix asks for a different order (paste first). Make the fix match the main line, e.g. turn the heat down and add a splash of water."
+  "etli-bulgur-pilavi": "TR step 2: \"ateşi kısıp salça ve pul biberi öyle ekle\": the main line adds the paste and the chilli together, but this fix asks for a different order (paste first). Make the fix match the main line, e.g. turn the heat down and add a splash of water.",
+  "palamut-izgara": "TR PREP: \"Limonun yarısını sık, suyunu ayır; diğer yarısını dilimle.\" conflicts with INGREDIENTS \"Limon 2 (biri sıkılmış, biri servis için dilimlenmiş)\": the recipe uses two whole lemons, but the PREP line only uses half of one. Right: squeeze one whole lemon and slice the second whole lemon. The English PREP line (\"Squeeze half the lemon... slice the other half\") has the same mistake.",
+  "alabalik-tava": "TR step 6: \"Aynı tavada tereyağını kısık ateşte erit ve alabalıkların üstüne kaşıkla gezdir.\": after step 5 the trout are on the kitchen-paper plate, not in the pan, so a beginner cannot spoon butter from the pan onto them as described. Right: first move the trout to a serving plate, then spoon the melted butter from the pan over them (same fix in the English line).",
+  "cipura-izgara": "TR step 3: \"Marinasyonu balıkların içine ve üstüne fırçayla sür.\": \"marinasyon\" is never explained and is not everyday language. Right: say what it is in the line itself, e.g. \"Sarımsaklı, kekikli, limonlu yağ karışımını (adım 2) balıkların içine ve üstüne fırçayla sür.\" (English line \"Brush the marinade\" needs the same explanation)."
  }
 }
