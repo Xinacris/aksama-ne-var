@@ -1,4 +1,71 @@
 {
+ "18816989-2bff-4840-9087-4375ada33d8f": {
+  "hash": "7eafa98a2f747fde",
+  "equipment": [
+   "Orta boy tencere",
+   "Büyük kase",
+   "Küçük kase",
+   "Çatal",
+   "Kesme tahtası ve bıçak",
+   "Servis tabağı"
+  ],
+  "prep": [
+   "Domatesi yarım santimlik dilimler halinde kes."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Yumurtaları tencereye koy, üzerlerini geçecek kadar soğuk su ekle ve ocağa al.",
+     "Kaynamaya başlayınca ateşi orta yap, sayacı 10 dakikaya kur ve başlat."
+    ],
+    "rescue": "Yumurtalar tencerede çok zıplarsa ateşi biraz kıs."
+   },
+   {
+    "how": [
+     "Yumurtaları soğuk suya al ve elinde tutabilecek kadar soğumasını bekle.",
+     "Kabuklarını dikkatlice soy.",
+     "Yumurtaları büyük kaseye al ve çatalla kabaca ez."
+    ],
+    "cue": "Yumurtalar ezilmiş ama büyük parçalar halinde kalmış.",
+    "rescue": "Kabuk yapışıyorsa yumurtayı biraz daha soğuk suda tut."
+   },
+   {
+    "how": [
+     "Yeşil soğanı ince ince kıy.",
+     "Dereotunu ince kıy.",
+     "Kornişonları küçük küpler halinde doğra."
+    ]
+   },
+   {
+    "how": [
+     "Küçük kaseye {{1}} mayonezi, {{2}} süzme yoğurdu ve {{3}} hardalı koy; karabiberi de ekle.",
+     "Çatalla pürüzsüz olana kadar çırp."
+    ]
+   },
+   {
+    "how": [
+     "Sosu ezilmiş yumurtaların üstüne dök.",
+     "Yeşil soğan, dereotu ve kornişonları ekle, karıştır.",
+     "Tuzunu ayarla ve tadına bak."
+    ],
+    "cue": "Karışım yumuşak ve kıvamlı; yeşil soğan ve dereotu her yere dağılmış."
+   },
+   {
+    "how": [
+     "Salatayı servis tabağına al ve üstünü düzelt.",
+     "Domates dilimlerini salatanın çevresine diz.",
+     "Üstüne {{8}} toz kırmızı biberi serp."
+    ]
+   },
+   {
+    "how": [
+     "Salatayı buzdolabına koy; sayacı 20 dakikaya kur ve başlat.",
+     "Süre bitince çıkar ve servis et."
+    ],
+    "cue": "Salata soğuk ve sos kıvam almış; dilimler tabakta yerinde duruyor."
+   }
+  ]
+ },
  "32c20d1e-24a7-48df-a446-30ac7f26d8c5": {
   "hash": "a0b2eb21546a0f3d",
   "equipment": [
@@ -55,6 +122,151 @@
      "Süre bitince bir kez karıştır ve servis et."
     ],
     "cue": "Soğuk ve kremsi; yüzeyinde zeytinyağı parlıyor."
+   }
+  ]
+ },
+ "33f114ed-8a75-4ec7-9852-0c34ae6c163d": {
+  "hash": "29a7ce4fa79f1873",
+  "equipment": [
+   "Büyük tencere",
+   "Küçük tencere",
+   "Süzgeç",
+   "Kesme tahtası ve bıçak",
+   "Küçük kase",
+   "Büyük kase",
+   "Çatal",
+   "Mutfak fırçası"
+  ],
+  "prep": [
+   "Patatesleri fırçayla iyice yıka, kabukları üzerinde kalsın."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Patatesleri kabuklarıyla büyük tencereye koy.",
+     "Üzerini örtecek kadar su ekle ve ocağı yüksek ateşe al.",
+     "Kaynamaya başlamasını bekle."
+    ]
+   },
+   {
+    "how": [
+     "Ateşi kıs; patatesler hafifçe kabarsın.",
+     "Sayacı 25 dakikaya kur ve başlat."
+    ],
+    "cue": "Patatesi çatalla deldiğinde çatal dirençsiz giriyor.",
+    "rescue": "Patatesin dışı parçalanıyorsa ateşi biraz daha kıs."
+   },
+   {
+    "how": [
+     "Küçük tencereye yumurtaları koy, üzerini geçecek kadar su ekle ve ocağa al.",
+     "Kaynamaya başlayınca ateşi orta yap, sayacı 10 dakikaya kur ve başlat.",
+     "Süre bitince yumurtaları soğuk suya al.",
+     "Soğuyunca kabuklarını soy ve dilimle."
+    ],
+    "rescue": "Kabuk zor soyuluyorsa yumurtayı soğuk suda biraz daha tut."
+   },
+   {
+    "how": [
+     "Patatesleri süzgece dök ve biraz bekle.",
+     "Elinde tutabilecek kadar soğuyunca kabuklarını soy.",
+     "Patatesleri küçük küpler halinde doğra."
+    ],
+    "rescue": "Patates hâlâ çok sıcaksa elin yanabilir; biraz daha bekle."
+   },
+   {
+    "how": [
+     "Küçük kaseye {{3}} mayonezi, {{4}} yoğurdu ve {{5}} hardalı koy.",
+     "Pürüzsüz olana kadar çırp.",
+     "Tuz ve karabiberi ekleyip tadına bak."
+    ]
+   },
+   {
+    "how": [
+     "Kırmızı soğanı soy ve çok ince doğra.",
+     "Kornişonları küçük küpler halinde doğra.",
+     "Dereotunu ince ince kıy."
+    ],
+    "rescue": "Soğan çok acı gelirse doğradıktan sonra suda bekletip süz."
+   },
+   {
+    "how": [
+     "Patatesleri büyük kaseye al, sosu üstüne dök ve nazikçe karıştır.",
+     "Soğan, kornişon ve dereotunu ekleyip bir kez daha yavaşça karıştır."
+    ],
+    "cue": "Patatesler sosla kaplanmış ve küpleri bozulmamış."
+   },
+   {
+    "how": [
+     "Yumurta dilimlerini salatanın üstüne diz.",
+     "Kaseyi buzdolabına koy; sayacı 30 dakikaya kur ve başlat.",
+     "Süre bitince servis et."
+    ],
+    "cue": "Salatanın üstü yumurta dilimleriyle kaplı ve sos kıvam almış."
+   }
+  ]
+ },
+ "65e68fde-d621-4802-beee-c3b5aab36fba": {
+  "hash": "3fff29893400fc0d",
+  "equipment": [
+   "Kapaklı büyük tencere",
+   "Süzgeç",
+   "Tahta kaşık",
+   "Kesme tahtası ve bıçak",
+   "Büyük kase",
+   "Geniş tabak (soğutmak için)"
+  ],
+  "prep": [
+   "Kuru soğanı soy ve ikiye kes.",
+   "Limonun suyunu sık, bir kenara koy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Barbunyaları musluk altında yıka; taşları ve kırık taneleri ayıkla.",
+     "Bol suyla dolu bir kaseye koy, üzerini örtüp bir gece beklet."
+    ],
+    "cue": "Ertesi sabah taneler şişmiş ve dolgun görünüyor."
+   },
+   {
+    "how": [
+     "Ertesi gün barbunyaları süz ve taze suyla bir kez yıka.",
+     "Barbunyaları, {{1}} taze suyu, soğanı ve defne yaprağını tencereye koy.",
+     "Tencereyi yüksek ateşe al ve kaynat; kaynayınca yüzeydeki köpüğü kaşıkla al."
+    ],
+    "cue": "Su kaynıyor; yüzeyde iri kabarcıklar ve biraz köpük var.",
+    "rescue": "Köpük taşacak gibi olursa ateşi biraz kıs."
+   },
+   {
+    "how": [
+     "Ateşi kısık ayarla; su sadece hafifçe kabarsın.",
+     "Kapağı yarı aralık bırak, sayacı 60 dakikaya kur ve başlat.",
+     "Ara ara bak; su çok azalırsa biraz kaynar su ekle."
+    ],
+    "cue": "Barbunyalar yumuşamış; parmakla sıkınca ezilir ama dağılmaz.",
+    "rescue": "Taneler dağılmaya başlarsa ateşi biraz daha kıs."
+   },
+   {
+    "how": [
+     "Barbunyaları süzgece dök, suyun akmasını bekle.",
+     "Defne yaprağını bulup çıkar.",
+     "Taneleri geniş tabağa yay ve oda sıcaklığına gelene kadar soğumaya bırak."
+    ],
+    "cue": "Taneler elle tutulabilecek kadar soğumuş, buharı çıkmıyor."
+   },
+   {
+    "how": [
+     "Kırmızı soğanı soy, ikiye kes; yarım parçaları tahtaya yatırıp ince ince doğra.",
+     "Maydanozun sapını at, yaprakları bıçakla ince ince kıy."
+    ]
+   },
+   {
+    "how": [
+     "Barbunyaları geniş kaseye koy.",
+     "{{6}} zeytinyağını, limon suyunu ve tuzu ekle; kaşıkla yavaşça karıştır.",
+     "Soğanı ve maydanozu ekleyip nazikçe karıştır; sayacı 20 dakikaya kur ve başlat."
+    ],
+    "cue": "Taneler parlak ve yağlı; soğan ve maydanoz tanelerin arasına dağılmış.",
+    "rescue": "Tadı sönük gelirse biraz limon suyu ya da tuz ekleyip tekrar tadına bak."
    }
   ]
  },
@@ -167,7 +379,7 @@
   ],
   "prep": [
    "Kırmızı soğanı soy, ince dilimle.",
-   "Maydanozu yıka, kurulat ve ince kıy.",
+   "Maydanozu yıka, kurula ve ince kıy.",
    "Limonu sık, suyunu ayır."
   ],
   "steps": [
@@ -211,6 +423,64 @@
      "Önce zeytinleri salatanın üstüne koy, sonra cevizi ve kıyılmış maydanozu yüzeye serp; yapraklara gömülmesinler.",
      "Bir kez daha nazikçe karıştır ve servis et."
     ]
+   }
+  ]
+ },
+ "fa50efc4-13dd-4c10-8abd-af2e0d267ad8": {
+  "hash": "5a5c522c27467b30",
+  "equipment": [
+   "Geniş tava (yaklaşık 28 cm)",
+   "Küçük kase",
+   "Kesme tahtası ve bıçak",
+   "Kağıt havlu",
+   "Büyük tabak",
+   "Çatal"
+  ],
+  "prep": [
+   "Sarımsağı soy ve ince doğra.",
+   "Limonun suyunu sık, bir kenara koy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Kalamarı soğuk suyun altında yıka; gövdeyi ve bacakları ayır.",
+     "Gövdeyi ve bacakları 1 cm kalınlığında halka halka doğra.",
+     "Kağıt havluyla iyice kurula; tuzu ve {{3}} pul biberi serp."
+    ],
+    "rescue": "Kalamar yaş kalırsa tavada haşlanır; iyice kurulamaya dikkat et."
+   },
+   {
+    "how": [
+     "Küçük kaseye sarımsağı, limonun suyunu, tuzu ve zeytinyağının yarısını koy.",
+     "Çatalla çırpıp sosu hazırla."
+    ]
+   },
+   {
+    "how": [
+     "Tavayı ocağa koy, yüksek ateşte iyice kızdır ve kalan zeytinyağını ekle.",
+     "Kalamarı tek kat halinde tavaya yay, üst üste yığma.",
+     "Sayacı başlat ve kalamarı yüksek ateşte pişir; bir kez çevir."
+    ],
+    "rescue": "Kalamar kalabalık tavada haşlanır ve lastik gibi sertleşir; küçük partiler halinde pişir."
+   },
+   {
+    "how": [
+     "Pişen kalamarı çatalla tavadan al, tabağa koy ve hafifçe ılımasını bekle."
+    ]
+   },
+   {
+    "how": [
+     "Domatesi ikiye kes.",
+     "Kırmızı soğanı soy ve ince halka halka doğra.",
+     "Roka ve maydanozu yıka, suyunu sallayıp kurula."
+    ]
+   },
+   {
+    "how": [
+     "Rokayı büyük tabağın dibine yay, maydanozu, domatesi ve soğanı üstüne ekle.",
+     "Kalamarı hepsinin üstüne diz, sosu kaşıkla gezdir."
+    ],
+    "cue": "Kalamarlar tabakta, sos üstünde parlıyor."
    }
   ]
  }

@@ -69,7 +69,7 @@
   ],
   "prep": [
    "Limonu ikiye kes, suyunu sık ve bir kenara ayır.",
-   "Maydanozu soğuk suda yıka, kurulat ve ince kıy."
+   "Maydanozu soğuk suda yıka, kurula ve ince kıy."
   ],
   "steps": [
    {
@@ -294,6 +294,76 @@
      "Parmesan talaşlarını elinle üstüne dağıt, hemen tabağa al."
     ],
     "cue": "Yapraklar parlak, parmesan talaşları üstte beyaz kıvrımlar gibi."
+   }
+  ]
+ },
+ "86b55018-955f-4812-91ad-530a9d6fbafc": {
+  "hash": "0750b9f114f11e55",
+  "equipment": [
+   "Büyük kase",
+   "Küçük kase",
+   "Çatal",
+   "Kesme tahtası ve bıçak",
+   "Temiz mutfak bezi"
+  ],
+  "prep": [
+   "Limonun suyunu sık, bir kenara koy.",
+   "Kaynar suyu hazırla: ısıtıcıda ya da tencerede suyu kaynatıp sıcak tut."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Köftelik bulguru kaseye koy.",
+     "Üzerine kaynar suyu dök ve hemen karıştır.",
+     "Üstünü bir tabakla kapat, sayacı 20 dakikaya kur ve başlat."
+    ],
+    "cue": "Bulgur suyu emmiş; taneler yumuşamış ve kabarmış görünüyor."
+   },
+   {
+    "how": [
+     "Çatalla bulguru gevşet, tanelerin birbirinden ayrılmasını sağla.",
+     "Kaseyi tezgahta oda sıcaklığına gelene kadar soğumaya bırak."
+    ],
+    "cue": "Taneler birbirinden ayrılmış ve artık sıcak değil."
+   },
+   {
+    "how": [
+     "Kırmızı soğanı soy ve ince ince doğra.",
+     "Soğanı bir tutam tuzla karıştır; sayacı 10 dakikaya kur ve başlat.",
+     "Süre bitince soğanı temiz bezin içine koy, elinle sık ve sıvısını at."
+    ],
+    "cue": "Soğan yumuşamış ve şeffaf görünüyor; sıkınca sıvısı çıkıyor.",
+    "rescue": "Soğanın acı tadı geçmediyse bezle biraz daha sık."
+   },
+   {
+    "how": [
+     "Domatesi ikiye kes, sapını çıkar ve küçük küpler halinde doğra.",
+     "Salatalığı da küçük küpler halinde doğra.",
+     "Maydanozu ve naneyi ince ince kıy; nane yapraklarını önce sapından ayır."
+    ]
+   },
+   {
+    "how": [
+     "Küçük kaseye {{7}} zeytinyağını, limonun suyunu, {{9}} pul biberi ve {{10}} nar ekşisini koy.",
+     "Çatalla sos koyulaşıp birleşene kadar çırp.",
+     "Yağ ayrılmaya başlarsa biraz daha çırp."
+    ],
+    "cue": "Sos pürüzsüz, koyu kırmızımsı ve yağı ayrılmamış."
+   },
+   {
+    "how": [
+     "Soğuyan bulguru büyük kaseye al.",
+     "Domates, salatalık, soğan ve otları üstüne ekle, hafifçe karıştır.",
+     "Sosu dök, iyice karıştır ve tuzunu ayarla."
+    ],
+    "rescue": "Bulgur topaklanmışsa elinle ufala."
+   },
+   {
+    "how": [
+     "Kaseyi bir kenara koy, sayacı 15 dakikaya kur ve başlat.",
+     "Süre bitince tadına bak ve servis et."
+    ],
+    "cue": "Sos bulgura karışmış; kasenin dibinde sıvı birikmemiş."
    }
   ]
  },

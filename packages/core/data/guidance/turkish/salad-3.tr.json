@@ -1,4 +1,65 @@
 {
+ "06c6fb28-1ad6-4ff2-a8a7-4fcdef43e74e": {
+  "hash": "5f3a5b4a9ef3a68e",
+  "equipment": [
+   "Büyük tencere",
+   "Süzgeç",
+   "Rende",
+   "Kesme tahtası ve bıçak",
+   "Küçük kase",
+   "Büyük kase",
+   "Çırpıcı ya da çatal"
+  ],
+  "prep": [
+   "Mısır konservesini süzgece dök ve iyice süz."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Büyük tencereye {{1}} suyu koy, ocağı yüksek ateşe al ve kaynat.",
+     "Su kaynayınca bir tutam tuz ve {{0}} kalem makarnayı ekle.",
+     "Ateşi orta yap, sayacı 10 dakikaya kur ve başlat; ara ara karıştır."
+    ],
+    "cue": "Makarnayı ısırdığında dışı yumuşak, ortası hafif dişe gelir (al dente).",
+    "rescue": "Makarna tencerenin dibine yapışırsa daha sık karıştır."
+   },
+   {
+    "how": [
+     "Makarnayı süzgece dök, hemen soğuk suyun altından geçir.",
+     "Suyunun tamamen akmasını bekle."
+    ],
+    "cue": "Makarna soğumuş ve taneler birbirine yapışmıyor."
+   },
+   {
+    "how": [
+     "Havucu soy ve rendenin ince yüzüyle rendele.",
+     "Kornişonları küçük küpler halinde doğra, maydanozu ince ince kıy."
+    ]
+   },
+   {
+    "how": [
+     "Küçük kaseye {{3}} mayonezi, {{4}} yoğurdu ve {{5}} hardalı koy.",
+     "Pürüzsüz olana kadar çırp.",
+     "Karabiberi ekleyip tadına bak."
+    ],
+    "cue": "Sos pürüzsüz, kaşıktan yavaşça akıyor ve topak yok."
+   },
+   {
+    "how": [
+     "Soğuyan makarnayı, havucu, mısırı ve kornişonları büyük kaseye al.",
+     "Sosun tamamını üstüne dök ve kaşıkla iyice karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Tuzunu kontrol et; gerekirse bir tutam tuz ekle.",
+     "Maydanozu üstüne serp.",
+     "Üstünü kapatıp buzdolabına koy ve sayacı 2 saate kur ve başlat."
+    ],
+    "cue": "Salata soğuk; sos makarnaya kıvam almış ve maydanoz yeşil görünüyor."
+   }
+  ]
+ },
  "2644953c-3226-4e91-9ac1-dda94794a455": {
   "hash": "0bdc1687a406660b",
   "equipment": [
@@ -162,7 +223,7 @@
   ],
   "prep": [
    "Sarımsağı soy, bıçağın yassı yüzüyle ez.",
-   "Dereotunu yıka, kurulat ve ince kıy.",
+   "Dereotunu yıka, kurula ve ince kıy.",
    "Limonu sık, suyunu ayır."
   ],
   "steps": [
@@ -319,6 +380,76 @@
    }
   ]
  },
+ "d9012738-a118-4ec8-82be-6cab24565e11": {
+  "hash": "d0810693383a4557",
+  "equipment": [
+   "Orta boy tencere",
+   "Süzgeç",
+   "Büyük kase",
+   "Küçük kase",
+   "Kesme tahtası ve bıçak",
+   "Küçük çırpıcı ya da çatal"
+  ],
+  "prep": [
+   "Limonun suyunu sık, bir kenara koy.",
+   "Nohudu süzgece dök ve iyice süz.",
+   "Çeri domatesleri ikiye kes.",
+   "Beyaz peyniri 1 cm'lik küpler halinde doğra."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Orta boy tencereye {{1}} suyu ve bir tutam tuz koy, ocağı yüksek ateşe al.",
+     "Su kaynayınca {{0}} inci kuskusu ekle ve karıştır.",
+     "Ateşi orta yap, sayacı 10 dakikaya kur ve başlat; ara ara karıştır."
+    ],
+    "cue": "Taneler yumuşamış ve kabarmış; ortasında sert bir çekirdek kalmamış.",
+    "rescue": "Suyu çekilmiş ama kuskus hâlâ sertse biraz sıcak su ekleyip pişirmeye devam et."
+   },
+   {
+    "how": [
+     "Kuskusu süzgece dök ve suyunu süz.",
+     "Soğuk suyun altında tutarak taneleri iyice soğut.",
+     "Süzgeci kenara koy, kuskusun tamamen soğumasını bekle."
+    ],
+    "cue": "Taneler elle tutulacak kadar soğumuş ve yapışkan değil."
+   },
+   {
+    "how": [
+     "Salatalığı küçük küpler halinde doğra.",
+     "Yeşil biberin sapını ve çekirdeklerini çıkar, küçük küp doğra.",
+     "Maydanozu ince ince kıy."
+    ]
+   },
+   {
+    "how": [
+     "Küçük kaseye {{8}} zeytinyağını, limonun suyunu, {{10}} pul biberi ve {{11}} kuru naneyi koy.",
+     "Çatal ya da küçük çırpıcıyla iyice çırp."
+    ]
+   },
+   {
+    "how": [
+     "Soğuyan kuskusu, nohudu, çeri domatesi, salatalığı ve yeşil biberi büyük kaseye al.",
+     "Sosu bu karışımın üstüne gezdir."
+    ]
+   },
+   {
+    "how": [
+     "Maydanozu ve beyaz peyniri kaseye ekle.",
+     "Kaşıkla nazikçe karıştır; peynir ezilmesin.",
+     "Tuzunu kontrol et, gerekirse bir tutam tuz ekle."
+    ],
+    "rescue": "Kuskus kuru gelirse biraz limon suyu ekleyip karıştır."
+   },
+   {
+    "how": [
+     "Kasenin üstünü kapat, buzdolabına koy ve sayacı 30 dakikaya kur ve başlat.",
+     "Süre bitince dolaptan çıkar ve servis et."
+    ],
+    "cue": "Salata soğuk; sos taneleri iyice sarmış ve kasenin dibinde sıvı birikmemiş."
+   }
+  ]
+ },
  "e65f1e3d-743a-41f2-a69b-83f6e7f595ac": {
   "hash": "b9b8a3fdc1fcfe79",
   "equipment": [
@@ -333,7 +464,7 @@
   "prep": [
    "Sivri biberin sapını al, yıka.",
    "Kırmızı soğanı soy.",
-   "Maydanoz ve dereotunu soğuk suda yıka, iyice kurulat.",
+   "Maydanoz ve dereotunu soğuk suda yıka, iyice kurula.",
    "Limonu sık, suyunu bir kenara ayır."
   ],
   "steps": [
@@ -376,6 +507,71 @@
      "Sebzeleri dikkatlice karıştır, dilimler dağılmasın.",
      "Hemen geniş servis tabağına al."
     ]
+   }
+  ]
+ },
+ "eb82c361-794e-4e31-8d52-fd8c82b8281b": {
+  "hash": "edd304395dea6755",
+  "equipment": [
+   "Tava",
+   "Büyük kase",
+   "Küçük kase",
+   "Kesme tahtası ve bıçak",
+   "Kağıt havlu",
+   "Tahta kaşık",
+   "Rende"
+  ],
+  "prep": [
+   "Tavuk göğsünü yaklaşık 1 cm kalınlığında şeritler halinde doğra.",
+   "Bayat ekmeği 1 cm'lik küpler halinde doğra.",
+   "Marulu yıka ve iyice kurut.",
+   "Limonun suyunu sık, bir kenara koy.",
+   "Parmesanı ince rendeyle rendele."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tavuk şeritlerini büyük kaseye koy; tuz, karabiber ve {{4}} paprikayı serp.",
+     "Zeytinyağının üçte birini ekle; şeritlerin hepsi yağla kaplanana kadar karıştır.",
+     "Kaseyi tabakla kapat, sayacı 15 dakikaya kur ve başlat."
+    ],
+    "cue": "Her şerit baharatla kaplanmış ve yağla parlıyor."
+   },
+   {
+    "how": [
+     "Tavayı orta ateşe koy ve zeytinyağının üçte birini ekle.",
+     "Bayat ekmek küplerini ekle; altın renk alana kadar tahta kaşıkla karıştırarak kavur.",
+     "Altın renk alınca kağıt havluya al; tavayı ocakta bırak."
+    ],
+    "cue": "Ekmek küpleri altın renkte ve çıtır.",
+    "rescue": "Ekmek çabuk kararıyorsa ateşi biraz kıs."
+   },
+   {
+    "how": [
+     "Marine tavuk şeritlerini tavaya tek kat halinde yay; üst üste yığma.",
+     "Sayacı 7 dakikaya kur ve başlat; arada bir çevirerek kavur.",
+     "Bir şeridi kesip içine bak; pembeyse pişmeye devam etsin."
+    ],
+    "rescue": "Tavuk yapışıp yanmaya başlarsa ateşi biraz kıs."
+   },
+   {
+    "how": [
+     "Marulu elinle parçala, bir kenara koy.",
+     "Çeri domatesleri ikiye böl, salatalığı yarım ay dilimler halinde kes."
+    ]
+   },
+   {
+    "how": [
+     "Küçük kaseye {{9}} Dijon hardalını, limonun suyunu ve zeytinyağının kalanını koy.",
+     "Bir tutam tuz ekleyip çırp."
+    ]
+   },
+   {
+    "how": [
+     "Marul, domates ve salatalığı büyük kaseye al; sosu üstüne dökerek karıştır.",
+     "Tavuğu, ekmek küplerini ve rendelenmiş parmesanı üstüne ekle; hemen servis et."
+    ],
+    "cue": "Marul sosla parlıyor; tavuk sıcak, ekmek küpleri çıtır."
    }
   ]
  }
