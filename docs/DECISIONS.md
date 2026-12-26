@@ -567,3 +567,9 @@ Second round, the 24 recipes that were left to the owner; all approved and appli
 - **`apps/mobile/babel.config.js`** is the Expo default; only under Jest it turns `import()` into `require`, because Jest's sandbox has no dynamic import.
 - **Temperatures checked through a search** that quoted the USDA FSIS chart (165/160/145°F, 3 minutes' rest); fsis.usda.gov refuses automated reading. The fish and leftovers rows came from archived copies of the chart.
 
+### Round 3.9 phase 3: guidance written by Haiku
+
+- **A single wrong line is repaired by the main agent**, in Turkish and English, instead of starting a rewrite. A rewrite is for a recipe that is wrong in several places. Every repair or overruled objection is in `data/guidance/agent/state.json`.
+- **The reviewer's objection is a claim, not a verdict.** Objections that aren't mistakes under `REVIEW.md` (taste, or a remark about the original recipe) are overruled.
+- **Never taste a mixture with raw egg, meat or fish.** Found while reading the samples; the brief got the rule and the published texts were scanned and repaired.
+- **Wording mistakes are found by code**: words used only once and unknown to the recipes, wrong case endings, timers started before the pan is hot. A Haiku proofreading trial (22 recipes) missed two mistakes planted for it and was dropped.

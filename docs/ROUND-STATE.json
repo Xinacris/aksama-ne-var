@@ -43,8 +43,8 @@
       "branch": "guidance-content",
       "mergeSha": null,
       "how": "packages/core/scripts/guidance-batch.ts status; batches in packages/core/data/guidance/agent/batches.json",
-      "progress": "B001-B028 and R001-R004 settled; stopped at the usage limit; B029 and B030 written, need a reviewer; B031-B033 need a writer unless their staging file exists; then B034",
-      "resume": "guidance-batch.ts status; a staging file without a review needs a reviewer; then settle; rewrite when 10 failed once, rewrite all at the end"
+      "progress": "B001-B085 and R001-R004 settled (841 recipes); B086-B095 with writers or reviewers; then B096-B098",
+      "resume": "guidance-batch.ts status; a staging file without a review needs a reviewer; then settle; after B098 the recipe fixes of step 7, then held guidance, diff proof, full checks, merge"
     }
   },
   "blocked": [],

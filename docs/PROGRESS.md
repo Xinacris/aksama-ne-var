@@ -139,7 +139,8 @@ Spec: PROMPT-v3.9.md (local only). Start commit `74bd281`.
 ## In progress
 
 - Phase 1 merged `ca772b9`, live site 200. Phase 2 merged `c1a9030`, live site 200. Gate open. Phase 3 is on branch `guidance-content`.
-- Settled: P1, P2, B001–B028, R001–R004. Stopped at the usage limit. B029 and B030 are written and checked, and wait for a reviewer (no `B0xx.review.json` yet). B031–B033 were stopped: if `agent/staging/B0xx.json` is missing, start a new writer. After those comes B034 (last is B098).
+- Settled: P1, P2, B001–B085, R001–R004 (841 recipes). B086–B095 are with a writer or a reviewer; B096–B098 still need a writer. `status` shows the exact state.
+- 32 of the 40 random recipes read; 8 left, to be taken from B083–B098. Recipe fixes for the held issues are decided and are applied after the last batch.
 - Per batch (`npx tsx scripts/guidance-batch.ts …` in `packages/core`): Haiku writer (BRIEF.md) → `check B` → `review B` → Haiku reviewer (REVIEW.md) → judge the objections → `settle B [overruled slugs]` → commit. `status` lists what is open; `rewrite` makes a rewrite batch when 10 recipes failed once, `rewrite all` at the end.
 - After the batches: read 40 at random, go through `agent/issues.json`, put held guidance in, diff against `74bd281`, full checks, merge.
 
