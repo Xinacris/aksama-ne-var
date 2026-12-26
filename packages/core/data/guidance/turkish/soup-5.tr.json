@@ -116,6 +116,74 @@
    }
   ]
  },
+ "1dd264b1-2614-4865-82eb-29f7ea49666c": {
+  "hash": "0e42037e25ba2d3a",
+  "equipment": [
+   "Derin tencere (yaklaşık 3 litrelik)",
+   "Süzgeç",
+   "Çubuk blender (normal blenderde çorbayı ılıtıp azar azar çek)",
+   "Küçük tava",
+   "Kâse ve çatal (yoğurt için)",
+   "Tahta kaşık",
+   "Kepçe",
+   "Servis kâseleri"
+  ],
+  "prep": [
+   "Patlıcanların kabuğunu soy ve yaklaşık 2 cm'lik küpler halinde doğra.",
+   "Sarımsağın dişlerini soy.",
+   "Yoğurdu buzdolabından önceden çıkar, oda sıcaklığına gelsin."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Bir kâseye su ve tuz koy; tuzu eritmek için karıştır, sonra patlıcan küplerini at.",
+     "Sayacı başlat; patlıcanlar yüzmesin diye arada elinle hafifçe bastır.",
+     "Süre dolunca süzgece dök ve suyunu iyice akıt."
+    ],
+    "cue": "Patlıcan küpleri biraz sertleşmiş ve solgun görünür; kâsedeki su koyulaşmıştır.",
+    "rescue": "Patlıcan hâlâ ıslaksa üstünü elinle hafifçe bastırarak kurula."
+   },
+   {
+    "how": [
+     "Derin tencereyi orta ateşe koy, zeytinyağını ekle ve patlıcanları yay.",
+     "Sayacı başlat ve ara ara karıştırarak kavur."
+    ],
+    "cue": "Patlıcan küpleri yumuşar, kenarları altın rengine yakın olur ve çatalla kolayca ezilir.",
+    "rescue": "Yağ azalıp patlıcanlar yapışırsa biraz zeytinyağı ekle."
+   },
+   {
+    "how": [
+     "Suyu tencereye dök; kaynamaya başlayınca ateşi kıs ve kapağını kapat.",
+     "Sayacı başlat; ara ara kapağı açıp patlıcanları kaşıkla tencerenin kenarına bastırarak ez."
+    ],
+    "cue": "Patlıcanlar tamamen yumuşamış, kaşıkla ezilebiliyor; su hafifçe koyulaşmış.",
+    "rescue": "Su çok azalırsa biraz sıcak su ekle."
+   },
+   {
+    "how": [
+     "Ocağı kısık tut; blenderi tencerenin dibine sokup yavaş yavaş çalıştır, sıçramasın.",
+     "Yoğurdu kâseye al, unu azar azar ekle ve topak kalmayana kadar çatalla çırp.",
+     "Yoğurdu tencereye yavaşça dök; kaynamaması için kaşıkla sürekli karıştır."
+    ],
+    "cue": "Çorba pürüzsüz, koyu kremsi; kaşığın arkasında ince bir tabaka bırakır.",
+    "rescue": "Yoğurt kaynayıp kesilirse ocağı hemen kapat ve sürekli karıştır."
+   },
+   {
+    "how": [
+     "Tereyağını küçük tavada orta ateşte erit; eriyince kuru naneyi ve pul biberi ekle.",
+     "Nane kokusu çıkınca tavayı hemen ocaktan al."
+    ],
+    "cue": "Yağ kırmızımsı olur ve nane kokusu yayılır."
+   },
+   {
+    "how": [
+     "Sarımsağı bıçağın yassı yüzüyle ezip tavadaki yağa karıştır.",
+     "Yağlı karışımı çorbanın üzerine dökerken karıştırma; üstte parlak bir tabaka kalsın.",
+     "Tuzu az az ekle ve kaşıkla tadına bak; sıcak servis et."
+    ]
+   }
+  ]
+ },
  "43b0aa04-ffae-461d-b72a-e34b5023c614": {
   "hash": "4c46614f8b3e07db",
   "equipment": [
@@ -836,6 +904,144 @@
    {
     "how": [
      "Çorbayı kepçeyle kâselere koy; etler dibe çöker, kepçeyi dipten daldır ki her kâseye et gelsin."
+    ]
+   }
+  ]
+ },
+ "b0bafb70-bc90-4e26-8c9d-a587db05ebbe": {
+  "hash": "dd4bcf0fa9d3d9cb",
+  "equipment": [
+   "Kapaklı derin tencere (yaklaşık 3 litrelik)",
+   "Süzgeç ve temiz bir kâse",
+   "Küçük sivri bıçak (kestane için)",
+   "Tahta kaşık",
+   "Kepçe",
+   "Servis kâseleri"
+  ],
+  "prep": [
+   "Soğanın kabuğunu soy; bütün kalacak, kesme.",
+   "Havucun kabuğunu soy; bütün kalacak.",
+   "Maydanozu yıka, kurula ve yapraklarını kıymık gibi çok ince doğra."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Bıçağı kestanenin yassı tarafına koy ve kabuğu kesecek kadar derin bir çizik at.",
+     "Kestaneleri suya bırak, sayacı başlat ve ateşi orta tut; su kaynamaya devam etsin.",
+     "Kestane hâlâ sıcakken kabuğunu ve ince iç zarını parmaklarınla soy."
+    ],
+    "cue": "Kestanenin içi yumuşak; parmakla bastırınca ezilir ve kabuk kolayca kalkar.",
+    "rescue": "Kabuk yapışıyorsa kestaneyi kısa süre daha sıcak suya geri koy."
+   },
+   {
+    "how": [
+     "Tencereyi yüksek ateşe koy; su kaynayana kadar kapağını açık bırak.",
+     "Köpüğü sığ bir kepçeyle yüzeyden sıyır; dibe karışmasın diye fazla kurcalama.",
+     "Ateşi kısık yap, sayacı başlat; su sadece hafifçe kabarmalı."
+    ],
+    "rescue": "Su şiddetle kaynarsa tavuk eti dağılabilir; ateşi biraz daha kıs."
+   },
+   {
+    "how": [
+     "Tavuğu, soğanı ve havucu kepçeyle tencereden çıkar, bir tabağa koy.",
+     "Kalan suyu tencereden süzgeçten geçirip temiz kâseye süz.",
+     "Tavuk elinde tutabilecek kadar soğuyunca etini kemiklerinden sıyır."
+    ],
+    "cue": "Süzülen su açık sarı ve berrak olur; süzgeçte sadece küçük kırıntılar kalır."
+   },
+   {
+    "how": [
+     "Boş tencereyi ocağa geri koy; ateşi orta-kısık yap ve tereyağının tamamını ekle.",
+     "Tereyağı eriyince unu serp ve sürekli karıştır; un topaklanmasın.",
+     "Sayacı başlat ve bir dakika boyunca karıştırmaya devam et."
+    ],
+    "cue": "Tereyağı ve un pürüzsüz, sarımsı bir macun gibi olur; un kokusu çıkar.",
+    "rescue": "Un tencereye yapışıyorsa ateşi biraz daha kıs."
+   },
+   {
+    "how": [
+     "Süzdüğün suyu bir kepçe bir kepçe ekle; her kepçeden sonra karıştır ki topaklanmasın.",
+     "Suyun tamamını ekledikten sonra kestaneleri ve tavuk parçalarını tencereye koy.",
+     "Karışım kaynamaya başlayınca sayacı başlat ve ateşi orta tut."
+    ],
+    "cue": "Çorba un sayesinde hafifçe koyulaşır; kaşığın arkasında ince bir tabaka bırakır.",
+    "rescue": "Topak çıkarsa kaşığın arkasıyla ez; geçmezse çorbayı süzgeçten geçir."
+   },
+   {
+    "how": [
+     "Ateşi kısık yap ve kremayı ekle; kaynamasına izin verme.",
+     "Tuz ve karabiberi az az ekle, kaşıkla tadına bak; gerekirse biraz daha tuz at.",
+     "Sayacı başlat ve süre dolana kadar karıştırarak ısıt."
+    ],
+    "cue": "Krema çorbaya tamamen karışır; yüzeyi pürüzsüz ve parlak olur, çorba sıcak ama kaynamaz.",
+    "rescue": "Çorba kaynarsa krema ayrışabilir; ateşi hemen kıs."
+   },
+   {
+    "how": [
+     "Çorbayı kepçeyle servis kâselerine eşit paylaştır.",
+     "Kepçeyi dibe kadar batırıp her kâseye hem kestane hem tavuk parçası koy.",
+     "Maydanozu kâselerin üstüne serp ve sıcakken ye; bekledikçe kıvamı koyulaşır."
+    ]
+   }
+  ]
+ },
+ "cb7a10f4-6016-4755-b1bb-d39ee927054b": {
+  "hash": "a20e3d6871466d6c",
+  "equipment": [
+   "Derin tencere (yaklaşık 3 litrelik)",
+   "Kesme tahtası ve bıçak",
+   "Süzgeç",
+   "Tahta kaşık",
+   "Kepçe",
+   "Kâseler (servis için)"
+  ],
+  "prep": [
+   "Soğanı soy, ince doğra: küçük kıymık gibi olsun.",
+   "Limonu ikiye kes; servis kâselerinin yanında dursun."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Pazının sapını tutup yaprağı sapın üstünden aşağı doğru sıyır.",
+     "Sapları küçük parçalara, yaprakları kaba kıyılmış hâle getir.",
+     "Hepsini bol suda yıka, kumu dibe çöksün diye çalkala ve süzgeçte süz."
+    ],
+    "rescue": "Yapraklarda kum kalırsa suyu değiştirip yeniden yıka."
+   },
+   {
+    "how": [
+     "Zeytinyağını tencereye koy, orta ateşte ısıt ve ince doğranmış soğanı ekle.",
+     "Sayacı başlat ve soğan saydam olana kadar tahta kaşıkla ara ara karıştır."
+    ],
+    "cue": "Soğan saydam ve yumuşak olur; kenarları kahverengileşmez.",
+    "rescue": "Soğan çabuk kararırsa ateşi kıs."
+   },
+   {
+    "how": [
+     "Salçayı soğanın üzerine ekle ve kaşıkla kısa süre çevir; kokusu çıksın.",
+     "Pazı saplarını ekle ve tahta kaşıkla soteleyerek yumuşamalarını bekle."
+    ],
+    "cue": "Saplar parlak yeşile döner ve biraz yumuşar."
+   },
+   {
+    "how": [
+     "Suyu tencereye dök ve kaynatmaya başla.",
+     "Yaprakları kaynayan suya az az ekle ve kaşıkla karıştır; tencereye sığsın.",
+     "Kaynamaya başlayınca ateşi kıs, sayacı başlat ve kapağı yarı aç."
+    ],
+    "cue": "Bulgur taneleri yumuşamış, yapraklar solmuş ve çorba hafifçe kıvam almış olur.",
+    "rescue": "Çorba çok koyulaşırsa biraz sıcak su ekle."
+   },
+   {
+    "how": [
+     "Tuz ve karabiberi ekle, kaşıkla karıştırıp tadına bak.",
+     "Kuru naneyi ve pul biberi çorbanın yüzeyine serp; hemen karıştırma, kokusu kalsın."
+    ]
+   },
+   {
+    "how": [
+     "Limonun suyunu sıkıp her kâseye ayrı ayrı gezdir.",
+     "Kâseleri hemen servis et; bekledikçe bulgur kabarır ve çorba koyulaşır."
     ]
    }
   ]
