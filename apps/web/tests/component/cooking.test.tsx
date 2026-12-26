@@ -222,7 +222,7 @@ describe("detailed and short instructions", () => {
   it("a recipe without guidance shows neither guidance nor a switch", async () => {
     await freshStore({ demo: true });
     // The same dish as the household's own: its text is theirs, so nothing written for the catalog's applies.
-    const mine = await useApp.getState().createRecipe({ ...R("Tavuk sote"), name: "Bizim tavuk", catalogId: undefined });
+    const mine = await useApp.getState().createRecipe({ ...R("Tavuk sote"), name: "Bizim tavuk" });
     render(<CookingMode id={mine.id} />);
     await screen.findByRole("heading", { level: 1 });
     await act(() => new Promise((ok) => setTimeout(ok, 200)));
