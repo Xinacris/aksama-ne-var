@@ -138,7 +138,7 @@ Spec: PROMPT-v3.9.md (local only). Start commit `74bd281`.
 
 ## In progress
 
-- Phase 1 merged `ca772b9`, live site 200. Phase 2 on branch `guidance-foundation`.
+- Phase 1 merged `ca772b9`, live site 200. Phase 2 merged `c1a9030`, live site 200. Gate open. Phase 3 on branch `guidance-content`: `npx tsx packages/core/scripts/guidance-batch.ts status` says which batches are open; each needs a Haiku writer (BRIEF.md), `check`, `merge`, then a Haiku reviewer.
 
 ## Sabah notu
 

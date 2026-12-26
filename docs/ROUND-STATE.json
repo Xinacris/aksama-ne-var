@@ -22,18 +22,27 @@
     },
     "2": {
       "name": "Guidance foundation",
-      "status": "in progress",
+      "status": "done",
       "branch": "guidance-foundation",
-      "mergeSha": null
+      "mergeSha": "c1a9030f96b1acf1a341b8a5cf6a9f664fddcb76",
+      "result": "live 200; checks: core 615, web 315, mobile 115, e2e 125 passed / 19 skipped, expo-doctor 21/21, iOS + Android exports",
+      "sizeAfter": {
+        "webLargestChunk": 4100633,
+        "webStaticTotal": 6104101,
+        "iosBundle": 10773524,
+        "androidBundle": 11037759
+      }
     },
     "gate": {
-      "status": "waiting"
+      "status": "open",
+      "note": "phases 1 (ca772b9) and 2 (c1a9030) merged; the merge commit c1a9030 has the same tree as 02fc5b9, on which every check passed"
     },
     "3": {
       "name": "Guidance written by Haiku subagents",
-      "status": "waiting",
+      "status": "in progress",
       "branch": "guidance-content",
-      "mergeSha": null
+      "mergeSha": null,
+      "how": "packages/core/scripts/guidance-batch.ts status; batches in packages/core/data/guidance/agent/batches.json"
     }
   },
   "blocked": [],
