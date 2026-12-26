@@ -80,7 +80,8 @@
   "B071",
   "B073",
   "B076",
-  "B074"
+  "B074",
+  "B075"
  ],
  "failed": {
   "dana-rosto": [
@@ -456,7 +457,9 @@
   "ispanakli-borek": "TR step 4: \"Üstüne harcın yarısını yay, sonraki yufkayla kapat ve yine yağla.\": only half the filling is ever placed, and the second half and the third yufka are never mentioned, so a beginner cannot finish the layers. It should say where the rest of the filling goes (spread the other half over the second sheet, then cover with the third sheet and brush it).",
   "ic-pilav": "EN step 1: \"Toast the pine nuts in butter until golden.\" (and READY WHEN \"lightly golden\"): the original STEP says \"pembeleşene kadar\" (until they turn pinkish), and the Turkish READY WHEN says \"hafif pembeleşir\". The English contradicts the original colour; it should say the nuts turn lightly pinkish, as the original does.",
   "sevketibostan-salatasi": "TR step 2: \"limonlu kaynar suda\": the lines say only \"Tencerede suyu kaynat\" and never put the lemon (slices or juice) into the pan, so a beginner boils plain water. Say to add the lemon slices and a spoonful of juice to the pan (EN step 2 has the same gap).",
-  "kuskonmaz-salatasi": "TR step 2: \"tuzlu su kaynat\": the lines (61-62) never add the salt to the boiling water, though the step asks for salted water. Say to add a pinch of salt to the pan (EN step 2 has the same gap)."
+  "kuskonmaz-salatasi": "TR step 2: \"tuzlu su kaynat\": the lines (61-62) never add the salt to the boiling water, though the step asks for salted water. Say to add a pinch of salt to the pan (EN step 2 has the same gap).",
+  "firik-salatasi": "TR step 2: \"Sayaç bitince firiği süzgece dök\": the original STEP says to drain the freekeh and spread it on the wide plate to cool, but the sub-lines only send it to the sieve. Nothing tells the beginner to spread it on the plate, so the cooled freekeh in STEP 6 (\"Soğuyan firiği\") never happens. Right: add a line to tip the drained freekeh onto the wide plate, spread it thin and leave it to cool. The same gap is in EN step 2 (\"tip the freekeh into the sieve\" with no spreading or cooling).",
+  "mantar-salatasi": "TR step 4: \"Limon suyunu ve kalan zeytinyağının üçte birini\": the STEP says to drizzle the lemon juice and the last tablespoon (\"kalan 1 yemek kaşığı\") of olive oil, but this line gives only a third of that leftover tablespoon. Right: pour the whole remaining 1 yemek kaşığı zeytinyağı over the mushrooms. The same error is in EN step 4 (\"the remaining third of the olive oil\")."
  },
  "repaired": {
   "palamut-izgara": "en.prep.1: an amount written out (\"Squeeze one lemon and keep the juice; slice the other for se…\"); use {{n}}",

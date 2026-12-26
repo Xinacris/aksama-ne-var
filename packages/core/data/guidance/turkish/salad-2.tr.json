@@ -263,7 +263,7 @@
     "how": [
      "Büyük tencereyi suyla doldur, tuzu kat ve kaynat; yanına bir kâse soğuk su hazırla.",
      "Su fokurdayınca kuşkonmazı at ve sayacı başlat.",
-     "Süre bitince kuşkonmazı kevgirle hemen soğuk suya al."
+     "Süre bitince kuşkonmazı kaşıkla hemen soğuk suya al."
     ],
     "cue": "Renk canlı yeşile dönmüş, sap hafif esnek ama dik duruyor."
    },
@@ -707,6 +707,66 @@
    }
   ]
  },
+ "ac98e245-a657-4590-bc24-a0d6f778b735": {
+  "hash": "38c5c01d0ceb8591",
+  "equipment": [
+   "Keskin bıçak",
+   "Kesme tahtası",
+   "Süzgeç",
+   "Küçük kase",
+   "Çatal ya da küçük çırpıcı",
+   "Geniş servis tabağı"
+  ],
+  "prep": [
+   "Limonu ikiye kes ve suyunu sık.",
+   "Dereotunu yıka, kurut ve ince kıy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Kırmızı soğanın kabuğunu soy, ince halkalar halinde dilimle.",
+     "Halkaları küçük kaseye koy, üstünü örtecek kadar soğuk su ekle ve sayacı başlat.",
+     "Sayaç bitince halkaları süzgece dök ve suyunu iyice akıtmasını bekle."
+    ],
+    "cue": "Halkalar daha yumuşak ve tatlı, keskin kokusu azalmış."
+   },
+   {
+    "how": [
+     "Rezenenin sapını ve yeşil dallarını kesip at.",
+     "Dibini kes, bulbu ikiye böl ve her yarımı ince ince dilimle."
+    ]
+   },
+   {
+    "how": [
+     "Portakalların iki ucunu kes, bıçağı yanlardan aşağı doğru kaydırarak kabuğunu ve beyaz zarını soy.",
+     "Soyduğun portakalı ince yuvarlak dilimler halinde kes.",
+     "Varsa çekirdekleri bıçağın ucuyla çıkar."
+    ],
+    "cue": "Dilimler parlak ve temiz, beyaz zar kalmamış."
+   },
+   {
+    "how": [
+     "Küçük kaseye {{4}} zeytinyağını koy ve limon suyunu ekle.",
+     "Tuzu, karabiberi ve {{7}} sumağı ekle.",
+     "Çatalla ya da çırpıcıyla hepsini çırp; yağ ve limon birbirine karışsın."
+    ],
+    "cue": "Sos kırmızımsı ve hafif koyu, sumak rengini vermiş."
+   },
+   {
+    "how": [
+     "Geniş servis tabağına önce rezene dilimlerini yay.",
+     "Portakal dilimlerini rezenenin yanına, sonra soğan halkalarını ekle.",
+     "{{3}} siyah zeytini de aralara boşluk kalmayacak şekilde dağıt."
+    ]
+   },
+   {
+    "how": [
+     "Sosu salatanın üstüne kaşıkla yavaşça gezdir; bir kısmı dilimlerin arasına da insin.",
+     "Kıydığın dereotunu elinle üstüne serp ve hemen servis et."
+    ]
+   }
+  ]
+ },
  "b4f824c7-b44a-4bfc-a6b3-6a2574666ba2": {
   "hash": "5cfe751d1af6e479",
   "equipment": [
@@ -852,6 +912,81 @@
     "how": [
      "Nar çekirdeklerini salatanın üstüne avuç avuç serp ve tabağa al."
     ]
+   }
+  ]
+ },
+ "c4263289-9628-4527-af47-9082d1554934": {
+  "hash": "37d58b0c4f686270",
+  "equipment": [
+   "Büyük tencere",
+   "Orta boy tencere",
+   "Süzgeç",
+   "Geniş tepsi",
+   "Küçük kase",
+   "Büyük kase",
+   "Keskin bıçak ve kesme tahtası",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Konserve mısırı açıp süzgeçte süz.",
+   "Havucu soy; kapya biberi ve salatalığı yıka.",
+   "Yeşil soğanı ve maydanozu yıkayıp iyice kurula."
+  ],
+  "steps": [
+   {
+    "how": [
+     "{{0}} pirinci süzgeçte iyice yıka; su berrak akana kadar elinle karıştır.",
+     "Büyük tencerede {{1}} suyu kaynat ve kaynayınca tuzu ekle.",
+     "Pirinci dök, bir kez karıştır, ateşi orta yap ve sayacı başlat.",
+     "Sayaç bitince süzgece dök; buharı yüzüne almamak için başını uzak tut ve pirinci ince yay."
+    ],
+    "cue": "Taneler yumuşamış, tek tek ayrılıyor; ortası beyaz değil.",
+    "rescue": "Pirinç yapışkan ve çok yumuşaksa süzgeçte fazla suyunu iyice akıt."
+   },
+   {
+    "how": [
+     "Orta boy tencerede suyu kaynat, kaynayınca {{3}} bezelyeyi ekle.",
+     "Sayacı başlat ve kaynar suda haşla.",
+     "Sayaç bitince süzgece dök ve süzülmesini bekle."
+    ],
+    "cue": "Bezelyeler parlak yeşil ve yumuşak; dişin arasında ezilmiyor."
+   },
+   {
+    "how": [
+     "Havuç, kapya biber ve salatalığı aynı boyda küçük küpler halinde doğra; yaklaşık nohut büyüklüğünde olsunlar.",
+     "Kapya biberin çekirdeklerini ve beyaz zarlarını çıkararak doğra."
+    ],
+    "cue": "Tüm küpler yaklaşık aynı boyda."
+   },
+   {
+    "how": [
+     "Yeşil soğanın beyaz ve yeşil kısımlarını birlikte çok ince kıy.",
+     "Maydanozun yapraklarını saplarından ayırıp çok ince kıy."
+    ]
+   },
+   {
+    "how": [
+     "Limonu ikiye kes, suyunu küçük kaseye sık ve çekirdeklerini ayıkla.",
+     "{{11}} zeytinyağını kaseye ekle.",
+     "Karabiberi ve tuzu ekleyip hepsini çatalla çırp; sos birbirine karışsın."
+    ],
+    "cue": "Sos bulanık ve tek renk; tuz dibe çökmemiş."
+   },
+   {
+    "how": [
+     "Soğumuş pirinci büyük kaseye al.",
+     "Havuç, kapya biber, salatalık, yeşil soğan ve maydanozu; bezelye ile süzülmüş mısırı üstüne ekle.",
+     "Sosu üstüne gezdir ve kaşıkla alttan üste doğru yavaşça karıştır; pirinç ezilmesin."
+    ],
+    "cue": "Pirinç ve sebzeler sosla kaplı, renkli görünüyor."
+   },
+   {
+    "how": [
+     "Kaseyi oda sıcaklığında bırak ve sayacı başlat.",
+     "Sayaç bitince bir kaşıkla tadına bak.",
+     "Tat yetmiyorsa tuzu azar azar ekleyip karıştır."
+    ],
+    "cue": "Pirinç sosu emmiş, salata parlak ve nemli görünüyor."
    }
   ]
  },
