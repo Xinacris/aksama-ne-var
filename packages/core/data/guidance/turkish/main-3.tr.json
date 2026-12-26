@@ -1,4 +1,65 @@
 {
+ "1ff2a999-bc9a-49ab-9d01-ae6d7ad05174": {
+  "hash": "4424292eae63196a",
+  "equipment": [
+   "Büyük tencere",
+   "Süzgeç",
+   "Geniş tava",
+   "Tahta kaşık",
+   "Kesme tahtası ve bıçak",
+   "Kase (haşlama suyu için)"
+  ],
+  "prep": [
+   "Soğanı soy, ince doğra.",
+   "Sarımsağı soy, ez."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Akşamdan ıslattığın nohutları süzgeçten geçirip tencereye al, taze suyu dök ve orta ateşe koy.",
+     "Kaynayınca sayacı başlat ve 60 dakika boyunca haşla.",
+     "Süre dolunca nohutları süzgece dök, haşlama suyunu kaseye ayır ve sakla."
+    ],
+    "cue": "Nohutlar yumuşamış; bir tanesini parmağınla ezince kolayca dağılıyor.",
+    "rescue": "Su çok azalıp nohutlar açıkta kalırsa sıcak su ekle."
+   },
+   {
+    "how": [
+     "Tavuk butlarını küp küp doğra.",
+     "Tuzu ve karabiberi serpip elinle karıştır, her küpe tutunsun."
+    ]
+   },
+   {
+    "how": [
+     "Tavaya {{7}} zeytinyağını dök, orta-yüksek ateşte kızdır.",
+     "Tavukları ekle, sayacı başlat ve 5 dakika boyunca arada çevirerek kavur."
+    ],
+    "cue": "Küplerin dış yüzü beyazlaşmış ve kenarları hafif kızarmış.",
+    "rescue": "Tavuk kendi suyunda haşlanıyorsa tavada yer aç, ateşi yükselt ve suyu uçur."
+   },
+   {
+    "how": [
+     "Soğanı ve ezilmiş sarımsağı tavaya ekle, karıştır.",
+     "Soğan şeffaflaşıp yumuşayana kadar ara sıra karıştırarak kavur."
+    ],
+    "cue": "Soğan camsı ve yumuşak, sarımsağın kokusu yükselmiş.",
+    "rescue": "Dibi tutup kararırsa bir kaşık su ekle ve kaşıkla sıyır."
+   },
+   {
+    "how": [
+     "{{5}} domates salçasını ve {{6}} biber salçasını ekle, kaşıkla karıştır.",
+     "Kokusu çıkınca nohut suyunu azar azar dök, karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Haşlanmış nohutları tavaya ekle, karıştır.",
+     "Sayacı başlat ve kısık ateşte 15 dakika pişir; sonda tadına bak, tuz eksikse biraz ekle."
+    ],
+    "rescue": "Sos çok koyulaşırsa biraz sıcak su ekle."
+   }
+  ]
+ },
  "2c1f55e6-d192-4518-ba64-9e2f79139ad7": {
   "hash": "f2cefbe4799aa220",
   "equipment": [
@@ -352,6 +413,121 @@
     "how": [
      "Fırın eldiveniyle tepsiyi çıkar; eti kemikten ayırıp suyuyla sıcak servis et."
     ]
+   }
+  ]
+ },
+ "f0c7a7bd-3566-45b9-9f15-38fda8274d89": {
+  "hash": "420f56fc525acbc8",
+  "equipment": [
+   "Kapaklı, geniş tencere",
+   "Tahta kaşık",
+   "Keskin bıçak ve kesme tahtası",
+   "Rende",
+   "Kuru bez"
+  ],
+  "prep": [
+   "Soğanı soy, ince doğra.",
+   "Sarımsağı soy, ez.",
+   "Domatesleri ikiye kes, rendenin iri tarafında rendele; kabukları elinde kalır, at."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Bamyaların sap kısmını ve tepe ucunu bıçakla kes.",
+     "Kesilen bamyaları kuru bir bezle sil; ıslak bamya kavrulurken çok yapışır."
+    ]
+   },
+   {
+    "how": [
+     "Tavuk etini yaklaşık 3 cm'lik iri parçalar halinde kes.",
+     "Tuzu ve karabiberi serpip elinle karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Tencereye {{6}} zeytinyağını dök, orta-yüksek ateşte ısıt; tavukları ekle.",
+     "Tavuklar renk alana kadar çevirerek kavur, sonra bamyaları ekleyip yavaşça karıştır."
+    ],
+    "rescue": "Bamyalar yapışıp kararmaya başlarsa ateşi kıs."
+   },
+   {
+    "how": [
+     "Soğanı ve ezilmiş sarımsağı ekle, yumuşayana kadar karıştırarak kavur.",
+     "{{5}} domates salçasını ve rendelediğin domatesleri ekle; iyice karıştır."
+    ]
+   },
+   {
+    "how": [
+     "{{8}} suyu ekle, karıştır.",
+     "Limonu ikiye kes, suyunu tencereye sık.",
+     "Kapağını kapat, ateşi kıs ve sayacı başlat."
+    ],
+    "rescue": "Sos çok sulu kalırsa kapağı aç ve biraz daha kısık ateşte bekle."
+   },
+   {
+    "how": [
+     "Kapağı aç, kaşıkla tadına bak; tuz eksikse biraz ekle.",
+     "Sıcak sıcak bir kaseye ya da tabağa alıp servis et."
+    ]
+   }
+  ]
+ },
+ "f3658aa3-1e28-420a-973d-4620d5925c19": {
+  "hash": "865b2c64ed2d43b0",
+  "equipment": [
+   "Fırın tepsisi (kenarlı)",
+   "Küçük kase",
+   "Kağıt havlu",
+   "Kesme tahtası ve bıçak",
+   "Fırın eldiveni",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Sarımsağı soy ve bıçağın düz yüzüyle ez.",
+   "Maydanozu yıka, ince doğra; servise kadar kenarda dursun.",
+   "Limonu yıka."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tavuk butlarını kağıt havluyla iyice kurula; ıslak deri kızarmaz.",
+     "Derinin üstündeki fazla yağı bıçakla kesip at."
+    ],
+    "cue": "Derisi kuru ve mat; üzerinde su damlası kalmamış."
+   },
+   {
+    "how": [
+     "Küçük kaseye ezilmiş sarımsağı ve {{2}} zeytinyağını koy.",
+     "Kalan baharatları, tuzu ve karabiberi ekle; bir kaşıkla iyice karıştır, kırmızı bir macun olsun."
+    ],
+    "cue": "Koyu kırmızı bir macun; sarımsak kokusu yükseliyor."
+   },
+   {
+    "how": [
+     "Parmaklarını derinin altına sokup karışımı butların etine yay.",
+     "Sonra her iki yüzüne de sür; tepsiye derisi yukarı bakacak şekilde, aralarında boşluk bırakarak diz."
+    ],
+    "cue": "Karışım etin her yerine ve derisinin altına yapışmış görünür."
+   },
+   {
+    "how": [
+     "Fırını şimdi 200 dereceye çevir, tepsi girene kadar ısınsın."
+    ]
+   },
+   {
+    "how": [
+     "Limonu ikiye kes, suyunu tavukların üzerine sık; kabuklarını tavukların arasına at.",
+     "Tepsiyi orta raftaki fırına koy ve sayacı başlat.",
+     "Sayaç yarıya gelince tepsiyi çıkar, tepsideki suyu kaşıkla alıp tavukların üstüne gezdir, sonra fırına geri koy."
+    ],
+    "rescue": "Deri erken kararıyorsa tepsinin üstünü folyoyla gevşekçe ört; iç kısmı yine pişer."
+   },
+   {
+    "how": [
+     "Tepsiyi fırından çıkar ve tavukları tepsinin içinde dinlenmeye bırak. Sayacı başlat.",
+     "Dinlenme bitince maydanozu parmaklarınla tavukların üstüne serp."
+    ],
+    "cue": "Derisi altın rengi ve gevrek; tepsinin dibinde biraz koyu sos kalmış."
    }
   ]
  }

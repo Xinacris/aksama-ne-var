@@ -105,6 +105,145 @@
    }
   ]
  },
+ "3eb13717-804c-4b51-bcab-01c27c62cd25": {
+  "hash": "63c170c6b6baa82a",
+  "equipment": [
+   "Büyük tencere",
+   "Kepçe",
+   "Ölçü kabı",
+   "Kase (ekmek için)",
+   "Robot ya da havan",
+   "Küçük tava",
+   "Servis tabağı",
+   "Keskin bıçak ve kesme tahtası"
+  ],
+  "prep": [
+   "Soğanı soy, dörde böl.",
+   "Sarımsağı soy, ez.",
+   "Bayat ekmeğin kabuklarını kes, at; dilimleri kaseye koyup suyla ıslat, sonra iyice sık."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tavuğu büyük tencereye koy, üstünü kaplayacak kadar su dök ve tuzu ekle.",
+     "Ocağı yüksek ateşe al; suyu kaynatmaya başla."
+    ]
+   },
+   {
+    "how": [
+     "Su kaynayınca yüzeydeki köpükleri kepçeyle al.",
+     "Soğanın dörde bölünmüş halini ekle, ateşi kıs ve sayacı başlat."
+    ]
+   },
+   {
+    "how": [
+     "Tavuk piştikten sonra ölçü kabıyla tavuk suyunu ayır, bir kenara koy.",
+     "Tavuğu suyunda soğumaya bırak; etleri böylece kuru kalmaz."
+    ]
+   },
+   {
+    "how": [
+     "Ellerinle tutabilecek kadar soğuyunca tavuğu tencereden çıkar.",
+     "Etleri parmaklarınla ince lifler halinde ayır, tabağa diz."
+    ],
+    "cue": "Et kolayca ayrılıyor, lifler ince ve düzgün."
+   },
+   {
+    "how": [
+     "Ekmeği, cevizi ve sarımsağı robota koy; kısa kısa çalıştır, ince toz gibi olsun.",
+     "Havan kullanıyorsan önce cevizi ez, sonra ekmeği ve sarımsağı ekle; tokmakla bastırarak döndür."
+    ]
+   },
+   {
+    "how": [
+     "Tavuk suyunu azar azar dök; her eklemede karıştırarak pürüzsüz bir kıvam al.",
+     "Kıvam çok koyuysa bir kaşık sıcak su ekle; tuzunu tadına bakarak ayarla."
+    ],
+    "cue": "Sos pürüzsüz, kepçeden yavaşça akıyor."
+   },
+   {
+    "how": [
+     "Sosu kepçeyle tavuğun üstüne dök, bir kaşıkla kenarlarına doğru yay."
+    ]
+   },
+   {
+    "how": [
+     "Küçük tavada {{6}} tereyağını kısık ateşte eritip ocağı kapat.",
+     "{{7}} biber salçasını ekle, hemen karıştır ki yanmasın ve tavuğun üstüne dök."
+    ],
+    "rescue": "Tereyağı kararmaya başlarsa hemen ocaktan al."
+   },
+   {
+    "how": [
+     "Üstüne {{8}} pul biberi serp.",
+     "Hemen sıcak servis et."
+    ]
+   }
+  ]
+ },
+ "5a7811ed-88df-438d-8154-32ac264d2392": {
+  "hash": "45aac38d61b98271",
+  "equipment": [
+   "Büyük, kapaklı tencere",
+   "Kepçe",
+   "Süzgeç",
+   "Kesme tahtası ve bıçak",
+   "Servis tabağı"
+  ],
+  "prep": [
+   "Soğanı soy, dörde böl.",
+   "Havuçları soy, dilimle.",
+   "Pırasanın kirli dış yapraklarını ve kökünü at; yıkayıp halka halka kes.",
+   "Limonu yıka, dilimle.",
+   "Maydanozu yıka, ince doğra."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tavuğun iç boşluğuna elini sokup içindeki parçaları çıkar, bir kenara koy."
+    ]
+   },
+   {
+    "how": [
+     "Tavuğu büyük tencereye koy, üstüne {{6}} suyu dök.",
+     "Ocağı yüksek ateşe al; yüzeye çıkan gri köpükleri kepçeyle al."
+    ],
+    "cue": "Gri köpükler yüzeye çıkar; onları alınca su berraklaşır."
+   },
+   {
+    "how": [
+     "Soğanı, defne yapraklarını ve tane karabiberi tencereye at.",
+     "Tuzu ekle, karıştır ve kaynayana kadar bekle."
+    ]
+   },
+   {
+    "how": [
+     "Kaynayınca ateşi kıs, kapağı yarım açık bırakıp sayacı başlat.",
+     "Yüzeyde yeni köpük çıkarsa kepçeyle al; tavuk suda kaynamaya devam etsin."
+    ]
+   },
+   {
+    "how": [
+     "Havuç dilimlerini ve pırasa halkalarını tencereye ekle, kepçeyle bir kez karıştır.",
+     "Sayacı başlat; 15 dakika daha pişsin."
+    ],
+    "cue": "Havuç çatalla kolayca giriyor, pırasa yumuşamış.",
+    "rescue": "Havuç hâlâ sertse biraz daha bekle; sebzeler suyun altında kalsın."
+   },
+   {
+    "how": [
+     "Tavuğu kepçeyle yavaşça çıkar, tahtaya al ve parçalara ayır.",
+     "Parçaları servis tabağına diz; sebzeleri süzgeçte süzüp yanına koy."
+    ]
+   },
+   {
+    "how": [
+     "Tencereden bir kepçe tavuk suyu al ve tavuğun üstüne gezdir.",
+     "Limon dilimleri ve ince doğranmış maydanozla, sıcakken servis et."
+    ]
+   }
+  ]
+ },
  "6b608e14-89a1-4905-adf6-5b2caac89060": {
   "hash": "6739c22b9d30886f",
   "equipment": [

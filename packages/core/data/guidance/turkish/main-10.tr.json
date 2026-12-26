@@ -171,6 +171,74 @@
    }
   ]
  },
+ "65625252-6618-48e7-880e-c31d6c1c0328": {
+  "hash": "002e9e7571ad7419",
+  "equipment": [
+   "Geniş, kapaklı tava",
+   "Tahta kaşık",
+   "Keskin bıçak ve kesme tahtası",
+   "Kuru bez"
+  ],
+  "prep": [
+   "Soğanları soy.",
+   "Sarımsakları soy.",
+   "Maydanozu yıka, ince doğra."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tavuk butlarını kuru bir bezle kurula, iri parçalar halinde kes.",
+     "Tuzu ve karabiberi serpip elinle karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Tavayı yüksek ateşte ısıt; {{1}} tereyağını ve {{2}} sıvı yağı ekleyip eriyene kadar bekle.",
+     "Tavukları partiler halinde ekle; her parça tek kat yatsın ve tüm yüzleri kızarana kadar çevir.",
+     "Kızaran partiyi tabağa al; son parti de bitince hepsini tavaya geri koy."
+    ],
+    "cue": "Parçaların dışı kızarmış, koyu altın renkte.",
+    "rescue": "Tavuk suyunu salıp haşlanıyorsa tava kalabalıktır; partiyi küçült ve ateşi yüksek tut."
+   },
+   {
+    "how": [
+     "Ateşi kıs ve sayacı başlat.",
+     "Arada karıştırarak pişir; tavuğun suyu salıp sonra geri çekilecek."
+    ],
+    "cue": "Suyu tamamen çekilmiş, tavada parçaların çevresinde sadece parlak yağ kalmış.",
+    "rescue": "Tavanın dibi tutuyorsa ateşi biraz daha kıs."
+   },
+   {
+    "how": [
+     "Soğanı ince doğrayıp tavuğun yanına, tavanın bir kenarına ekle.",
+     "Sayacı başlat ve 5 dakika boyunca sık sık karıştırarak soğan yumuşayıp renk alsın."
+    ],
+    "cue": "Soğan şeffaf ve yumuşak, kenarları hafif kahverengi.",
+    "rescue": "Soğan hızla kararıyorsa ateşi kıs ve bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Sarımsağı bıçağın düz yüzüyle ezip tavaya at; {{5}} domates salçasını ve {{6}} biber salçasını ekle.",
+     "{{7}} kimyonu, {{8}} pul biberi ve {{10}} kekiği de ekle; sayacı başlat ve 1 dakika boyunca karıştırarak çevir."
+    ],
+    "cue": "Salçalar kızarmış, koyu kırmızı; kokusu tavaya yayılmış.",
+    "rescue": "Salça yanmaya başlarsa hemen bir kaşık su ekle ve karıştır."
+   },
+   {
+    "how": [
+     "Tavuk zaten tavada: kenardan ortaya çek, salçalı soğanla karıştır ve defne yapraklarını ekle.",
+     "Kapağı kapat, ateşi kıs ve sayacı başlat."
+    ]
+   },
+   {
+    "how": [
+     "Kapağı aç, ateşi biraz yükselt ve sayacı başlat; 5 dakika karıştırarak suyunu tamamen uçur.",
+     "Suyu uçunca ocağı kapat ve ince doğranmış maydanozu üstüne serp."
+    ],
+    "cue": "Tavada su kalmamış; tavuk kuru, parlak ve hafif kızarmış görünüyor."
+   }
+  ]
+ },
  "b56c9be6-8bcc-480c-9d0f-3aec105a8f96": {
   "hash": "2c089572be7c7d5e",
   "equipment": [
