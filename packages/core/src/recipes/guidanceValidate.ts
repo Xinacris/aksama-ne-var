@@ -19,7 +19,7 @@ const LANGS = ["tr", "en"] as const;
 
 /** Kitchen jargon the glossary doesn't explain: to be said in plain words. */
 const JARGON: Record<Locale, RegExp> = {
-  tr: /(?<!\p{L})(?:nappe|şifonad|brunoise|brünuaz|mirepoix|mirpua|konfi|deglase|glase|flambe|emülsi|blanşe|konkase|bukle garni|bouquet garni|papiyot|temperle|sousvide|sous vide|roux|bloom)\p{L}*/iu,
+  tr: /(?<!\p{L})(?:nappe|şifonad|brunoise|brünuaz|mirepoix|mirpua|konfi|deglase|glase|flambe|emülsi|blanşe|konkase|bukle garni|bouquet garni|papiyot|temperle|sousvide|sous vide|roux|bloom|passata)\p{L}*/iu,
   en: /(?<!\p{L})(?:nappe|chiffonade|brunoise|mirepoix|confit|flamb[eé]|emulsi|concass[eé]|bouquet garni|papillote|spatchcock|macerate|sous vide|bloom|lardons?|cartouche|bard|baste|truss|dredge)\p{L}*/iu,
 };
 
