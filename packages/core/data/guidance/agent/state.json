@@ -13,7 +13,8 @@
   "B010",
   "B009",
   "R001",
-  "B011"
+  "B011",
+  "R002"
  ],
  "failed": {
   "dana-rosto": [
@@ -82,6 +83,9 @@
   "eggs-benedict": [
    [
     "TR step 4: \"ince bir sızıyla\": wrong word. \"Sızı\" means an ache, not a thin stream. It should be \"ince bir sızmayla\" (as the Sezar recipe says), or \"ince bir ip gibi\" as the next bullet does."
+   ],
+   [
+    "TR step 3: \"Kaseyi kaynayan suyun üzerine koy\": kase için kaynar su gerekiyor, ama suyun kaynatılması yalnızca 5. adımda geçiyor. 3. adımdan önce geniş tencerede suyun kaynatılması yazılmalı. EN step 3 (\"Set the bowl over the simmering water\") aynı eksiği taşıyor."
    ]
   ],
   "hash-brown-ve-yumurta": [
@@ -93,6 +97,11 @@
    [
     "TR step 1: \"ezilmiş sarımsağın yarısını\": the first bullet uses crushed garlic, but no line asks for the garlic to be crushed. The only crushing instruction comes in step 3 (\"kalan sarımsağı\"). Add to PREP: crush the garlic and keep half for the croutons and half for the dressing.",
     "EN step 1: \"half the crushed garlic\": same problem. The garlic is used crushed in the first bullet before any line crushes it."
+   ],
+   [
+    "tr.steps.0.how.1: the reader doesn't know what \"the headline\" is; say it",
+    "en.steps.0.how.1: the reader doesn't know what \"the headline\" is; say it",
+    "TR step 1: \"başlıktaki kadar zeytinyağı\": \"başlık\" hiçbir miktar içermiyor, okuyan kişi neyi kastettiğini bilemez. Zeytinyağı miktarı \"3 yemek kaşığı zeytinyağı\" olarak yazılmalı. EN step 1 (\"the oil the heading asks for\") aynı hatayı taşıyor."
    ]
   ],
   "cottage-pie": [
@@ -103,11 +112,19 @@
   "sunday-roast": [
    [
     "TR step 8: \"Tepsideki suları ve soğanı tencereye al\": soğan hiçbir adımda tepsiye ya da yağa eklenmiyor (step 4 yalnızca et ve patatesi tepsiye koyuyor), yani tepsideki soğan yok. Doğrusu: soğanı küçük tencerede tereyağıyla step 8'de kendi başına kavurmak, tepsi sularını ise ayrıca eklemek."
+   ],
+   [
+    "TR step 8: \"Küçük tencerede 30 g tereyağını erit; ince dilimlenmiş soğanı ekle ... kavur\" ve ardından \"Tepsideki suları da tencereye dök\": sıra orijinalle ters. Orijinal adım, tepsideki suları ve soğanı tencereye alıp 5 dakika kavurmayı, tereyağı ve sıcak et suyunu bundan sonra eklemeyi söylüyor. Bu satır tereyağını önce eritip soğanı tek başına kavurmayı söylüyor. EN step 8 (\"Melt 30 g of butter ... fry it on its own\") aynı sorunu taşıyor."
    ]
   ],
   "fish-pie": [
    [
     "TR step 2: \"Büyük bir tencerede kalan tereyağını eritip\": aynı büyük tencerede hâlâ patates püresi duruyor ve ekipman listesi sos için \"geniş tencere\" diyor. Doğrusu: püreyi başka bir kaba almak ve sos için geniş tencereyi kullanmak, adımdaki \"büyük\" de \"geniş\" olmalı."
+   ],
+   [
+    "tr.steps.0.how.2: the reader doesn't know what \"the headline\" is; say it",
+    "en.steps.0.how.2: the reader doesn't know what \"the headline\" is; say it",
+    "TR step 1: \"başlıktaki tereyağını ve sütü\": \"başlık\" miktar içermiyor; tereyağı (40 g) ve süt (100 ml) miktarları satırda yazılmalı. EN step 1 (\"the butter and milk listed in the heading\") aynı hatayı taşıyor."
    ]
   ],
   "full-english": [
@@ -118,6 +135,11 @@
   "clam-chowder": [
    [
     "TR step 2: \"1 tereyağını tencereye ekle\": the amount has no unit and contradicts INGREDIENTS (Tereyağı 2 yemek kaşığı), so the second tablespoon is never used. Right: \"2 yemek kaşığı tereyağını tencereye ekle, erimesini bekle\" (EN: \"Add 2 tbsp (30 ml) of butter\")."
+   ],
+   [
+    "tr.steps.1.how.0: {{2}} is the amount of \"Kuru soğan\", but the text says \"tereyağını tencereye\" ({{1}}?)",
+    "en.steps.1.how.0: {{2}} is the amount of \"Onion\", but the text says \"butter pot\" ({{1}}?)",
+    "TR step 2: \"1 tereyağını tencereye ekle\": miktar yanlış ve birim yok. Malzeme listesinde tereyağı 2 yemek kaşığı (30 ml); satır \"2 yemek kaşığı tereyağını tencereye ekle\" olmalı. EN step 2 (\"Add 1 of butter\") aynı hatayı taşıyor."
    ]
   ],
   "sticky-toffee-pudding": [
@@ -229,6 +251,14 @@
  ],
  "skipped": [
   "firinda-butun-tavuk",
-  "karniyarik"
- ]
+  "karniyarik",
+  "eggs-benedict",
+  "sezar-salata",
+  "sunday-roast",
+  "fish-pie",
+  "clam-chowder"
+ ],
+ "overruled": {
+  "dolgulu-hindi": "TR step 6: \"Tepsiyi fırına geri koy\": tepsi 5. adımda zaten fırına konmuştu ve adım tepsinin çıkarıldığını söylemiyor; okuyan kişi tepsiyi fırından çıkarıp mı yoksa içeride mi bırakacağını bilemez. Tepsinin fırından çıkarılıp suyunun gezdirilip geri konulduğu açıkça yazılmalı. Aynı sorun EN step 6 satırında da var (\"Put it back in the oven\")."
+ }
 }
