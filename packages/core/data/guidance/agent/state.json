@@ -97,7 +97,8 @@
   "B086",
   "B091",
   "B092",
-  "B093"
+  "B093",
+  "B090"
  ],
  "failed": {
   "dana-rosto": [
@@ -490,7 +491,12 @@
   "kemik-suyu-corbasi": "TR step 2: \"Ocağı yüksek ateşe koy\": the only line that turns the stove on sits under step 2, after \"Kaynayınca ilk köpüğü al\", and step 1 never heats the pot. A beginner is left waiting for a boil that nothing started. Right: say in step 1 (or first in step 2) to put the pot on high heat so the water comes to the boil. EN step 2 \"Turn the heat up\" has the same order problem. | TR step 3: \"Kaynama sertleşirse ateşi kıs\": unnatural Turkish, a boil does not \"harden\". Right: \"Kaynama çok sertleşirse ateşi kıs\" or \"Çok sert kaynarsa ateşi kıs\".",
   "sari-mercimek-corbasi": "TR step 5: \"Ocağı kapat, blenderi çorbaya tam daldırıp çalıştır; çıkarmadan önce kapat.\": EQUIPMENT allows a normal (jug) blender (\"yoksa normal blender\"), but this line tells the cook to dip the blender into the pot, which only works with a stick blender. Right: add a line for a jug blender, e.g. \"Normal blender kullanıyorsan çorbayı azar azar blendere al, kapağı sıkı kapat ve kısa aralıklarla çalıştır; sıcak sıvıyı doldurma, yarısından fazla koyma.\" (EN step 5 has the same problem: \"put the blender fully into the soup\" with a jug blender.)",
   "mercimekli-ispanak-corbasi": "TR step 5: \"blenderi çorbaya tam daldırıp pürüzsüz olana kadar çalıştır\": EQUIPMENT allows a normal blender (\"Blender (çubuk ya da normal)\"), but the line only works with a stick blender. Right: add the jug-blender method (pour in batches, lid held down, vent the lid) or drop the normal-blender option from EQUIPMENT. EN step 5 has the same problem: \"put the blender fully into the soup\".",
-  "terbiyeli-kuzu-corbasi": "TR step 7: \"Çorbayı kepçeyle kâselere doldur; kâseleri önceden ısıtırsan çorba soğumaz.\": this line is about serving, but STEP 7 is the egg liaison. It sends the beginner to fill bowls before the egg mixture is added, and the liaison itself is never explained. Right: ladle a little hot soup into the egg mixture slowly while whisking, pour everything back into the pot, turn off the heat and stir without letting it boil. Serving belongs to STEP 8."
+  "terbiyeli-kuzu-corbasi": "TR step 7: \"Çorbayı kepçeyle kâselere doldur; kâseleri önceden ısıtırsan çorba soğumaz.\": this line is about serving, but STEP 7 is the egg liaison. It sends the beginner to fill bowls before the egg mixture is added, and the liaison itself is never explained. Right: ladle a little hot soup into the egg mixture slowly while whisking, pour everything back into the pot, turn off the heat and stir without letting it boil. Serving belongs to STEP 8.",
+  "bulamac-corbasi": "TR step 6: \"Tuzu az at ve karıştır; yumurta girdiği için tatmak yerine az tuzla yetin.\": the STEP says \"Tuzunu ayarlayın\" (adjust the salt), which means tasting, but this line forbids tasting and gives no amount, so a beginner cannot judge the salt. Right: \"Tuzu azar azar ekle ve her seferinde tadına bak.\" (The EN line for the same step has the same mistake.) | TR step 7: \"kepçeyi her seferinde karıştırarak al ki kıvam eşit olsun\": unnatural Turkish. A native cook would say e.g. \"Kâselere dökmeden önce çorbayı karıştır ki her kâseye aynı kıvamda gelsin.\"",
+  "enginar-corbasi": "TR step 5: \"Blenderı tencereye daldır\": \"Blender\" is a foreign word, so the suffix needs an apostrophe: \"Blender'ı\".",
+  "kuskonmaz-corbasi": "TR step 6: \"Blenderı tencereye daldır\": missing apostrophe in a foreign word with a suffix; should be \"Blender'ı\".",
+  "rezene-corbasi": "TR step 2: \"Soğanı ince doğra, havucu 1 cm'lik küpler halinde kes ve yağa at.\": the onion is chopped but never put into the pan (only the carrot is said to go in), although the STEP says to fry onion and carrot. Right: \"Soğanı ince doğrayıp havucuyla birlikte yağa at.\" | TR step 5: \"Blenderı tencereye daldır\": missing apostrophe in a foreign word with a suffix; should be \"Blender'ı\".",
+  "tatli-patates-corbasi": "TR step 5: \"Blenderı çorbaya daldır\": missing apostrophe in a foreign word with a suffix; should be \"Blender'ı\"."
  },
  "repaired": {
   "palamut-izgara": "en.prep.1: an amount written out (\"Squeeze one lemon and keep the juice; slice the other for se…\"); use {{n}}",

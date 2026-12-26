@@ -483,6 +483,73 @@
    }
   ]
  },
+ "62b68fda-e5ad-4e4a-887c-3d763741d107": {
+  "hash": "fffe59ac2821c388",
+  "equipment": [
+   "Geniş tencere (yaklaşık 3 litre)",
+   "Kesme tahtası ve keskin bıçak",
+   "Tahta kaşık",
+   "Çubuk blender",
+   "Kepçe",
+   "Limon sıkacağı",
+   "Servis kâseleri"
+  ],
+  "prep": [
+   "Soğanı ve havucu soy.",
+   "Patatesi soy, 1 cm'lik küpler halinde doğra.",
+   "Limonu sık, suyunu ayrı bir kâseye koy.",
+   "Dereotunu yıka ve ince kıy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Rezenenin sapını kes, yaprakları ayırıp bir tabağa koy.",
+     "Sert dış tabakasını soy; yumrusunu ikiye kesip yaklaşık 3 mm'lik ince dilimler halinde doğra."
+    ]
+   },
+   {
+    "how": [
+     "Geniş tencereyi kısık ateşe koy, {{4}} zeytinyağını ekle.",
+     "Soğanı ince doğra, havucu 1 cm'lik küpler halinde kes ve yağa at.",
+     "Sayacı başlat; ara sıra karıştırarak kavur."
+    ],
+    "cue": "Soğan yumuşak ve şeffaf, havuç yumuşamaya başlamış; renk almıyor."
+   },
+   {
+    "how": [
+     "Patates küplerini ve rezene dilimlerini tencereye ekle, karıştır.",
+     "Sayacı başlat ve ara sıra karıştırarak sotele."
+    ],
+    "cue": "Rezene dilimleri yumuşar, mutfak tatlı bir anason kokusuyla dolar."
+   },
+   {
+    "how": [
+     "{{5}} sebze suyunu dök ve dibini tahta kaşıkla sıyır.",
+     "Ateşi orta yap; kaynayınca sayacı başlat ve patatesler tamamen yumuşayana kadar kaynat."
+    ],
+    "cue": "Patates küpleri çatalla kolayca ezilir."
+   },
+   {
+    "how": [
+     "Blenderı tencereye daldır, pürüzsüz olana kadar çalıştır; ucu sıvının içinde tut.",
+     "Tuzu ve karabiberi azar azar ekle; her seferinde tadına bak."
+    ]
+   },
+   {
+    "how": [
+     "Limon suyunu tencereye ekle, karıştır.",
+     "Sayacı başlat ve karıştırarak ısıtmaya devam et."
+    ],
+    "cue": "Mutfak limon kokusuyla dolar; çorba sıcak ve pürüzsüz."
+   },
+   {
+    "how": [
+     "Çorbayı kâselere paylaştır.",
+     "Rezene yapraklarını ve dereotunu parmaklarınla her kasenin üstüne dağıt; sıcak servis et."
+    ]
+   }
+  ]
+ },
  "65bce5fc-93f3-4f2b-b620-e1d4720e6ea4": {
   "hash": "adb58ad3cf9e3d2f",
   "equipment": [
@@ -693,6 +760,78 @@
     ],
     "cue": "Tereyağı köpürdü, nane kokusu çıktı.",
     "rescue": "Nane ya da pul biber kararırsa tavayı hemen ocaktan al."
+   }
+  ]
+ },
+ "95e39be6-e3b4-4950-af03-7cf73b341d84": {
+  "hash": "add98c82f57c03de",
+  "equipment": [
+   "Büyük tencere (yaklaşık 3 litre)",
+   "Süzgeç",
+   "Kepçe",
+   "Tahta kaşık",
+   "Küçük tava",
+   "Kâse",
+   "Kesme tahtası ve bıçak"
+  ],
+  "prep": [
+   "Havucu ve soğanı soy, 1 cm'lik küpler halinde doğra.",
+   "Tereyağını ikiye ayır: yarısı sebzeler için, yarısı en sonda pul biberli yağ için.",
+   "Yumurtayı ayrı bir kâseye kır.",
+   "Limonu sık, suyunu küçük bir kâseye koy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tavuk butlarını büyük tencereye koy.",
+     "{{1}} suyu dök, bulyon küpünü ekle ve karıştır; yüksek ateşte kaynamasını bekle."
+    ]
+   },
+   {
+    "how": [
+     "Kaynayınca yüzeyde çıkan köpüğü kepçeyle al.",
+     "Ateşi kıs, sayacı başlat ve tavuk kısık ateşte pişsin.",
+     "Pişerken köpük çıktıkça almaya devam et."
+    ]
+   },
+   {
+    "how": [
+     "Tavuğu kepçeyle çıkar, bir tabağa koy; biraz soğusun.",
+     "Çorbayı süzgeçten geçirip bir kâseye al; tencereyi boşalt.",
+     "Soğuyan tavuğu elinle kemiklerinden ayırıp lif lif parçala; kemikleri at."
+    ]
+   },
+   {
+    "how": [
+     "Tencereyi orta ateşe koy, tereyağının yarısını erit.",
+     "Havuç ve soğanı ekle, sayacı başlat ve yumuşayana kadar kavur."
+    ],
+    "cue": "Soğan şeffaf ve yumuşak, havuç yumuşamış; renk almıyor."
+   },
+   {
+    "how": [
+     "Süzülmüş suyu tencereye geri dök; sebzeler de içinde olsun.",
+     "{{3}} erişteyi ekle, karıştır; sayacı başlat ve pişmeye bırak."
+    ],
+    "cue": "Erişte yumuşak, dişle kolayca kesilir; çorba hafif koyulaşmış."
+   },
+   {
+    "how": [
+     "Tavuk liflerini tencereye geri koy, karıştır.",
+     "Tuzu az at ve tadına bak; yumurta henüz girmediği için tatmak sorun değil.",
+     "Yumurtayı limon suyuyla bir kâsede çırp; sıcak çorbadan bir kepçe al, yumurtaya azar azar ekleyip karıştır.",
+     "Karışımı yavaşça tencereye dök, karıştır. Kaynatma."
+    ],
+    "cue": "Çorba biraz koyulaşır ve kremsi görünür.",
+    "rescue": "Çorba kaynarsa yumurta kesilir; ateşi hemen kıs."
+   },
+   {
+    "how": [
+     "Küçük tavada kalan tereyağını kısık ateşte erit, pul biberi ekle.",
+     "Sayacı başlat, yağ 30 saniye kadar cızırdasın.",
+     "Yağı çorbanın üstüne kaşıkla gezdir."
+    ],
+    "cue": "Yağ kırmızıya döner, biber kokar."
    }
   ]
  },
