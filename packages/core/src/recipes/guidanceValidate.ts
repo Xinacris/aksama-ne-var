@@ -28,8 +28,8 @@ const FORMAL = /(?<!\p{L})(?:ekleyin|pişirin|karıştırın|eritin|doğrayın|b
 
 /** An onion that nobody peels: beginners do exactly what the text says. */
 const PEEL: [RegExp, RegExp, string][] = [
-  [/^(?:kuru |kırmızı |beyaz |arpacık )?soğan(?!\p{L})/iu, /soğan/iu, "onion"],
-  [/^sarımsak(?!\p{L})/iu, /sarımsa/iu, "garlic"],
+  [/^(?:kuru |kırmızı |beyaz |arpacık )?soğan(?!\p{L})(?! tozu| halka)/iu, /soğan/iu, "onion"],
+  [/^sarımsak(?!\p{L})(?! tozu| granül)/iu, /sarımsa/iu, "garlic"],
 ];
 
 const PEELED = /(?<!\p{L})(?:soy|soyup|soyul\p{L}*|soyma\p{L}*|soyar\p{L}*|soyduğ\p{L}*|soyun|kabuğu\p{L}*|kabuklar\p{L}*|kabuklu)(?!\p{L})/iu;
@@ -229,7 +229,7 @@ export function guidanceProblems(c: CatalogRecipe, raw: unknown, scaling: Recipe
     if (l === "tr") for (const [ing, named, what] of PEEL) {
       const it = c.ingredients.find((x) => ing.test(x.name.tr));
       const all = [...g.tr.prep, ...g.tr.steps.flatMap((s) => s.how), ...c.steps.map((s) => s.text.tr)].filter((t) => named.test(t));
-      if (it && !PEELED.test([...all, it.note?.tr ?? ""].join(" "))) out.push(`prep: nobody says to peel the ${what} (TR and EN)`);
+      if (it && !c.prepAhead?.some((p) => named.test(p.text.tr)) && !PEELED.test([...all, it.note?.tr ?? ""].join(" "))) out.push(`prep: nobody says to peel the ${what} (TR and EN)`);
     }
     g[l].steps.forEach((s, i) => {
       if (onlyRepeats(c.steps[i].text[l], s.how, l)) out.push(`${l}.steps.${i}.how: only repeats the headline; add what it leaves out (pan, heat, how big, how to stir, lid)`);
