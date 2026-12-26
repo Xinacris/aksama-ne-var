@@ -126,5 +126,75 @@
     "cue": "Sıcak çorba, üstünde kırmızı pul biber, yanında limon dilimleri."
    }
   ]
+ },
+ "d6d0e6f7-a346-4f0c-9b93-138aae1b1f83": {
+  "hash": "0268c9034cdc725f",
+  "equipment": [
+   "Kapaklı, derin tencere (yaklaşık 4 litrelik)",
+   "Orta boy tencere",
+   "Süzgeç",
+   "Büyük karıştırma kabı",
+   "Küçük kase",
+   "Tahta kaşık",
+   "Kepçe"
+  ],
+  "prep": [
+   "Soğanı soy ve ince doğra.",
+   "Bulguru, unu ve tuzu büyük kaseye al; yanına bir kase ılık su koy.",
+   "Tereyağını buzdolabından çıkar.",
+   "Salçaları, kuru naneyi ve pul biberi tezgâha çıkar."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Nohudu süzgeçte süz, derin tencereye al; üzerine suyu dök ve ocağı yüksek ateşe al.",
+     "Kaynayınca köpüğü kaşıkla al, ateşi kıs; sadece hafif kabarcık çıksın.",
+     "Sayacı 60 dakikaya kur ve ara ara kontrol et; su çok azalırsa ateşi biraz daha kıs."
+    ],
+    "cue": "Nohut tanesi çatalla kolayca ezilir hale gelir.",
+    "rescue": "Köpük tencereden taşarsa ateşi biraz daha kıs ve köpüğü al."
+   },
+   {
+    "how": [
+     "Ellerini ıslat; bulguru, unu ve tuzu ılık suyla karıştırıp elinle yoğur.",
+     "Hamuru avuçlarında yuvarlayarak küçük topaklara böl ve bir tabağa diz."
+    ],
+    "cue": "Topaklar elinde bir arada durur ve dağılmaz."
+   },
+   {
+    "how": [
+     "Orta boy tencereyi orta ateşe koy ve tereyağını eritmeye başla.",
+     "Soğanı ekle ve tahta kaşıkla sık sık karıştır.",
+     "Soğan pembeleşmeli, kahverengi olmamalı; kahverengileşirse ateşi kıs."
+    ],
+    "cue": "Soğan yumuşar ve açık pembe bir renk alır.",
+    "rescue": "Soğan kararırsa bir kaşık su ekle ve ateşi kıs."
+   },
+   {
+    "how": [
+     "Salçaları orta boy tencereye ekle ve tahta kaşıkla yağa karıştır.",
+     "Sayacı 1 dakikaya kur ve sürekli karıştırarak kavur; salça yapışmasın."
+    ],
+    "cue": "Salça koyu kırmızıya döner, yağla birleşir ve kokusu çıkar.",
+    "rescue": "Salça dibe yapışıyorsa ateşi kıs ve biraz su ekle."
+   },
+   {
+    "how": [
+     "Soğanlı salçalı karışımı derin tencereye, nohudun ve suyunun içine aktar.",
+     "Bulgur topaklarını tek tek suyun içine bırak; dibe yapışmasın diye ara ara karıştır.",
+     "Sayacı başlat ve orta ateşte 15 dakika kaynat."
+    ],
+    "cue": "Kızlılar şişmiş ve yumuşak, çorba biraz koyulaşmış.",
+    "rescue": "Kızlılar dibe yapışıyorsa ateşi biraz kıs ve karıştır."
+   },
+   {
+    "how": [
+     "Kuru naneyi ve pul biberi çorbanın üstüne serp ve karıştır.",
+     "Tadına bakıp tuzu azar azar ayarla; sonra ocağı kapat.",
+     "Karabiberi üstüne serp, kepçeyle kaselere al ve sıcak servis et."
+    ],
+    "cue": "Nane kokusu çıkar, çorba kırmızımsı bir renk alır."
+   }
+  ]
  }
 }
