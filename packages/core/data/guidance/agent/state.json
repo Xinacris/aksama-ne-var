@@ -28,7 +28,8 @@
   "B021",
   "B023",
   "B022",
-  "B024"
+  "B024",
+  "B025"
  ],
  "failed": {
   "dana-rosto": [
@@ -335,6 +336,8 @@
   "caprese-salatasi": "PREP: \"Mozzarellayı süzgeçte iyice süz\": the line needs a sieve (süzgeç), but EQUIPMENT has no sieve. Add 'Süzgeç' to EQUIPMENT.",
   "roka-parmesan-salatasi": "TR step 3: \"Limonun sarı kabuğunu ince rendeyle rendele\": the line needs a grater, but EQUIPMENT has no grater (rende). Add 'Rende' to EQUIPMENT.",
   "italyan-koftesi": "TR step 1 (IF IT GOES WRONG): \"Ekmek hâlâ ıslaksa daha sık\": the sentence is unfinished and unnatural; a native speaker would say \"Ekmek hâlâ ıslaksa bir kez daha sıkın\" (the EN line says \"squeeze it again\").",
-  "italyan-makarna-salatasi": "EN step 1 READY WHEN: \"A bite has a slight bite to it\" is not how a native speaker says it and reads like a translation of the Turkish. Right: \"Bite into a piece: it should be firm to the bite, with no white line in the middle.\""
+  "italyan-makarna-salatasi": "EN step 1 READY WHEN: \"A bite has a slight bite to it\" is not how a native speaker says it and reads like a translation of the Turkish. Right: \"Bite into a piece: it should be firm to the bite, with no white line in the middle.\"",
+  "doldurulmus-kabak-cicegi": "TR PREP: \"Maden suyunu buzdolabından çıkar; soğuk kalsın\": contradicts itself and the ingredient (cold sparkling water). Taken out of the fridge, the water warms up. Right: \"Maden suyunu buzdolabında soğuk tut; tarifin sonunda çıkar.\" (EN PREP has the same contradiction: \"Take the sparkling water out of the fridge and keep it cold\".)",
+  "ribollita": "TR step 2: \"lahanayı çevirerek soteleyin\": plural \"siz\" form in a bullet. Right: \"lahanayı çevirerek sotele\"."
  }
 }
