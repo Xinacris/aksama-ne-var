@@ -439,6 +439,70 @@
    }
   ]
  },
+ "5c2afe8c-a88c-424a-9bed-d3d1a8bd9400": {
+  "hash": "1aa15777ce1e7dbb",
+  "equipment": [
+   "Büyük, kapaklı tencere",
+   "Kepçe",
+   "Süzgeç",
+   "Büyük kase (ekmek için)",
+   "Küçük kase (yoğurt için)",
+   "Küçük tava (tereyağı için)",
+   "İki çatal"
+  ],
+  "prep": [
+   "Bayat ekmeği elinle lokma büyüklüğünde parçalara kopar.",
+   "Yoğurdu buzdolabından çıkar, oda sıcaklığına gelsin.",
+   "Soğanı soy, bütün bırak; havucu da sadece yıka."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tavuk butlarını, bütün soğanı ve bütün havucu tencereye koy.",
+     "Tuzu ekle, suyu dök ve ocağı yüksek ateşe koy; kaynayana kadar bekle."
+    ]
+   },
+   {
+    "how": [
+     "Kaynayan suyun yüzeyindeki köpüğü kaşıkla al.",
+     "Ateşi kısık ateşe al, kapağı yarı açık bırak ve sayacı başlat."
+    ]
+   },
+   {
+    "how": [
+     "Tavuğu kepçeyle tabağa al, iki çatalla lif lif ayır.",
+     "Soğanı ve havucu tencereden çıkarıp at; suyu süzgeçten geçirip tencerede kısık ateşte sıcak tut."
+    ]
+   },
+   {
+    "how": [
+     "Ekmek parçalarını büyük kaseye koy.",
+     "Sıcak suyu kepçeyle ekmeğin üzerine dök; ekmeklerin tamamı ıslansın.",
+     "Sayacı başlat ve ekmeğin suyu içine çekmesini bekle; bu sırada karıştırma."
+    ],
+    "cue": "Ekmek suyu emmiş, yumuşamış; kasenin dibinde serbest su kalmamış.",
+    "rescue": "Ekmek hâlâ sertse biraz daha bekle, bir kepçe sıcak su daha ekleme."
+   },
+   {
+    "how": [
+     "Yoğurdu küçük kaseye al ve çatalla pürüzsüz olana kadar çırp.",
+     "Bir kepçe sıcak suyu yoğurda azar azar ekleyip karıştır; yoğurt ısınıp ince bir kıvam alsın.",
+     "Yoğurt karışımını ekmeğin üzerine dök ve kaşıkla karıştır."
+    ],
+    "cue": "Yoğurt pürüzsüz ve sıcak suyla yumuşamış; topak kalmamış.",
+    "rescue": "Yoğurt topaklanırsa çırpmaya devam et; hâlâ topaklıysa sıcak suyu daha yavaş ekle."
+   },
+   {
+    "how": [
+     "Küçük tavada tereyağını orta ateşte erit; köpürüp sararınca hemen ocaktan al.",
+     "Kuru naneyi ve pul biberi ekle, bir an karıştır ve tiritin üstüne gezdir.",
+     "Didiklenmiş tavuğu üstüne koyup servis et."
+    ],
+    "cue": "Tereyağında nane ve biber kokusu çıkmış, rengi parlak kırmızı.",
+    "rescue": "Nane tavada yanıyorsa tereyağını hemen ocaktan al."
+   }
+  ]
+ },
  "6b608e14-89a1-4905-adf6-5b2caac89060": {
   "hash": "6739c22b9d30886f",
   "equipment": [
