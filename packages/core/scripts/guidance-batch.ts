@@ -92,6 +92,12 @@ function check(batch: string) {
     const s = staged[slug];
     if (!c || !s) bad.set(slug, ["missing"]);
     else {
+      // Writers sometimes put the issue inside a language: it counts all the same.
+      for (const side of [s.tr, s.en] as (GuidanceText & { issue?: string })[])
+        if (side?.issue) {
+          s.issue ||= side.issue;
+          delete side.issue;
+        }
       if (s.issue) issues.set(slug, s.issue);
       const g = tidy(c, s);
       const problems = guidanceProblems(c, JSON.parse(JSON.stringify(g)), scalingFor(c));
