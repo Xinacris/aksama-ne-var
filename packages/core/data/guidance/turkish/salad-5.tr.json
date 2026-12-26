@@ -1,0 +1,49 @@
+{
+ "ae41c706-6688-46be-bec2-8a5721ff3a84": {
+  "hash": "1c42dabb59b14767",
+  "equipment": [
+   "Tencere (sebzeleri sırayla haşlamak için)",
+   "Süzgeç",
+   "Kesme tahtası ve keskin bıçak",
+   "Büyük kase",
+   "Kaşık"
+  ],
+  "prep": [
+   "Patatesleri ve havuçları yıka, soy.",
+   "Kornişonları süzgeçte süz.",
+   "Bezelyeyi dondurucudan çıkar."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tencereye su ve patatesi koy; kaynayınca orta ateşte haşla.",
+     "Patatesleri süzgece boşaltıp soğumaya bırak; sonra havucu aynı şekilde haşla.",
+     "Son olarak bezelyeyi haşla, süz; sebzelerin hepsi soğusun."
+    ],
+    "cue": "Patates ve havuç çatalı rahatça alıyor ama hâlâ dağılmıyor.",
+    "rescue": "Dağılmaya başladıysa çatalla yoklayıp çatal girer girmez süz."
+   },
+   {
+    "how": [
+     "Soğumuş patates ve havucu kesme tahtasında küçük küp doğra.",
+     "Kornişonları da aynı büyüklükte küp doğra."
+    ],
+    "cue": "Küpler nohut büyüklüğünde, hepsi birbirine yakın boyda."
+   },
+   {
+    "how": [
+     "Büyük kasede {{4}} mayonezi ve {{5}} yoğurdu koy.",
+     "Kaşıkla sos pürüzsüz olana kadar karıştır."
+    ],
+    "cue": "Sos pürüzsüz ve açık krem rengi."
+   },
+   {
+    "how": [
+     "Sebzeleri ve kornişonları sosun içine ekle, tuzu serp.",
+     "Sebzeler sosla kaplanana kadar yavaşça karıştır.",
+     "Kaseyi buzdolabında dinlendir."
+    ]
+   }
+  ]
+ }
+}

@@ -41,5 +41,53 @@
     "rescue": "Yüzeyinde su toplanmışsa kaşıkla karıştır, sonra servis et."
    }
   ]
+ },
+ "bb9e5bae-6350-43fc-9ba8-94042997231c": {
+  "hash": "7acd7e5e10eb776a",
+  "equipment": [
+   "Geniş tava (yaklaşık 28 cm)",
+   "Orta boy tencere (sos için)",
+   "Kesme tahtası ve keskin bıçak",
+   "Rende",
+   "Kağıt havlu",
+   "Büyük tabak",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Patlıcanı, kabağı ve biberi yıka; patatesi soy.",
+   "Kapya biberin sapını kes, çekirdeklerini çıkar.",
+   "Domatesleri yıka, ikiye kes, kesik yüzünü rendenin iri tarafına sürt; kabuğu elinde kalır, onu at.",
+   "Sarımsakları soy ve ince kıy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Patlıcan, kabak, patates ve biberi küp küp doğra; her birini ayrı bir yere koy.",
+     "Tavaya {{6}} sıvı yağı koy ve orta-yüksek ateşte ısıt.",
+     "Sebzeleri birer birer, birbirine değmeden tavaya koy; kenarları altın sarısı olunca kağıt havluya al."
+    ],
+    "cue": "Kenarlar altın sarısı, dışı hafif sert, içi yumuşak.",
+    "rescue": "Tava çok doluysa sebzeler kızarmaz, haşlanır; azar azar kızart."
+   },
+   {
+    "how": [
+     "Küçük bir tencereye sarımsağı, rendelenmiş domatesi ve tuzu koy.",
+     "Orta ateşte karıştırarak sos koyulaşana kadar pişir."
+    ],
+    "cue": "Sos koyulaşmış; kaşığı çekince dipte iz kalıyor.",
+    "rescue": "Sos hâlâ çok sulu ise biraz daha kaynat; kapağını açık tut."
+   },
+   {
+    "how": [
+     "Kızarmış sebzeleri büyük tabağa, birbirine karışmadan yan yana diz."
+    ]
+   },
+   {
+    "how": [
+     "Sosu sebzelerin üstüne kaşıkla, tabağın kenarına kadar eşit yay.",
+     "Ilık ya da soğuk servis et."
+    ]
+   }
+  ]
  }
 }

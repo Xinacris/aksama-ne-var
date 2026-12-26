@@ -1,4 +1,50 @@
 {
+ "1a0ed151-c4b3-45a0-86d5-7c18fe2534f6": {
+  "hash": "53360dfa90357116",
+  "equipment": [
+   "Keskin bıçak ve kesme tahtası",
+   "Süzgeç (acı suyu süzmek için)",
+   "Kase",
+   "Maşa ya da kıskaç (patlıcanı çevirmek için)",
+   "Kaşık"
+  ],
+  "prep": [
+   "Patlıcanları yıka, kurula.",
+   "Sarımsağı soy, bıçağın yan yüzüyle ez.",
+   "Limonu ikiye kes.",
+   "Maydanozu yıka, kurula ve ince kıy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Patlıcanları ocağın alevinin üstüne koy; fırın kullanacaksan fırını şimdi aç.",
+     "Maşayla sık sık çevir, her yüzü kararsın."
+    ],
+    "cue": "Kabuk tamamen kararmış, patlıcan yumuşamış ve çökmüş.",
+    "rescue": "Kabuk kararmış ama içi sertse daha uzun tut, çevirmeye devam et."
+   },
+   {
+    "how": [
+     "Patlıcanları biraz soğut, sonra kabuklarını elinle soy.",
+     "Patlıcanları süzgece koy, acı suyunun süzülmesi için bırak."
+    ],
+    "cue": "Süzgecin altında koyu renkli, acımsı su birikmiş; patlıcanın içi yumuşak."
+   },
+   {
+    "how": [
+     "Süzülmüş patlıcanları kesme tahtasına al ve bıçakla ince ince kıy.",
+     "Püre gibi ezme; küçük parçalar kalsın."
+    ]
+   },
+   {
+    "how": [
+     "Kaseye ezilmiş sarımsağı, limonun yarısının suyunu ve {{4}} zeytinyağını ekle.",
+     "Maydanozu ve tuzu ekle, iyice karıştır, tadına bak."
+    ],
+    "cue": "Karışım parlak, ekşi ve sarımsak kokuyor."
+   }
+  ]
+ },
  "3f8a4efe-1277-4c1b-bfeb-06fbe8d81431": {
   "hash": "d90512fa8e8dab9e",
   "equipment": [
@@ -93,6 +139,55 @@
      "{{4}} zeytinyağını üstüne gezdir ve soğuk servis et."
     ],
     "cue": "Üstü nane noktaları ve parlayan yağla kaplı."
+   }
+  ]
+ },
+ "cd3bf758-745a-465c-81af-ce24ab1a1df1": {
+  "hash": "612e3a828350500e",
+  "equipment": [
+   "Geniş salata kasesi",
+   "Küçük kase (sos için)",
+   "Keskin bıçak",
+   "Kesme tahtası",
+   "Rende",
+   "Kağıt havlu"
+  ],
+  "prep": [
+   "Havucu soy ve yıka.",
+   "Yeşil soğanın kökünü kes, yeşil kısmını yıka.",
+   "Limonu ikiye kes."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Marulu ve rokayı ayrı ayrı yıka, yapraklarını elinle ayır.",
+     "Kağıt havluyla iyice kurula; ıslak yaprak salatayı sulandırır.",
+     "Yaprakları ince şeritler halinde kıy, geniş kaseye al."
+    ],
+    "cue": "Yapraklar kuru ve ince şeritler halinde; kasede su kalmamış.",
+    "rescue": "Yapraklar ıslaksa salata sulanır; tekrar kurula."
+   },
+   {
+    "how": [
+     "Havucu rendenin iri tarafında rendele, geniş kaseye ekle.",
+     "Yeşil soğanın yeşil kısmını ince halkalar halinde doğra."
+    ]
+   },
+   {
+    "how": [
+     "Küçük kaseye limonun suyunu sık.",
+     "{{5}} nar ekşisini ve {{6}} zeytinyağını ekle, tuzu azar azar serp.",
+     "Çırpıp sosu pürüzsüz yap."
+    ],
+    "cue": "Sos pürüzsüz, yağ ayrılmamış ve ekşi kokuyor."
+   },
+   {
+    "how": [
+     "Servisten hemen önce sosu salatanın üstüne gezdir.",
+     "İki kaşıkla nazikçe karıştır ki yapraklar ezilmesin."
+    ],
+    "cue": "Yapraklar sosla parlıyor, dibinde sos birikmemiş.",
+    "rescue": "Salata sulanmaya başladıysa hemen servis et."
    }
   ]
  }

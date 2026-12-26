@@ -1,4 +1,113 @@
 {
+ "03aaa569-abde-41aa-874e-ec9bbb0ebd76": {
+  "hash": "8c84d6b1542a869d",
+  "equipment": [
+   "Kapaklı cam kavanozlar",
+   "Tencere (suyu kaynatmak için)",
+   "Keskin bıçak ve kesme tahtası",
+   "Çatal",
+   "Kaşık"
+  ],
+  "prep": [
+   "Suyu tencerede kaynat, sonra soğumaya bırak.",
+   "Sarımsakları soy, ince dilimle.",
+   "Limonu ince dilimle."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Kavanozları sıcak suyla yıka ve ağzı aşağı bakacak şekilde kurumaya bırak."
+    ]
+   },
+   {
+    "how": [
+     "Salatalıkları, biberleri ve havuçları iyice yıka.",
+     "Biberlerin her birine çatalla birkaç delik aç ki sıvı içine girsin.",
+     "Havuçları parmak kalınlığında çubuklar halinde kes."
+    ]
+   },
+   {
+    "how": [
+     "Sarımsak ve limon dilimlerini kavanozların dibine ve aralarına paylaştır.",
+     "Sebzeleri kavanozlara sıkı sıkıya yerleştir; içinde boşluk kalmasın."
+    ],
+    "cue": "Sebzeler birbirine sıkı oturuyor, kavanozda boşluk kalmamış."
+   },
+   {
+    "how": [
+     "{{5}} sirkeyi, {{6}} tuzu ve kaynayıp soğumuş suyu tencerede karıştır.",
+     "Karışımı kavanozlara dök; sebzelerin hepsi sıvıya gömülsün."
+    ],
+    "cue": "Sebzelerin hepsi sıvının altında, hiçbiri dışarıda kalmamış."
+   },
+   {
+    "how": [
+     "Kapaklarını sıkıca kapat.",
+     "Serin bir yerde beklet ve bu süre dolmadan kavanozları açma."
+    ]
+   }
+  ]
+ },
+ "2d133876-e789-4c67-a9e8-acc247919dad": {
+  "hash": "f4f41ad713eee24b",
+  "equipment": [
+   "Geniş kase",
+   "Keskin bıçak ve kesme tahtası",
+   "Küçük kase (sos için)",
+   "Çatal ya da küçük çırpıcı",
+   "Süzgeç (soğanı süzmek için)",
+   "Kaşık"
+  ],
+  "prep": [
+   "Domatesleri, biberleri ve maydanozu yıka, kurulat.",
+   "Kırmızı soğanı soy.",
+   "Sivri biberlerin saplarını kes."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Domatesleri küp küp doğra; küçük ve eşit boyda parçalar olsun.",
+     "Doğranmış domatesleri geniş kaseye al, üstüne tuzu serp."
+    ],
+    "cue": "Domatesler tuzla birlikte biraz su salmaya başlamış."
+   },
+   {
+    "how": [
+     "Kırmızı soğanı ince doğra ve soğuk suya koy.",
+     "Sayacı başlat ve soğanı 10 dakika soğuk suda beklet.",
+     "Sayaç bitince soğanı süzgece dök, suyunu sık."
+    ],
+    "cue": "Soğan suda bekledikten sonra kokusu hafiflemiş, kenarları açılmış.",
+    "rescue": "Süzdüğünde hâlâ keskin kokuyorsa suya koyup bir kez daha süz."
+   },
+   {
+    "how": [
+     "Sivri biberleri bıçağın tamamını kullanarak ince halka halka kes; halkalar dağılmasın.",
+     "Maydanozun yapraklarını ayırıp ince kıy."
+    ]
+   },
+   {
+    "how": [
+     "Süzdüğün soğanı, biberleri ve maydanozu domateslerin üstüne ekle.",
+     "Kaşıkla alttan üste karıştırarak domatesleri ezme."
+    ]
+   },
+   {
+    "how": [
+     "Küçük kasede {{4}} nar ekşisini ve {{5}} zeytinyağını çırp.",
+     "Sosu salatanın üstüne gezdir, nazikçe karıştır."
+    ],
+    "cue": "Sos koyu kırmızı, ayrılmadan bir arada."
+   },
+   {
+    "how": [
+     "Cevizi elinle ya da bıçağın sapıyla kabaca kır, salatanın üstüne serp.",
+     "Pul biberle süsle ve hemen servis et."
+    ],
+    "cue": "Üstü ceviz parçaları ve kırmızı pul biberle kaplı."
+   }
+  ]
+ },
  "55b84126-8415-4c4e-b0f5-01a4e1315e0b": {
   "hash": "ef1bb075e70cf371",
   "equipment": [
@@ -40,6 +149,94 @@
     ],
     "cue": "Salata parlak ve kırmızımsı, yağ tüm parçaları kaplamış.",
     "rescue": "Çok ekşi gelirse biraz zeytinyağı ekleyip karıştır."
+   }
+  ]
+ },
+ "86471d73-9aa1-4b00-86c7-b2a5b0d5a31a": {
+  "hash": "0fbdb716b87cb762",
+  "equipment": [
+   "Büyük kase",
+   "Çatal ya da küçük çırpıcı (yoğurt için)",
+   "Bıçak ve kesme tahtası (sarımsak için)",
+   "Süzgeç (semizotunu yıkamak için)",
+   "Kağıt havlu"
+  ],
+  "prep": [
+   "Sarımsağı soy, bıçağın yan yüzüyle ez."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Semizotunun kalın sap kısmını parmaklarınla koparıp at; ince yaprakları ve uçlarını bırak.",
+     "Yaprakları süzgecte soğuk suyun altında iyice yıka.",
+     "Kağıt havlu üzerine yay, kurusun."
+    ],
+    "cue": "Yapraklar dokununca kuru, üzerinde su damlası kalmamış.",
+    "rescue": "Yapraklar hâlâ ıslaksa yoğurt sulanır; biraz daha kurulat."
+   },
+   {
+    "how": [
+     "Yoğurdu kaseye al.",
+     "Ezilmiş sarımsağı ve tuzu ekle, çatalla çırp."
+    ],
+    "cue": "Yoğurt pürüzsüz ve sarımsak kokusu yayılmış."
+   },
+   {
+    "how": [
+     "Semizotu yapraklarını yoğurdun içine ekle.",
+     "Kaşıkla alttan üste karıştırarak yaprakların hepsi yoğurtla kaplansın."
+    ]
+   },
+   {
+    "how": [
+     "{{3}} zeytinyağını üstüne gezdir.",
+     "Hemen servis et; yoğurt bekleyince sulanabilir."
+    ]
+   }
+  ]
+ },
+ "8b803fc0-d4bd-4c6f-978f-8cad33140497": {
+  "hash": "946fe2e2eb6cf5e6",
+  "equipment": [
+   "Rende",
+   "Küçük tava (havucu sotelemek için)",
+   "Büyük kase",
+   "Çatal ya da küçük çırpıcı",
+   "Bıçak ve kesme tahtası",
+   "Kaşık"
+  ],
+  "prep": [
+   "Havuçları soy ve yıka.",
+   "Sarımsağı soy, bıçağın yan yüzüyle ez."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Havuçları rendenin ince tarafında rendele."
+    ]
+   },
+   {
+    "how": [
+     "Tavada {{4}} zeytinyağını orta ateşte ısıt.",
+     "Rendelenmiş havucu ekle ve 5 dakika için sayacı başlat.",
+     "Ara sıra karıştır; havuç koyulaşıp yumuşayana kadar devam et.",
+     "Ocağı kapat, havucu bir kaseye alıp soğumaya bırak."
+    ],
+    "cue": "Havuç koyu renk almış, çatalla kolayca ezilebiliyor.",
+    "rescue": "Havuç yanmaya başlarsa ateşi kıs ve bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Yoğurdu büyük kaseye koy, ezilmiş sarımsağı ve tuzu ekle.",
+     "Çatalla pürüzsüz olana kadar çırp.",
+     "Soğumuş havucu ekle, karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Cevizi bıçakla kabaca kır ya da elinle ufala.",
+     "Tarator'un üstüne serp ve hemen servis et."
+    ]
    }
   ]
  }
