@@ -126,5 +126,67 @@
     ]
    }
   ]
+ },
+ "c5d4f2fb-45c7-4a02-924f-725e89cbff95": {
+  "hash": "d2215dd3520ad3bf",
+  "equipment": [
+   "Orta boy tencere (yaklaşık 3 litrelik)",
+   "Tahta kaşık",
+   "Kepçe",
+   "Çubuk blender (yoksa normal blender)",
+   "Bıçak ve kesme tahtası"
+  ],
+  "prep": [
+   "Taze bezelyeyi ayıkla ve yıka; dondurulmuşsa çözmeden kullan.",
+   "Dereotunu yıka, ince kıy ve servise ayır."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Soğanı soy, ince ince doğra.",
+     "Patatesi soy, küçük küpler halinde kes (yaklaşık 1 cm)."
+    ],
+    "cue": "Soğan ince doğranmış, patates küçük küp."
+   },
+   {
+    "how": [
+     "Tencereyi orta ateşe koy, {{3}} tereyağını ekle ve erit.",
+     "Soğanı ekle, sayacı başlat ve ara sıra karıştırarak yumuşat."
+    ],
+    "cue": "Soğan yumuşadı, kenarları camsı; rengi kararmadı.",
+    "rescue": "Kararmaya başlarsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "{{4}} unu ekle, sayacı başlat ve sürekli karıştır; topaklanmasın.",
+     "Sayaç bitince suyu azar azar dök, dibini kaşıkla sıyırarak karıştır.",
+     "Bulyon küpünü de ekle, eriyene kadar karıştır."
+    ],
+    "cue": "Karışım pürüzsüz ve sulu; topak kalmadı.",
+    "rescue": "Topak çıkarsa kaşıkla ezip dağıt; blenderda da düzelir."
+   },
+   {
+    "how": [
+     "Patatesi ve bezelyeyi tencereye ekle, karıştır.",
+     "Kaynayınca ateşi orta yap, sayacı başlat ve ara sıra karıştır."
+    ],
+    "cue": "Patates çatalla kolayca giriyor, bezelyeler yeşil ve yumuşak.",
+    "rescue": "Taşacak gibi köpürürse ateşi biraz kıs."
+   },
+   {
+    "how": [
+     "Ocağı kapat, blenderi çorbaya tam daldır ve pürüzsüz olana kadar çalıştır.",
+     "Tuzu ve karabiberi azar azar ekle, karıştırıp tadına bak."
+    ],
+    "cue": "Çorba parlak yeşil ve pürüzsüz."
+   },
+   {
+    "how": [
+     "Çorbayı kepçeyle kaselere al.",
+     "Üstüne dereotunu serp ve sıcak servis et."
+    ],
+    "cue": "Yeşil çorbanın üstünde ince kıyılmış dereotu."
+   }
+  ]
  }
 }

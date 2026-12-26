@@ -66,5 +66,65 @@
     ]
    }
   ]
+ },
+ "6ea60984-ada0-419a-93f5-7d8a51cf5fed": {
+  "hash": "889827def4ecb1f2",
+  "equipment": [
+   "Geniş tencere (yaklaşık 3 litrelik)",
+   "Tahta kaşık",
+   "Kepçe",
+   "Kase"
+  ],
+  "prep": [
+   "Limonu dilimle, servis için ayır.",
+   "Tahta kaşığı ve tencereyi ocağın yanına hazır koy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Geniş tencereyi orta ateşe koy, {{0}} tereyağını ekle.",
+     "Tereyağı tamamen eriyene kadar bekle; kenarlarında köpük çıkabilir."
+    ],
+    "cue": "Tereyağı tamamen sıvı, sarı ve parlak."
+   },
+   {
+    "how": [
+     "{{1}} unu ekle, hemen tahta kaşıkla karıştır.",
+     "Ocaktan almadan karıştırmaya devam et; un yavaş yavaş açık kahve rengine dönsün."
+    ],
+    "cue": "Un açık kahve renginde, kokusu hafifçe kavrulmuş.",
+    "rescue": "Un koyu kahverengi olur ya da yanık kokarsa ocağı kıs; yanmış unu atıp baştan başla."
+   },
+   {
+    "how": [
+     "Suyu azar azar dök, her seferinde kaşıkla karıştır.",
+     "Bulyon küpünü de ekle, eriyene kadar karıştır; kenarları kaşıkla sıyırarak ilerle."
+    ],
+    "cue": "Karışım pürüzsüz ve sıvı; topak görünmüyor.",
+    "rescue": "Topak çıkarsa kaşıkla ezip dağıt, durmadan karıştır."
+   },
+   {
+    "how": [
+     "Kaynamaya başlayınca ateşi kısık yap ve sayacı başlat.",
+     "Ara sıra karıştır; un dibe yapışmasın."
+    ],
+    "cue": "Çorba hafif kaynıyor, kıvamı hafifçe koyulaşmış.",
+    "rescue": "Taşacak gibi köpürürse ateşi biraz daha kıs."
+   },
+   {
+    "how": [
+     "{{4}} kuru naneyi ekle ve karıştır.",
+     "Tuzu ve karabiberi azar azar ekle, tadına bak."
+    ],
+    "cue": "Çorbadan nane kokusu geliyor."
+   },
+   {
+    "how": [
+     "Çorbayı kepçeyle kaselere al.",
+     "Üstüne pul biber serp; limon dilimlerini yanına koy, isteyen sıksın."
+    ],
+    "cue": "Sıcak çorba, üstünde kırmızı pul biber, yanında limon dilimleri."
+   }
+  ]
  }
 }

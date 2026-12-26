@@ -58,6 +58,77 @@
    }
   ]
  },
+ "415941a6-b8b5-4045-9f66-881df85873ab": {
+  "hash": "3d4198020e0377a6",
+  "equipment": [
+   "Büyük tencere (yaklaşık 4 litrelik)",
+   "Süzgeç",
+   "Kase",
+   "Çırpma teli",
+   "Küçük tava",
+   "Tahta kaşık",
+   "Kepçe"
+  ],
+  "prep": [
+   "Yoğurdu, ayranı ve unu ocağın yanına hazır koy.",
+   "Kuru naneyi ve pul biberi tezgâha çıkar."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Buğdayı ve nohudu süzgeçte süz, bol suyla yıka.",
+     "Hepsini büyük tencereye al ve suyu ekle."
+    ],
+    "cue": "Su berrak, buğday ve nohut tencerede yüzüyor."
+   },
+   {
+    "how": [
+     "Tencereyi ocağa koy, ateşi kısık yap ve kaynamaya bırak; kaynayınca sayacı başlat.",
+     "Bir tane buğdayı parmağınla ez; kolay eziliyorsa tencereyi ocaktan al."
+    ],
+    "cue": "Buğday ve nohut dişle ezilebilecek kadar yumuşak.",
+    "rescue": "Su çok azalırsa biraz su ekle, tencerenin dibi tutmasın."
+   },
+   {
+    "how": [
+     "Yoğurdu bir kaseye al, {{5}} unu ekle ve çırpma teliyle pürüzsüz olana kadar karıştır.",
+     "Ayranı azar azar ekleyip çırpmaya devam et, topak kalmasın."
+    ],
+    "cue": "Karışım pürüzsüz, ince ve akışkan.",
+    "rescue": "Topak çıkarsa çırpmaya devam et ve ayranı daha yavaş ekle."
+   },
+   {
+    "how": [
+     "Tencereyi tekrar kısık ateşe koy, yoğurt karışımını yavaş yavaş dök.",
+     "Sayacı başlat ve sürekli karıştır; yoğurt dibe yapışmasın."
+    ],
+    "cue": "Çorba kıvamlandı, kaşıktan yavaşça akıyor ve topaklanmamış.",
+    "rescue": "Çorba kaynamaya başlarsa ateşi hemen kıs; yoğurt kaynayınca ayrılabilir."
+   },
+   {
+    "how": [
+     "Küçük tavayı kısık ateşe koy, {{6}} tereyağını ekle ve erit.",
+     "{{7}} kuru naneyi ekle, sayacı başlat; nane kokusu çıkana kadar kavur."
+    ],
+    "cue": "Tereyağı köpürdü, nane kokusu çıktı.",
+    "rescue": "Nane kararırsa ya da yanık kokusu gelirse tavayı hemen ocaktan al."
+   },
+   {
+    "how": [
+     "Çorbayı kepçeyle kaselere al.",
+     "Nanelı tereyağını üstüne gezdir, üstüne pul biber serp."
+    ],
+    "cue": "Üstünde tereyağı parıltısı ve pul biber noktaları var."
+   },
+   {
+    "how": [
+     "Kaseleri buzdolabına koy ve sayacı başlat; soğusun.",
+     "Süre dolunca soğuk olarak servis et."
+    ],
+    "cue": "Kasenin dışı soğuk, çorba iyice serin."
+   }
+  ]
+ },
  "8b6d561f-d3e2-4b7b-877f-8f914fc6f8cb": {
   "hash": "8340c7051bd3d271",
   "equipment": [
