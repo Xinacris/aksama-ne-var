@@ -24,7 +24,7 @@ const JARGON: Record<Locale, RegExp> = {
 };
 
 /** "Sen" only: the polite plural of the verbs kitchens use. The last three are also other words, so only at the end of a clause. */
-const FORMAL = /(?<!\p{L})(?:ekleyin|pişirin|karıştırın|eritin|doğrayın|bekletin|bırakın|kapatın|açın|dökün|sürün|serpin|yoğurun|çırpın|süzün|yıkayın|soyun|haşlayın|kavurun|kızartın|çevirin|yerleştirin|dizin|ısıtın|çıkarın|servis edin|yapın|kullanın|ayarlayın|dilimleyin|rendeleyin|dinlendirin|(?:koyun|alın|kesin)(?=\s*(?:[.,;:]|$)))(?!\p{L})/iu;
+const FORMAL = /(?<!\p{L})(?:(?:el|parmağ|tava|tencere|fırın|ocağ|tepsi|zevk|damak zevk|kendi)[ıiuü]n[ıiuü]z\p{L}*|ekleyin|pişirin|karıştırın|eritin|doğrayın|bekletin|bırakın|kapatın|açın|dökün|sürün|serpin|yoğurun|çırpın|süzün|yıkayın|soyun|haşlayın|kavurun|kızartın|çevirin|yerleştirin|dizin|ısıtın|çıkarın|servis edin|yapın|kullanın|ayarlayın|dilimleyin|rendeleyin|dinlendirin|(?:koyun|alın|kesin)(?=\s*(?:[.,;:]|$)))(?!\p{L})/iu;
 
 /** An onion that nobody peels: beginners do exactly what the text says. */
 const PEEL: [RegExp, RegExp][] = [
