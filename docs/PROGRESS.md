@@ -131,20 +131,19 @@ Spec: PROMPT-v3.9.md (local only). Start commit `74bd281`.
 
 **Plan**
 
-- [ ] Phase 1 `nutrition`: USDA extract, a map for every pantry key, the calculation, recipe screen, setting, admin editor, checks of the results.
-- [ ] Phase 2 `guidance-foundation`: schema, per-file loading, cooking mode, glossary, heat guide, safety notes, validator, 3 recipes by hand.
-- [ ] Gate: both merged, full checks green on that main commit.
-- [ ] Phase 3 `guidance-content`: Haiku subagents, batch by batch.
+- [x] Phase 1 `nutrition`: USDA extract, a map for every pantry key, the calculation, recipe screen, setting, admin editor, checks of the results.
+- [x] Phase 2 `guidance-foundation`: schema, per-file loading, cooking mode, glossary, heat guide, safety notes, validator, 3 recipes by hand.
+- [x] Gate: both merged, full checks green on that main commit.
+- [x] Phase 3 `guidance-content`: Haiku subagents, batch by batch.
+- [x] Results. Phase 1 merged `ca772b9`: 999 of 1,000 with values (`docs/NUTRITION.md`). Phase 2 merged `c1a9030`. Phase 3 merged `3ac8b4b`: 993 of 1,000 with guidance, validator clean; 7 without (failed the review twice): `firinda-butun-tavuk`, `karniyarik`, `eggs-benedict`, `sezar-salata`, `sunday-roast`, `fish-pie`, `clam-chowder`.
+- [x] 40 random recipes read in full, plus scans over all of them (timers, Turkish endings, rare words, tasting after raw egg). 27.6 M Haiku tokens: 17.3 M writing, 10.3 M reviewing.
+- [x] Diff against `74bd281`: 71 recipes and 64 label entries differ, all logged in `docs/DECISIONS.md`; the food safety changes of 25 December are in place.
+- [x] Checks on `c28167a` (same code as the merge): core 615, web 315, mobile 115, Playwright 125 passed / 19 skipped, expo-doctor 21/21, iOS + Android exports.
+- To repair or add guidance: `npx tsx scripts/guidance-batch.ts` in `packages/core` (`status list`, `put <batch> <slug>`). A changed recipe text makes its guidance stale and the test fails until it is put in again. `agent/staging` is local only.
 
-## In progress
+## Round 3.8 — the owner's list
 
-- Phase 1 merged `ca772b9`, live site 200. Phase 2 merged `c1a9030`, live site 200. Gate open. Phase 3 is on branch `guidance-content`.
-- Settled: P1, P2, B001–B085, R001–R004 (841 recipes). B086–B095 are with a writer or a reviewer; B096–B098 still need a writer. `status` shows the exact state.
-- 32 of the 40 random recipes read; 8 left, to be taken from B083–B098. Recipe fixes for the held issues are decided and are applied after the last batch.
-- Per batch (`npx tsx scripts/guidance-batch.ts …` in `packages/core`): Haiku writer (BRIEF.md) → `check B` → `review B` → Haiku reviewer (REVIEW.md) → judge the objections → `settle B [overruled slugs]` → commit. `status` lists what is open; `rewrite` makes a rewrite batch when 10 recipes failed once, `rewrite all` at the end.
-- After the batches: read 40 at random, go through `agent/issues.json`, put held guidance in, diff against `74bd281`, full checks, merge.
-
-## Sabah notu
+The morning note of round 3.8, kept because its list is still open.
 
 Videodan tarif özelliği hazır ve `main`'de, ama kapalı. Üç anahtar da kapalı olduğu için kullanıcılar açısından hiçbir şey değişmedi. Reklam ve abonelik kitaplıkları ayrı dalda bekliyor.
 
@@ -216,4 +215,58 @@ Videodan tarifi açmak için, bu sırayla. Ayrıntılar `monetization/native` da
 15. AdMob ve RevenueCat kimliklerini EAS'a ekle, yeni derleme al, sandbox listesini dene (`docs/MONETIZATION.md`, 6. ve 7. adım).
 16. Panel › Videodan tarif: "Kurulum" satırlarının hepsi "Hazır" olunca anahtarları aç. Kapatmak da aynı yerden, saniyeler içinde geçerli olur.
 
-**Bilgin olsun:** Sunucu diski %74 dolu. En çok yer kaplayan, bu uygulama değil whattowatch'ın TMDB önbelleği (5,7 GB, günde yaklaşık 3 GB büyüyor). Bu uygulamanın derleme artıkları azaltıldı. %80'i geçerse yeni sürüm göndermeden önce yer açmak gerekir. 23 ve 24 Aralık veritabanı yedekleri boş, 25 Aralık yedeği sağlam.
+**Bilgin olsun:** (25 Aralık notu; 26 Aralık'ta %51.) Sunucu diski %74 dolu. En çok yer kaplayan, bu uygulama değil whattowatch'ın TMDB önbelleği (5,7 GB, günde yaklaşık 3 GB büyüyor). Bu uygulamanın derleme artıkları azaltıldı. %80'i geçerse yeni sürüm göndermeden önce yer açmak gerekir. 23 ve 24 Aralık veritabanı yedekleri boş, 25 Aralık yedeği sağlam.
+
+## In progress
+
+Nothing. Round 3.9 is merged; `monetization/native` stays unmerged on purpose.
+
+## Sabah notu
+
+Tur bitti: üç bölüm de `main`'de. Tariflerde artık porsiyon başına besin değeri var. 993 tarifte, ilk kez yemek yapan birinin izleyebileceği adım adım açıklamalar da var.
+
+| Bölüm | Birleştirme |
+|---|---|
+| Besin değerleri | `ca772b9` |
+| Rehberin ekranları, sözlük, güvenlik notları, doğrulayıcı | `c1a9030` |
+| 993 tarifin rehberi (TR + EN) ve 71 tarif düzeltmesi | `3ac8b4b` |
+
+**Önce şuna bak: Next.js güvenlik güncellemesi.** Yayındaki sürüm 16.4.0. `npm audit`, 16.4.4 dahil bu sürümler için kritik açıklar bildiriyor: ikisi sunucuda kod çalıştırmaya izin verebiliyor (GHSA-2464-fhr4-w9xw, GHSA-673q-mjm6-r5xr). Uygulamanın bunlardan gerçekten etkilenip etkilenmediğini incelemedim. Bu turun konusu olmadığı için sürüme dokunmadım.
+
+**Besin değerleri**
+- 999 tarifte değer var. Sayıların hepsini kod, USDA verisinden hesaplıyor.
+- Değeri olmayan tek tarif `kelle-paca-corbasi`: kelle eti ve kuzu paça USDA'da yok.
+- 104 malzeme en yakın benzeriyle hesaplandı. Ekran bunu söylüyor, liste `docs/NUTRITION.md` içinde.
+- 15 yemeği yayımlanmış bir listeyle karşılaştırdım. 4'ü yakın çıktı: taze fasulye, hünkâr beğendi, sütlaç, piyaz. Diğer 11'inde fark %30'dan büyük; humus dışında hepsinde bizim porsiyon daha büyük. Örnekler: mercimek çorbası 303 (liste 151), karnıyarık 476 (218), baklava 862 (425).
+- Bazı tatlı ve böreklerde "4 kişilik" az görünüyor: künefe 1.205, paçanga böreği 1.306, fındıklı kurabiye 1.036 kcal. Hesap doğru, kişi sayısı düşük olabilir.
+
+**Rehber**
+- 7 tarif denetimden iki kez geçemedi, kural gereği rehbersiz kaldı: `firinda-butun-tavuk`, `karniyarik`, `eggs-benedict`, `sezar-salata`, `sunday-roast`, `fish-pie`, `clam-chowder`. Eskisi gibi çalışıyorlar. Her birindeki kusur bir iki satırlık.
+- Yazan ve denetleyen Haiku'ydu: 27,6 milyon token (17,3 yazım, 10,3 denetim).
+- Rastgele 40 tarifi baştan sona okudum, kalanını otomatik taramalarla kontrol ettim. Yani her cümle benim gözümden geçmedi, tek tük dil hatası kalmış olabilir.
+
+| Boyut | Önce | Sonra |
+|---|---|---|
+| iOS kod paketi | 10,6 MB | 15,7 MB |
+| Android kod paketi | 10,8 MB | 16,0 MB |
+| Web'de en büyük dosya | 4,10 MB | 4,10 MB |
+| Web'deki dosyaların toplamı | 5,8 MB | 10,1 MB |
+
+Web'de rehber baştan inmiyor, yalnızca açılan tarifin bulunduğu küçük dosya iniyor.
+
+**Tarif hataları**
+- 71 tarifte küçük hatalar düzeltildi: listede olmayan yağ, hiç kullanılmayan malzeme, eksik adım, yazım. Tam liste `docs/DECISIONS.md` içinde. Başlangıçla karşılaştırdım: başka hiçbir tarif değişmedi, gıda güvenliği düzeltmeleri yerinde.
+- Senin kararını bekleyen iki tarif var: `kabakli-borek` ve `pirasali-borek`, çiğ yumurta girdikten sonra "tadına bak" diyor. Önerim: tuz yumurtadan önce ayarlansın. Rehberleri zaten öyle anlatıyor.
+
+**Ekranda gördüklerim:** Web'de hazırlık ve adım ekranları (telefon ve masaüstü, açık ve koyu, büyük yazı) ile besin bölümü. Android emülatöründe İngilizce hazırlık ve adım ekranı, büyük yazıyla da.
+
+**Görmediklerim:** iOS'un hiçbir ekranı, telefonda Türkçe rehber, telefonda sözlük kelimesine dokunmak. Hiçbir tarif gerçekten pişirilmedi.
+
+**Senin yapman gerekenler**
+1. Next.js güncellemesi için onay ver. Küçük bir iş olarak yapıp bütün kontrollerden geçiririm.
+2. Şu 5 tarifi pişir ya da yemek bilmeyen birine ver, takıldığı yeri not et: menemen (kolay), mercimek çorbası (kolay), tavuk sote (kolay, çiğ tavuk), İzmir köfte (orta), etli yaprak sarma (zor).
+3. İki böreğin tuz cümlesi için karar ver.
+4. Yukarıdaki tatlı ve böreklerin kişi sayısına bak. Kaç olması gerektiğini söylersen düzeltirim.
+5. İstersen rehbersiz 7 tarifi onarmamı söyle.
+6. Telefonda bir tarifi Türkçe aç, altı çizili bir kelimeye dokun.
+7. Önceki turdan kalan işler (panel hesabı, mağaza hesapları, videodan tarif anahtarları) duruyor: yukarıda "Round 3.8 — the owner's list".

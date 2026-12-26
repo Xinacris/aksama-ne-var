@@ -39,12 +39,18 @@
     },
     "3": {
       "name": "Guidance written by Haiku subagents",
-      "status": "in progress",
+      "status": "done",
       "branch": "guidance-content",
-      "mergeSha": null,
+      "mergeSha": "3ac8b4bf49157ef64fedb3310f9eaeccbe460038",
       "how": "packages/core/scripts/guidance-batch.ts status; batches in packages/core/data/guidance/agent/batches.json",
-      "progress": "B001-B085 and R001-R004 settled (841 recipes); B086-B095 with writers or reviewers; then B096-B098",
-      "resume": "guidance-batch.ts status; a staging file without a review needs a reviewer; then settle; after B098 the recipe fixes of step 7, then held guidance, diff proof, full checks, merge"
+      "result": "993 of 1,000 with guidance, 7 skipped (failed the review twice); 71 recipes corrected; checks: core 615, web 315, mobile 115, e2e 125 passed / 19 skipped, expo-doctor 21/21, iOS + Android exports",
+      "subagentTokens": 27572324,
+      "sizeAfter": {
+        "webLargestChunk": 4102785,
+        "webStaticTotal": 10108089,
+        "iosBundle": 15749062,
+        "androidBundle": 16014041
+      }
     }
   },
   "blocked": [],
@@ -91,5 +97,6 @@
         "81bec6c868f8bcdb1b2a638dab70d6d5d3dda2bf"
       ]
     }
-  }
+  },
+  "status": "done"
 }
