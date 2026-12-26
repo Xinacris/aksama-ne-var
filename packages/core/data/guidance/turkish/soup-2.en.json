@@ -470,7 +470,7 @@
    "A medium pan (for the chestnuts)",
    "A wide pan (for the soup)",
    "A small pan (for the croutons)",
-   "A stick blender (or a normal blender)",
+   "A stick blender (in a jug blender, let it cool a little and blend in batches)",
    "A sharp knife",
    "A chopping board",
    "A wooden spoon",
@@ -740,7 +740,7 @@
    "A small frying pan",
    "A wooden spoon",
    "A sieve",
-   "A stick blender (or a normal blender)"
+   "A stick blender (in a jug blender, let it cool a little and blend in batches)"
   ],
   "prep": [
    "Keep the tomato paste and flour by the stove.",
@@ -994,6 +994,68 @@
      "Add the salt little by little and stir.",
      "Sprinkle the dried mint and chilli over the top and serve hot with lemon slices."
     ]
+   }
+  ]
+ },
+ "e92c011b-cab7-4f09-8de8-711d73f6f274": {
+  "hash": "5fa9258258cbbf76",
+  "equipment": [
+   "A pot with a lid",
+   "A wooden spoon",
+   "A chopping board and a sharp knife",
+   "A small frying pan",
+   "A ladle",
+   "A sieve"
+  ],
+  "prep": [
+   "Peel the onion and the potato and dice both small.",
+   "Put the butter and pepper paste within reach.",
+   "Put the salt and black pepper within reach."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Rinse the lentils in cold water in the sieve and drain them well.",
+     "Separate the chard stalks from the leaves; chop the stalks into short pieces and shred the leaves, keeping them in two separate piles on the board.",
+     "Peel the garlic and crush it with the flat side of the knife."
+    ]
+   },
+   {
+    "how": [
+     "Put the pot on medium heat and warm {{6}} of olive oil.",
+     "Add the onion and chard stalks, start the timer and stir as they fry."
+    ],
+    "cue": "The onion is glassy and the stalks have softened.",
+    "rescue": "If the bottom catches, turn the heat down and add a spoonful of water."
+   },
+   {
+    "how": [
+     "Add {{5}} of tomato paste, start the timer and stir for 1 minute.",
+     "Then add the lentils, the diced potato and the water."
+    ],
+    "cue": "The paste is a deep red and smells sweet; once the water is in, the soup turns red."
+   },
+   {
+    "how": [
+     "Turn the heat up and wait for it to boil.",
+     "Once it boils, turn the heat down, start the timer, put the lid on and stir now and then."
+    ],
+    "cue": "The potato and lentils are soft and mash easily with a fork.",
+    "rescue": "If the liquid drops too far, add hot water."
+   },
+   {
+    "how": [
+     "Add the chard leaves, the crushed garlic, the salt and black pepper to the pot and stir.",
+     "Start the timer and keep cooking until the leaves wilt."
+    ],
+    "cue": "The chard leaves are dark green and wilted, and the garlic smell has mixed into the soup."
+   },
+   {
+    "how": [
+     "Warm the small pan on low heat, then add {{8}} of butter and {{9}} of pepper paste.",
+     "Stir for a few seconds, take it off the heat and drizzle over the soup."
+    ],
+    "cue": "The butter has melted and the pepper paste has mixed into the fat."
    }
   ]
  },

@@ -410,7 +410,7 @@
    "Keskin bıçak",
    "Soyacak",
    "Rende",
-   "Çubuk blender (yoksa normal blender)",
+   "Çubuk blender (normal blenderde çorbayı ılıtıp azar azar çek)",
    "Kepçe",
    "Tahta kaşık",
    "Kase"
@@ -453,6 +453,70 @@
    }
   ]
  },
+ "8e9a9fc1-b5b0-4ff3-8783-4dcbc5e5e421": {
+  "hash": "a0174b6c6cb8da88",
+  "equipment": [
+   "Büyük tencere",
+   "Tahta kaşık",
+   "Süzgeç",
+   "Kesme tahtası ve keskin bıçak",
+   "Çubuk blender (normal blenderde çorbayı ılıtıp azar azar çek)",
+   "Küçük tava",
+   "Kepçe"
+  ],
+  "prep": [
+   "Ispanağı bol suda iyice yıka ve kabaca doğra.",
+   "Limonu dilim dilim kes, servis için ayır.",
+   "Tuzu, karabiberi, pul biberi ve kuru naneyi tezgâha çıkar.",
+   "Soğanı ve havucu soy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Mercimekleri süzgeçe koy, soğuk suyla yıka ve iyice süz.",
+     "Soğanı ve havucu küçük küpler halinde doğra; boyları aynı olsun ki birlikte yumuşasın."
+    ]
+   },
+   {
+    "how": [
+     "Tencereyi orta ateşe koy, {{5}} zeytinyağını ısıt.",
+     "Soğan ve havucu ekle, sayacı başlat ve tahta kaşıkla karıştırarak kavur."
+    ],
+    "cue": "Soğan saydamlaşır, havuç yumuşar; kahverengi olmaz.",
+    "rescue": "Dibi tutmaya başlarsa ateşi kıs ve bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "{{4}} salçayı ekle, sayacı başlat ve 1 dakika karıştırarak kavur.",
+     "Sonra mercimekleri ve suyu ekle, kaynayana kadar ateşi orta tut."
+    ],
+    "cue": "Salça koyu kırmızı; su eklenince yüzeyde kabarcıklar çıkmaya başlar."
+   },
+   {
+    "how": [
+     "Ateşi kıs, kapağı yarı açık bırak ve sayacı başlat.",
+     "Arada karıştır, dibi tutmasın; mercimekler dağılana kadar pişir."
+    ],
+    "cue": "Mercimekler dağılmış, çorba koyulaşmaya başlamış.",
+    "rescue": "Su çok azalırsa biraz sıcak su ekle."
+   },
+   {
+    "how": [
+     "Ispanakları tencereye ekle, solana kadar karıştır ve sayacı başlat.",
+     "Süre dolunca ocağı kapat, blenderi çorbaya tam daldırıp pürüzsüz olana kadar çalıştır; çıkarmadan önce kapat."
+    ],
+    "cue": "Ispanak solmuş, çorba koyu yeşil ve pürüzsüz."
+   },
+   {
+    "how": [
+     "Tuzu ve karabiberi azar azar ekle, her seferinde tadına bak.",
+     "Küçük tavada {{7}} tereyağını ısıt; {{8}} pul biber ve {{9}} kuru naneyi ekle.",
+     "Yağı çorbanın üstüne gezdir, limon dilimleriyle sıcak sıcak servis et."
+    ],
+    "cue": "Tereyağı erir, nane ve pul biber kokusu çıkar."
+   }
+  ]
+ },
  "a90f3eb0-a59c-4fd9-b6e8-4e8e0ca45dc4": {
   "hash": "2dacbf93550796bf",
   "equipment": [
@@ -460,7 +524,7 @@
    "Kesme tahtası",
    "Keskin bıçak",
    "Soyacak",
-   "Çubuk blender (yoksa normal blender)",
+   "Çubuk blender (normal blenderde çorbayı ılıtıp azar azar çek)",
    "Kepçe",
    "Tahta kaşık"
   ],

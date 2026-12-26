@@ -470,7 +470,7 @@
    "Orta boy tencere (kestaneler için)",
    "Geniş tencere (çorba için)",
    "Küçük tava (kruton için)",
-   "Çubuk blender (yoksa normal blender)",
+   "Çubuk blender (normal blenderde çorbayı ılıtıp azar azar çek)",
    "Keskin bıçak",
    "Kesme tahtası",
    "Tahta kaşık",
@@ -740,7 +740,7 @@
    "Küçük tava",
    "Tahta kaşık",
    "Süzgeç",
-   "Çubuk blender (yoksa normal blender)"
+   "Çubuk blender (normal blenderde çorbayı ılıtıp azar azar çek)"
   ],
   "prep": [
    "Salçayı ve unu ocağın yanına hazır koy.",
@@ -994,6 +994,68 @@
      "Tuzu azar azar ekle ve karıştır.",
      "Kuru naneyi ve pul biberi üstüne serp; limon dilimleriyle sıcak servis yap."
     ]
+   }
+  ]
+ },
+ "e92c011b-cab7-4f09-8de8-711d73f6f274": {
+  "hash": "5fa9258258cbbf76",
+  "equipment": [
+   "Kapaklı tencere",
+   "Tahta kaşık",
+   "Kesme tahtası ve keskin bıçak",
+   "Küçük tava",
+   "Kepçe",
+   "Süzgeç"
+  ],
+  "prep": [
+   "Soğanı ve patatesi soy; ikisini de küçük küp doğra.",
+   "Tereyağını ve biber salçasını yanına çıkar.",
+   "Tuzu ve karabiberi tezgâha koy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Mercimekleri süzgeçte soğuk suyla yıka, iyice süz.",
+     "Pazının saplarını yapraklarından ayır; saplarını kısa parçalara, yapraklarını şerit şerit doğra, ayrı yerlerde tut.",
+     "Sarımsağın kabuğunu soy, bıçağın yan tarafıyla ez."
+    ]
+   },
+   {
+    "how": [
+     "Tencereyi orta ateşe koy, {{6}} zeytinyağını ısıt.",
+     "Soğanı ve pazı saplarını ekle, sayacı başlat ve karıştırarak kavur."
+    ],
+    "cue": "Soğan saydamlaşır, saplar yumuşar.",
+    "rescue": "Dibi tutarsa ateşi kıs ve bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "{{5}} salçayı ekle, sayacı başlat ve 1 dakika karıştırarak kavur.",
+     "Ardından mercimekleri, küp doğranmış patatesi ve suyu ekle."
+    ],
+    "cue": "Salça koyu kırmızı ve kokusu tatlı; su eklenince çorba kırmızıya boyanır."
+   },
+   {
+    "how": [
+     "Ateşi yükselt ve kaynamasını bekle.",
+     "Kaynayınca ateşi kıs, sayacı başlat, kapağı kapatıp arada karıştır."
+    ],
+    "cue": "Patates ve mercimekler yumuşamış; çatalla kolayca ezilir.",
+    "rescue": "Su çok azalırsa sıcak su ekle."
+   },
+   {
+    "how": [
+     "Pazı yapraklarını, ezilmiş sarımsağı, tuzu ve karabiberi tencereye ekle, karıştır.",
+     "Sayacı başlat ve yapraklar solana kadar pişirmeye devam et."
+    ],
+    "cue": "Pazı yaprakları koyu yeşil ve solmuş; sarımsağın kokusu çorbaya karışmış."
+   },
+   {
+    "how": [
+     "Küçük tavayı kısık ateşte ısıt; {{8}} tereyağını ve {{9}} biber salçasını ekle.",
+     "Birkaç saniye çevirip ocaktan al; çorbanın üstüne gezdir."
+    ],
+    "cue": "Tereyağı erimiş, biber salçası yağa karışmış."
    }
   ]
  },

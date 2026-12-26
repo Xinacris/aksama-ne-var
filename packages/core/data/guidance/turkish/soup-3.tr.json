@@ -3,7 +3,7 @@
   "hash": "7a80e5c936da123d",
   "equipment": [
    "Geniş, kapaklı tencere (yaklaşık 3 litrelik)",
-   "Çubuk blender (yoksa normal blender)",
+   "Çubuk blender (normal blenderde çorbayı ılıtıp azar azar çek)",
    "Tahta kaşık",
    "Kepçe",
    "Keskin bıçak",
@@ -60,6 +60,64 @@
      "Limon suyunu azar azar ekle, tadına bakarak ayarla.",
      "Kâselere al, üstüne frenk soğanını serp."
     ]
+   }
+  ]
+ },
+ "3b68c5d6-e80a-49dd-84bf-7a8f02a574ad": {
+  "hash": "0ce620175baa439b",
+  "equipment": [
+   "Orta boy tencere",
+   "Tahta kaşık",
+   "Kâse",
+   "Küçük tava",
+   "Kesme tahtası ve keskin bıçak",
+   "Kepçe"
+  ],
+  "prep": [
+   "Soğanı soy.",
+   "Tuzu, karabiberi, kuru naneyi ve pul biberi tezgâha çıkar."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Soğanı tahtada çok ince doğra; parçalar kıymanın içinde kaybolacak kadar küçük olsun.",
+     "{{0}} tarhanayı kasenin dibine koy; yoğurdu ve suyu üzerine ekleyip kaşığın arkasıyla topakları ez."
+    ]
+   },
+   {
+    "how": [
+     "Tencereyi orta ateşe koy, {{5}} zeytinyağını ısıt.",
+     "Soğanı ve kıymayı ekle, sayacı başlat ve kıymayı tahta kaşıkla ufalayarak çevir."
+    ],
+    "rescue": "Kıyma tavaya yapışıp topaklanırsa ateşi biraz kıs ve kaşıkla ufala."
+   },
+   {
+    "how": [
+     "{{4}} domates salçasını ekle, sayacı başlat ve bir dakika daha kavur.",
+     "Suyu ekleyip kaynayana kadar ateşi yükselt."
+    ],
+    "cue": "Salça koyu kırmızıya döner; su kaynamaya başlayınca yüzeyde kabarcıklar çıkar."
+   },
+   {
+    "how": [
+     "Tarhana karışımını azar azar ekle; ateş orta kalsın.",
+     "Her eklemede karıştır ki topak olmasın."
+    ],
+    "rescue": "Topak olursa ocağı kapat ve kaşıkla ezerek dağıt."
+   },
+   {
+    "how": [
+     "Ateşi kıs, sayacı başlat ve arada karıştırarak pişir.",
+     "Süre bitince tuzu ve karabiberi ekle, karıştır ve tadına bak."
+    ],
+    "cue": "Kıyma çorbada yumuşamış, çorba koyulaşmış ve kaşıktan yavaşça akıyor."
+   },
+   {
+    "how": [
+     "Küçük tavada {{7}} tereyağını eritip {{8}} kuru naneyi ve {{9}} pul biberi ekle.",
+     "Kokusu çıkınca ocaktan al, çorbanın üstüne gezdirip hemen servis et."
+    ],
+    "cue": "Tereyağı erir, nane ve pul biberin kokusu çıkar."
    }
   ]
  },
@@ -139,7 +197,7 @@
   "equipment": [
    "Derin tencere (yaklaşık 3 litrelik)",
    "Tahta kaşık",
-   "Çubuk blender (yoksa normal blender)",
+   "Çubuk blender (normal blenderde çorbayı ılıtıp azar azar çek)",
    "Kepçe",
    "Bıçak ve kesme tahtası"
   ],
@@ -199,11 +257,76 @@
    }
   ]
  },
+ "d02db8ad-8802-414e-8714-6626ca865634": {
+  "hash": "23f7b87e8f7397d2",
+  "equipment": [
+   "Kapaklı orta boy tencere",
+   "Tahta kaşık",
+   "Kepçe",
+   "Kesme tahtası ve keskin bıçak",
+   "Süzgeç",
+   "Kâseler"
+  ],
+  "prep": [
+   "Pirinci soğuk suyla birkaç kez yıka, süzgeçte süz; su bulanık akmasın.",
+   "Domatesleri yıka, kabuklarını soy: üstlerine çapraz çentik at, kaynar suya kısa süre daldır, soğuk suya al, kabuğu çek.",
+   "Soyduğun domatesleri küp küp doğra, bir kenara koy.",
+   "Soğanı soy ve ince doğra.",
+   "Kuru naneyi, tuzu ve karabiberi tezgâha çıkar."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tencereyi orta ateşe koy, {{3}} tereyağını erit.",
+     "Soğanı ekle, sayacı başlat ve tahta kaşıkla ara ara karıştır."
+    ],
+    "cue": "Soğan yumuşar, kenarları camsı parlar; kahverengi olmaz.",
+    "rescue": "Soğan hızla kararıyorsa ateşi kıs ve bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "{{4}} salçayı ekle ve tahta kaşıkla soğanın üstüne yay.",
+     "Sayacı başlat; salçayı sürekli karıştırarak kavur."
+    ],
+    "cue": "Salça koyu kırmızıya döner, tencerede tatlı bir koku çıkar.",
+    "rescue": "Salça yapışıp kararırsa ateşi kıs ve bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Doğradığın domatesleri tencereye ekle ve karıştır.",
+     "Sayacı başlat, ateşi orta tutup ara ara karıştır."
+    ],
+    "cue": "Domatesler dağılmış, sulu bir sos olmuş; dibi yapışmıyor.",
+    "rescue": "Dibi tutmaya başlarsa ateşi biraz kıs ve bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Sebze suyunu yavaşça dök ve kaynamasını bekle.",
+     "Kaynayınca {{1}} pirinci ekle, karıştır; ateşi kıs, sayacı başlat ve arada karıştır."
+    ],
+    "cue": "Pirinç taneleri şişmiş ve yumuşak; çorba biraz koyulaşmış.",
+    "rescue": "Pirinç tencerenin dibine yapışırsa bir kaşık sıcak su ekle ve karıştır."
+   },
+   {
+    "how": [
+     "{{6}} kuru naneyi ekle ve karıştır.",
+     "Tuzu ve karabiberi ekle, sayacı başlat ve çorbanın hafifçe kaynamasını sürdür."
+    ],
+    "cue": "Çorba hafifçe kaynıyor ve nanenin kokusu çorbaya karışmış."
+   },
+   {
+    "how": [
+     "Çorbayı kepçeyle kâselere doldur; sıcak sıcak servis et."
+    ],
+    "cue": "Yüzeyde buhar görünür."
+   }
+  ]
+ },
  "dcc7a06d-d040-46ea-adbd-889b3889cebd": {
   "hash": "a202894b7387c54f",
   "equipment": [
    "Tencere (orta boy, kapaklı)",
-   "Blender (çubuk ya da normal)",
+   "Çubuk blender (normal blenderde çorbayı ılıtıp azar azar çek)",
    "Kesme tahtası",
    "Keskin bıçak",
    "Kase (pırasayı yıkamak için)",

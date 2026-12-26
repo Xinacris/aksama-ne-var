@@ -69,6 +69,60 @@
    }
   ]
  },
+ "269ec5a4-c864-4f24-9c49-5e761adfd7a2": {
+  "hash": "420090056aa911b1",
+  "equipment": [
+   "Kapaklı tencere",
+   "Tahta kaşık",
+   "Kesme tahtası ve keskin bıçak",
+   "Süzgeç",
+   "Kâse",
+   "Küçük tava",
+   "Kepçe"
+  ],
+  "prep": [
+   "Tuzu, pul biberi, kuru naneyi ve unu tezgâha çıkar."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Fasulyeleri süzgece dök, iki kez çalkala ve iyice süz.",
+     "Pancarın kabuğunu soy, küp doğra; pancar elini boyar, eldiven tak.",
+     "Soğanı ince doğra."
+    ]
+   },
+   {
+    "how": [
+     "Tencerede {{4}} zeytinyağını orta ateşte ısıt, soğanı ekle.",
+     "Soğan yumuşayana kadar karıştırarak sotele; sonra {{3}} domates salçasını ekle ve karıştır."
+    ],
+    "cue": "Soğan yumuşamış, saydamlaşmış.",
+    "rescue": "Dibi tutarsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Fasulyeyi, pancarı ve suyu ekleyip kaynat.",
+     "Kaynayınca ateşi kıs, sayacı başlat ve fasulyeler yumuşayana kadar arada karıştır."
+    ],
+    "cue": "Fasulyeler parmakla ezilecek kadar yumuşak; pancar rengi suya geçmiş.",
+    "rescue": "Su çok azalırsa az sıcak su ekle."
+   },
+   {
+    "how": [
+     "{{7}} unu bir kâseye koy, {{6}} limon suyunu azar azar ekleyip pürüzsüz bir karışım yap.",
+     "Karışımı çorbaya dök, tuzu ekleyip karıştır; sayacı başlat ve 10 dakika daha pişir."
+    ],
+    "cue": "Çorba koyulaşmış, çiğ un kokusu kalmamış; kepçeden yavaş akıyor."
+   },
+   {
+    "how": [
+     "Küçük tavada kısık ateşte {{8}} tereyağını eritip {{9}} kuru naneyi ve {{10}} pul biberi ekle.",
+     "Ocaktan al, çorbanın üstüne dök ve sıcak servis et."
+    ],
+    "cue": "Tereyağı erir, nane ve pul biber kokusu çıkar."
+   }
+  ]
+ },
  "2d6de24e-cc41-42bb-9ce1-5232183d4deb": {
   "hash": "b06ba2af7e189923",
   "equipment": [
@@ -328,6 +382,65 @@
     "how": [
      "Tuzu azar azar ekle ve karıştır; çok koyma.",
      "Çorbayı kaselere koyup sıcak servis yap."
+    ]
+   }
+  ]
+ },
+ "68a4b427-4727-4c0e-8e07-a82738f54578": {
+  "hash": "6c41ace877df8d4c",
+  "equipment": [
+   "Orta boy tencere",
+   "Tahta kaşık",
+   "Kâse",
+   "Küçük tava",
+   "Süzgeç",
+   "Kepçe"
+  ],
+  "prep": [
+   "Nohudu süzgece dök, suyunu süz.",
+   "Tuzu, kuru naneyi ve pul biberi tezgâha çıkar."
+  ],
+  "steps": [
+   {
+    "how": [
+     "{{0}} tarhanayı kasenin dibine koy, yoğurdu ve suyu üzerine ekle.",
+     "Topakları kaşığın arkasıyla ez; kıvamı koyu bir krema gibi olsun."
+    ]
+   },
+   {
+    "how": [
+     "Tencereyi orta ateşe koy, {{5}} zeytinyağını ısıt.",
+     "{{4}} domates salçasını ekle, sayacı başlat ve bir dakika karıştırarak kavur."
+    ],
+    "cue": "Salça yağa karışır, koyu kırmızıya döner.",
+    "rescue": "Yapışırsa ateşi kıs ve bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Suyu tencereye dök ve kaynamasını bekle.",
+     "Kaynayınca ateşi kıs; tarhana karışımını azar azar ekleyip sürekli karıştır, topak bırakma."
+    ],
+    "rescue": "Topak oluşursa ocağı biraz kıs ve kaşıkla ezerek dağıt."
+   },
+   {
+    "how": [
+     "Nohudu tencereye ekle, karıştır.",
+     "Sayacı başlat ve kısık ateşte arada karıştırarak pişir."
+    ],
+    "cue": "Nohutlar çorbada ısınmış, taneleri yumuşamış; çorba kıvam almış."
+   },
+   {
+    "how": [
+     "{{6}} tereyağını küçük tavada kısık ateşte eritip {{7}} kuru naneyi ve {{8}} pul biberi ekle.",
+     "Sayacı başlat ve naneli tereyağını bir dakika beklet."
+    ],
+    "cue": "Yağ kırmızımsı olur; nane ve pul biberin kokusu çıkar.",
+    "rescue": "Pul biber kararırsa yağ acılaşır; yenisini yap."
+   },
+   {
+    "how": [
+     "Çorbayı tuzla tadına bak; tuzu azar azar ekle.",
+     "Kepçeyle kâselere al, naneli tereyağını üzerine gezdir ve sıcak servis et."
     ]
    }
   ]

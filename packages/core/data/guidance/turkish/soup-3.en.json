@@ -3,7 +3,7 @@
   "hash": "7a80e5c936da123d",
   "equipment": [
    "A wide pan with a lid (about 3 litres)",
-   "A stick blender (or a normal blender)",
+   "A stick blender (in a jug blender, let it cool a little and blend in batches)",
    "A wooden spoon",
    "A ladle",
    "A sharp knife",
@@ -60,6 +60,64 @@
      "Add the lemon juice a little at a time, tasting as you go.",
      "Ladle into bowls and scatter the chives on top."
     ]
+   }
+  ]
+ },
+ "3b68c5d6-e80a-49dd-84bf-7a8f02a574ad": {
+  "hash": "0ce620175baa439b",
+  "equipment": [
+   "A medium pot",
+   "A wooden spoon",
+   "A bowl",
+   "A small frying pan",
+   "A chopping board and a sharp knife",
+   "A ladle"
+  ],
+  "prep": [
+   "Peel the onion.",
+   "Put the salt, black pepper, dried mint and chilli flakes within reach."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Chop the onion very finely on the board; the pieces should be small enough to disappear into the meat.",
+     "Put {{0}} of tarhana in the bottom of the bowl, add the yoghurt and water on top and mash the lumps with the back of a spoon."
+    ]
+   },
+   {
+    "how": [
+     "Put the pot on medium heat and warm {{5}} of olive oil.",
+     "Add the onion and the mince, start the timer and break the meat up with the wooden spoon as you stir."
+    ],
+    "rescue": "If the meat sticks and clumps, turn the heat down a little and break it up with the spoon."
+   },
+   {
+    "how": [
+     "Add {{4}} of tomato paste, start the timer and fry for 1 more minute.",
+     "Add the water and turn the heat up until it boils."
+    ],
+    "cue": "The paste turns a deep red; once the water boils, bubbles rise to the surface."
+   },
+   {
+    "how": [
+     "Add the tarhana mixture little by little and keep the heat medium.",
+     "Stir after every addition so no lumps form."
+    ],
+    "rescue": "If lumps form, turn off the heat and mash them apart with the spoon."
+   },
+   {
+    "how": [
+     "Turn the heat down, start the timer and cook it gently, stirring now and then.",
+     "When the time is up, add the salt and black pepper, stir and taste."
+    ],
+    "cue": "The mince is soft in the soup and the soup has thickened and runs slowly off the spoon."
+   },
+   {
+    "how": [
+     "In the small pan, melt {{7}} of butter, then add {{8}} of dried mint and {{9}} of chilli flakes.",
+     "When it smells good, take it off the heat, drizzle it over the soup and serve straight away."
+    ],
+    "cue": "The butter has melted and smells of mint and chilli."
    }
   ]
  },
@@ -139,7 +197,7 @@
   "equipment": [
    "A deep pot (about 3 litres)",
    "A wooden spoon",
-   "A stick blender (or a normal blender)",
+   "A stick blender (in a jug blender, let it cool a little and blend in batches)",
    "A ladle",
    "A knife and chopping board"
   ],
@@ -199,11 +257,76 @@
    }
   ]
  },
+ "d02db8ad-8802-414e-8714-6626ca865634": {
+  "hash": "23f7b87e8f7397d2",
+  "equipment": [
+   "A medium pot with a lid",
+   "A wooden spoon",
+   "A ladle",
+   "A chopping board and a sharp knife",
+   "A sieve",
+   "Bowls for serving"
+  ],
+  "prep": [
+   "Rinse the rice in cold water a few times and drain it in the sieve until the water runs clear.",
+   "Wash the tomatoes and take off the skins: cut a cross in the top, dip them briefly in boiling water, put them in cold water, then peel.",
+   "Dice the peeled tomatoes and set them aside.",
+   "Peel the onion and chop it finely.",
+   "Put the dried mint, salt and black pepper within reach."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Put the pot on medium heat and melt {{3}} of butter.",
+     "Add the onion, start the timer and stir now and then with the wooden spoon."
+    ],
+    "cue": "The onion is soft and glassy at the edges, not brown.",
+    "rescue": "If the onion darkens fast, turn the heat down and add a spoonful of water."
+   },
+   {
+    "how": [
+     "Add {{4}} of tomato paste and spread it over the onion with the spoon.",
+     "Start the timer and keep stirring the paste so it doesn't stick."
+    ],
+    "cue": "The paste turns a deeper red and smells sweet and cooked.",
+    "rescue": "If it sticks and darkens, turn the heat down and add a spoonful of water."
+   },
+   {
+    "how": [
+     "Add the chopped tomatoes to the pot and stir.",
+     "Start the timer, keep the heat medium and stir now and then."
+    ],
+    "cue": "The tomatoes have fallen apart into a juicy sauce and nothing sticks to the bottom.",
+    "rescue": "If it starts to stick, turn the heat down and add a spoonful of water."
+   },
+   {
+    "how": [
+     "Pour in the vegetable stock slowly and wait for it to boil.",
+     "Once it boils, add {{1}} of rice and stir; turn the heat down, start the timer and stir now and then."
+    ],
+    "cue": "The rice grains are plump and soft, and the soup has thickened a little.",
+    "rescue": "If the rice sticks to the bottom, add a spoonful of hot water and stir."
+   },
+   {
+    "how": [
+     "Add {{6}} of dried mint and stir.",
+     "Add the salt and black pepper, start the timer and keep the soup gently simmering."
+    ],
+    "cue": "The soup is bubbling gently and the mint smell has mixed into it."
+   },
+   {
+    "how": [
+     "Ladle the soup into the bowls and serve it hot."
+    ],
+    "cue": "Steam is rising from the surface."
+   }
+  ]
+ },
  "dcc7a06d-d040-46ea-adbd-889b3889cebd": {
   "hash": "a202894b7387c54f",
   "equipment": [
    "A medium pot with a lid",
-   "A blender (stick or normal)",
+   "A stick blender (in a jug blender, let it cool a little and blend in batches)",
    "A chopping board",
    "A sharp knife",
    "A bowl (for rinsing the leeks)",

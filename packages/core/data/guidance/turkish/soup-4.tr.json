@@ -82,6 +82,58 @@
    }
   ]
  },
+ "20334fc9-d2f3-4591-9845-84fe97be23b9": {
+  "hash": "bb56ab472c2d2a0b",
+  "equipment": [
+   "Kapaklı büyük tencere",
+   "Tahta kaşık",
+   "Kesme tahtası ve keskin bıçak",
+   "Süzgeç",
+   "Küçük tava",
+   "Kepçe"
+  ],
+  "prep": [
+   "Soğanı ve havucu soy.",
+   "Tuzu, karabiberi, iki salçayı ve tereyağını tezgâha çıkar."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Fasulyeyi süzgece dök, bol suyla çalkalayıp süz.",
+     "Lahanayı doğrarken yaprakları üst üste koyup sıkıca sar, sonra ince şeritler halinde kes."
+    ]
+   },
+   {
+    "how": [
+     "Tencereyi orta ateşe koy, {{6}} zeytinyağını ısıt.",
+     "Soğan ve havucu ekle, yumuşayana kadar tahta kaşıkla karıştır.",
+     "{{4}} domates salçasını ve {{5}} biber salçasını ekle; sayacı 1 dakika kur ve karıştırarak kavur."
+    ],
+    "cue": "Soğan ve havuç yumuşamış, salçalar koyu kırmızıya dönmüş.",
+    "rescue": "Dibi tutmaya başlarsa ateşi kıs ve bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Süzdüğün fasulyeyi ve suyu ekleyip kaynat.",
+     "Kaynayınca ateşi kıs, kapağı yarı açık bırak ve sayacı başlat."
+    ],
+    "cue": "Fasulyeler kaşıkla basınca hafif ezilir, taneler yumuşamış."
+   },
+   {
+    "how": [
+     "Lahanayı tencereye ekle, karıştır.",
+     "Sayacı başlat ve lahana yumuşayıp solana kadar kısık ateşte pişir."
+    ],
+    "cue": "Lahana solmuş, koyu yeşil ve yumuşak."
+   },
+   {
+    "how": [
+     "Ocağı kapat; tuzu ve karabiberi ekle, karıştır ve tadına bak.",
+     "{{8}} tereyağını küçük tavada eritip çorbanın üstüne gezdir; sıcak servis et."
+    ]
+   }
+  ]
+ },
  "33657aa3-1954-49b7-ac67-9436c225e9a7": {
   "hash": "b188f34a5ff00276",
   "equipment": [
@@ -374,7 +426,7 @@
    "Küçük tava",
    "Maşa",
    "Tahta kaşık",
-   "Çubuk blender (yoksa normal blender)",
+   "Çubuk blender (normal blenderde çorbayı ılıtıp azar azar çek)",
    "Kase"
   ],
   "prep": [
@@ -782,7 +834,7 @@
   "hash": "362cee68f793e244",
   "equipment": [
    "Tencere (orta boy, kapaklı)",
-   "Blender (çubuk ya da normal)",
+   "Çubuk blender (normal blenderde çorbayı ılıtıp azar azar çek)",
    "Soyacak",
    "Kesme tahtası",
    "Keskin bıçak",
@@ -852,7 +904,7 @@
   "hash": "8f98c2f0e76e347c",
   "equipment": [
    "Tencere (orta boy, kapaklı)",
-   "Blender (çubuk ya da normal)",
+   "Çubuk blender (normal blenderde çorbayı ılıtıp azar azar çek)",
    "Kesme tahtası",
    "Keskin bıçak",
    "Soyacak",

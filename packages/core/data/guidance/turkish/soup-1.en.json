@@ -410,7 +410,7 @@
    "A sharp knife",
    "A peeler",
    "A grater",
-   "A stick blender (or a normal blender)",
+   "A stick blender (in a jug blender, let it cool a little and blend in batches)",
    "A ladle",
    "A wooden spoon",
    "A bowl"
@@ -453,6 +453,70 @@
    }
   ]
  },
+ "8e9a9fc1-b5b0-4ff3-8783-4dcbc5e5e421": {
+  "hash": "a0174b6c6cb8da88",
+  "equipment": [
+   "A large pot",
+   "A wooden spoon",
+   "A sieve",
+   "A chopping board and a sharp knife",
+   "A stick blender (in a jug blender, let it cool a little and blend in batches)",
+   "A small frying pan",
+   "A ladle"
+  ],
+  "prep": [
+   "Wash the spinach well in plenty of water and roughly chop it.",
+   "Cut the lemon into wedges and set them aside for serving.",
+   "Put the salt, black pepper, chilli flakes and dried mint within reach.",
+   "Peel the onion and the carrot."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Put the lentils in the sieve, rinse them in cold water and drain well.",
+     "Dice the onion and carrot small; the same size means they soften together."
+    ]
+   },
+   {
+    "how": [
+     "Put the large pot on medium heat and warm {{5}} of olive oil.",
+     "Add the onion and carrot, start the timer and stir with the wooden spoon as they fry."
+    ],
+    "cue": "The onion is glassy and the carrot soft, with no browning.",
+    "rescue": "If the bottom sticks, turn the heat down and add a spoonful of water."
+   },
+   {
+    "how": [
+     "Add {{4}} of tomato paste, start the timer and stir for 1 minute.",
+     "Then add the lentils and the water, and keep the heat medium until it boils."
+    ],
+    "cue": "The paste is a deep red, and small bubbles appear on the surface once the water is in."
+   },
+   {
+    "how": [
+     "Turn the heat down, leave the lid half open and start the timer.",
+     "Stir now and then so the bottom doesn't catch, until the lentils break down."
+    ],
+    "cue": "The lentils have fallen apart and the soup is starting to thicken.",
+    "rescue": "If the liquid drops too far, add a little hot water."
+   },
+   {
+    "how": [
+     "Add the spinach to the pot, stir until it wilts and start the timer.",
+     "When the time is up, turn off the heat, put the blender fully into the soup and blend until smooth; switch it off before lifting it out."
+    ],
+    "cue": "The spinach has wilted and the soup is a deep green and smooth."
+   },
+   {
+    "how": [
+     "Add the salt and black pepper little by little, tasting after each addition.",
+     "Warm {{7}} of butter in the small pan, then add {{8}} of chilli flakes and {{9}} of dried mint.",
+     "Drizzle the butter over the soup and serve it hot with the lemon wedges."
+    ],
+    "cue": "The butter melts and the mint and chilli smell comes up."
+   }
+  ]
+ },
  "a90f3eb0-a59c-4fd9-b6e8-4e8e0ca45dc4": {
   "hash": "2dacbf93550796bf",
   "equipment": [
@@ -460,7 +524,7 @@
    "A chopping board",
    "A sharp knife",
    "A peeler",
-   "A stick blender (or a normal blender)",
+   "A stick blender (in a jug blender, let it cool a little and blend in batches)",
    "A ladle",
    "A wooden spoon"
   ],
