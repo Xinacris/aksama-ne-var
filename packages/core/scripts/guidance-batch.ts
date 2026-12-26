@@ -5,7 +5,7 @@
  *   npx tsx packages/core/scripts/guidance-batch.ts show <BATCH>       write work/<BATCH>.txt: the recipes as the agent reads them
  *   npx tsx packages/core/scripts/guidance-batch.ts check <BATCH>      check staging/<BATCH>.json, list exact problems
  *   npx tsx packages/core/scripts/guidance-batch.ts review <BATCH>     write work/<BATCH>.review.txt for the reviewer (agent/REVIEW.md)
- *   npx tsx packages/core/scripts/guidance-batch.ts settle <BATCH…>    after the review: put what passed into data/guidance, note the
+ *   npx tsx packages/core/scripts/guidance-batch.ts settle <BATCH> [slug…]  after the review (slug: the reviewer was wrong): put what passed into data/guidance, note the
  *                                                                      rest in state.json (failed once → rewrite, failed twice → skipped)
  *   npx tsx packages/core/scripts/guidance-batch.ts rewrite            put everything that failed once into new batches R001…
  *   npx tsx packages/core/scripts/guidance-batch.ts drop <slug…>       take a recipe's guidance out again
@@ -39,7 +39,7 @@ const LANGS = ["tr", "en"] as const;
 type Staged = { tr: GuidanceText; en: GuidanceText; issue?: string };
 
 /** failed: why, one list per try. rewriting: already in an R batch. skipped: failed twice, stays without guidance. */
-type State = { settled: string[]; failed: Record<string, string[][]>; rewriting: string[]; skipped: string[] };
+type State = { settled: string[]; failed: Record<string, string[][]>; rewriting: string[]; skipped: string[]; overruled?: Record<string, string> };
 const state = () => json<State>(STATE, { settled: [], failed: {}, rewriting: [], skipped: [] });
 
 const recipes = new Map<string, CatalogRecipe>();
@@ -124,7 +124,7 @@ function describe(c: CatalogRecipe): string {
     const batch = Object.entries(plan()).find(([, slugs]) => slugs.includes(c.slug))![0];
     const old = json<Record<string, Staged>>(path.join(AGENT, "staging", `${batch}.json`), {})[c.slug];
     out.push(`AN EARLIER TEXT FAILED THE REVIEW: ${before.at(-1)!.join(" | ")}`);
-    if (old) out.push(`EARLIER TEXT (fix the mistakes in TR and EN and anything else you find wrong, keep what is good): ${JSON.stringify({ tr: old.tr, en: old.en })}`);
+    if (old) out.push(`EARLIER TEXT (copy it and change only the lines that are wrong, in TR and EN; don't rephrase what is right): ${JSON.stringify({ tr: old.tr, en: old.en })}`);
   }
   c.ingredients.forEach((i, n) => {
     const amount = i.amount ? `${i.amount} ${i.unit ?? ""}`.trim() : "no amount: never write {{" + n + "}}";
@@ -167,7 +167,8 @@ function forReview(c: CatalogRecipe, g: Guidance): string {
   return out.join("\n");
 }
 
-function settle(batch: string) {
+/** overruled: recipes the reviewer failed for something that isn't a mistake (decided by whoever runs the batches, logged in state.json). */
+function settle(batch: string, overruled: string[]) {
   const reviewFile = path.join(AGENT, "staging", `${batch}.review.json`);
   if (!existsSync(reviewFile)) throw new Error(`${batch}: no review yet`);
   const st = state();
@@ -178,6 +179,7 @@ function settle(batch: string) {
   let n = 0;
   const failed: string[] = [];
   for (const slug of plan()[batch]) {
+    if (overruled.includes(slug)) delete review[slug];
     if (r.issues.has(slug)) issues[slug] = r.issues.get(slug)!;
     const why = [...(r.bad.get(slug) ?? []), ...(review[slug] ?? [])];
     if (why.length) {
@@ -189,6 +191,7 @@ function settle(batch: string) {
       n++;
     }
   }
+  for (const slug of overruled) st.overruled = { ...st.overruled, [slug]: (json<Record<string, string[]>>(reviewFile, {})[slug] ?? []).join(" | ") };
   st.settled.push(batch);
   save(STATE, st);
   save(ISSUES, issues);
@@ -227,11 +230,12 @@ if (cmd === "plan") {
     console.log(`${b}: ${ok.size} to review`);
   }
 } else if (cmd === "settle") {
-  for (const b of args) settle(b);
+  settle(args[0], args.slice(1));
   writeIndex();
 } else if (cmd === "rewrite") {
   const st = state();
   const again = Object.keys(st.failed).filter((s) => st.failed[s].length === 1 && !st.rewriting.includes(s));
+  if (args[0] !== "all") again.length -= again.length % SIZE; // the rest waits for the next full batch
   const all = plan();
   let k = Object.keys(all).filter((b) => b.startsWith("R")).length;
   const made: string[] = [];

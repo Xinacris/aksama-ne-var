@@ -206,6 +206,16 @@ export function guidanceProblems(c: CatalogRecipe, raw: unknown, scaling: Recipe
         const labels = step === null ? Object.values(scaling?.steps ?? {}) : [scaling?.steps?.[String(step)] ?? {}];
         if (!labels.some((s) => s.text && placeholders(s.text[l]).some((q) => q.ingredient === p.ingredient && q.amount === p.amount && q.unit === p.unit && q.literal === p.literal))) out.push(`${at}: {{${p.ingredient}|…}} isn't one of the recipe's own placeholders`);
       }
+      if (/(?<!\p{L})(?:başlıkta|the heading|the headline)/iu.test(text)) out.push(`${at}: the reader doesn't know what "the headline" is; say it`);
+      for (const m of text.matchAll(WHOLE_AMOUNT)) {
+        // "{{2}} tereyağını" where I2 is the onion: the amount of one ingredient in front of another.
+        const next = words(text.slice(m.index + m[0].length).split("{{")[0], l).filter((w) => w !== "the").slice(0, 2);
+        const names = (n: number) => (lower(c.ingredients[n]?.name[l] ?? "", l).match(/\p{L}{2,}/gu) ?? []).map((w) => (w.length > 4 ? w.slice(0, Math.min(5, w.length - 1)) : w));
+        const hit = (n: number) => names(n).some((w) => next.some((x) => x.startsWith(w)));
+        const own = Number(m[1]);
+        const other = c.ingredients.findIndex((_, n) => n !== own && hit(n));
+        if (other >= 0 && !hit(own) && !names(own).some((w) => lower(text, l).includes(w))) out.push(`${at}: ${m[0]} is the amount of "${c.ingredients[own]?.name[l]}", but the text says "${next.join(" ")}" ({{${other}}}?)`);
+      }
       for (const m of text.matchAll(WHOLE_AMOUNT)) if ((c.ingredients[Number(m[1])]?.amount ?? null) === null) out.push(`${at}: ${m[0]}: no such ingredient, or it has no amount`);
       if (/\{\{|\}\}/.test(rest(text))) out.push(`${at}: broken placeholder`);
       out.push(...numberProblems(text, c, l, at, step, scaling));
