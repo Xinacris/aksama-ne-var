@@ -416,6 +416,67 @@
    }
   ]
  },
+ "dcc28255-a7d5-4e5d-8787-11a4bcb916aa": {
+  "hash": "a11e37a68ddc28aa",
+  "equipment": [
+   "Geniş tencere",
+   "Güveç kapları (kapaklı, fırına uygun)",
+   "Tahta kaşık",
+   "Keskin bıçak ve kesme tahtası",
+   "Fırın eldiveni"
+  ],
+  "prep": [
+   "Soğanı soy, kaba doğra.",
+   "Havucu yıka, soy ve yuvarlak dilimler halinde kes.",
+   "Dolmalık biberi yıka, çekirdeklerini çıkar ve kaba doğra.",
+   "Sarımsakları soy, ez.",
+   "Domatesi yıka, dilim dilim kes.",
+   "Patatesleri soy, küp küp doğra.",
+   "Maydanozu yıka, ince kıy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tencereyi orta ateşe koy, {{1}} yağı ekle; yağ ısınınca eti at.",
+     "Eti tek kat yay, sayacı başlat ve arada karıştırarak her yanını kızart."
+    ],
+    "cue": "Etin dış yüzü kahverengi, suyu uçmuş.",
+    "rescue": "Et suyunda haşlanıyorsa iki seferde kavur."
+   },
+   {
+    "how": [
+     "Soğanı, havucu ve biberleri tencereye ekle.",
+     "Sayacı başlat ve ara ara karıştır."
+    ],
+    "cue": "Soğan yumuşamış ve şeffaf, havuç ve biberler solmaya başlamış."
+   },
+   {
+    "how": [
+     "Sarımsağı ve {{6}} domates salçasını ekle; salçayı yağda bir kez çevir.",
+     "{{10}} kırmızı biberi ve domatesleri ekle, sayacı başlat ve karıştır."
+    ],
+    "cue": "Domatesler dağılmış, sos koyulaşmaya başlamış; kenarda yağ görünüyor."
+   },
+   {
+    "how": [
+     "Patates küplerini ekle, {{9}} suyu dök.",
+     "Tuz ve karabiberi serp, bir iki kez karıştır.",
+     "Fırını şimdi 180°C'ye ayarla, ısınsın."
+    ]
+   },
+   {
+    "how": [
+     "Karışımı güveç kaplarına bölüştür, kapaklarını kapat.",
+     "Güveçleri ısınmış fırının orta rafına koy ve sayacı başlat."
+    ]
+   },
+   {
+    "how": [
+     "Güveçleri fırın eldiveniyle çıkar, üstüne maydanozu serp."
+    ]
+   }
+  ]
+ },
  "f0c7a7bd-3566-45b9-9f15-38fda8274d89": {
   "hash": "420f56fc525acbc8",
   "equipment": [

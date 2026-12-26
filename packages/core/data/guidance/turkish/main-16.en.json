@@ -467,5 +467,58 @@
     "cue": "The top of the chicken is light golden and the sauce bubbles at the edges."
    }
   ]
+ },
+ "9d706d32-9279-4169-ae43-3f7ed688a1d4": {
+  "hash": "7ce83e45fb2d0859",
+  "equipment": [
+   "A wide, heavy-bottomed pot",
+   "Wooden spoon",
+   "A sharp knife and a chopping board",
+   "A clean glass jar"
+  ],
+  "prep": [
+   "Peel the onions and chop them finely.",
+   "Peel the garlic and crush it.",
+   "Cut the beef into large cubes, about 3 cm."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Put the pot on medium heat, add the meat with the salt and spread it in one layer.",
+     "Start the timer. The meat will release water, so stir now and then until the water has gone and it sizzles in its own fat."
+    ],
+    "cue": "No water left in the pot; the meat sizzles in its fat and is turning brown.",
+    "rescue": "If the meat is stewing in its juice, the pot is too full: cook it in two batches."
+   },
+   {
+    "how": [
+     "Add {{1}} of butter and {{2}} of oil, and stir until the butter melts.",
+     "Add the onions, start the timer and stir often so they don't catch on the bottom."
+    ],
+    "cue": "The onions have melted into the fat and turned golden; the meat is brown and oily.",
+    "rescue": "If the bottom starts to catch, add a spoonful of water and scrape it up."
+   },
+   {
+    "how": [
+     "Add the garlic, {{6}} of cumin, {{7}} of thyme and {{8}} of chilli flakes to the pot.",
+     "Add the bay leaves too, start the timer and stir all the time so the spices don't burn."
+    ],
+    "cue": "The sharp smell of garlic softens and the spices fill the kitchen.",
+    "rescue": "If the spices start to burn, add a spoonful of water straight away."
+   },
+   {
+    "how": [
+     "Turn the heat to the lowest setting, put the lid on and start the timer.",
+     "Lift the lid now and then, stir and scrape the bottom with a wooden spoon until the meat is very soft and has released its fat."
+    ],
+    "rescue": "If the bottom starts to catch, add a spoonful of water and stir."
+   },
+   {
+    "how": [
+     "Taste it and add a little salt or pepper if needed.",
+     "Turn off the heat and let it cool, then pack it into a clean jar and cover the top with its own fat."
+    ]
+   }
+  ]
  }
 }

@@ -467,5 +467,58 @@
     "cue": "Tavuğun üst yüzü hafif altın rengine dönmüş, sosun kenarları köpürüyor."
    }
   ]
+ },
+ "9d706d32-9279-4169-ae43-3f7ed688a1d4": {
+  "hash": "7ce83e45fb2d0859",
+  "equipment": [
+   "Geniş, kalın tabanlı tencere",
+   "Tahta kaşık",
+   "Keskin bıçak ve kesme tahtası",
+   "Temiz cam kavanoz"
+  ],
+  "prep": [
+   "Soğanları soy, ince ince doğra.",
+   "Sarımsakları soy, ez.",
+   "Eti iri küpler halinde doğra; yaklaşık 3 cm'lik parçalar olsun."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tencereyi orta ateşe koy; eti tuzuyla birlikte içine al ve tek kat yay.",
+     "Sayacı başlat. Et su salacak; su tamamen uçup et yağda cızırdayana kadar ara ara karıştır."
+    ],
+    "cue": "Tencerede su kalmamış; etler yağda cızırdıyor ve koyu kahverengi.",
+    "rescue": "Et su içinde haşlanıyorsa tencere kalabalıktır; iki seferde kavur."
+   },
+   {
+    "how": [
+     "{{1}} tereyağını ve {{2}} yağı ekle, eriyince karıştır.",
+     "Soğanları ekle, sayacı başlat ve tahta kaşıkla sık sık karıştır; dibi tutmasın."
+    ],
+    "cue": "Soğan yağda erimiş ve altın sarısına dönmüş; et kahverengi ve yağlı.",
+    "rescue": "Dibi tutmaya başlarsa bir kaşık su ekle ve dibini sıyır."
+   },
+   {
+    "how": [
+     "Sarımsağı, {{6}} kimyonu, {{7}} kekiği ve {{8}} pul biberi tencereye ekle.",
+     "Defne yapraklarını da at; sayacı başlat ve baharatlar yanmasın diye sürekli karıştır."
+    ],
+    "cue": "Sarımsağın keskin kokusu yumuşar, baharat kokusu tencereyi sarar.",
+    "rescue": "Baharat yanmaya başlarsa hemen bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Ateşi en kısığa al, kapağını kapat ve sayacı başlat.",
+     "Arada bir kapağı aç, karıştır ve dibini tahta kaşıkla sıyır; etler çok yumuşayıp yağını salana kadar bekle."
+    ],
+    "rescue": "Dibi kurumaya ve tutmaya başlarsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Tadına bak; gerekirse biraz tuz ve karabiber ekle.",
+     "Ocağı kapat, soğumasını bekle; kavanoza doldururken etin üstünü kendi yağıyla kapla."
+    ]
+   }
+  ]
  }
 }
