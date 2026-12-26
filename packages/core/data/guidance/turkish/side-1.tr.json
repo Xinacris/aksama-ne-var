@@ -49,5 +49,49 @@
     "rescue": "Kağıt havlu ıslandıysa yenisini koy."
    }
   ]
+ },
+ "79bb1384-ed22-4898-b987-27b9a6ba5670": {
+  "hash": "649b5093dbe0adef",
+  "equipment": [
+   "Derin tencere (yaklaşık 3 litrelik)",
+   "Süzgeçli kepçe",
+   "Büyük kâse",
+   "Kağıt havlu"
+  ],
+  "prep": [
+   "Patatesleri yıka, istersen soy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Patatesleri dikine ikiye, sonra her yarımı parmak kalınlığında uzun parçalara kes.",
+     "Parçaları büyük kâseye koy, üstünü kaplayacak kadar soğuk su ekle ve 15 dakika sayacı başlat.",
+     "Suyunu süz, parçaları kağıt havluyla iyice kurula."
+    ],
+    "cue": "Su bulanıklaşır; kurulanan patateslerin yüzeyi kuru ve mat görünür.",
+    "rescue": "Kurulamadan yağa atılan patates yağı sıçratır; iyice kuru olsun."
+   },
+   {
+    "how": [
+     "Tencereye {{1}} yağı koy, orta ateşte ısıt.",
+     "Patatesleri küçük partiler halinde at ve yumuşayana kadar kızart.",
+     "Yumuşayınca süzgeçli kepçeyle çıkar, kenara koy."
+    ],
+    "rescue": "Yağ çok köpürürse ateşi biraz kıs."
+   },
+   {
+    "how": [
+     "Ateşi yükselt, yağı iyice kızdır.",
+     "Patatesleri az az ekle, altın rengi ve çıtır olana kadar kızart."
+    ],
+    "cue": "Patatesler altın sarısı olur, dokunulunca çıtır görünür."
+   },
+   {
+    "how": [
+     "Patatesleri süzgeçli kepçeyle çıkar, kağıt havlunun üstüne koy.",
+     "Tuzu serp ve hemen sıcak servis et."
+    ]
+   }
+  ]
  }
 }
