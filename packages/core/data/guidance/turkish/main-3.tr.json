@@ -1,0 +1,64 @@
+{
+ "8ef77a64-35b8-4ab3-ac66-7c5730893df0": {
+  "hash": "47e6759485df4510",
+  "equipment": [
+   "Orta boy tencere",
+   "Süzgeç",
+   "Büyük karıştırma kabı",
+   "Geniş tava",
+   "Küçük kase",
+   "Tabak",
+   "Tahta kaşık",
+   "Bıçak ve kesme tahtası"
+  ],
+  "prep": [
+   "Soğanı soy, küçük küpler halinde doğra.",
+   "Maydanozu yıka, yapraklarını çok ince doğra.",
+   "Yumurtaların birini harca koyacaksın, diğerini küçük kaseye kır ve çırp.",
+   "Unu tabağa koy.",
+   "Kıymanın yarısını büyük karıştırma kabına al; diğer yarısını tavada kavuracaksın."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Orta boy tencerede suyu kaynat, {{1}} pirinci içine at.",
+     "Yumuşayana kadar haşla, sonra süzgece dök.",
+     "Süzgeçte bırak, soğusun."
+    ],
+    "cue": "Pirinç tanesi yumuşak, parmakla ezilebiliyor."
+   },
+   {
+    "how": [
+     "Geniş tavayı orta ateşe koy.",
+     "Kıymanın yarısını ve soğanı tavaya at, suyu çekilene kadar kavur.",
+     "Ocaktan al, soğumaya bırak."
+    ],
+    "cue": "Kıyma kızarmış ve dağılmış; tavada su kalmamış."
+   },
+   {
+    "how": [
+     "Büyük kaptaki çiğ kıymaya kavrulmuş kıymayı, soğumuş pirinci, maydanozu ve yumurtayı ekle.",
+     "Kimyonu ve tuzu ekle.",
+     "Elinle iyice yoğur, harç tek bir topak olsun."
+    ],
+    "cue": "Harç ele yapışıyor, dağılmıyor."
+   },
+   {
+    "how": [
+     "Elini hafif ıslat, harçtan bir parça al.",
+     "Avuçlarında yassı, oval bir köfte şekli ver."
+    ],
+    "cue": "Köfte yassı ve oval, kenarları düzgün."
+   },
+   {
+    "how": [
+     "Köfteleri önce una, sonra çırpılmış yumurtaya bulayıp al.",
+     "Tavaya {{6}} yağı koy, orta-yüksek ateşte ısınmasını bekle.",
+     "Köfteleri yağa koy; iki yüzü de kızarana kadar çevirerek pişir."
+    ],
+    "cue": "İki yüzü altın kahverengi, kenarları çıtır.",
+    "rescue": "Yağ ısınmadan köfteyi koyarsan yağı emer ve dağılır; yağ cızırdayınca koy."
+   }
+  ]
+ }
+}

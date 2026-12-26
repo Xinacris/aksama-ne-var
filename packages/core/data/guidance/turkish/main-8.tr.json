@@ -164,5 +164,68 @@
     ]
    }
   ]
+ },
+ "eef6602d-5027-4162-ab21-d4ba0a65aa5a": {
+  "hash": "9eba498f458e05ab",
+  "equipment": [
+   "Fırın kabı",
+   "Geniş tava",
+   "Keskin bıçak",
+   "Kesme tahtası",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Patatesleri soy.",
+   "Soğanı soy, küçük doğra.",
+   "Domatesleri yıka, dilimle.",
+   "Biberleri yıka, sapını kes."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Patatesleri yarım santim kalınlığında halkalar halinde doğra.",
+     "Tavaya az yağ koy, orta ateşte ısıt.",
+     "Halkaları tek kat dizip iki yüzü sararana kadar kızart."
+    ],
+    "cue": "İki yüzü de sararmış, kenarları hafif kahverengi."
+   },
+   {
+    "how": [
+     "Patatesleri tavadan al, bir kenara koy.",
+     "Aynı tavada soğanı yumuşayana kadar kavur.",
+     "Kıymayı ekle, suyunu çekene kadar çevirerek pişir.",
+     "Tuzu ve karabiberi ekle."
+    ],
+    "cue": "Kıyma dağılmış ve kahverengi; tavada su kalmamış."
+   },
+   {
+    "how": [
+     "Fırını şimdi 190°C'ye ayarla, ısınmaya başlasın.",
+     "Patatesleri fırın kabına diz.",
+     "Her patatesin üstüne kıymadan koy."
+    ],
+    "cue": "Her patatesin üstünde kıyma var."
+   },
+   {
+    "how": [
+     "Domates dilimlerini kıymanın üstüne yerleştir.",
+     "Biberleri de üstüne diz."
+    ],
+    "cue": "Üstü domates ve biberle kaplı."
+   },
+   {
+    "how": [
+     "Salçayı bir kapta sıcak suyla iyice karıştır.",
+     "Karışımı yavaşça fırın kabına dök, her yere yayılsın."
+    ],
+    "rescue": "Salça topaklı kalırsa biraz daha sıcak su ekle ve tekrar karıştır."
+   },
+   {
+    "how": [
+     "Fırın kabını orta rafa koy ve sayacı başlat.",
+     "Fırından çıkarırken fırın eldiveni tak; kap çok sıcak olur."
+    ]
+   }
+  ]
  }
 }
