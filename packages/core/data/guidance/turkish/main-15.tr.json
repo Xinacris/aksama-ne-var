@@ -1195,5 +1195,64 @@
     ]
    }
   ]
+ },
+ "fc14ecd8-947c-41c9-8edd-578f4fd4dec6": {
+  "hash": "e1572e8e47407682",
+  "equipment": [
+   "Izgara tavası (ya da mangal ızgarası)",
+   "Orta boy kase (marinat için)",
+   "Keskin bıçak ve kesme tahtası",
+   "Limon sıkacağı",
+   "Maşa",
+   "Düz tabak",
+   "Kağıt havlu"
+  ],
+  "prep": [
+   "Tavuk göğsünü yatay ikiye böl; iki ince parça olsun.",
+   "Sarımsağın kabuğunu soy.",
+   "Limonu ikiye kes; bir yarısının suyunu sık, öbür yarısını servis için bir kenara koy.",
+   "Çeri domatesleri yıka, ikiye kes.",
+   "Rokayı yıka, kağıt havluyla kurula."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Sarımsağı bıçağın yassı yüzüyle ez ve orta boy kaseye koy.",
+     "{{1}} zeytinyağını, limon suyunu, {{4}} kekiği ve {{5}} toz kırmızı biberi ekle.",
+     "Tuzu ve karabiberi de ekleyip bir kaşıkla iyice karıştır."
+    ],
+    "cue": "Marinat koyu kırmızı, kekik kokusu geliyor."
+   },
+   {
+    "how": [
+     "Tavuk parçalarını kaseye tek tek koy ve iki yüzünü de marinatla kaplamak için çevir.",
+     "Kasenin üstünü kapatıp buzdolabına koy ve sayacı başlat."
+    ],
+    "cue": "Her parça marinatla kaplı, yüzeyi parlak."
+   },
+   {
+    "how": [
+     "Izgarayı orta-yüksek ateşte ısıt; tavukları marinattan alıp fazlasını silkele.",
+     "Tavukları ızgaraya tek kat diz, aralarında boşluk olsun.",
+     "Sayacı başlat; bitince maşayla çevirip diğer yüzünü pişir."
+    ],
+    "rescue": "Tavuk ızgaraya yapışıyorsa ızgara henüz yeterince sıcak değildir; biraz bekle, kendiliğinden ayrılır."
+   },
+   {
+    "how": [
+     "Pişen parçaları ızgaradan alıp düz tabağa koy, kenara yerleştir.",
+     "Sayacı başlat ve bu sürede kesme; sular etin içine yayılsın."
+    ],
+    "cue": "Yüzeyinde su birikmiyor, parçalar dinlenmiş görünüyor."
+   },
+   {
+    "how": [
+     "Tavukları eğik bir açıyla ince dilimler halinde kes.",
+     "Rokayı ve çeri domatesi tabağın kenarına koy, dilimleri üstüne diz.",
+     "Limonun kalan yarısını ince dilimle ve yanına koy."
+    ],
+    "cue": "Dilimlerin ortası beyaz, pembe kısım görünmüyor."
+   }
+  ]
  }
 }

@@ -456,6 +456,72 @@
    }
   ]
  },
+ "8a6cd198-7f1a-47d5-9777-edd5b0ac5ce2": {
+  "hash": "ae6832b6ef6eda22",
+  "equipment": [
+   "Tava",
+   "Tahta kaşık",
+   "Kağıt havlu",
+   "Keskin bıçak ve kesme tahtası",
+   "Rende",
+   "Kaşık (harç doldurmak için)",
+   "Fırın tepsisi",
+   "Fırın eldiveni"
+  ],
+  "prep": [
+   "Soğanı soy, ince doğra: küçük parçalar olsun ki pişince kaybolsun.",
+   "Sarımsağı soy ve ez.",
+   "Maydanozu yıka, ince kıy.",
+   "Kaşarı rendeyle rendele.",
+   "Limonu dilimle; servis için bir kenara koy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Sapı bir elinle tutup diğer elinle şapkayı sabit tutarak çevir; şapka kırılmasın.",
+     "Şapkaları kuru kağıt havluyla sil; su almasınlar diye yıkama."
+    ],
+    "cue": "Şapkalar temiz ve içi boş, küçük kaseler gibi duruyor."
+   },
+   {
+    "how": [
+     "Tavayı orta ateşe koy, {{3}} zeytinyağını ısıt.",
+     "Soğanı ve sarımsağı ekle, yumuşayıp kenarları camsı olana kadar ara sıra karıştır.",
+     "Doğranmış mantar saplarını ekle, sayacı başlat ve saplardan çıkan su uçana kadar karıştır."
+    ],
+    "cue": "Soğan camsı, mantar sapları küçülmüş ve kuru görünüyor.",
+    "rescue": "Dibi kararmaya başlarsa bir kaşık su ekle ve tahta kaşıkla sıyır."
+   },
+   {
+    "how": [
+     "Ocağı kapat, tavayı kenara al ve karışımın biraz soğumasını bekle.",
+     "{{4}} galeta unu, maydanozu, tuzu ve karabiberi ekleyip kaşıkla iyice karıştır."
+    ],
+    "cue": "Harç bir arada duruyor; ne sulu ne kuru."
+   },
+   {
+    "how": [
+     "Şapkaların içine bir tutam tuz serp, parmağınla hafifçe yay.",
+     "Harcı kaşıkla şapkaların içine doldur, üstü hafif kabarık kalsın."
+    ],
+    "cue": "Her şapka dolu ve harcın üstü hafif kabarık."
+   },
+   {
+    "how": [
+     "Fırın tepsisine biraz zeytinyağı sür.",
+     "Kaşarı şapkaların üstüne serp, doldurulmuş şapkaları tepsiye aralıklı diz.",
+     "Fırını 180 dereceye ayarla ve şimdi aç; tepsi girene kadar ısınsın."
+    ]
+   },
+   {
+    "how": [
+     "Tepsiyi fırının orta rafına koy ve sayacı başlat.",
+     "Fırın eldiveniyle tepsiyi çıkar; limon dilimlerini yanına koy."
+    ],
+    "cue": "Kaşar erimiş, şapkaların kenarları hafif kızarmış."
+   }
+  ]
+ },
  "96eaa3b8-2f4f-4d71-9fb2-e8488ec9aac5": {
   "hash": "05fd59ce1b521f12",
   "equipment": [

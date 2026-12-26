@@ -594,6 +594,85 @@
    }
   ]
  },
+ "7335726f-9a68-427c-a16a-76a557a4d148": {
+  "hash": "85b01c212346d5ad",
+  "equipment": [
+   "Büyük tencere (kapaklı)",
+   "Küçük tencere (kapaklı)",
+   "Büyük kase",
+   "Tahta kaşık",
+   "Süzgeç",
+   "Keskin bıçak ve kesme tahtası",
+   "Geniş tabak (servis için)"
+  ],
+  "prep": [
+   "Tavuk butunun derisini çıkar, iri doğra: parçalar yaklaşık 4 cm olsun.",
+   "Soğanı soy, ince doğra.",
+   "Pilavlık bulguru süzgeçte yıka, iyice süz.",
+   "Maydanozu yıka, ince kıy.",
+   "Tavuk suyunu başka bir tencerede ısıt; sıcak kalsın."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tavuk parçalarını büyük bir kaseye koy ve {{7}} toz kırmızı biberi serpip iyice çevir.",
+     "Kaseyi örtüp sayacı başlat ve tavuğu oda sıcaklığında beklet."
+    ],
+    "cue": "Parçaların her yüzü baharatla kaplı; kırmızımsı ve kuru görünüyor."
+   },
+   {
+    "how": [
+     "Büyük tencereyi orta-yüksek ateşe koy, {{3}} zeytinyağını ısıt.",
+     "Tavukları tek kat diz, sığmıyorsa iki seferde kavur; sayacı başlat ve dokunmadan bekle.",
+     "Bir yüzü kızarınca tahta kaşıkla çevirip diğer yüzünü kızart."
+    ],
+    "cue": "Tavuk parçalarının kenarları kızarmış; yapışmadan kolayca ayrılıyor.",
+    "rescue": "Tavuk suyunu salıp haşlanıyorsa ateşi biraz yükselt; tencereyi çok doldurma."
+   },
+   {
+    "how": [
+     "Soğanı tencereye ekle ve sayacı başlat.",
+     "Ara sıra karıştır; soğan yumuşayıp parlasın, kavrulmasın."
+    ],
+    "cue": "Soğan yumuşamış, parlak ve şeffaf görünüyor."
+   },
+   {
+    "how": [
+     "{{5}} domates salçasını soğanın üstüne koyup yağda bir kez çevir.",
+     "Tavuk suyunu yavaşça dök; tencerenin dibini sıyır ki salça topaklanmasın.",
+     "Kapağı kapat, sayacı başlat ve kısık ateşte pişir."
+    ]
+   },
+   {
+    "how": [
+     "Ayrı küçük tencerede {{2}} tereyağını erit.",
+     "Yıkanmış bulguru ekleyip tahta kaşıkla çevirerek kısa süre kavur; tanelerin hepsi yağla kaplansın."
+    ],
+    "cue": "Bulgurdan kavrulmuş bir koku geliyor, taneler yağla parlıyor."
+   },
+   {
+    "how": [
+     "Kalan sıcak tavuk suyunu bulgurun üstüne yavaşça dök; kaynayınca ateşi kıs.",
+     "Kapağını kapatıp sayacı başlat; bu sürede açma."
+    ],
+    "cue": "Bulgur suyunu içine çekmiş, tanelerin üstünde su kalmamış.",
+    "rescue": "Bulgur hâlâ sertse kapağı kapalı tutup biraz daha bekle."
+   },
+   {
+    "how": [
+     "Ocağı kapat, pilavı kapağı kapalı demlendir ve sayacı başlat.",
+     "Süre dolunca kapağı aç, pilavı tahta kaşıkla gevşet."
+    ],
+    "cue": "Pilavın tanesi yumuşak; kaşıkla gevşetince dökülüyor."
+   },
+   {
+    "how": [
+     "Pilavı geniş bir tabağa al; üstüne tavukları diz.",
+     "Tencerede kalan sosu tavukların üstüne gezdir; maydanozu serpip yoğurdu yanına koy."
+    ]
+   }
+  ]
+ },
  "95f05bf8-9539-41c1-9864-199f626175fd": {
   "hash": "3f897c5eb7267882",
   "equipment": [
