@@ -1,1 +1,61 @@
-{}
+{
+ "fd34450e-dbb9-4e18-81db-33ab1d95105e": {
+  "hash": "33c0518eaf2604b2",
+  "equipment": [
+   "Kapaklı derin tencere",
+   "Süzgeç",
+   "Kesme tahtası",
+   "Bıçak",
+   "Soyacak",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Gece ıslattığın barbunyayı süzgeğe dök, suyunu at.",
+   "Soğanı soy, yemeklik doğra: nohut büyüklüğünde küpler.",
+   "Havucu ve patatesi soy, küp doğra.",
+   "Sarımsakları soy, ince doğra.",
+   "Maydanozu yıka, kurula, ince doğra."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Barbunyayı tencereye koy, taze suyla kapla ve ateşi yükselt.",
+     "Kaynayınca yüzeydeki köpüğü kaşıkla al, ateşi biraz kıs; kapağı yarım açık bırak.",
+     "Sayacı başlat; sayaç bitince barbunyaları süzgece dök, suyunu iyice süz."
+    ],
+    "cue": "Barbunyalardan birini çatalla bastırınca ezilmeye başlar, tane yumuşamış olur.",
+    "rescue": "Su çok azalırsa biraz sıcak su ekle ki barbunyalar açıkta kalmasın."
+   },
+   {
+    "how": [
+     "Tencereyi ocağa koy, {{8}} zeytinyağını ısıt.",
+     "Soğanı ve sarımsakları ekle, tahta kaşıkla karıştırarak yumuşat; sarımsak kararmasın.",
+     "Havucu ve patatesi ekle, karıştır."
+    ],
+    "cue": "Soğan camsı ve yumuşak, sarımsak kokusu çıkar."
+   },
+   {
+    "how": [
+     "Salçayı ekle ve yağla bir kez karıştır.",
+     "Süzdüğün barbunyayı ekle, karıştır.",
+     "Kaynamış sıcak suyu kenardan dök ve kaşıkla bir kez karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Tencereye {{7}} şekeri ve tuzu ekle, karıştır.",
+     "Kapağı kapat, ateşi kıs ve sayacı başlat.",
+     "Ara sıra karıştır; sos azalırsa biraz sıcak su ekle."
+    ],
+    "cue": "Barbunyalar yumuşamış, sos koyulaşmış; tanelerin kabuğu dağılmamış.",
+    "rescue": "Sos çok sulu kalırsa kapağı aç ve biraz daha bekle."
+   },
+   {
+    "how": [
+     "Ocağı kapat, kapağı aç ve tamamen soğumasını bekle; sıcakken servis etme.",
+     "Maydanozu üstüne serp, hafifçe karıştır ve servis et."
+    ]
+   }
+  ]
+ }
+}

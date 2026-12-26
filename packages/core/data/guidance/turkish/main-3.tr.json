@@ -159,5 +159,63 @@
     "rescue": "Yağ ısınmadan köfteyi koyarsan yağı emer ve dağılır; yağ cızırdayınca koy."
    }
   ]
+ },
+ "93e5e4ab-d331-4764-8797-499e726719f1": {
+  "hash": "371c08a0807b3f2c",
+  "equipment": [
+   "Geniş tava",
+   "Fırın kabı",
+   "Kağıt havlu",
+   "Kesme tahtası",
+   "Bıçak",
+   "Tahta kaşık",
+   "Fırın eldiveni",
+   "Rende"
+  ],
+  "prep": [
+   "Soğanı soy, yemeklik doğra: nohut büyüklüğünde küpler.",
+   "Sivri biberlerin sapını kes, yıka, uzunlamasına ikiye böl.",
+   "Domatesleri yıka, rendele."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tavayı orta-yüksek ateşe koy, {{6}} yağı ısıt.",
+     "Patlıcan küplerini yağa küçük partiler halinde koy; tavayı doldurma.",
+     "Kenarları altın sarısı olunca tahta kaşıkla çevir, diğer yüzünü de kızart.",
+     "Kızaran patlıcanları kağıt havluya al."
+    ],
+    "cue": "Küpler dışından altın sarısı, çatalla bastırınca içi yumuşak.",
+    "rescue": "Tava doluysa patlıcan kızarmaz, yağda haşlanır; iki parti halinde yap."
+   },
+   {
+    "how": [
+     "Soğanı tavaya ekle, yumuşayıncaya kadar tahta kaşıkla karıştır.",
+     "Kıymayı ekle; tuz ve karabiberi serp, topaklarını tahta kaşıkla ufala.",
+     "Kıyma suyunu çekince sivri biberleri ve rendelenmiş domatesi ekle, karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Fırın kabının dibine patlıcanların yarısını diz.",
+     "Üstüne kıymalı karışımın yarısını yay, sonra kalan patlıcanı ve kıymayı aynı sırayla kat kat yerleştir.",
+     "Fırını şimdi 180°C'ye ayarla; kap girene kadar ısınsın."
+    ],
+    "cue": "Kap kat kat dolu, en üst kat kıymayla kaplı."
+   },
+   {
+    "how": [
+     "Salçayı bir kaseye al, sıcak suyu azar azar ekleyip topaksız olana kadar karıştır.",
+     "Sosu kabın kenarından dök ki her katın arasına insin."
+    ]
+   },
+   {
+    "how": [
+     "Kabı ısınmış fırının orta rafına koy ve sayacı başlat.",
+     "Sayaç bitince fırın eldiveniyle kabı çıkar ve bir süre dinlendir."
+    ],
+    "rescue": "Üst kısmı çabuk kararıyorsa kabın üstünü folyoyla gevşekçe ört."
+   }
+  ]
  }
 }
