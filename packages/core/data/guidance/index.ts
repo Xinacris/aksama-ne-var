@@ -48,6 +48,7 @@ export const GUIDANCE_FILES: Record<string, { tr: Load; en: Load }> = {
   "indian/main-1": { tr: () => import("./indian/main-1.tr.json"), en: () => import("./indian/main-1.en.json") },
   "indian/main-2": { tr: () => import("./indian/main-2.tr.json"), en: () => import("./indian/main-2.en.json") },
   "indian/side-1": { tr: () => import("./indian/side-1.tr.json"), en: () => import("./indian/side-1.en.json") },
+  "indonesian/main-1": { tr: () => import("./indonesian/main-1.tr.json"), en: () => import("./indonesian/main-1.en.json") },
   "indonesian/main-2": { tr: () => import("./indonesian/main-2.tr.json"), en: () => import("./indonesian/main-2.en.json") },
   "italian/dessert-1": { tr: () => import("./italian/dessert-1.tr.json"), en: () => import("./italian/dessert-1.en.json") },
   "italian/main-2": { tr: () => import("./italian/main-2.tr.json"), en: () => import("./italian/main-2.en.json") },
