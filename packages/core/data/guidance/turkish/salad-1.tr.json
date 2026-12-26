@@ -1,1 +1,48 @@
-{}
+{
+ "c7e7b057-b302-408e-8592-1e3fad700d41": {
+  "hash": "9e824dbd7cd89031",
+  "equipment": [
+   "Kesme tahtası",
+   "Keskin bıçak",
+   "Büyük kase",
+   "Tahta kaşık",
+   "Limon sıkacağı"
+  ],
+  "prep": [
+   "Domates, salatalık ve sivri biberleri yıka.",
+   "Kuru soğanı soy.",
+   "Maydanozu yıkayıp suyunu silkele.",
+   "Limonu ikiye kes, suyunu sıkıp bir kenara al."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Domatesin sapını kes, ikiye bölüp her yarımı küçük küpler halinde doğra.",
+     "Salatalığı ve biberlerin sapını kesip aynı şekilde küçük küp doğra.",
+     "Hepsini büyük kaseye koy."
+    ],
+    "cue": "Parçalar eşit boyda, bir lokmalık küçük küpler."
+   },
+   {
+    "how": [
+     "Kıydığın soğanı kaseye al ve üstüne tuzu serp.",
+     "Elinle iyice ov; soğan yumuşayıp suyunu salınca avuçlarınla sıkıp suyunu dök."
+    ],
+    "cue": "Soğan yumuşamış, parlak ve acı kokusu azalmış.",
+    "rescue": "Hâlâ çok acıysa soğanı soğuk suyla çalkalayıp süz."
+   },
+   {
+    "how": [
+     "Maydanozun kalın sapını kes ve at.",
+     "Yaprakları üst üste toplayıp ince ince kıy."
+    ]
+   },
+   {
+    "how": [
+     "Maydanozu da kaseye ekle, ardından limon suyunu ve {{6}} zeytinyağını dök.",
+     "Tuzu serpip tahta kaşıkla alttan üste karıştır; domatesler ezilmesin."
+    ]
+   }
+  ]
+ }
+}

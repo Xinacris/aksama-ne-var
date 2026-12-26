@@ -320,6 +320,71 @@
    }
   ]
  },
+ "685080fc-f8a7-4073-a8d9-6cb4ab6d9081": {
+  "hash": "ae2b8701a358e035",
+  "equipment": [
+   "Büyük tencere (makarna ve sos için)",
+   "Küçük tencere (sütü ılıtmak için)",
+   "Çırpma teli",
+   "Tahta kaşık",
+   "Rende",
+   "Kevgir",
+   "Fırına dayanıklı kap (yaklaşık 20x20 cm)"
+  ],
+  "prep": [
+   "Cheddar ve parmesanı rendele, ayrı kâselere koy.",
+   "Sütü küçük tencerede ılıtıp ocağın yanına bırak."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Makarnayı kaynayan suya dök ve ilk saniyelerde karıştır ki dibe yapışmasın.",
+     "Makarnayı kevgire dök, suyunu iyice süz; tencere boş kalsın, sonra tekrar kullanacaksın."
+    ],
+    "cue": "Bir parçasını ısırınca dışı yumuşak, ortasında hafif direnç var."
+   },
+   {
+    "how": [
+     "Makarna tenceresini ocağa geri koy, orta ateşte {{1}} tereyağını erit.",
+     "{{2}} unu tereyağının üstüne serp ve hemen karıştır.",
+     "Durmadan karıştır; un renk almasın."
+    ],
+    "cue": "Tereyağı ve un birleşip sarı bir macun oldu; çiğ un kokusu gitti.",
+    "rescue": "Un topaklandıysa tereyağını biraz daha karıştır; renk almasına izin verme."
+   },
+   {
+    "how": [
+     "{{3}} sütün tamamı lazım; önce az miktarını ekleyip çırp.",
+     "Her eklemeden sonra topaklar dağılana kadar çırp.",
+     "Orta ateşte sürekli karıştırarak sos kaşığın arkasını kaplayana kadar pişir."
+    ],
+    "cue": "Sos krema gibi, kaşığın arkasında kalacak kadar kalınlaşmış.",
+    "rescue": "Topaklandıysa ocağı biraz kıs ve çırpmaya devam et; topaklar dağılır."
+   },
+   {
+    "how": [
+     "Ocağı kıs; {{4}} cheddarı ve {{5}} parmesanı azar azar ekle.",
+     "Peynirler eriyene kadar tahta kaşıkla karıştır; sos parlak bir sarıya dönsün.",
+     "{{6}} hardalı ekle, tuz ve karabiberi tadına göre ayarla."
+    ],
+    "rescue": "Sos yağlanıp ayrılırsa ocağı daha da kıs ve biraz sütle çırp."
+   },
+   {
+    "how": [
+     "Fırını şimdi 200 dereceye aç; kap girene kadar ısınsın.",
+     "Makarnayı alttan üste doğru katlayarak sosa bulaştır; hepsi kaplansın.",
+     "Karışımı fırına dayanıklı kaba dök ve kaşığın arkasıyla düzleştir."
+    ]
+   },
+   {
+    "how": [
+     "Üstüne {{9}} galeta ununu serp.",
+     "Kabı fırının orta rafına koy ve sayacı başlat."
+    ],
+    "rescue": "Üst kısmı çok erken koyulaşırsa kabın üstünü folyoyla gevşekçe ört."
+   }
+  ]
+ },
  "83c75675-6fc0-4394-b30e-6497ef2762cf": {
   "hash": "cd2cb4f2f015c78e",
   "equipment": [

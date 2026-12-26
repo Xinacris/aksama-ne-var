@@ -11,7 +11,8 @@
   "B007",
   "B008",
   "B010",
-  "B009"
+  "B009",
+  "R001"
  ],
  "failed": {
   "dana-rosto": [
@@ -28,6 +29,9 @@
   "firinda-butun-tavuk": [
    [
     "EN step 4: 'set the chicken on top' is said twice, in item 3 and item 4"
+   ],
+   [
+    "TR step 6: \"Sayaç bitince önce budları, sonra göğsü ayır\": no line starts a 10-minute rest timer, and the 90-minute timer from step 5 has already run out, so this reads as carving the moment the chicken leaves the oven and skips the 10-minute rest the STEP asks for. Right: say to start a 10-minute timer after taking the chicken out and to carve when it goes off (EN step 6 \"When the timer goes off\" has the same gap)."
    ]
   ],
   "menemen": [
@@ -39,6 +43,9 @@
   "karniyarik": [
    [
     "prep: nobody says to peel the garlic (TR and EN)"
+   ],
+   [
+    "TR step 3: \"biberlerden birkaçını ince halka doğra\" and \"Hepsini kıymanın içine at\": the STEP says two peppers go into the mince, but this line cuts several peppers into rings and adds them all to the mince. Right: cut only the two peppers the STEP names for the mince, and keep the rest whole for step 5 (EN step 3 \"cut some of the peppers into thin rings\" has the same mismatch)."
    ]
   ],
   "mac-and-cheese": [
@@ -199,5 +206,8 @@
   "clam-chowder",
   "sticky-toffee-pudding"
  ],
- "skipped": []
+ "skipped": [
+  "firinda-butun-tavuk",
+  "karniyarik"
+ ]
 }
