@@ -567,3 +567,24 @@ Second round, the 24 recipes that were left to the owner; all approved and appli
 - **`apps/mobile/babel.config.js`** is the Expo default; only under Jest it turns `import()` into `require`, because Jest's sandbox has no dynamic import.
 - **Temperatures checked through a search** that quoted the USDA FSIS chart (165/160/145°F, 3 minutes' rest); fsis.usda.gov refuses automated reading. The fish and leftovers rows came from archived copies of the chart.
 
+### Round 3.9 phase 3: guidance written by Haiku
+
+- **A single wrong line is repaired by the main agent**, in Turkish and English, instead of starting a rewrite. A rewrite is for a recipe that is wrong in several places. Every repair or overruled objection is in `data/guidance/agent/state.json`.
+- **The reviewer's objection is a claim, not a verdict.** Objections that aren't mistakes under `REVIEW.md` (taste, or a remark about the original recipe) are overruled.
+- **Never taste a mixture with raw egg, meat or fish.** Found while reading the samples; the brief got the rule and the published texts were scanned and repaired.
+- **Wording mistakes are found by code**: words used only once and unknown to the recipes, wrong case endings, timers started before the pan is hot. A Haiku proofreading trial (22 recipes) missed two mistakes planted for it and was dropped.
+- **A stick blender where the text says "put it in the pot".** A jug blender filled with boiling soup can burst open; the list of tools now says to let it cool and blend in batches.
+- **Recipes that failed the review twice stay without guidance**, as the prompt says: `firinda-butun-tavuk`, `karniyarik`, `eggs-benedict`, `sezar-salata`, `sunday-roast`, `fish-pie`, `clam-chowder`. They look exactly as before.
+
+#### Recipe mistakes fixed (71 recipes, TR and EN, labels and the original built-ins included)
+
+Only these recipes differ from the start commit `74bd281`; 64 label entries got a new hash, and the labels of 4 changed content (`opor-ayam`, `escalivada-ile-tavuk`, `etli-biber-dolmasi`, `balik-corbasi`). The food safety changes of 25 December are untouched; three of those recipes only got a different word (`eggs-benedict`, `bildircin-kizartmasi`) or a garnish (`huevos-rotos`).
+
+- **An ingredient was used but not listed:** oil in `sulu-kofte`, `etli-bezelye`, `kiymali-patates-yemegi`, `kiymali-yumurta`; yoghurt in `yesil-mercimek-yemegi`; lettuce in `kisir`; parsley in `fideua`. In `tavuk-cacciatore` the unlisted parsley left the last step (the list was already at its limit of 14).
+- **Listed but never used:** the rest of the butter in `su-boregi`, `dana-rosto`; paprika in `huevos-rotos`; second tomato in `etli-biber-dolmasi`; parsley in `tavuklu-kabak`, `ahtapot-salatasi`; purslane in `mevsim-yesillik-salatasi`.
+- **"The rest of the butter/oil" without saying to split it:** `mahluta-corbasi`, `dovme-corbasi`, `tutmac-corbasi`, `icli-kofte-corbasi`, `mas-fasulyesi-corbasi`, `tavuklu-pirinc-corbasi`, `ekmek-asi-corbasi`, `mantarli-risotto`, `kabakli-risotto` (EN), `zeytinyagli-kabak-dolmasi`, `patatesli-rulo-borek`, `escalivada-ile-tavuk` (3 + 1 + 2 tbsp of the 6), `firin-sutlac`, `elmali-kurabiye` (sugar).
+- **Steps missing or in the wrong order:** `opor-ayam` boils its eggs (new step, 10 minutes); `tulumba-tatlisi` heats the oil before piping; `iskender-kebap` and `tekirdag-koftesi` fry their peppers; `bulgur-koftesi` has enough water (1.5 l).
+- **Notes or words that contradicted the steps:** `somon-teriyaki` (skinless fish "skin side down"), `soto-ayam`, `nasi-goreng` (rice "from the night before", but step 1 cooks it), `pancar-salatasi`, `tarator`, `fistikli-kebap`, `cevizli-bulgur-pilavi`, `sebze-guvec`, `tavuk-kavurma`, `croquetas-de-pollo`, `focaccia` (cling film, not foil), `nohut-corbasi` (fresh water), `balik-corbasi` (EN: over a low heat, as in Turkish), `cikolatali-sufle`, `rezene-corbasi`.
+- **Spelling and grammar:** `sutlu-nuriye`, `cipura-izgara`, `bildircin-kizartmasi`, `tuzlu-krep`, `perkedel-ve-tavuk`, `sezar-salata`, `cobb-salata`, `eggs-benedict`, `hasanpasa-koftesi`, `kiremitte-tavuk`, `islama-kofte`, `mantar-dolmasi`, `kereviz-salatasi`, `kozlenmis-biber-salatasi`, `kemik-suyu-corbasi`, `misir-unlu-corba`, `sutlu-pirinc-corbasi`, `nohut-salatasi`, `roka-salatasi`, `sogus-salata`, `biftek`, `dana-kavurma`.
+- **Left for the owner:** `kabakli-borek` step 4 and `pirasali-borek` step 3 say to season after the raw egg went in (food safety wording; the guidance seasons before the egg).
+- **Left as they are:** "siz" forms in some recipes, and ingredients listed as already peeled or chopped.

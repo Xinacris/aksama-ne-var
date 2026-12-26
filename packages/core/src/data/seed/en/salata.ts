@@ -80,6 +80,7 @@ export const salataEn: Record<string, EnRecipe> = {
   kisir: {
     name: "Kısır (bulgur salad)",
     shortName: "Kısır",
+    notes: { "Marul": "to serve" },
     steps: [
       "Pour 1.5 cups of boiling water over the bulgur, cover and leave for 15 minutes.",
       "Add the pastes and olive oil and knead well with your hands.",

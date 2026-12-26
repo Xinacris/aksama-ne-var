@@ -1,0 +1,537 @@
+{
+ "settled": [
+  "P1",
+  "P2",
+  "B002",
+  "B001",
+  "B003",
+  "B004",
+  "B006",
+  "B005",
+  "B007",
+  "B008",
+  "B010",
+  "B009",
+  "R001",
+  "B011",
+  "R002",
+  "B012",
+  "B013",
+  "B014",
+  "B016",
+  "B015",
+  "B017",
+  "B018",
+  "R003",
+  "B019",
+  "B020",
+  "B021",
+  "B023",
+  "B022",
+  "B024",
+  "B025",
+  "B027",
+  "B026",
+  "B028",
+  "R004",
+  "B030",
+  "B029",
+  "B032",
+  "B031",
+  "B034",
+  "B033",
+  "B035",
+  "B036",
+  "B037",
+  "B039",
+  "B038",
+  "B040",
+  "B042",
+  "B041",
+  "B043",
+  "B044",
+  "B046",
+  "B047",
+  "B045",
+  "B048",
+  "B049",
+  "B050",
+  "B052",
+  "B051",
+  "B053",
+  "B054",
+  "B055",
+  "B058",
+  "B056",
+  "B060",
+  "B059",
+  "B057",
+  "B061",
+  "B063",
+  "B062",
+  "B064",
+  "B067",
+  "B068",
+  "B065",
+  "B066",
+  "B069",
+  "B070",
+  "B072",
+  "B071",
+  "B073",
+  "B076",
+  "B074",
+  "B075",
+  "B077",
+  "B078",
+  "B079",
+  "B080",
+  "B081",
+  "B082",
+  "B084",
+  "B085",
+  "B083",
+  "B088",
+  "B087",
+  "B089",
+  "B086",
+  "B091",
+  "B092",
+  "B093",
+  "B090",
+  "B098",
+  "B095",
+  "B094",
+  "B096",
+  "B097"
+ ],
+ "failed": {
+  "coban-salata": [
+   [
+    "prep: nobody says to peel the onion (TR and EN)"
+   ]
+  ],
+  "firinda-butun-tavuk": [
+   [
+    "EN step 4: 'set the chicken on top' is said twice, in item 3 and item 4"
+   ],
+   [
+    "TR step 6: \"Sayaç bitince önce budları, sonra göğsü ayır\": no line starts a 10-minute rest timer, and the 90-minute timer from step 5 has already run out, so this reads as carving the moment the chicken leaves the oven and skips the 10-minute rest the STEP asks for. Right: say to start a 10-minute timer after taking the chicken out and to carve when it goes off (EN step 6 \"When the timer goes off\" has the same gap)."
+   ]
+  ],
+  "menemen": [
+   [
+    "PREP: the tomato is halved and grated to pulp, then 'dice the rest of the flesh': nothing is left to dice. Peel the tomato (cross cut, hot water a few seconds) and dice it.",
+    "step 4 rescue: 'Yumurta çok sertleşirse ocağı kapat' does not rescue anything; the likely mistake is overcooking or runny eggs"
+   ]
+  ],
+  "karniyarik": [
+   [
+    "prep: nobody says to peel the garlic (TR and EN)"
+   ],
+   [
+    "TR step 3: \"biberlerden birkaçını ince halka doğra\" and \"Hepsini kıymanın içine at\": the STEP says two peppers go into the mince, but this line cuts several peppers into rings and adds them all to the mince. Right: cut only the two peppers the STEP names for the mince, and keep the rest whole for step 5 (EN step 3 \"cut some of the peppers into thin rings\" has the same mismatch)."
+   ]
+  ],
+  "mac-and-cheese": [
+   [
+    "TR step 2: \"Aynı tencerede\" vs EQUIPMENT \"Orta boy tencere (sos için)\": the equipment list asks for a second pan for the sauce, but the step and its sub-lines reuse the macaroni pot. Right: remove the medium pan from EQUIPMENT (or name the macaroni pot as the sauce pot) so there is one clear pan for the sauce."
+   ]
+  ],
+  "balkabagi-turtasi": [
+   [
+    "TR step 3: \"Fırının ayarını 180 dereceye çevir; tepsi girmeden önce ısınsın.\": step 2 already put the blind-baked pastry case in the oven and no line takes it out, so \"before the tray goes in\" and step 5's \"Kalıbı fırının rafına kaydır\" contradict each other. Right: say whether the case stays in the oven (turn the oven down, then pour the filling in there) or is taken out to fill and put back in."
+   ]
+  ],
+  "havuclu-kek": [
+   [
+    "TR step 2: \"Kabartma tozunu elinle ufalayıp unun içine dağıt\": baking powder is already a fine powder and cannot be crumbled; the real aim is to break up lumps. Right: \"Kabartma tozunu unla iyice karıştır; topak varsa parmaklarınla ezip dağıt\", or sift it with the flour."
+   ]
+  ],
+  "klasik-hamburger": [
+   [
+    "TR step 4: \"Ateş kısıkken peynir erir ve yanmaz; kapağı kapat.\": step 3 cooks the patties on medium-high and no line tells the cook to turn the heat down before the cheese goes on, so \"ateş kısıkken\" is a condition nobody is asked to create. Right: add \"ateşi kıs\" to this step before the lid goes on."
+   ]
+  ],
+  "tavuklu-quesadilla": [
+   [
+    "TR step 3: \"biber rengi koyulaşmış ama hâlâ dik duruyor\" (READY WHEN): \"dik duruyor\" is not how a cook describes pepper strips and a beginner can't picture it. It should say the pepper is still firm or crisp, e.g. \"biber rengi koyulaşmış ama hâlâ diri\"."
+   ]
+  ],
+  "dolgulu-hindi": [
+   [
+    "TR step 7: \"Bu paketi ya da kabı hindinin yanına yerleştir ve hindiyle birlikte pişir\": the stuffing is baked 25 min but the line never says when to put it in. Read as \"with the turkey\" from the start it dries out over 3 hours. It should say to put it in the oven for the last 25 minutes of the turkey's roast, next to the bird (the EN line \"cook it alongside\" has the same gap)."
+   ]
+  ],
+  "eggs-benedict": [
+   [
+    "TR step 4: \"ince bir sızıyla\": wrong word. \"Sızı\" means an ache, not a thin stream. It should be \"ince bir sızmayla\" (as the Sezar recipe says), or \"ince bir ip gibi\" as the next bullet does."
+   ],
+   [
+    "TR step 3: \"Kaseyi kaynayan suyun üzerine koy\": kase için kaynar su gerekiyor, ama suyun kaynatılması yalnızca 5. adımda geçiyor. 3. adımdan önce geniş tencerede suyun kaynatılması yazılmalı. EN step 3 (\"Set the bowl over the simmering water\") aynı eksiği taşıyor."
+   ]
+  ],
+  "hash-brown-ve-yumurta": [
+   [
+    "TR step 1: \"Patates 600 g (soyulmuş)\": the ingredient is listed as peeled, but no line tells the beginner to peel the potatoes. Add \"Patatesleri soy\" to PREP, before the grating in step 1."
+   ]
+  ],
+  "sezar-salata": [
+   [
+    "TR step 1: \"ezilmiş sarımsağın yarısını\": the first bullet uses crushed garlic, but no line asks for the garlic to be crushed. The only crushing instruction comes in step 3 (\"kalan sarımsağı\"). Add to PREP: crush the garlic and keep half for the croutons and half for the dressing.",
+    "EN step 1: \"half the crushed garlic\": same problem. The garlic is used crushed in the first bullet before any line crushes it."
+   ],
+   [
+    "tr.steps.0.how.1: the reader doesn't know what \"the headline\" is; say it",
+    "en.steps.0.how.1: the reader doesn't know what \"the headline\" is; say it",
+    "TR step 1: \"başlıktaki kadar zeytinyağı\": \"başlık\" hiçbir miktar içermiyor, okuyan kişi neyi kastettiğini bilemez. Zeytinyağı miktarı \"3 yemek kaşığı zeytinyağı\" olarak yazılmalı. EN step 1 (\"the oil the heading asks for\") aynı hatayı taşıyor."
+   ]
+  ],
+  "cottage-pie": [
+   [
+    "TR step 6: \"Ateşi kıs, kapağını ört\": kapaklı kısık ateşte sos koyulaşmaz, hemen sulanır; READY WHEN (\"Sos koyulaşır\") ile çelişir. Doğrusu: kapağı açık ya da aralık bırakıp kısık ateşte pişirmek."
+   ]
+  ],
+  "sunday-roast": [
+   [
+    "TR step 8: \"Tepsideki suları ve soğanı tencereye al\": soğan hiçbir adımda tepsiye ya da yağa eklenmiyor (step 4 yalnızca et ve patatesi tepsiye koyuyor), yani tepsideki soğan yok. Doğrusu: soğanı küçük tencerede tereyağıyla step 8'de kendi başına kavurmak, tepsi sularını ise ayrıca eklemek."
+   ],
+   [
+    "TR step 8: \"Küçük tencerede 30 g tereyağını erit; ince dilimlenmiş soğanı ekle ... kavur\" ve ardından \"Tepsideki suları da tencereye dök\": sıra orijinalle ters. Orijinal adım, tepsideki suları ve soğanı tencereye alıp 5 dakika kavurmayı, tereyağı ve sıcak et suyunu bundan sonra eklemeyi söylüyor. Bu satır tereyağını önce eritip soğanı tek başına kavurmayı söylüyor. EN step 8 (\"Melt 30 g of butter ... fry it on its own\") aynı sorunu taşıyor."
+   ]
+  ],
+  "fish-pie": [
+   [
+    "TR step 2: \"Büyük bir tencerede kalan tereyağını eritip\": aynı büyük tencerede hâlâ patates püresi duruyor ve ekipman listesi sos için \"geniş tencere\" diyor. Doğrusu: püreyi başka bir kaba almak ve sos için geniş tencereyi kullanmak, adımdaki \"büyük\" de \"geniş\" olmalı."
+   ],
+   [
+    "tr.steps.0.how.2: the reader doesn't know what \"the headline\" is; say it",
+    "en.steps.0.how.2: the reader doesn't know what \"the headline\" is; say it",
+    "TR step 1: \"başlıktaki tereyağını ve sütü\": \"başlık\" miktar içermiyor; tereyağı (40 g) ve süt (100 ml) miktarları satırda yazılmalı. EN step 1 (\"the butter and milk listed in the heading\") aynı hatayı taşıyor."
+   ]
+  ],
+  "full-english": [
+   [
+    "TR step 6: \"Kalan tereyağı ve yağla tavada yumurtaları sahanda pişir\": mantarlar step 3'ten beri aynı geniş tavada duruyor ve hiçbir yerde tavadan alınmaları söylenmiyor. Doğrusu: step 3'ün sonunda mantarları bir tabağa alıp tavayı boşaltmak, sonra yumurtayı pişirmek."
+   ]
+  ],
+  "clam-chowder": [
+   [
+    "TR step 2: \"1 tereyağını tencereye ekle\": the amount has no unit and contradicts INGREDIENTS (Tereyağı 2 yemek kaşığı), so the second tablespoon is never used. Right: \"2 yemek kaşığı tereyağını tencereye ekle, erimesini bekle\" (EN: \"Add 2 tbsp (30 ml) of butter\")."
+   ],
+   [
+    "tr.steps.1.how.0: {{2}} is the amount of \"Kuru soğan\", but the text says \"tereyağını tencereye\" ({{1}}?)",
+    "en.steps.1.how.0: {{2}} is the amount of \"Onion\", but the text says \"butter pot\" ({{1}}?)",
+    "TR step 2: \"1 tereyağını tencereye ekle\": miktar yanlış ve birim yok. Malzeme listesinde tereyağı 2 yemek kaşığı (30 ml); satır \"2 yemek kaşığı tereyağını tencereye ekle\" olmalı. EN step 2 (\"Add 1 of butter\") aynı hatayı taşıyor."
+   ]
+  ],
+  "sticky-toffee-pudding": [
+   [
+    "TR step 6: \"keki üstüne\": wrong Turkish case; \"üstüne\" needs the genitive. Right: \"kekin üstüne\"."
+   ]
+  ],
+  "fish-and-chips": [
+   [
+    "TR step 2 (IF IT GOES WRONG): \"tenceredi\": typo. Right: \"tencereyi\"."
+   ]
+  ],
+  "coban-turtasi": [
+   [
+    "TR step 5: \"Salça, kekik ve tuzu\": INGREDIENTS lists Karabiber (black pepper), but no step uses it. Right: add black pepper with the salt in this step (\"tuzu ve karabiberi\"), EN \"salt and black pepper\"."
+   ]
+  ],
+  "creme-br-lee": [
+   [
+    "TR step 7: \"Ramekinlerin üstüne 4 tatlı kaşığı şekerini eşit serp\": the EN line says \"over each custard\", which makes it 4 dessert spoons per ramekin (16 in all), but INGREDIENTS lists 4 dessert spoons for the whole topping, in a thin layer. Say the 4 dessert spoons are shared across all the ramekins (about 1 teaspoon each).",
+    "TR INGREDIENTS: \"Tuz\": salt is listed, but no step or sub-line says when to add it. Say where (for example, with the egg yolks and sugar in step 3) or drop it from the list."
+   ]
+  ],
+  "clafoutis": [
+   [
+    "TR step 5: \"Hamuru kalıbı tutarak kirazların üzerine ince bir sızma halinde dök\": holding the dish while pouring is not a natural instruction, and the batter bowl is never named. It should read like the EN line: \"Hamuru kirazların üzerine ince bir sızma halinde dök.\""
+   ]
+  ],
+  "crepes-suzette": [
+   [
+    "TR step 7: \"Krepi iki kez katlayıp dörde böl\": the crepe is folded into quarters, not cut, and the STEP line says \"dörde katla\". Say \"Krepi iki kez katlayıp dörde katlanmış halde tabağa diz\"."
+   ]
+  ],
+  "ile-flottante": [
+   [
+    "TR step 3: \"Ocağı kısık tut ki süt kaynamasın\": STEP 1 and its line take the pan off the heat and set it aside, and no line says to put the heat back on, so the beginner doesn't know the milk must be reheated before poaching. Add a line to switch the stove back on to low-medium and warm the milk again before the meringues go in. The EN step 3 (\"Keep the heat low so the milk doesn't boil\") has the same gap."
+   ]
+  ],
+  "gratin-dauphinois": [
+   [
+    "TR step 4: \"kat kat diz\" (layer them) contradicts its own bullet \"üst üste bindirerek tek kat yay\" (overlap in a single layer). A beginner cannot tell whether to stack the slices or lay them flat; the bullet should say the slices are overlapped in a layer, e.g. \"dilimleri kabın dibine üst üste bindirerek diz\" with no \"tek kat\".",
+    "TR step 1 bullet: \"bıçağın keskin ucuyla yuvarlak dilimlere ayır\" (slice into rounds with the sharp tip of the knife) is not how a knife is used for slicing; it should be \"bıçağın keskin tarafıyla\" or simply \"keskin bir bıçakla\".",
+    "TR step 3 bullet: \"muskadı\" is a misspelling of the word \"muskat\" (the same error appears in the PREP line \"Muskadı taze olarak rendele\"); it should be \"muskatı\" in the accusative."
+   ]
+  ],
+  "fransiz-sogan-corbasi": [
+   [
+    "TR step 6: \"üstü kızarana kadar kurut\" (dry until golden) is unnatural: a native cook would say \"kızart\" (toast) for bread that turns golden under the grill; \"kurut\" describes drying, not browning, and could make a beginner stop at pale bread."
+   ]
+  ],
+  "vichyssoise": [
+   [
+    "TR step 6 READY WHEN: \"kıvamı biraz yükselmiş\" (its consistency has risen a little) is not a phrase a Turkish cook would use for soup thickening on chilling; it should be \"biraz koyulaşmış\" or \"biraz kalınlaşmış\"."
+   ]
+  ],
+  "soupe-au-pistou": [
+   [
+    "TR PREP and step 1 bullets: the potatoes are never peeled. The PREP line says to peel the onion, garlic and carrot and wash the courgettes and tomatoes, and the step bullets only cut the potatoes into cubes, so a beginner would cook them in their skins without being told to peel. Add \"patatesleri soy\" to the PREP line (vichyssoise, which uses peeled potatoes, shows the expected wording)."
+   ]
+  ],
+  "galette": [
+   [
+    "TR step 4: \"Yumurta beyazı bulutlanır, ortası hâlâ hafifçe titrer\" (READY WHEN): the sign of doneness leaves the yolk wobbling, but the same step's bullet tells pregnant women, young children, older people and people with a weak immune system to cook until the yolk is set too. For those eaters the READY WHEN contradicts the step. It should say that for them the yolk must be firm, and keep the wobbling-yolk sign only for the general case.",
+    "EN step 4: \"The white turns cloudy and the middle still wobbles a little.\" (READY WHEN): same contradiction as the TR line. Given the vulnerable-group instruction, a beginner in that group is told the runny yolk is done. Right: state that for those eaters the yolk must be set, and keep the wobbling sign for everyone else."
+   ]
+  ],
+  "potage-parmentier": [
+   [
+    "TR step 1: \"Pırasayı boyuna ikiye kes\": this bullet comes after \"ince halka halinde doğra\" (slice into rings), so a beginner would slice the leek first and then try to halve it lengthways. Halving and checking for grit has to happen before slicing into rings, e.g. \"Pırasaların sert uçlarını kes, boyuna ikiye kes, katları arasına bakıp yıka; sonra ince halka halinde doğra.\""
+   ]
+  ],
+  "tavuk-tikka-masala": [
+   [
+    "TR step 6: \"kapağı yarı açık bırak\": EQUIPMENT lists no lid (\"Geniş, kalın tabanlı tava · Kâse · Rende · Kesme tahtası ve keskin bıçak · Tahta kaşık\"), so the lid instruction contradicts the equipment list. Either add \"Kapak\" to EQUIPMENT or replace it with something the beginner can do without a lid, such as \"ara ara karıştırarak\"."
+   ]
+  ],
+  "rajma": [
+   [
+    "EN step 1: \"Cover them with enough water to sit above them and leave them overnight.\": this reads like a translation of the Turkish and a native speaker would not say it. Right: \"Cover them with water, making sure it stands above the beans, and leave them overnight.\""
+   ]
+  ],
+  "sebzeli-biryani": [
+   [
+    "TR step 4: \"Garam masala, zerdeçal, kimyon, defne yaprağı ve tuzu ekleyip yoğurdu azar azar katarak karıştır.\": the bullets reverse the order. The first bullet adds 3 yemek kaşığı yoğurt, and only the second adds the spices. The step says the spices go in first, then the yoghurt is added gradually. The bullets should say: add the garam masala, zerdeçal, kimyon, defne yaprağı and tuz first, stir for a few seconds, then add the yoghurt a spoonful at a time, stirring after each."
+   ]
+  ],
+  "samosa": [
+   [
+    "TR step 4: \"1 çay kaşığı tuzu\": the INGREDIENTS list says Tuz 1 çay kaşığı for the whole recipe, and Step 1 already salts the dough, so this line adds a second teaspoon and contradicts the ingredient amount. Right: remove the amount from this line (for example \"tuzu ve kişnişi ekle\") and keep the single teaspoon split as the recipe intends, or change the ingredient amount so both lines agree."
+   ]
+  ],
+  "paratha": [
+   [
+    "TR step 1 READY WHEN: \"Karışım kumsal gibi, dağılıyor ama ufalanmıyor.\": the Turkish says the mix does not crumble, but the EN READY WHEN says it looks crumbly, like fine sand. Right: \"Karışım ince kum gibi, ufalanıyor ama topaklanmıyor.\" so both languages say the same thing."
+   ]
+  ],
+  "torta-della-nonna": [
+   [
+    "TR step 3: \"Yağlı kağıt ve ağırlık koyup 15 dakika kör pişir\": nothing tells the cook to take the baking paper and weights out after the 15 minutes, yet step 4 says to pour the custard into the shell. A beginner would pour the custard onto the weights. Right: add a line such as \"Ağırlıkları ve yağlı kağıdı çıkar\" before the custard step.",
+    "EN step 3: \"Line with baking paper, add weights and blind bake for 15 minutes\": the same gap. No line removes the paper and weights before the custard goes in (step 6 pours it into the baked shell). Right: add \"Take out the weights and paper\" after the blind bake."
+   ]
+  ],
+  "penne-alla-vodka": [
+   [
+    "TR step 7: \"Penneyi paket süresine göre al dente haşlayıp süzün, sosun içine ekleyin. Bir kepçe pişirme suyuyla gevşetip karıştırın.\" and line \"Süzüp sosa ekle; bir kepçe pişirme suyuyla sosu gevşetip karıştır.\": the cooking water is never set aside before draining, so after the penne is drained there is no water left to loosen the sauce. Right: say to keep a ladle of the pasta water before draining, as the other recipes in this batch do (\"Süzmeden önce bir kepçe pişirme suyu ayırın\")."
+   ]
+  ]
+ },
+ "rewriting": [
+  "dana-rosto",
+  "coban-salata",
+  "firinda-butun-tavuk",
+  "menemen",
+  "karniyarik",
+  "mac-and-cheese",
+  "balkabagi-turtasi",
+  "havuclu-kek",
+  "klasik-hamburger",
+  "tavuklu-quesadilla",
+  "dolgulu-hindi",
+  "eggs-benedict",
+  "hash-brown-ve-yumurta",
+  "sezar-salata",
+  "cottage-pie",
+  "sunday-roast",
+  "fish-pie",
+  "full-english",
+  "clam-chowder",
+  "sticky-toffee-pudding",
+  "fish-and-chips",
+  "coban-turtasi",
+  "creme-br-lee",
+  "clafoutis",
+  "crepes-suzette",
+  "ile-flottante",
+  "gratin-dauphinois",
+  "fransiz-sogan-corbasi",
+  "vichyssoise",
+  "soupe-au-pistou",
+  "galette",
+  "potage-parmentier",
+  "tavuk-tikka-masala",
+  "rajma",
+  "sebzeli-biryani",
+  "samosa",
+  "paratha",
+  "soto-ayam",
+  "torta-della-nonna",
+  "penne-alla-vodka"
+ ],
+ "skipped": [
+  "firinda-butun-tavuk",
+  "karniyarik",
+  "eggs-benedict",
+  "sezar-salata",
+  "sunday-roast",
+  "fish-pie",
+  "clam-chowder"
+ ],
+ "overruled": {
+  "dolgulu-hindi": "TR step 6: \"Tepsiyi fırına geri koy\": tepsi 5. adımda zaten fırına konmuştu ve adım tepsinin çıkarıldığını söylemiyor; okuyan kişi tepsiyi fırından çıkarıp mı yoksa içeride mi bırakacağını bilemez. Tepsinin fırından çıkarılıp suyunun gezdirilip geri konulduğu açıkça yazılmalı. Aynı sorun EN step 6 satırında da var (\"Put it back in the oven\").",
+  "pakora": "TR step 4: \"Her parça hamura bulansın\": wrong word. \"Bulansın\" means turn cloudy, not get coated. Right: \"Her parça hamura bulaşsın; fazla hamur kaseye damlasın.\"",
+  "opor-ayam": "TR step 1: \"Kırmızı soğan 2 (kabaca doğranmış)\" vs \"Soğanı, sarımsağı, zencefili ve limon otunu ince kıyıp\": the INGREDIENTS line says the onion is already roughly chopped, but STEP 1 asks to finely chop it and PREP does not chop it. Pick one: make the ingredient line say the onion is finely chopped, or let PREP say to chop it finely. | EN step 1: \"Red onion 2 (roughly chopped)\" vs \"Finely chop the onion, garlic, ginger and lemongrass\": the INGREDIENTS line says roughly chopped, the step says finely chop. Make both say the same (finely chopped) so the beginner knows what to do.",
+  "sop-buntut": "EN step 7: \"Scatter the spring onion over the top by the pinch, then serve hot.\": \"by the pinch\" is a word-for-word translation of \"tutam tutam\"; a native speaker would say \"a pinch at a time\" instead.",
+  "affogato": "EN step 5: \"Scatter the chopped chocolate and hazelnuts over the glasses by the pinch, so they cover the top.\": same translation artifact as \"tutam tutam\"; right would be \"a pinch at a time\".",
+  "vichyssoise": "TR step 4: \"Ocağı kapat; çubuk blenderin ucunu sıvının içine tam batırıp çalıştır.\": EQUIPMENT says \"Çubuk blender (yoksa normal blender)\", so a cook with a normal blender is offered an alternative, but this line only describes a stick blender dipped into the pot. Right: either describe the normal-blender way (blend in batches in the blender jug and pour back into the pan) or drop the alternative from EQUIPMENT, as the EN version does.",
+  "firinda-lazanya": "TR step 4: \"kapağı yarı açık halde\": the EQUIPMENT list has no lid, but step 4 and its sub-lines (\"kapağı yarım aç\") need one for the sauce pot. Add \"Geniş tencereye uyan kapak\" to EQUIPMENT. | TR step 3: \"500 ml passatayı dök\" (and \"passatayı ekle\"): passata is never explained, and the INGREDIENTS line calls the same item \"Domates püresi 500 ml\". Use the name from the ingredient list (\"domates püresi\") in the writer's lines, or explain passata once.",
+  "mantarli-risotto": "TR step 7: \"kapağını kapatarak\" and sub-line \"Kapağını kapat\": EQUIPMENT lists no lid, so a beginner cannot do this step. Add \"Tencereye uyan kapak\" to EQUIPMENT.",
+  "sebzeli-lazanya": "TR step 3: \"500 ml passatayı ekle\": passata is never explained, and the INGREDIENTS line calls the same item \"Domates püresi 500 ml\". Use \"domates püresi\" in this line, or explain passata once.",
+  "ispanakli-ricotta-cannelloni": "TR step 5: \"500 ml passatayı fırın kabının tabanına yay\": passata is never explained, and the INGREDIENTS line calls the same item \"Domates püresi 500 ml\". Use \"domates püresi\" in this line, or explain passata once.",
+  "polenta-mantar-soslu": "TR step 1 (PREP): \"Parmesanı ince ince rendele\": the recipe needs a grater, but EQUIPMENT has no grater (rende). Add 'Rende' to EQUIPMENT.",
+  "ravioli-ispanakli": "TR step 5 (PREP): \"Parmesanı ince rendele\" and \"Muskatı taze rendele\": both need a grater, but EQUIPMENT has no grater (rende). Add 'Rende' to EQUIPMENT.",
+  "orecchiette-brokoli": "TR step 3: \"iki kepçe pişirme suyunu ayır\" (STEP says two ladlefuls) vs the line 'kepçeyle pişirme suyundan ayırıp kenara koy' (EN line: 'lift out a ladleful'). The line gives one ladleful, so a beginner sets aside only one and step 6 ('iki kepçe') fails. The line must say two ladlefuls.",
+  "caprese-salatasi": "PREP: \"Mozzarellayı süzgeçte iyice süz\": the line needs a sieve (süzgeç), but EQUIPMENT has no sieve. Add 'Süzgeç' to EQUIPMENT.",
+  "roka-parmesan-salatasi": "TR step 3: \"Limonun sarı kabuğunu ince rendeyle rendele\": the line needs a grater, but EQUIPMENT has no grater (rende). Add 'Rende' to EQUIPMENT.",
+  "italyan-koftesi": "TR step 1 (IF IT GOES WRONG): \"Ekmek hâlâ ıslaksa daha sık\": the sentence is unfinished and unnatural; a native speaker would say \"Ekmek hâlâ ıslaksa bir kez daha sıkın\" (the EN line says \"squeeze it again\").",
+  "italyan-makarna-salatasi": "EN step 1 READY WHEN: \"A bite has a slight bite to it\" is not how a native speaker says it and reads like a translation of the Turkish. Right: \"Bite into a piece: it should be firm to the bite, with no white line in the middle.\"",
+  "doldurulmus-kabak-cicegi": "TR PREP: \"Maden suyunu buzdolabından çıkar; soğuk kalsın\": contradicts itself and the ingredient (cold sparkling water). Taken out of the fridge, the water warms up. Right: \"Maden suyunu buzdolabında soğuk tut; tarifin sonunda çıkar.\" (EN PREP has the same contradiction: \"Take the sparkling water out of the fridge and keep it cold\".)",
+  "ribollita": "TR step 2: \"lahanayı çevirerek soteleyin\": plural \"siz\" form in a bullet. Right: \"lahanayı çevirerek sotele\".",
+  "kuzu-caldereta": "TR step 1: \"Soğanı ve sarımsağı ince doğra, kırmızı biberleri şerit şerit kes\": PREP hiç biber hazırlamıyor; sapı ve çekirdekleri çıkarılmadan kesilebileceği için adım eksik kalıyor. Doğrusu PREP'e \"Biberleri yıka, sapını ve çekirdeklerini çıkar, şerit şerit kes.\" eklenmeli.",
+  "bacalao-a-la-vizca-na": "TR INGREDIENTS \"Yumurta 2 (haşlanmış, garnitür için)\" ile TR step 8 \"Yumurtaları 10 dakika haşla\" çelişiyor: malzeme listesi yumurtaların zaten haşlanmış olduğunu söylüyor, adım ise haşlamayı istiyor. Doğrusu malzeme satırı \"Yumurta 2 (garnitür için)\" olmalı (EN: \"Egg 2 (for garnish)\").",
+  "flan": "TR PREP: \"Limonu yıka, kurula ve soyacakla sarı kabuğunu ince soy.\": INGREDIENTS says the lemon is \"Sadece kabuğu rendelenmiş\" (zest, grated), but PREP tells the cook to peel thin strips with a peeler, and EQUIPMENT has no grater. Right: PREP should grate the yellow zest with the rende, and Rende should be added to EQUIPMENT (EN PREP \"peel off the yellow skin in thin strips with a peeler\" has the same mismatch).",
+  "escalivada-ile-tavuk": "TR step 3: \"Sarımsak, sirke, tuz ve kalan yağla\": \"kalan yağ\" ne kadar? Sebzelere 4 yemek kaşığı ayrıldıktan sonra kalan 2 yemek kaşığı, tavuk için ayrılmış yağla aynı. Step 4 (\"2 yemek kaşığı yağla\") ve READY/ısıtma satırı yağı yeniden kullanıyor, yani tavuk için yağ kalmıyor. Doğrusu: harca hangi yağ miktarının gittiğini açıkça yaz; tavuk için ayrılan 2 yemek kaşığı yağın harca gitmemesi gerekir.",
+  "ensalada-mixta": "TR step 6: \"ağzı açık kalmasın\": Türkçede kullanılmayan, anlamı belirsiz bir cümle. Doğrusu: \"Sosu kaşıkla yavaşça gezdir, bekletmeden hemen sofraya götür.\"",
+  "penne-alla-vodka": "TR step 7: \"Penneyi kaynayan tuzlu suya at\": makarna için büyük tencerede tuzlu suyu kaynatmak hiçbir adımda söylenmiyor, EQUIPMENT'ta sadece tencere var. Yeni başlayan kişi adım 7'ye geldiğinde su hazır olmuyor. Doğrusu: adım 6 civarında ya da adım 7'nin başında \"Büyük tencereye bol tuzlu su koy ve kaynat\" gibi bir satır eklemek. | EN step 7: \"Put the penne into the boiling salted water\": nobody says to fill the large pan with salted water and bring it to the boil before this step. Right: add a line such as \"Fill the large pan with plenty of salted water and bring it to the boil\" before step 7.",
+  "irmik-helvasi": "TR step 1: \"Süt, bir su bardağı su ve şekeri\": the step uses 1 cup of water, but the INGREDIENTS line has no water. Add \"Su 1 su bardağı\" (EN: Water 1 cup (200 ml)) to INGREDIENTS.",
+  "revani": "TR step 1: \"İki su bardağı şekeri 2,5 su bardağı su ve limonla\": the step uses 2.5 cups of water, but the INGREDIENTS line has no water. Add \"Su 2,5 su bardağı\" (EN: Water 2.5 cups (500 ml)) to INGREDIENTS.",
+  "tulumba-tatlisi": "TR step 4: \"kızgın yağın üzerine 6 cm uzunluğunda sık\": the oil is only poured and heated later, in step 5 (\"1 l yağı derin tencereye dök\", \"Yağı orta ateşte ısıt\"), so the beginner has no hot oil when this step starts. Right: the oil is poured into the deep pan and heated over medium heat (until hot) inside step 4, before piping starts.",
+  "hosaf": "TR step 2: \"Meyveleri ve suyunu süzgeçten bir kaba boşalt.\": the fruit is poured into the bowl, but the next line says to rinse the fruit in the sieve, so the two lines disagree. Right: drain the fruit in the sieve and say what to do with the soaking water (e.g. \"Suyunu bir kaba boşalt, meyveleri süzgecin içinde bırak.\"). | EN step 2: \"Pour the fruit and its soaking water through the sieve into a large bowl.\": same contradiction with \"Rinse the fruit in the sieve under running water\". Right: \"Drain the soaking water through the sieve into a large bowl and keep the fruit in the sieve.\"",
+  "un-helvasi": "TR step 6: \"Halvayı servis kaselerine kaşıkla paylaştır\": the STEP line says \"Tabaklara alın\" (plates), but this line changes the vessel to serving bowls. Right: \"Halvayı tabaklara kaşıkla paylaştır, tepesini hafifçe düzelt.\"",
+  "muzlu-rulo-pasta": "TR step 4: \"Kek kenarından fazla koyulaşırsa tepsiyi fırında biraz geriye çevir.\": the Turkish says to turn the tray, but the English IF IT GOES WRONG says \"move the tray to the middle of the oven\", and the tray is already on the middle shelf per the TR step 4 line. The two languages give different actions. Right: say to turn the tray half round (\"tepsiyi yarım tur döndür\") so the edges brown evenly, and make the English match.",
+  "profiterol": "TR step 7: \"Krem hafif sertleşince dur\" satırı, aynı adımın başındaki \"sert köpük olana kadar çırp\" ile çelişiyor. Krem sert köpük olunca dursun; yumuşak tepe yetmez, READY WHEN ile de uyumlu olmalı.",
+  "imam-bayildi": "TR step 2: \"Soğanları piyazlık doğra\" ve gövdesindeki aynı ifade açıklanmıyor; \"piyazlık\" beginner için bilinmeyen bir kesim terimi. Kısa bir açıklama gerekli (ör. \"ince yarım ay şeklinde dilimle\"). EN satırında \"half-moons\" var, TR'de yok.",
+  "tavuk-sis": "TR step 4: \"Süre yarıya gelince şişleri çevir; sonra fırın eldiveniyle tepsiyi dikkatle çıkar.\": the tray is taken out right after the turn at the halfway point, which contradicts the 20-25 minute bake in the line above and the STEP 4 heading. A beginner would pull the tray out at half time. It should say to turn the skewers at halfway and take the tray out only when the 20-25 minutes are up.",
+  "gozleme": "TR step 2: \"Her birini ortadan ikiye kes; her parça yarım ay şeklinde olsun.\": a straight cut down the middle of a rectangular yufka gives two rectangles, not half-moons, so a beginner cannot get the shape described. The READY WHEN line (\"Her parça yarım daire, kenarları düz\") repeats the same impossible result. Right: say to cut each sheet into two rectangles, and make the shape wording match what the cut can produce (the STEP's \"yarım ay şeklinde ikiye kes\" wording is the source of the problem).",
+  "simit-kebabi": "TR step 5: \"Izgarayı ya da tavayı kızdır\" orijinal adımında ızgara/tavayı iyice ısıtmayı istiyor, ama \"Tavayı ya da ızgarayı orta ateşte ısıt\" satırı ısıyı orta seviyeye indiriyor. Bu, orijinalin ısısıyla çelişiyor. Doğrusu: \"Tavayı ya da ızgarayı iyice kızdır\" (ya da yüksek/orta-yüksek ateşte iyice ısıt), orijinaldeki ısıya uygun olsun.",
+  "testi-kebabi": "TR step 2: \"yarısını tabağa al\": the half of the lamb taken out onto a plate is never put back into the pot, and step 5 pours the meat-and-sauce mixture without mentioning it. Say in step 3 to return the meat from the plate to the pot, or drop the tip.",
+  "comlek-kebabi": "TR step 4: \"biberler ile sotelenmiş eti\" and \"biberleri ve sotelediğin eti\": the original STEP says the peppers are sautéed together with the meat, but the guidance never cooks the peppers; they go into the pot raw. Add a line in step 2 or 3 telling the cook to sauté the peppers for a few minutes with the onion, so that the step 4 wording matches.",
+  "hunkar-tavuk": "TR step 3: \"Suyu hafifçe kabartacak kadar kısık ateşte tut\": 'kabartmak' is the wrong word for water. Right: 'Suyu hafifçe kabarcıklandıracak kadar kısık ateşte tut, kaynamasın'.",
+  "tavuk-kavurma": "TR step 6: \"Tavuğu tavaya geri al\": tavuk hiçbir adımda tavadan çıkarılmıyor; 4. ve 5. adımda hâlâ tavada, soğan ve salçalar \"tavuğun yanına\" ekleniyor. Yeni başlayan \"geri\" ne demek, nereden alacağını bilemez. Doğrusu: 3. adımın sonunda tavuğu bir tabağa al ve 6. adımda geri koy, ya da 6. adımı \"tavuğu tavada tutup defne yapraklarını ekle\" diye değiştir. EN step 6: \"Return the chicken to the pan\" aynı çelişkiyi taşıyor.",
+  "etli-turlu": "TR step 3: \"Patatesleri ve havucu büyük parçalar halinde doğrayıp tencereye at.\": patates ve havuç için soyma adımı hiçbir yerde yok (PREP'te de yok); doğru olması: \"Patatesleri ve havucu soy, yıka, sonra büyük parçalar halinde doğrayıp tencereye at.\" | TR step 3: \"Kemer patlıcanı büyük küpler halinde doğra; kabağı halka halka kes, ikisini de tencereye ekle.\": patlıcan ve kabak için yıkama adımı yok; PREP'e \"Patlıcanı ve kabağı yıka\" eklenmeli. Taze fasulyenin uçlarını koparma adımı da yalnızca STEP 3 satırında geçiyor, PREP'e eklenmeli.",
+  "etli-kuru-fasulye": "TR DONE AHEAD: \"bir gece bekletin\": \"siz\" form (-in) instead of \"sen\"; should be \"Fasulyeleri akşamdan bol suda ıslat, bir gece beklet.\"",
+  "etli-barbunya": "TR DONE AHEAD: \"bir gece bekletin\": \"siz\" form (-in) instead of \"sen\"; should be \"Barbunyaları akşamdan suda ıslat, bir gece beklet.\"",
+  "etli-ayva": "TR step 1: \"Dörde böldüğün ayvaları hemen kullan; bekletirsen kararırlar.\": the quince is cut at step 1 but only added at step 6, after about 50 minutes of browning and simmering, so a beginner would leave it sitting and it would darken. Right: say to cut the quince just before step 6 (or keep the quarters in water until then), and do not say to use it straight away. | EN step 1: \"Use the quarters straight away; they go brown if they wait.\": same wrong order as the Turkish line. The quince goes in at step 6, so the English must say to cut it just before step 6, or keep it in water until then.",
+  "etli-pazi-sarmasi": "TR PREP: \"Sıcak suyu ketılda ya da başka bir tencerede ısıt.\": \"ketılda\" is not a Turkish word (kettle is \"çaydanlık\"); right: \"Sıcak suyu çaydanlıkta ya da başka bir tencerede ısıt.\"",
+  "tekirdag-koftesi": "TR step 5: \"tavada kavrulmuş biberlerle\": the green peppers are listed as pan-roasted (INGREDIENTS and this line), but no step tells the beginner to roast them, so they are used without ever being prepared. Right: add a step before the köfte are done (or before step 5) that says to roast the washed green peppers in the pan, turning them until the skins blister, then set them aside. | EN step 5: \"pan-roasted peppers\": same gap as the Turkish: the peppers are called pan-roasted but no step says how or when to roast them. Right: add the roasting action to a step before serving.",
+  "hasanpasa-koftesi": "TR step 6: \"Köfteleri püreyi üzerine diz\": wrong Turkish. The mash is the object of the postposition, so it must be genitive: \"Köfteleri püreyin üzerine diz\" (or \"pürenin üstüne\").",
+  "zeytinyagli-brokoli": "TR step 7: \"kapağını yarı açık bırak\" ile \"kapağı açık bırakarak\" çelişiyor; ikisi de aynı adımda. Tek bir durum yazılmalı, ör. \"kapağı açık bırak\".",
+  "firinda-kofte-patates": "TR step 3: \"2 yemek kaşığı yağla karıştırıp\" (başlık) ile \"yağın üçte ikisini serp\" (alt satır) aynı işi iki farklı yerde anlatıyor; yağın nerede karıştırılacağı belli değil. 3 yemek kaşığı yağın 1 yemek kaşığı hiç kullanılmıyor. Ör. \"Patates dilimlerini tepsiye yay; üstüne kalan tuzu ve 3 yemek kaşığı yağın tamamını serp, elinle bulaştır.\" gibi tek bir yol yazılmalı.",
+  "dalyan-kofte": "TR step 4: \"Harcın ortasında küçük çukurlar aç\" yapılamıyor, çünkü STEP 3'te harcın üstü patates, domates ve biber dilimleriyle tamamen kaplandı. Çukurların nasıl açılacağı yazılmalı, ör. \"Sebze dilimlerinden birkaçını kenara al, harçta çukur aç, yumurtayı kır, dilimleri geri yerleştir.\"",
+  "lahmacun": "TR step 4: \"kalınlığı parmağının eklemi kadar olsun\" (EN step 4 says the same, \"as thick as your finger joint\"): contradicts READY WHEN \"Hamur kâğıt kadar ince\" (paper thin) and STEP 4 \"ince, yuvarlak bir yufka\". A finger-joint thickness is far too thick for lahmacun. Right: roll it as thin as paper, and drop the finger-joint line. | EN step 4: \"Sprinkle the parsley and the red pepper, then switch the oven on...\": the Turkish line has no such action. It puts raw parsley and red pepper on the dough before baking, while EN step 6 and its bullet say the parsley goes on the hot lahmacun after baking. Right: keep only the oven line here. | EN step 1 READY WHEN: \"as stretchy as an earlobe\" reads like a literal translation of \"kulak memesi gibi esnek\". Right: say \"smooth and soft, and it springs back when pressed\", which the Turkish line already says.",
+  "kiremitte-tavuk": "TR step 4: \"Limonun kalan yarısının suyunu tepsinin üstüne sık.\": Malzemede limonun bir yarısının suyu sıkılıyor, diğer yarısı dilimlenip servise ayrılıyor (INGREDIENTS ve PREP satırları); bu satır o ikinci yarıyı da sıkmaya yönlendiriyor. Doğrusu: yalnızca bir yarımın suyu tepsiye sıkılsın, diğer yarı dilim olarak servis için bekletilsin.",
+  "peynirli-makarna": "TR step 4: \"kaşarın kalan yarısını\": PREP puts half the kaşar in a separate bowl, but no step ever adds the first half, so \"the rest\" has no clear meaning. Say which cheese goes in here (the reserved half, or the whole 100 g) and match the EN line.",
+  "etli-bulgur-pilavi": "TR step 2: \"ateşi kısıp salça ve pul biberi öyle ekle\": the main line adds the paste and the chilli together, but this fix asks for a different order (paste first). Make the fix match the main line, e.g. turn the heat down and add a splash of water.",
+  "palamut-izgara": "TR PREP: \"Limonun yarısını sık, suyunu ayır; diğer yarısını dilimle.\" conflicts with INGREDIENTS \"Limon 2 (biri sıkılmış, biri servis için dilimlenmiş)\": the recipe uses two whole lemons, but the PREP line only uses half of one. Right: squeeze one whole lemon and slice the second whole lemon. The English PREP line (\"Squeeze half the lemon... slice the other half\") has the same mistake.",
+  "alabalik-tava": "TR step 6: \"Aynı tavada tereyağını kısık ateşte erit ve alabalıkların üstüne kaşıkla gezdir.\": after step 5 the trout are on the kitchen-paper plate, not in the pan, so a beginner cannot spoon butter from the pan onto them as described. Right: first move the trout to a serving plate, then spoon the melted butter from the pan over them (same fix in the English line).",
+  "cipura-izgara": "TR step 3: \"Marinasyonu balıkların içine ve üstüne fırçayla sür.\": \"marinasyon\" is never explained and is not everyday language. Right: say what it is in the line itself, e.g. \"Sarımsaklı, kekikli, limonlu yağ karışımını (adım 2) balıkların içine ve üstüne fırçayla sür.\" (English line \"Brush the marinade\" needs the same explanation).",
+  "sucuklu-kuru-fasulye": "TR step 1: \"suyunu süzgece dök ve at; fasulyeleri musluk altında bir kez çalkala\" vs EN step 1: \"pour the water into the sink, rinse the beans under the tap once and put them back in the pot\". The two languages disagree on where the boiled water goes (colander vs sink), and the EN line cannot be done as written: the beans are still in the pot, so they cannot be rinsed under the tap. Right: pour the pot (beans and water) into the colander, discard the water, rinse the beans under the tap in the colander, then return them to the pot. Use that same wording in both languages.",
+  "pastirmali-kuru-fasulye": "TR step 1: \"suyunu süzgece dök ve at; fasulyeleri musluk altında bir kez çalkala\" vs EN step 1: \"pour the water into the sink, rinse the beans under the tap once and put them back in the pot\". The two languages disagree on where the boiled water goes (colander vs sink), and the EN line cannot be done as written: the beans are still in the pot, so they cannot be rinsed under the tap. Right: pour the pot (beans and water) into the colander, discard the water, rinse the beans under the tap in the colander, then return them to the pot. Use that same wording in both languages.",
+  "karalahana-kavurma": "TR step 6: \"Ezilmiş sarımsağı ve pul biberi ekleyip\" (EN: \"Add the crushed garlic\"): no line tells the beginner to crush the garlic. INGREDIENTS says the garlic is crushed, and EQUIPMENT lists a garlic press, but PREP only says to peel it and step 2 only mentions the onion. Right: add to PREP or step 2, e.g. \"Sarımsağı ezici ya da bıçağın yassı yüzüyle ez.\" (as pazı kavurma does in its step 2).",
+  "perde-pilavi": "TR step 2: \"1 yemek kaşığı tereyağında\" ile \"Tavaya ayırdığın tereyağını koy\" çelişiyor: PREP'te 80 g tereyağının yarısı tavaya ayrılıyor (yaklaşık 40 g, bir yemek kaşığından çok fazla). Miktar tek bir değerde netleştirilmeli. | TR step 8: \"Pasta altın renkli ve sert\": \"pasta\" bu yufkalı hamur işi için yanlış kelime; \"perde\" ya da \"hamur\" denmeli.",
+  "tirit": "TR step 6: \"köpürüp sararınca hemen ocaktan alma\" yanlış ve EN satırıyla çelişiyor (\"when it foams and turns golden, take it off the heat straight away\"). Doğrusu: köpürüp sararınca hemen ocaktan al.",
+  "balik-pilaki": "EN step 2: \"Dice the tomatoes on the board so the juice stays on the board\": this reverses the Turkish line, which says the juice must NOT spill onto the board (\"suyu tahtaya dökülmesin diye\"). It should read \"so the juice doesn't spill onto the board\".",
+  "ahtapot-izgara": "TR step 2: \"Kabarcıklar tam dolunca\": unnatural Turkish; no cook says bubbles \"fill up\". It should say \"Su iyice kaynayınca\" (when the water is boiling hard), as the EN line does.",
+  "kabak-oturtma": "TR step 8: \"tutacaklı bir yere koy\": 'tutacaklı' means 'with a handle' and does not make sense as a place to set a hot tray; it should say the tray goes on a heat-proof surface, e.g. 'ısıya dayanıklı bir yüzeye koy'.",
+  "patates-yemegi": "TR step 2: \"Soğanı, sivri biberi ve domatesi ince doğra.\": the header tells the beginner to finely chop all three, but the lines under it say to slice the peppers into rings and dice the tomatoes into cubes (küp küp), and the EN line says 'slice the peppers and dice the tomatoes'. Right: \"Soğanı ince doğra, sivri biberi halka halka kes ve domatesi küp küp doğra.\"",
+  "piyaz": "TR step 2: \"Soğanı piyazlık doğra.\": \"piyazlık\" is a culinary term that nobody explains in the Turkish text (the EN gives \"half-moons\", the TR does not). Right: say how to cut it, e.g. \"Soğanı ince yarım ay şeklinde dilimle.\"",
+  "acili-ezme": "TR step 4: \"kaşıktan yavaşça akana kadar kesmeye devam et\": this says to keep chopping until the mixture slowly runs off the spoon, but READY WHEN (and the EN line) says it must hold together on the spoon and not run. Right: \"kaşıkta toplanana kadar kesmeye devam et\".",
+  "saksuka": "TR step 2 READY WHEN: \"kenarında yağ görünüyor\": the sauce is cooked in a separate pot (EQUIPMENT) and no oil is ever added to it, so the beginner will never see oil at its edges. Remove this sign, or say to add a spoon of the frying oil to the sauce.",
+  "tavuklu-pide": "TR step 1: \"Ilık suyu ve zeytinyağını kuru karışımın ortasındaki çukura yavaşça dök.\": the line refers to a well in the middle of the flour, but no step tells the beginner to make one. Add before it: \"Unun ortasında bir çukur aç.\" (EN: \"Make a well in the middle of the dry mix before adding the liquid.\")",
+  "roka-salatasi": "TR step 1: \"süzgeçte iyice kurulat\": \"kurulat\" is not a Turkish word; the imperative for \"sen\" is \"kurula\" (as in the other lines of the same step).",
+  "pancar-salatasi": "TR step 1: \"kaynayan suya at\" tells the cook to drop the beetroot into water that is already boiling, but the bullets say to cover the beetroot with water in the pan, switch the hob on and let it boil. The two lines disagree; the step should say the beetroot goes into cold water in the pan, then the water is brought to the boil.",
+  "kereviz-salatasi": "TR step 2: \"Rendelenmiş keresin üzerine\": \"keresin\" is a misspelling of \"kerevizin\" (the grated celeriac). | TR step 4: \"Keresizi süzgeçte süzüp\": \"Keresizi\" is a misspelling of \"kerevizi\".",
+  "kozlenmis-biber-salatasi": "TR step 1: \"süzgeçte süzüp\": wrong locative form; it must be \"süzgeçte\" (the sieve).",
+  "lakerda-salatasi": "TR step 1: \"Dilimlerin üstüne kağıt havluyla hafifçe bastırarak kurula\": the slices only exist after the last bullet (\"Dilimli değilse ... ince dilimler halinde kes\"), so the order is wrong. Right: cut the lakerda into slices first if needed, then press them dry.",
+  "sogus-salata": "TR step 3: \"Soğanı kaseye al\": no line says where the sliced cucumber, tomato and pepper go, or that the onion joins them, yet Step 4 (\"tüm sebzelerin üzerine\") and Step 6 (\"Sebzeleri dikkatlice karıştır\") assume one bowl. Right: say in Step 3 to put the sliced vegetables and the drained onion together in the large bowl (Büyük kase).",
+  "mevsim-yesillik-salatasi": "TR step 1: \"Süzgece al ve kuruması için bir kenarda bekle\": the purslane (semizotu) is never put into the large bowl. Step 2 lists only marul, ıspanak and roka, and Step 6 tells the cook to toss \"yeşillikleri\". Right: add the drained purslane to the large salad bowl in Step 2.",
+  "kivircik-salatasi": "TR step 5: \"Kıvırcığı ve soğanı sosla hafifçe karıştır, tabağa yay\": the lettuce is drained in the sieve in Step 1 and never moved to the large salad bowl, while Step 3 (\"kıvırcığın üstüne ekle\") needs a bowl. Right: say in Step 1 to put the drained leaves in the large salad bowl.",
+  "turp-salatasi": "TR step 6: \"Buzdolabından çıkarıp soğuk olarak servis et\": no line ever puts the salad into the fridge (Step 5 only says to stir), so the cook cannot take it out. Right: add a line such as \"Salatayı buzdolabına koy ve 15 dakika soğut\" before Step 6.",
+  "kalamar-salatasi": "TR step 5: \"Roka ve maydanozu yıka, suyunu sallayıp kurula.\": \"kurula\" is a wrong word; a native speaker would say \"kurut\" (dry them).",
+  "ezme-salatasi": "TR step 1: \"sular altına süzülsün\": wrong phrase, it reads as 'let it drain under the water'. Right: \"Küpleri süzgece koy ve sayacı başlat; suyu süzülsün.\"",
+  "yogurtlu-havuc": "TR step 5: \"Yağ kokmuş\": 'kokmuş' means rotten or gone bad, so a beginner would think the oil is spoiled. Right: \"Yağ kimyon kokuyor, kimyonun rengi biraz koyulaşmış.\"",
+  "ispanakli-borek": "TR step 4: \"Üstüne harcın yarısını yay, sonraki yufkayla kapat ve yine yağla.\": only half the filling is ever placed, and the second half and the third yufka are never mentioned, so a beginner cannot finish the layers. It should say where the rest of the filling goes (spread the other half over the second sheet, then cover with the third sheet and brush it).",
+  "ic-pilav": "EN step 1: \"Toast the pine nuts in butter until golden.\" (and READY WHEN \"lightly golden\"): the original STEP says \"pembeleşene kadar\" (until they turn pinkish), and the Turkish READY WHEN says \"hafif pembeleşir\". The English contradicts the original colour; it should say the nuts turn lightly pinkish, as the original does.",
+  "sevketibostan-salatasi": "TR step 2: \"limonlu kaynar suda\": the lines say only \"Tencerede suyu kaynat\" and never put the lemon (slices or juice) into the pan, so a beginner boils plain water. Say to add the lemon slices and a spoonful of juice to the pan (EN step 2 has the same gap).",
+  "kuskonmaz-salatasi": "TR step 2: \"tuzlu su kaynat\": the lines (61-62) never add the salt to the boiling water, though the step asks for salted water. Say to add a pinch of salt to the pan (EN step 2 has the same gap).",
+  "firik-salatasi": "TR step 2: \"Sayaç bitince firiği süzgece dök\": the original STEP says to drain the freekeh and spread it on the wide plate to cool, but the sub-lines only send it to the sieve. Nothing tells the beginner to spread it on the plate, so the cooled freekeh in STEP 6 (\"Soğuyan firiği\") never happens. Right: add a line to tip the drained freekeh onto the wide plate, spread it thin and leave it to cool. The same gap is in EN step 2 (\"tip the freekeh into the sieve\" with no spreading or cooling).",
+  "mantar-salatasi": "TR step 4: \"Limon suyunu ve kalan zeytinyağının üçte birini\": the STEP says to drizzle the lemon juice and the last tablespoon (\"kalan 1 yemek kaşığı\") of olive oil, but this line gives only a third of that leftover tablespoon. Right: pour the whole remaining 1 yemek kaşığı zeytinyağı over the mushrooms. The same error is in EN step 4 (\"the remaining third of the olive oil\").",
+  "eriste": "TR step 3: \"erişteyi üzerine dök\": yanlış hâl; \"eriştenin üzerine dök\" ya da \"erişteye dök\" olmalı.",
+  "peynirli-borek": "TR step 3: \"uzun kenarı size bakacak şekilde\": \"siz\" biçimi; \"sana\" ile \"uzun kenarı sana bakacak şekilde\" olmalı.",
+  "pirasali-borek": "TR step 4 and step 5: \"Pırasalı harcı yufkaların üstüne kaşıkla eşit yay, kenarlarda biraz boşluk bırak. Kalan yufkaları birer birer üstüne kapat. Üstüne kalan tereyağını fırçayla sür.\" (STEP 4 bullets) already do the filling, covering and brushing that the original puts in STEP 5, so the STEP 5 bullets then repeat them: \"Yufkaların yarısını birer birer tepsiye ser; her birinin üstüne fırçayla tereyağı sür\" and \"Hamur fırçasıyla tepsinin dibine tereyağı sür\" make the beginner lay the yufka and butter the tray a second time. The STEP 5 line \"Fırını şimdi aç, tepsi girene kadar ısınsın\" also contradicts STEP 4, which already says to preheat to 200. Right: STEP 4 bullets should only cover greasing the tray and laying the first half of the sheets; STEP 5 bullets should only cover spreading the filling, covering with the rest and brushing the top; drop the second oven switch-on and the repeated sheet-laying.",
+  "pogaca": "TR step 4: \"Poğaçaları yağlı fırın tepsisine diz\" diyor, ama detay satırı \"Tepsiye fırın kağıdı ser\" diyor. Tepsi yağlanacak mı, kağıt mı serilecek belli değil, ayrıca tepsiyi yağlama adımı hiç yok. Yağlı tepsi istiyorsan \"Tepsiyi tereyağıyla ya da sıvı yağla yağla\" adımı eklenmeli; kağıt istiyorsan detaydaki satır ve STEP'teki \"yağlı\" kelimesi birbiriyle uyumlu hale getirilmeli.",
+  "arpa-sehriye-pilavi": "EN step 4: \"the orzo is soft grain by grain\": reads like a calque of Turkish \"tane tane\"; a native would say the orzo is tender all the way through.",
+  "tutmac-corbasi": "TR step 9: \"Yağı çorbanın üstüne gezdir ve hemen servis et.\": çorbayı kaselere alma adımı yok (diğer çorbalarda var). Doğrusu: \"Kepçeyle çorbayı kaselere al, üstüne bu yağı gezdirip servis et.\" gibi bir satır eklenmeli. | EN step 9: \"Drizzle the butter over the soup and serve it right away.\": the beginner is never told to ladle the soup into bowls first, so it is unclear where to serve it. Add a line such as \"Ladle the soup into bowls, then drizzle the butter over it.\"",
+  "arabasi-corbasi": "TR step 2: \"Suyu tencerede bırak; kemik kırıntıları varsa kepçeyle al.\": the STEP says \"Suyu süzüp tencereye geri koy\" (strain the broth and put it back). This line drops the straining and only skims bits with the ladle, so the beginner ends up with an unstrained broth. Right: say to strain the broth through the süzgeç (listed in EQUIPMENT) back into the pot, as the STEP says.",
+  "bakla-corbasi": "EN step 2: \"chop the onion finely on the board into it\": reads like a translation and says nothing clear; right: \"chop the onion finely on the board and add it to the pan\" (the TR line 'tahtada ince doğrayıp at' is correct).",
+  "mas-fasulyesi-corbasi": "TR step 2: \"tereyağının yarısını erit\" leaves the other half of the butter with no instruction, yet step 6 says \"Küçük tavada kalan tereyağına\" as if it were already in the small pan: the beginner never moves it there; right: say at step 2 or step 6 to put the remaining butter in the small pan and melt it.",
+  "siyez-bulguru-corbasi": "TR step 2: \"Tencerede tereyağını orta ateşte eritip soğanı ince doğra\" and EN step 2: \"finely chop the onion into it\": tells the cook to chop the onion inside the pot; right: chop the onion on the board, then add it to the melted butter.",
+  "semizotu-corbasi": "TR step 7: \"tuzunu ayarla\" (step) vs \"burada yeniden tuz ekleme\" (detail): the lines contradict each other; right: taste and add salt only if it needs it, and say so in one line. | EN step 7: \"season with salt\" (step) vs \"don't add more\" (detail): same contradiction; right: taste, then add salt only if needed.",
+  "kemik-suyu-corbasi": "TR step 2: \"Ocağı yüksek ateşe koy\": the only line that turns the stove on sits under step 2, after \"Kaynayınca ilk köpüğü al\", and step 1 never heats the pot. A beginner is left waiting for a boil that nothing started. Right: say in step 1 (or first in step 2) to put the pot on high heat so the water comes to the boil. EN step 2 \"Turn the heat up\" has the same order problem. | TR step 3: \"Kaynama sertleşirse ateşi kıs\": unnatural Turkish, a boil does not \"harden\". Right: \"Kaynama çok sertleşirse ateşi kıs\" or \"Çok sert kaynarsa ateşi kıs\".",
+  "sari-mercimek-corbasi": "TR step 5: \"Ocağı kapat, blenderi çorbaya tam daldırıp çalıştır; çıkarmadan önce kapat.\": EQUIPMENT allows a normal (jug) blender (\"yoksa normal blender\"), but this line tells the cook to dip the blender into the pot, which only works with a stick blender. Right: add a line for a jug blender, e.g. \"Normal blender kullanıyorsan çorbayı azar azar blendere al, kapağı sıkı kapat ve kısa aralıklarla çalıştır; sıcak sıvıyı doldurma, yarısından fazla koyma.\" (EN step 5 has the same problem: \"put the blender fully into the soup\" with a jug blender.)",
+  "mercimekli-ispanak-corbasi": "TR step 5: \"blenderi çorbaya tam daldırıp pürüzsüz olana kadar çalıştır\": EQUIPMENT allows a normal blender (\"Blender (çubuk ya da normal)\"), but the line only works with a stick blender. Right: add the jug-blender method (pour in batches, lid held down, vent the lid) or drop the normal-blender option from EQUIPMENT. EN step 5 has the same problem: \"put the blender fully into the soup\".",
+  "terbiyeli-kuzu-corbasi": "TR step 7: \"Çorbayı kepçeyle kâselere doldur; kâseleri önceden ısıtırsan çorba soğumaz.\": this line is about serving, but STEP 7 is the egg liaison. It sends the beginner to fill bowls before the egg mixture is added, and the liaison itself is never explained. Right: ladle a little hot soup into the egg mixture slowly while whisking, pour everything back into the pot, turn off the heat and stir without letting it boil. Serving belongs to STEP 8.",
+  "bulamac-corbasi": "TR step 6: \"Tuzu az at ve karıştır; yumurta girdiği için tatmak yerine az tuzla yetin.\": the STEP says \"Tuzunu ayarlayın\" (adjust the salt), which means tasting, but this line forbids tasting and gives no amount, so a beginner cannot judge the salt. Right: \"Tuzu azar azar ekle ve her seferinde tadına bak.\" (The EN line for the same step has the same mistake.) | TR step 7: \"kepçeyi her seferinde karıştırarak al ki kıvam eşit olsun\": unnatural Turkish. A native cook would say e.g. \"Kâselere dökmeden önce çorbayı karıştır ki her kâseye aynı kıvamda gelsin.\"",
+  "enginar-corbasi": "TR step 5: \"Blenderı tencereye daldır\": \"Blender\" is a foreign word, so the suffix needs an apostrophe: \"Blender'ı\".",
+  "kuskonmaz-corbasi": "TR step 6: \"Blenderı tencereye daldır\": missing apostrophe in a foreign word with a suffix; should be \"Blender'ı\".",
+  "rezene-corbasi": "TR step 2: \"Soğanı ince doğra, havucu 1 cm'lik küpler halinde kes ve yağa at.\": the onion is chopped but never put into the pan (only the carrot is said to go in), although the STEP says to fry onion and carrot. Right: \"Soğanı ince doğrayıp havucuyla birlikte yağa at.\" | TR step 5: \"Blenderı tencereye daldır\": missing apostrophe in a foreign word with a suffix; should be \"Blender'ı\".",
+  "tatli-patates-corbasi": "TR step 5: \"Blenderı çorbaya daldır\": missing apostrophe in a foreign word with a suffix; should be \"Blender'ı\".",
+  "bezelyeli-havuc-corbasi": "TR step 6: \"Ocağı kapat ve blenderi çorbaya tam daldırıp çalıştır\": EQUIPMENT allows a normal (jug) blender too, and that one cannot be dipped into the pot. Say to blend in batches in the jug (fill it half way, lid on, hold the lid down) or name the stick blender only.",
+  "kirmizi-biberli-bulgur-corbasi": "TR step 3: \"Salça tavaya yapışmaya başlarsa\": the paste is in the wide pot (tencere, as in the STEP and the EN line), but \"tava\" points to the Küçük tava in EQUIPMENT, which is for the chilli butter. Say \"tencereye yapışmaya başlarsa\" as the EN line does.",
+  "tavuklu-domates-corbasi": "TR step 2: \"tava kalabalıktır\": the vessel is the wide pot (tencere, as in the STEP, EQUIPMENT and the EN line). Say \"tencere çok doludur\" so a beginner does not look for a frying pan.",
+  "kuskuslu-tavuk-corbasi": "TR step 3: \"Suyu süzgeçten geçirip tencereye geri dök\": the stock is still in the same pot, so the beginner has no empty vessel to strain into. Say to pour the stock through the süzgeç into a kâse (or the second pot) and then return it to the pot.",
+  "sutlu-pirinc-corbasi": "TR step 5: \"Nanalı tereyağını her kâsenin üzerine eşit gezdir.\": wrong word form (vowel harmony). It should be \"naneli tereyağını\" (or \"nane yağını\").",
+  "patlicanli-yogurt-corbasi": "TR step 4: \"blenderi tencerenin dibine sokup yavaş yavaş çalıştır\": only works with a stick blender, but EQUIPMENT also allows a normal blender, which cannot go into the pot. A beginner with a jug blender would be stuck. Either drop the normal blender from EQUIPMENT or say to pour the soup into the jug in batches and blend, then return it to the pot.",
+  "ekmek-asi-corbasi": "TR step 6: \"Küçük tavada tereyağını kısık ateşte eritip\": step 2 (\"50 g tereyağını ... ekleyip\") already puts the whole 50 g of butter into the pot, so no butter is left for this drizzle and a beginner gets stuck. Right: step 2 should keep part of the butter aside and step 6 should say to melt that reserved butter, or the INGREDIENTS amount must cover both uses.",
+  "dil-corbasi": "TR step 7: \"Az tuz ve karabiber ekle; yumurta girdiği için tadına bakmadan az at.\": the STEP says \"tuz ve karabiberle tatlandır\" (season to taste), so telling the beginner not to taste contradicts it. The reason is also wrong: the egg is cooked in the hot soup and is safe to taste. Right: add salt and pepper a little at a time and taste after each addition.",
+  "yogurtlu-arpa-corbasi": "TR step 5: \"Tuz ve karabiberi az miktarda ekle; çorbada yumurta var, tadına bakma.\": the STEP says \"tuz ve karabiberle tatlandırın\" (season to taste), so \"tadına bakma\" contradicts it and leaves the beginner unable to season. The egg is cooked and safe to taste. Right: add salt and pepper a little at a time and taste between additions.",
+  "arpa-sehriyeli-tavuk-corbasi": "TR step 8: \"Az tuz ve karabiber ekle, karıştır; yumurta girdiği için tadına bakma.\": the STEP says \"tuz ve karabiberle tatlandırın\" (season to taste), so \"tadına bakma\" contradicts it. The egg is cooked and safe to taste. Right: add salt and pepper a little at a time and taste between additions.",
+  "kiymali-patates-corbasi": "TR step 1: \"Patatesleri de aynı boyda küp küp kesip\": guidance cuts the potatoes into 2 cm cubes while the onion and carrot get 1 cm, so the step's \"same size\" is contradicted. Right: cut the potatoes into 1 cm cubes too, like the onion and carrot. | EN step 1: \"cut the potatoes into cubes of about the same size\": guidance says 2 cm for potatoes and 1 cm for onion and carrot. Right: cut the potatoes to about 1 cm, the same size as the onion and carrot."
+ },
+ "repaired": {
+  "palamut-izgara": "en.prep.1: an amount written out (\"Squeeze one lemon and keep the juice; slice the other for se…\"); use {{n}}",
+  "perde-pilavi": "tr.prep.3: \"kavurmaya\" isn't an ingredient of this recipe",
+  "somon-teriyaki": "Step 4 says to lay the salmon skin side down, but the salmon is listed as skinless.",
+  "opor-ayam": "Eggs are listed as boiled, but no step boils them and no time is given, so a cooking step is missing.",
+  "soto-ayam": "The ingredient list says the eggs are already boiled (Haşlanmış / Boiled), but the egg step boils them for 9 minutes.",
+  "tavuk-cacciatore": "Step 7 asks for chopped parsley, which is not in the ingredient list.",
+  "fideua": "The last step calls for chopped parsley, which is not in the ingredient list.",
+  "huevos-rotos": "Smoked sweet paprika is in the ingredient list but no step uses it.",
+  "tulumba-tatlisi": "Step 3 pipes the dough into hot oil, but step 4 is where the oil is heated; the oil has to be hot before step 3.",
+  "firin-sutlac": "The dish is greased in step 5, but the ingredient list has no oil or fat besides the butter, and all of the butter goes into the pudding.",
+  "etli-bezelye": "Step 1 says to fry the meat in a little oil, but no oil is in the ingredient list.",
+  "yesil-mercimek-yemegi": "Step 5 says to serve with yoghurt, but yoghurt is not in the ingredient list.",
+  "kiymali-patates-yemegi": "Step 1 says to fry the onion in a little oil, but no oil is in the ingredient list.",
+  "kiymali-yumurta": "Step 1 says 'az yağda' (in a little oil), but no oil is in the ingredient list.",
+  "iskender-kebap": "The long green peppers are listed as fried, but no step fries them.",
+  "tavuklu-kabak": "Parsley is in the ingredient list but no step uses it.",
+  "dana-rosto": "The other half of the butter is never used: S2 puts only half on the vegetables and no step uses the rest.",
+  "tekirdag-koftesi": "Green peppers are listed as pan-roasted, but no step roasts them.",
+  "kisir": "Step 5 serves the kisir on lettuce leaves, but lettuce is not in the ingredient list.",
+  "pancar-salatasi": "The ingredient list says the beetroot is already boiled and peeled, but step 1 boils it for 40 minutes and step 2 peels it.",
+  "tarator": "Step 5 serves with fried aubergine or courgette, neither of which is in the ingredient list.",
+  "ahtapot-salatasi": "The parsley is finely chopped in the fourth step, but no later step adds it to the salad.",
+  "mevsim-yesillik-salatasi": "Purslane (semizotu) is in the ingredient list and washed in step 1, but no step adds it to the salad.",
+  "su-boregi": "The other half of the butter is never used: only half goes into the egg mixture in S1, and no step uses the rest.",
+  "patatesli-rulo-borek": "Step 0 mixes in fried onion, but no step says to fry the onion or which oil to use; the guidance fries it in a little of the recipe's oil.",
+  "ekmek-asi-corbasi": "Butter is used whole in step 1 and again for the chilli drizzle in the last step, but the recipe does not say how the 50 g of butter is split.",
+  "escalivada-ile-tavuk": "The onion is listed as peeled and quartered but step 1 roasts it whole, and step 3 uses the remaining oil although the ingredient note reserves 2 tablespoons for the chicken, so no oil is left for step 3.",
+  "sulu-kofte": "Step 2 fries the tomato paste in a little oil, but no oil is listed in the ingredients.",
+  "etli-biber-dolmasi": "The recipe lists two tomatoes, but only one is used (in the filling); the second tomato appears in no step."
+ }
+}

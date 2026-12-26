@@ -17,6 +17,7 @@ export const ana2En: Record<string, EnRecipe> = {
   "yesil-mercimek-yemegi": {
     name: "Yeşil mercimek yemeği (green lentil stew)",
     shortName: "Green lentil stew",
+    notes: { "Yoğurt": "to serve" },
     steps: [
       "Rinse the lentils and boil them for 15 minutes; don’t drain.",
       "In another pan, soften the onion and garlic in oil and add the pastes.",

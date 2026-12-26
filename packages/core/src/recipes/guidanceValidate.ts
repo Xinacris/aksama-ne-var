@@ -19,9 +19,34 @@ const LANGS = ["tr", "en"] as const;
 
 /** Kitchen jargon the glossary doesn't explain: to be said in plain words. */
 const JARGON: Record<Locale, RegExp> = {
-  tr: /(?<!\p{L})(?:nappe|şifonad|brunoise|brünuaz|mirepoix|mirpua|konfi|deglase|glase|flambe|emülsi|blanşe|konkase|bukle garni|bouquet garni|papiyot|temperle|sousvide|sous vide|roux|bloom)\p{L}*/iu,
+  tr: /(?<!\p{L})(?:nappe|şifonad|brunoise|brünuaz|mirepoix|mirpua|konfi|deglase|glase|flambe|emülsi|blanşe|konkase|bukle garni|bouquet garni|papiyot|temperle|sousvide|sous vide|roux|bloom|passata|ketıl|ketil)\p{L}*/iu,
   en: /(?<!\p{L})(?:nappe|chiffonade|brunoise|mirepoix|confit|flamb[eé]|emulsi|concass[eé]|bouquet garni|papillote|spatchcock|macerate|sous vide|bloom|lardons?|cartouche|bard|baste|truss|dredge)\p{L}*/iu,
 };
+
+/** "Sen" only: the polite plural of the verbs kitchens use. The last three are also other words, so only at the end of a clause. */
+const FORMAL = /(?<!\p{L})(?:(?!öğle|sabah|akşam|gece)\p{L}{2,}(?:leyin|layın|tırın|tirin|turun|türün|dırın|dirin|durun|dürün|natın)|(?:el|parmağ|tava|tencere|fırın|ocağ|tepsi|zevk|damak zevk|kendi)[ıiuü]n[ıiuü]z\p{L}*|ekleyin|pişirin|karıştırın|eritin|doğrayın|bekletin|bırakın|kapatın|açın|dökün|sürün|serpin|yoğurun|çırpın|süzün|yıkayın|soyun|haşlayın|kavurun|kızartın|çevirin|yerleştirin|dizin|ısıtın|çıkarın|servis edin|yapın|kullanın|ayarlayın|dilimleyin|rendeleyin|dinlendirin|(?:koyun|alın|kesin)(?=\s*(?:[.,;:]|$)))(?!\p{L})/iu;
+
+/** An onion that nobody peels: beginners do exactly what the text says. */
+const PEEL: [RegExp, RegExp][] = [
+  [/^(?:kuru |kırmızı |beyaz |arpacık )?soğan(?!\p{L})(?! tozu| halka)/iu, /soğan/iu],
+  [/^sarımsak(?!\p{L})(?! tozu| granül)/iu, /sarımsa/iu],
+];
+
+const PEELED = /(?<!\p{L})(?:soy|soyup|soyul\p{L}*|soyma\p{L}*|soyar\p{L}*|soyduğ\p{L}*|soyun|kabuğu\p{L}*|kabuklar\p{L}*|kabuklu)(?!\p{L})/iu;
+
+/** Endings a first draft gets wrong: "suda bekle" (the cook waits in the water) and "Roka yıka" (no object ending). */
+const ENDINGS: [RegExp, string][] = [
+  [/(?:suda|sütte|tezg[âa]hta|buzdolabında|sıcaklığında|kasede|tepside|hazır)\s+bekle(?!\p{L})/iu, 'food is left: "beklet"'],
+  [/(?:^|[.;:]\s+)(?!(?:İyice|Güzelce|Sonra|Önce|İnce|Elinle|Hemen|Tekrar|Hafifçe|Suda|Birlikte|Kabaca|Nazikçe)\s)\p{Lu}\p{L}*[^ıiuü\s]\s+(?:yıka|soy|rendele|kıy)(?!\p{L})/u, 'the object needs its ending ("Rokayı yıka")'],
+];
+
+const words = (s: string, l: Locale) => lower(s, l).match(/\p{L}{3,}/gu) ?? [];
+/** True when `how` says nothing the headline doesn't. Very short steps have nothing to add. */
+function onlyRepeats(step: string, how: string[], l: Locale): boolean {
+  const own = new Set(words(step, l).map((w) => w.slice(0, 5)));
+  const said = words(how.map(rest).join(" "), l);
+  return own.size > 5 && said.length > 0 && said.filter((w) => !own.has(w.slice(0, 5))).length < 3;
+}
 
 const lower = (s: string, l: Locale) => s.toLocaleLowerCase(l);
 const all = (g: GuidanceText) => [...g.equipment, ...g.prep, ...g.steps.flatMap((s) => [...s.how, ...(s.cue ? [s.cue] : []), ...(s.rescue ? [s.rescue] : [])])];
@@ -70,6 +95,7 @@ const FAMILIES: Record<Locale, string[]> = {
   tr: "tavuk hindi balık kıyma peynir krema ceviz fındık fıstık badem biber fasulye pirinç makarna salça sirke maydanoz".split(" "),
   en: "chicken turkey fish beef lamb mince cheese cream walnut hazelnut pistachio almond nut pepper bean rice pasta vinegar bacon ham pork wine".split(" "),
 };
+const PASTA = /penne|spag|lingui|fettu|taglia|rigat|farfal|fusil|orecch|bucat|trofie|lasag|gnocc|tortell|ravio|pappard|maca|eriste|erişte|noodle|orzo|şehriye/iu;
 const FAMILY: Record<Locale, RegExp[]> = { tr: FAMILIES.tr.map((n) => nameRe(n, "tr")), en: FAMILIES.en.map((n) => nameRe(n, "en")) };
 
 /** Everything the recipe itself says in this language: a word that stands there may stand in the guidance. */
@@ -97,7 +123,8 @@ export function foreignIngredients(text: string, c: CatalogRecipe, l: Locale): s
   }
   FAMILY[l].forEach((re, i) => {
     const m = re.exec(low);
-    if (m && !own.includes(FAMILIES[l][i]) && !out.some((x) => x.includes(FAMILIES[l][i]))) out.push(m[0]);
+    const known = own.includes(FAMILIES[l][i].replace(/k$/, "")) || (/^(?:makarna|pasta)$/.test(FAMILIES[l][i]) && PASTA.test(own));
+    if (m && !known && !out.some((x) => x.includes(FAMILIES[l][i]))) out.push(m[0]);
   });
   return [...new Set(out)];
 }
@@ -181,9 +208,25 @@ export function guidanceProblems(c: CatalogRecipe, raw: unknown, scaling: Recipe
         const labels = step === null ? Object.values(scaling?.steps ?? {}) : [scaling?.steps?.[String(step)] ?? {}];
         if (!labels.some((s) => s.text && placeholders(s.text[l]).some((q) => q.ingredient === p.ingredient && q.amount === p.amount && q.unit === p.unit && q.literal === p.literal))) out.push(`${at}: {{${p.ingredient}|…}} isn't one of the recipe's own placeholders`);
       }
+      if (/(?<!\p{L})(?:başlıkta|the heading|the headline)/iu.test(text)) out.push(`${at}: the reader doesn't know what "the headline" is; say it`);
+      for (const m of text.matchAll(WHOLE_AMOUNT)) {
+        // "{{2}} tereyağını" where I2 is the onion: the amount of one ingredient in front of another.
+        const next = words(text.slice(m.index + m[0].length).split("{{")[0], l).filter((w) => w !== "the").slice(0, 2);
+        const names = (n: number) => (lower(c.ingredients[n]?.name[l] ?? "", l).match(/\p{L}{2,}/gu) ?? []).map((w) => (w.length > 4 ? w.slice(0, Math.min(5, w.length - 1)) : w));
+        const hit = (n: number) => names(n).some((w) => next.some((x) => x.startsWith(w)));
+        const own = Number(m[1]);
+        const other = c.ingredients.findIndex((_, n) => n !== own && hit(n));
+        if (other >= 0 && !hit(own) && !names(own).some((w) => lower(text, l).includes(w))) out.push(`${at}: ${m[0]} is the amount of "${c.ingredients[own]?.name[l]}", but the text says "${next.join(" ")}" ({{${other}}}?)`);
+      }
       for (const m of text.matchAll(WHOLE_AMOUNT)) if ((c.ingredients[Number(m[1])]?.amount ?? null) === null) out.push(`${at}: ${m[0]}: no such ingredient, or it has no amount`);
       if (/\{\{|\}\}/.test(rest(text))) out.push(`${at}: broken placeholder`);
       out.push(...numberProblems(text, c, l, at, step, scaling));
+      const formal = l === "tr" ? FORMAL.exec(text) : null;
+      if (formal) out.push(`${at}: "${formal[0]}": say it to "sen"`);
+      if (l === "tr") for (const [re, why] of ENDINGS) {
+        const bad = re.exec(text);
+        if (bad) out.push(`${at}: "${bad[0].trim()}": ${why}`);
+      }
       const jargon = JARGON[l].exec(text);
       if (jargon) out.push(`${at}: "${jargon[0]}" isn't explained anywhere; say it in plain words`);
       for (const f of foreignIngredients(text, c, l)) out.push(`${at}: "${f}" isn't an ingredient of this recipe`);
@@ -195,7 +238,18 @@ export function guidanceProblems(c: CatalogRecipe, raw: unknown, scaling: Recipe
     size("prep", g[l].prep.length, LIMITS.prep);
     g[l].equipment.forEach((x, i) => check(`equipment.${i}`, x, LIMITS.equipment[2], null));
     g[l].prep.forEach((x, i) => check(`prep.${i}`, x, LIMITS.prep[2], null));
+    if (l === "tr") {
+      const said = [...g.tr.prep, ...g.tr.steps.flatMap((s) => s.how), ...c.steps.map((s) => s.text.tr)];
+      const peeled = (named: RegExp) => c.prepAhead?.some((p) => named.test(p.text.tr)) || said.some((t) => named.test(t) && PEELED.test(t));
+      for (const x of c.ingredients) {
+        const known = PEEL.find(([ing]) => ing.test(x.name.tr));
+        const last = x.name.tr.trim().split(/\s+/).at(-1)!.replace(/(?<=\p{L}{4})s[ıiuü]$/u, "");
+        const named = known?.[1] ?? (/soyul/iu.test(x.note?.tr ?? "") && !/konserve|soyulmuş badem/iu.test(x.name.tr) ? new RegExp(last.slice(0, Math.max(4, last.length - 1)).replace(/[^\p{L}]/gu, "."), "iu") : null);
+        if (named && !peeled(named)) out.push(`prep: nobody says to peel "${x.name.tr}" (TR and EN)`);
+      }
+    }
     g[l].steps.forEach((s, i) => {
+      if (onlyRepeats(c.steps[i].text[l], s.how, l)) out.push(`${l}.steps.${i}.how: only repeats the headline; add what it leaves out (pan, heat, how big, how to stir, lid)`);
       s.how.forEach((x, n) => check(`steps.${i}.how.${n}`, x, LIMITS.how[2], i));
       if (s.cue) check(`steps.${i}.cue`, s.cue, LIMITS.cue, i);
       if (s.rescue) check(`steps.${i}.rescue`, s.rescue, LIMITS.rescue, i);

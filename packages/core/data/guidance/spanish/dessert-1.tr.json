@@ -1,0 +1,299 @@
+{
+ "1dd67a05-b493-498c-8e74-ad9f07a51c99": {
+  "hash": "3539b7f880a5c73c",
+  "equipment": [
+   "Orta boy tencere",
+   "Derin bir tencere (kızartma için)",
+   "Tahta kaşık",
+   "Yıldız uçlu sıkma torbası",
+   "Kağıt havlu",
+   "Süzgeçli kepçe",
+   "Küçük tencere (sos için)",
+   "Küçük kase",
+   "Geniş tabak"
+  ],
+  "prep": [
+   "Unu bir elekten geçir.",
+   "Bitter çikolatayı bıçakla küçük parçalar halinde doğra.",
+   "Geniş bir tabakta {{5}} şekeri ve {{6}} tarçını karıştır.",
+   "{{4}} sıvı yağı derin tencereye dök; ocağı henüz açma.",
+   "Çikolata sosu için {{8}} sütü küçük tencereye koy, {{9}} nişastayı ayrı küçük bir kaseye al."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Orta boy tencereye {{0}} suyu koy, sonra {{1}} tereyağını küp küp doğrayıp bir tutam tuzla birlikte ekle.",
+     "Orta ateşte ara ara karıştırarak ısıt; kaynayıp tereyağı tamamen eriyince ocaktan al."
+    ],
+    "cue": "Su kaynıyor ve tereyağından parça kalmamış."
+   },
+   {
+    "how": [
+     "{{3}} unu bir seferde tencereye dök; hemen tahta kaşıkla topak kalmayana kadar karıştır.",
+     "Tencereyi orta ateşe geri koy, sayacı başlat ve 2 dakika karıştırarak pişir."
+    ],
+    "cue": "Hamur bir top gibi toplanıp tencerenin kenarından ayrılıyor.",
+    "rescue": "Topak oluşursa ocağı kapat, hamuru kaşıkla ezerek karıştır, sonra devam et."
+   },
+   {
+    "how": [
+     "Hamurun ılımasını bekle; avuçla tutabilecek kadar ılık olmalı.",
+     "Hamuru kaşıkla yıldız uçlu sıkma torbasına doldur."
+    ],
+    "cue": "Hamur parlak ve kıvamlı; kaşıktan yavaşça sarkıyor."
+   },
+   {
+    "how": [
+     "Derin tencereyi orta-yüksek ateşe koy ve yağı yaklaşık 180 dereceye kadar ısıt.",
+     "Bir parça hamuru yağa at; hemen köpürüp yüzeye çıkıyorsa yağ hazır."
+    ],
+    "rescue": "Hamur hemen kararıyorsa yağ fazla sıcaktır; ateşi biraz kıs."
+   },
+   {
+    "how": [
+     "Sıkma torbasını yağın üstünde, kendinden uzağa doğru tutarak hamuru 10 cm uzunluğunda yağa sık.",
+     "Bir seferde birkaç tane kızart; tavayı doldurma, yoksa yağ sıçrar."
+    ],
+    "rescue": "Churro yağın dibine batıyorsa yağ henüz ısınmamıştır; biraz bekle."
+   },
+   {
+    "how": [
+     "Kızaran churroları süzgeçli kepçeyle al ve kağıt havluya koy; yağın süzülmesi için bir süre bekle.",
+     "Hâlâ sıcakken şeker ve tarçın karışımında yuvarlayarak her tarafını kapla."
+    ],
+    "rescue": "Şeker tutmuyorsa churro soğumuştur; sıcakken tekrar bula."
+   },
+   {
+    "how": [
+     "Küçük tencerede sütü ısıt.",
+     "Nişastayı küçük kapta birkaç kaşık sütle iyice karıştır, sonra tencereye dök.",
+     "Sos kıvam almaya başlayınca çikolatayı at; sayacı başlat ve kısık ateşte 2 dakika karıştırarak pürüzsüz bir sos elde et."
+    ],
+    "cue": "Sos pürüzsüz ve koyu; kaşıktan yavaş akıyor.",
+    "rescue": "Topaklanırsa sosu ocaktan al ve çırpıcıyla çırp."
+   },
+   {
+    "how": [
+     "Churroları sıcak çikolata sosuyla birlikte tabağa al.",
+     "Sosu küçük bir kaseye koyup yanında servis et ya da churroların üstüne gezdir."
+    ]
+   }
+  ]
+ },
+ "7535e9a5-b366-4279-a0fe-3b1bb66bf693": {
+  "hash": "f6401c614801b0c5",
+  "equipment": [
+   "Orta boy tencere",
+   "Süzgeç",
+   "Çelik kase",
+   "Tel çırpıcı",
+   "4 küçük krem kabı (ramekin ya da küçük kase)",
+   "Rende",
+   "Mutfak meşalesi"
+  ],
+  "prep": [
+   "Limonu yıka ve kurula.",
+   "Yumurtaları kır, sadece sarıları temiz bir kaseye ayır.",
+   "Toz şekeri ikiye ayır: az olan kısmı krema için, kalan kısmı en sonda üstüne serpmek için.",
+   "Nişastayı, vanilya özütünü ve bir tutam tuzu yanına al."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Limonun sarı kabuğunu ince rendeyle rendele; beyaz kısma inme, acı olur.",
+     "{{0}} sütü, tarçın çubuğu ve rendelediğin kabukla birlikte tencereye koy.",
+     "Tencereyi kısık ateşe al ve sütü ısıt; kaynamasına izin verme."
+    ],
+    "cue": "Süt sıcak, yüzeyinde buhar var ama kabarcık yok."
+   },
+   {
+    "how": [
+     "Yumurta sarılarını şekerin az olan kısmı ve bir tutam tuzla birlikte açık renk alana kadar çırp.",
+     "{{3}} nişastayı ve {{6}} vanilya özütünü ekleyip karıştır."
+    ],
+    "cue": "Karışım açık sarı ve kremsi; şeker tanesi kalmamış."
+   },
+   {
+    "how": [
+     "Sütü süzgeçten geçirerek, yumurtalı karışımın üstüne tutup yavaş yavaş dök.",
+     "Dökerken durmadan çırp; sütü bir seferde boşaltma."
+    ],
+    "rescue": "Süt çok hızlı dökülürse yumurta pişip topaklanır; yavaşla ve çırpmayı bırakma."
+   },
+   {
+    "how": [
+     "Karışımı tencereye geri dök.",
+     "Sayacı başlat ve kısık ateşte sürekli karıştırarak 8 dakika pişir."
+    ],
+    "rescue": "Kaynayıp topaklanmaya başlarsa ocağı hemen kapat ve kuvvetlice çırp."
+   },
+   {
+    "how": [
+     "Kremayı 4 küçük kaba eşit paylaştır.",
+     "Oda sıcaklığına gelene kadar bekle; sonra buzdolabına koy, sayacı başlat ve en az 4 saat beklet."
+    ],
+    "cue": "Krema soğumuş ve tutmuş; kabı sallayınca titremiyor.",
+    "rescue": "Krema hâlâ çok akıcıysa buzdolabında biraz daha beklet."
+   },
+   {
+    "how": [
+     "Servisten hemen önce kalan şekeri her kremanın üstüne ince bir tabaka halinde serp.",
+     "Mutfak meşalesini yüzeyden birkaç santim uzakta tut; şekeri eritip kehribar renge getir."
+    ],
+    "cue": "Şeker erimiş, kehribar renkte ve sert, camsı bir tabaka oldu.",
+    "rescue": "Şeker yanmaya başlarsa meşaleyi biraz uzaklaştır ve sürekli hareket ettir."
+   }
+  ]
+ },
+ "763d1635-565e-4a5d-ad98-e4a885fcf04a": {
+  "hash": "7ad51115420dde89",
+  "equipment": [
+   "4 küçük fırın kalıbı (ramekin)",
+   "Derin fırın tepsisi",
+   "Küçük tencere (karamel için)",
+   "Orta boy tencere (süt için)",
+   "Çırpıcı",
+   "Süzgeç",
+   "Soyacak",
+   "İnce uçlu bıçak",
+   "Fırın eldiveni"
+  ],
+  "prep": [
+   "Limonu yıka, kurula ve soyacakla sarı kabuğunu ince soy.",
+   "Yumurtaları bir kaseye kır.",
+   "Şekeri ikiye ayır: az olan kısmı krema için, büyük kısmı karamel için.",
+   "Karamel için {{3}} suyu küçük tencereye koy.",
+   "{{0}} sütü orta boy tencereye koy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Fırını 160 dereceye ayarla ve şimdi aç; tepsi girene kadar ısınsın.",
+     "Kalıpları derin fırın tepsisinin içine diz; aralarında boşluk olsun."
+    ]
+   },
+   {
+    "how": [
+     "Küçük tencereye karamel için ayırdığın şekeri ekle ve orta ateşe koy.",
+     "Kaşıkla karıştırma; tencereyi döndürerek şekerin eşit erimesini sağla.",
+     "Koyu kehribar renk alınca hızla kalıplara eşit paylaştır."
+    ],
+    "cue": "Şeker koyu kehribar renkte, hafif tatlı ve kavrulmuş bir koku var.",
+    "rescue": "Şeker siyahlaşıp duman çıkarsa yanmıştır; yenisini yap."
+   },
+   {
+    "how": [
+     "Orta boy tencerede sütü, krema için ayırdığın şekeri ve limon kabuğunu ocakta ılıt.",
+     "Şeker eriyince ocaktan al, limon kabuğunu çıkarıp at."
+    ],
+    "rescue": "Süt kaynamaya başlarsa ocağı kıs; limon kabuğu uzun kalırsa acılaşır."
+   },
+   {
+    "how": [
+     "Yumurtaları {{4}} vanilya özütü ve bir tutam tuzla birlikte hafifçe çırp; köpürtme, sadece birleşsin.",
+     "Ilık sütü ince bir akış halinde ekleyip çırparak karıştır; sonra karışımı süzgeçten geçir."
+    ],
+    "rescue": "Süt çok sıcaksa yumurta pişip topaklanır; sütü biraz soğumaya bırakıp tekrar dene."
+   },
+   {
+    "how": [
+     "Krema karışımını yavaşça dök; kalıplar eşit dolsun, biri diğerinden çok dolu olmasın.",
+     "Tepsiye sıcak suyu kalıpların yarısına gelecek kadar yavaşça dök; kaynar değil, sıcak olsun."
+    ],
+    "rescue": "Su kalıpların kenarını aşarsa tepsiden biraz dök."
+   },
+   {
+    "how": [
+     "Tepsiyi ısınmış fırının orta rafına koy ve sayacı başlat.",
+     "40 dakika pişir; kenarları oturmuş, ortası hafifçe titreyene kadar bekle."
+    ],
+    "rescue": "Üstü çok çabuk kararıyorsa kalıpların üstünü folyoyla gevşekçe ört."
+   },
+   {
+    "how": [
+     "Fırın eldiveniyle tepsiyi çıkar; kalıpları sudan alıp oda sıcaklığına gelene kadar tezgâhta soğumaya bırak.",
+     "Kalıpları buzdolabına koy; sayacı başlat ve en az 4 saat beklet."
+    ],
+    "cue": "Kalıplar soğuk, ortası artık çok titremiyor ve dokununca tutmuş.",
+    "rescue": "Kalıplar sıcakken buzdolabına girerse üstünde su toplanıp flan sulanır."
+   },
+   {
+    "how": [
+     "Servisten önce ince bıçağı kalıbın kenarında bir tur gezdir.",
+     "Tabağı kalıbın üstüne kapat, birlikte ters çevir; karamel üstünden akarak tabağa yayılsın."
+    ],
+    "rescue": "Flan kalıbı bırakmazsa bıçağı bir kez daha gezdir ve tabağı hafifçe salla."
+   }
+  ]
+ },
+ "ec6c9759-11ea-47c7-a7aa-5dfe7d0d6cac": {
+  "hash": "390ff5c9691646bd",
+  "equipment": [
+   "Derin tencere (yaklaşık 3 litrelik)",
+   "Süzgeç",
+   "Tahta kaşık",
+   "Soyacak",
+   "Servis kaseleri (her kişi için bir tane)"
+  ],
+  "prep": [
+   "Limonu yıka, kurula ve soyacakla kabuğunu şerit şerit soy; beyaz kısmı mümkün olduğunca alma.",
+   "{{3}} şekeri küçük bir kaba al.",
+   "Tarçının küçük bir kısmını servis için ayır; kalanı sütle pişecek.",
+   "{{2}} sütü ölçüp tencerenin yanına koy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "{{0}} pirinci süzgece koy ve soğuk suyun altında iki kez yıka.",
+     "Süzgeci salla ve suyun iyice süzülmesini bekle."
+    ],
+    "cue": "Süzgecin altından akan su artık bulanık değil, berrak."
+   },
+   {
+    "how": [
+     "Pirinci ve {{1}} suyu tencereye koy, orta ateşe al.",
+     "Kaynamaya başlayınca sayacı başlat ve 5 dakika kaynat; sonra pirinci süzgeçten geçirip suyunu iyice dök."
+    ],
+    "cue": "Tanelerin kenarı yumuşamış ama ortası hâlâ sert.",
+    "rescue": "Su çabuk çekilip pirinç yapışırsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Pirinci süzgeçten tencereye geri al; {{2}} sütü, limon kabuğunu ve tarçının büyük kısmını ekle.",
+     "Ocağı kısık ateşe al, sayacı başlat ve 40 dakika ara ara karıştırarak pişir."
+    ],
+    "cue": "Pirinç taneleri yumuşamış, karışım kalınlaşmış; kaşığın arkasında kalıyor.",
+    "rescue": "Süt tencerenin dibine yapışmaya başlarsa ateşi biraz daha kıs ve sık sık karıştır."
+   },
+   {
+    "how": [
+     "{{3}} şekeri önce ekle; eriyince bir tutam tuzu ve {{5}} vanilya özütünü ekle, bu sırada karıştırmayı bırakma.",
+     "Sayacı başlat; kısık ateşte 10 dakika tencerenin dibini sıyırarak karıştır, yüzeyde hızlı kabarcık çıkarsa ateşi biraz daha kıs."
+    ],
+    "cue": "Puding koyu ve kremsi; karıştırırken tencerenin dibi kısa süre görünüyor.",
+    "rescue": "Dibi tutmaya başlarsa ateşi kıs ve sürekli karıştır; yanmış kısmı pudinge karıştırma."
+   },
+   {
+    "how": [
+     "Ocağı kapat; limon kabuklarını çatal ya da tahta kaşıkla çıkarıp at.",
+     "Kıvam fazla sıkıysa biraz sıcak süt ekleyip karıştırarak gevşet."
+    ],
+    "cue": "Puding kaşıktan yavaşça akıyor."
+   },
+   {
+    "how": [
+     "Pirinç muhallebisini servis kaselerine eşit paylaştır.",
+     "Oda sıcaklığında soğumaya bırak, sonra buzdolabına koy; sayacı başlat ve en az 2 saat beklet."
+    ],
+    "cue": "Puding soğumuş; yüzeyine kaşıkla çizgi çekince iz kalıyor.",
+    "rescue": "Sıcakken buzdolabına girerse üstünde su toplanır; önce oda sıcaklığına gelsin."
+   },
+   {
+    "how": [
+     "Kaselerin üstüne ayırdığın tarçını serp.",
+     "Buzdolabından çıkardığın kaseleri hemen servis et."
+    ]
+   }
+  ]
+ }
+}

@@ -28,10 +28,7 @@
     },
     "amount": 300,
     "unit": "g",
-    "note": {
-     "tr": "bir gece önceden pişirilip soğutulmuş",
-     "en": "cooked the day before and cooled"
-    },
+    "note": null,
     "pantryKey": "jasmine-rice",
     "substitute": null
    },
@@ -1945,10 +1942,6 @@
     },
     "amount": 2,
     "unit": "adet",
-    "note": {
-     "tr": "haşlanmış",
-     "en": "boiled"
-    },
     "pantryKey": "egg",
     "substitute": null
    },
@@ -2002,8 +1995,15 @@
    },
    {
     "text": {
-     "tr": "Haşlanmış yumurtaları ikiye bölüp sosun üzerine koyarak servis et.",
-     "en": "Halve the boiled eggs, arrange them on top of the chicken and serve."
+     "tr": "Yumurtaları 10 dakika haşla, soyup ikiye böl.",
+     "en": "Boil the eggs for 10 minutes, then peel and halve them."
+    },
+    "timerSeconds": 600
+   },
+   {
+    "text": {
+     "tr": "Yumurtaları sosun üzerine koyarak servis et.",
+     "en": "Arrange the eggs on top of the chicken and serve."
     },
     "timerSeconds": null
    }
@@ -4859,7 +4859,7 @@
   "steps": [
    {
     "text": {
-     "tr": "Patatesleri kabuklarıyla 25 dakika haşla, soyup ezgiyle ez.",
+     "tr": "Patatesleri kabuklarıyla 25 dakika haşla, soyup ez.",
      "en": "Boil the potatoes in their skins for 25 minutes, then peel and mash them."
     },
     "timerSeconds": 1500
