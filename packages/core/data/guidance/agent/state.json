@@ -32,7 +32,8 @@
   "B025",
   "B027",
   "B026",
-  "B028"
+  "B028",
+  "R004"
  ],
  "failed": {
   "dana-rosto": [
@@ -346,6 +347,7 @@
   "bacalao-a-la-vizca-na": "TR INGREDIENTS \"Yumurta 2 (haşlanmış, garnitür için)\" ile TR step 8 \"Yumurtaları 10 dakika haşla\" çelişiyor: malzeme listesi yumurtaların zaten haşlanmış olduğunu söylüyor, adım ise haşlamayı istiyor. Doğrusu malzeme satırı \"Yumurta 2 (garnitür için)\" olmalı (EN: \"Egg 2 (for garnish)\").",
   "flan": "TR PREP: \"Limonu yıka, kurula ve soyacakla sarı kabuğunu ince soy.\": INGREDIENTS says the lemon is \"Sadece kabuğu rendelenmiş\" (zest, grated), but PREP tells the cook to peel thin strips with a peeler, and EQUIPMENT has no grater. Right: PREP should grate the yellow zest with the rende, and Rende should be added to EQUIPMENT (EN PREP \"peel off the yellow skin in thin strips with a peeler\" has the same mismatch).",
   "escalivada-ile-tavuk": "TR step 3: \"Sarımsak, sirke, tuz ve kalan yağla\": \"kalan yağ\" ne kadar? Sebzelere 4 yemek kaşığı ayrıldıktan sonra kalan 2 yemek kaşığı, tavuk için ayrılmış yağla aynı. Step 4 (\"2 yemek kaşığı yağla\") ve READY/ısıtma satırı yağı yeniden kullanıyor, yani tavuk için yağ kalmıyor. Doğrusu: harca hangi yağ miktarının gittiğini açıkça yaz; tavuk için ayrılan 2 yemek kaşığı yağın harca gitmemesi gerekir.",
-  "ensalada-mixta": "TR step 6: \"ağzı açık kalmasın\": Türkçede kullanılmayan, anlamı belirsiz bir cümle. Doğrusu: \"Sosu kaşıkla yavaşça gezdir, bekletmeden hemen sofraya götür.\""
+  "ensalada-mixta": "TR step 6: \"ağzı açık kalmasın\": Türkçede kullanılmayan, anlamı belirsiz bir cümle. Doğrusu: \"Sosu kaşıkla yavaşça gezdir, bekletmeden hemen sofraya götür.\"",
+  "penne-alla-vodka": "TR step 7: \"Penneyi kaynayan tuzlu suya at\": makarna için büyük tencerede tuzlu suyu kaynatmak hiçbir adımda söylenmiyor, EQUIPMENT'ta sadece tencere var. Yeni başlayan kişi adım 7'ye geldiğinde su hazır olmuyor. Doğrusu: adım 6 civarında ya da adım 7'nin başında \"Büyük tencereye bol tuzlu su koy ve kaynat\" gibi bir satır eklemek. | EN step 7: \"Put the penne into the boiling salted water\": nobody says to fill the large pan with salted water and bring it to the boil before this step. Right: add a line such as \"Fill the large pan with plenty of salted water and bring it to the boil\" before step 7."
  }
 }

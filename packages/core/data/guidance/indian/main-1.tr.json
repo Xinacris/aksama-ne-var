@@ -644,6 +644,88 @@
    }
   ]
  },
+ "9cf69655-137f-42f1-8e9b-962fd8615885": {
+  "hash": "9fce01adff666d49",
+  "equipment": [
+   "Kapaklı geniş tencere",
+   "Süzgeç",
+   "Keskin bıçak ve kesme tahtası",
+   "Rende",
+   "Tahta kaşık",
+   "Kağıt havlu",
+   "Kase (pirinç için)"
+  ],
+  "prep": [
+   "Havucu soy, küçük küpler halinde doğra.",
+   "Soğanları soy; yarısını halka halka dilimle.",
+   "Zencefilin kabuğunu soy, rendele.",
+   "Sarımsakları soy, bıçağın yassı yüzüyle ez.",
+   "Suyu ocakta ısıt; kaynamasına gerek yok, sıcak olsun."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Pirinci süzgeçte musluk altında suyu berrak akana kadar yıka.",
+     "Kaseye al, ılık su ekle ve sayacı başlat. Süre dolunca pirinci süzgeçten süz."
+    ],
+    "cue": "Pirinç taneleri biraz dolgunlaşmış ve yumuşak."
+   },
+   {
+    "how": [
+     "Tencereye yağın bir kısmını koy, orta-yüksek ateşte ısıt.",
+     "Halka soğanları ekle; sık sık karıştırarak kızart, yanmasın diye gözünü ayırma.",
+     "Gevrekleşince kağıt havluya al; yağı tencerede bırak, sonra kullanacaksın."
+    ],
+    "cue": "Halkalar altın rengi ve dokununca gevrek.",
+    "rescue": "Kararmaya başlarsa hemen ateşten al; yanık soğan tadı verir."
+   },
+   {
+    "how": [
+     "Soğanın kalan yarısını ince doğra; minicik, yemeklik parçalar olsun.",
+     "Doğradığın soğanı aynı yağda orta ateşte kavur, sonra sarımsak ve zencefili ekle.",
+     "Sayacı başlat ve kokusu çıkana kadar karıştırarak pişir."
+    ],
+    "cue": "Soğan sarı renkte, mutfağa sarımsak ve zencefil kokusu yayılmış.",
+    "rescue": "Dibi tutmaya başlarsa bir kaşık su ekle ve tahta kaşıkla dibini sıyır."
+   },
+   {
+    "how": [
+     "Garam masala, zerdeçal, kimyon, defne yaprağı ve tuzu tencereye ekleyip birkaç saniye karıştır.",
+     "{{4}} yoğurdu azar azar ekle; her kaşıkta karıştır ki ayrışmasın."
+    ],
+    "cue": "Baharat kokusu yükseldi, yoğurt karışımla kremsi bir macun olmuş."
+   },
+   {
+    "how": [
+     "Havuç küplerini ve bezelyeyi tencereye ekle, karıştır.",
+     "Sayacı başlat ve ara ara karıştırarak kavur."
+    ],
+    "cue": "Havuç küpleri kenarlarından yumuşamış, bezelyeler yeşil."
+   },
+   {
+    "how": [
+     "Süzdüğün pirinci tencereye ekle, tahta kaşıkla nazikçe karıştır; taneleri kırma.",
+     "Üzerine {{12}} sıcak suyu yavaşça dök."
+    ],
+    "cue": "Su pirincin üstünü örtmüş, yüzeyi düz."
+   },
+   {
+    "how": [
+     "Kapağı kapat, ateşi en kısık seviyeye indir.",
+     "Sayacı başlat; kapağı açmadan pişir ve suyunun çekilmesini bekle."
+    ],
+    "cue": "Yüzeyde su kalmamış, pilavın üstünde küçük delikler oluşmuş.",
+    "rescue": "Su hâlâ duruyorsa kapağı kapalı tut ve biraz daha bekle."
+   },
+   {
+    "how": [
+     "Ocağı kapat, kapağı açmadan sayacı başlat; pilav dinlensin.",
+     "Süre dolunca kapağı aç, kızarmış soğanları üstüne serp ve servis et."
+    ],
+    "cue": "Pilavın üstü kızarmış soğanla kaplı, tane tane."
+   }
+  ]
+ },
  "b6b0719d-2b80-4caf-9c5e-d8c8b49a4874": {
   "hash": "6f8697898ed8ebed",
   "equipment": [
@@ -1161,6 +1243,77 @@
     "how": [
      "Ocağı kapat, kişnişi üstüne serp.",
      "Sıcak servis et; pilav ya da naanla."
+    ]
+   }
+  ]
+ },
+ "f697f5cc-a725-484e-8f1f-3e2eb26da1ce": {
+  "hash": "ae10ea23368ca19f",
+  "equipment": [
+   "Geniş, kalın tabanlı tava",
+   "Kâse (marine için)",
+   "Tabak (tavuk için)",
+   "Rende",
+   "Kesme tahtası ve keskin bıçak",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Zencefili rendele; sarımsağı soyup bıçağın düz yüzüyle ez.",
+   "Tavuk butlarını iri küpler halinde doğra; parçalar aynı büyüklükte olsun.",
+   "Tereyağını ikiye böl: yarısı tavuk, yarısı soğan için.",
+   "Kişnişi yıka ve ince doğra."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Yoğurt, zencefil, sarımsak, garam masala ve zerdeçalı kâsede pürüzsüz olana kadar karıştır, sonra tavuğu ekle.",
+     "Her tavuk parçasının yüzünü yoğurtla kaplamak için elinle ovala."
+    ],
+    "cue": "Her tavuk parçası sarımsı yoğurtla kaplanmış."
+   },
+   {
+    "how": [
+     "Kabı bir tabakla kapatıp buzdolabına koy ve sayacı başlat.",
+     "Kabı düz bir rafa koy ki yoğurt taşmasın."
+    ],
+    "cue": "Yoğurt tavuğa iyice yapışmış, kâsenin dibinde sıvı kalmamış."
+   },
+   {
+    "how": [
+     "Tavayı orta-yüksek ateşe koy, tereyağının yarısını erit.",
+     "Tavuk parçalarını tek kat yay; dokunmadan kenarları renk alsın, sonra çevir.",
+     "Tavuğu tabağa al; tavada biriken suyu da tabağa dök."
+    ],
+    "cue": "Tavuğun kenarları hafif kızarmış, iç kısmı henüz pişmemiş.",
+    "rescue": "Tavuk kendi suyunda haşlanıyorsa tava fazla kalabalıktır; iki partide kızart."
+   },
+   {
+    "how": [
+     "Soğanın kabuğunu soy, ikiye kes ve ince doğra.",
+     "Tereyağının kalan yarısını tavaya koy, orta ateşte eritip soğanı ekle; ara sıra karıştır ve sayacı başlat."
+    ],
+    "cue": "Soğan yumuşamış, parlak ve altın sarısına yakın.",
+    "rescue": "Soğan çabuk kararırsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Kimyonu ve toz kırmızı biberi soğanın üstüne serp, sürekli çevir; baharatlar yanmasın.",
+     "Kokusu çıkınca domates püresini ve tuzu ekle, karıştır; ateşi kıs ve sayacı başlat."
+    ],
+    "cue": "Sos koyulaşmış, parlak ve kaşıktan yavaş akıyor.",
+    "rescue": "Baharat yanmaya başlarsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Tavuk parçalarını sosun içine yay, tabaktaki suyuyla birlikte bir kez karıştır.",
+     "Kremayı gezdirip karıştır; sayacı başlat ve ara sıra karıştır."
+    ],
+    "rescue": "Sos ayrılıp yağı yüzeye çıkarsa ateşi kıs ve bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Sosu tadına bak; tuz azsa azar azar ekle.",
+     "Kişnişi üstüne serp ve pilav ya da naanla sıcak servis et."
     ]
    }
   ]

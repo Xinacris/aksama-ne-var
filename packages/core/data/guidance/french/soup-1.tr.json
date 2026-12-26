@@ -407,5 +407,67 @@
     ]
    }
   ]
+ },
+ "da632a42-0422-4726-88b4-79ddad2ef4e4": {
+  "hash": "aa26a5e74fde8d1b",
+  "equipment": [
+   "Büyük, kapaklı tencere",
+   "Blender (çubuk ya da normal)",
+   "Kesme tahtası ve keskin bıçak",
+   "Tahta kaşık",
+   "Kepçe"
+  ],
+  "prep": [
+   "Frenk soğanını yıka ve ince doğra.",
+   "Sebze suyunu ayrı bir tencerede ısıt."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Pırasaların sert yeşil uçlarını kes; geri kalanını kullan.",
+     "Pırasayı boyuna ikiye kes, katların arasına bakıp kum varsa su altında yıka.",
+     "Yıkadığın pırasaları ince halka halinde doğra.",
+     "Patatesleri soy; küpleri yaklaşık 2 cm yap ki aynı anda yumuşasın."
+    ],
+    "cue": "Pırasa halkaları ince, patates küpleri eşit boyda."
+   },
+   {
+    "how": [
+     "Tencereyi kısık ateşe koy, {{2}} tereyağını ekle ve tamamen erisin.",
+     "Pırasaları ekle, tuz serp ve tahta kaşıkla karıştır.",
+     "Kapağı kapat, sayacı başlat; ara sıra açıp dibine bak, pırasa renk almasın."
+    ],
+    "cue": "Pırasalar yumuşamış, soluk yeşil-sarı; kahverengi değil.",
+    "rescue": "Tencerenin dibi kurursa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Patates küplerini pırasanın üzerine koy, sıcak sebze suyunu döküp bir kez karıştır.",
+     "Kaynamaya başlayınca ateşi kıs, kapağı aralık bırak ve sayacı başlat.",
+     "Ara ara karıştır; patatesler dibe yapışmasın."
+    ],
+    "cue": "Bir çatal patates küpüne rahatça giriyor ve küpler kenarlarından dağılmaya başlamış.",
+    "rescue": "Köpürüp taşacak gibi olursa ateşi biraz daha kıs."
+   },
+   {
+    "how": [
+     "Ocağı kapat, blenderi tencerenin içine daldır ve yavaş başlayarak çalıştır.",
+     "Tamamen pürüzsüz olana kadar blenderi tencerede yavaşça dolaştır."
+    ],
+    "cue": "Kaşıkla alınca yapışmadan akıyor ve topak kalmamış."
+   },
+   {
+    "how": [
+     "Kremayı ekleyip karıştır; çorbayı kaynatmadan sıcak tut.",
+     "Karabiberi serp, tadına bak; tuz azsa azar azar ekle."
+    ]
+   },
+   {
+    "how": [
+     "Çorbayı kepçeyle kaselere doldur.",
+     "Frenk soğanını üstüne serp ve hemen sıcak servis et."
+    ]
+   }
+  ]
  }
 }

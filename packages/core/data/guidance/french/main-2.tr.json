@@ -195,6 +195,80 @@
    }
   ]
  },
+ "6c12ad69-d5bd-4f7d-b518-cc4758e87927": {
+  "hash": "6977417e4f829be2",
+  "equipment": [
+   "Büyük kase",
+   "Tahta kaşık",
+   "Streç film",
+   "Geniş tava",
+   "Kepçe",
+   "Spatula",
+   "Rende",
+   "Küçük kaseler (yumurta için)",
+   "Bıçak ve kesme tahtası (tereyağı için)"
+  ],
+  "prep": [
+   "Gravyer peynirini rendele.",
+   "Hindi füme dilimlerini ayır.",
+   "Tereyağını küçük parçalara böl: bir kısmı tavayı yağlamak, kalanı her galettenin üstüne koymak için.",
+   "Yumurtaları birer birer küçük kaselere kır."
+  ],
+  "steps": [
+   {
+    "how": [
+     "{{0}} karabuğday ununu büyük kasenin içine koy; ortasında çukur olacak şekilde aç.",
+     "Tuzu ekle, {{1}} soğuk suyu azar azar dökerek tahta kaşıkla karıştır."
+    ],
+    "cue": "Hamur pürüzsüz, kaşıktan ağır ağır akar."
+   },
+   {
+    "how": [
+     "Kaseyi streç filmle kapatıp buzdolabına koy.",
+     "Sayacı 1 saate kur; hamur dinlensin."
+    ],
+    "cue": "Hamur dinlenince biraz kalınlaşır, yüzeyi pürüzsüz kalır."
+   },
+   {
+    "how": [
+     "Tavayı orta ateşte ısıt; bir parça tereyağı eritip tavayı yağla.",
+     "Bir kepçe hamuru tavanın ortasına dök.",
+     "Tavayı çevirerek hamuru ince bir tabaka olacak şekilde yay."
+    ],
+    "cue": "Tabaka çok ince; kenarları kurumaya başlar.",
+    "rescue": "Hamur çok kalın kalırsa bir kaşık su ekleyip karıştır."
+   },
+   {
+    "how": [
+     "Yumurtayı küçük kasesinden çukura yavaşça kaydır; kaseyi çukura yakın tut.",
+     "Hamileysen ya da yemeği küçük çocuk, yaşlı ya da bağışıklığı zayıf biri için yapıyorsan sarısı da tamamen katılaşana kadar pişir; hafif titremesi yetmez."
+    ],
+    "cue": "Herkes için: beyaz bulutlanır, ortası hafifçe titrer. Yukarıdaki kişiler için sarı sert olmalı.",
+    "rescue": "Yumurta taşarsa ateşi biraz kıs."
+   },
+   {
+    "how": [
+     "{{4}} gravyer peynirini krepin üstüne serp.",
+     "{{5}} hindi füme dilimlerini peynirin üstüne yay.",
+     "Ocağı kısık yap ve sayacı başlat."
+    ]
+   },
+   {
+    "how": [
+     "Krepin dört kenarını içe doğru katla; ortası açık kalsın.",
+     "Spatulayla tabağa kaydır.",
+     "Üstüne küçük bir parça tereyağı koy."
+    ],
+    "cue": "Ortada yumurta görünür, tereyağı yavaşça erir."
+   },
+   {
+    "how": [
+     "Kalan hamur ve yumurtalarla aynı adımları tekrarla; her galette için tavayı yeniden yağla.",
+     "Hepsini sıcak sıcak servis et."
+    ]
+   }
+  ]
+ },
  "6dec50ae-55e5-480d-b53b-a3a1b863a9cc": {
   "hash": "f8bf0877ec126953",
   "equipment": [
