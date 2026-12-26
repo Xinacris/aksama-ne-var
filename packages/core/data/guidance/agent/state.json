@@ -31,7 +31,8 @@
   "B024",
   "B025",
   "B027",
-  "B026"
+  "B026",
+  "B028"
  ],
  "failed": {
   "dana-rosto": [
@@ -343,6 +344,8 @@
   "ribollita": "TR step 2: \"lahanayı çevirerek soteleyin\": plural \"siz\" form in a bullet. Right: \"lahanayı çevirerek sotele\".",
   "kuzu-caldereta": "TR step 1: \"Soğanı ve sarımsağı ince doğra, kırmızı biberleri şerit şerit kes\": PREP hiç biber hazırlamıyor; sapı ve çekirdekleri çıkarılmadan kesilebileceği için adım eksik kalıyor. Doğrusu PREP'e \"Biberleri yıka, sapını ve çekirdeklerini çıkar, şerit şerit kes.\" eklenmeli.",
   "bacalao-a-la-vizca-na": "TR INGREDIENTS \"Yumurta 2 (haşlanmış, garnitür için)\" ile TR step 8 \"Yumurtaları 10 dakika haşla\" çelişiyor: malzeme listesi yumurtaların zaten haşlanmış olduğunu söylüyor, adım ise haşlamayı istiyor. Doğrusu malzeme satırı \"Yumurta 2 (garnitür için)\" olmalı (EN: \"Egg 2 (for garnish)\").",
-  "flan": "TR PREP: \"Limonu yıka, kurula ve soyacakla sarı kabuğunu ince soy.\": INGREDIENTS says the lemon is \"Sadece kabuğu rendelenmiş\" (zest, grated), but PREP tells the cook to peel thin strips with a peeler, and EQUIPMENT has no grater. Right: PREP should grate the yellow zest with the rende, and Rende should be added to EQUIPMENT (EN PREP \"peel off the yellow skin in thin strips with a peeler\" has the same mismatch)."
+  "flan": "TR PREP: \"Limonu yıka, kurula ve soyacakla sarı kabuğunu ince soy.\": INGREDIENTS says the lemon is \"Sadece kabuğu rendelenmiş\" (zest, grated), but PREP tells the cook to peel thin strips with a peeler, and EQUIPMENT has no grater. Right: PREP should grate the yellow zest with the rende, and Rende should be added to EQUIPMENT (EN PREP \"peel off the yellow skin in thin strips with a peeler\" has the same mismatch).",
+  "escalivada-ile-tavuk": "TR step 3: \"Sarımsak, sirke, tuz ve kalan yağla\": \"kalan yağ\" ne kadar? Sebzelere 4 yemek kaşığı ayrıldıktan sonra kalan 2 yemek kaşığı, tavuk için ayrılmış yağla aynı. Step 4 (\"2 yemek kaşığı yağla\") ve READY/ısıtma satırı yağı yeniden kullanıyor, yani tavuk için yağ kalmıyor. Doğrusu: harca hangi yağ miktarının gittiğini açıkça yaz; tavuk için ayrılan 2 yemek kaşığı yağın harca gitmemesi gerekir.",
+  "ensalada-mixta": "TR step 6: \"ağzı açık kalmasın\": Türkçede kullanılmayan, anlamı belirsiz bir cümle. Doğrusu: \"Sosu kaşıkla yavaşça gezdir, bekletmeden hemen sofraya götür.\""
  }
 }

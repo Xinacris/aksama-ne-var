@@ -1,4 +1,63 @@
 {
+ "1583f2ee-2527-4f28-afa6-9bd98b8f355b": {
+  "hash": "14ac09536093c10f",
+  "equipment": [
+   "Kapaklı, geniş tencere",
+   "Bıçak ve kesme tahtası",
+   "Tahta kaşık",
+   "Tabak (tavuğu geçici koymak için)"
+  ],
+  "prep": [
+   "Tavuk butlarını ikiye böl.",
+   "Soğanı ve sarımsağı soy.",
+   "Biberleri ve domatesleri yıka; biberlerin sapını kes, çekirdeklerini çıkar."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tuzu ve karabiberi tavuk butlarının iki yüzüne eşit serpip elinle bastır.",
+     "Sebzeleri sırayla doğrayıp her birini ayrı bir tabakta tut; hepsi hazır olsun."
+    ]
+   },
+   {
+    "how": [
+     "Geniş tencerede {{1}} zeytinyağını orta-yüksek ateşte ısıt.",
+     "Tavuk butlarını derisi aşağı gelecek şekilde koy, sayacı başlat.",
+     "Sayaç bitince çevir ve tabağa al."
+    ],
+    "cue": "Deri altın rengine dönmüş; tavuk tencereye yapışmadan kendiliğinden ayrılıyor.",
+    "rescue": "Tavuk yapışıyorsa zorlama; deri tutunca kendiliğinden ayrılır."
+   },
+   {
+    "how": [
+     "Aynı tencerede ateşi orta yap; soğanı ve biberleri ekle, sayacı başlat.",
+     "Ara sıra karıştırarak soğan ve biberleri sotele; dibi tutmasın."
+    ],
+    "cue": "Soğan yumuşayıp parlamış, biberler hafif dirençli kalmış.",
+    "rescue": "Dibi kararmaya başlarsa bir kaşık su ekle ve tahta kaşıkla sıyır."
+   },
+   {
+    "how": [
+     "Sarımsağı, domatesleri ve {{7}} toz kırmızı biberi ekle, karıştır.",
+     "Sayacı başlat ve domatesler dağılıp sos olana kadar pişir."
+    ],
+    "cue": "Domatesler dağılmış, kırmızı ve koyu bir sos olmuş."
+   },
+   {
+    "how": [
+     "Tavuk butlarını sosun içine geri koy; {{8}} tavuk suyunu ve defne yaprağını ekle.",
+     "Kapağını kapat, kısık ateşte sayacı başlat."
+    ],
+    "rescue": "Sıvı çok azalırsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Ocağı kapat; sosu tadına bakarak tuz ve karabiberle tatlandır.",
+     "Sıcak servis et."
+    ]
+   }
+  ]
+ },
  "1ccb37f2-2d04-427f-ad1b-ec2b192f4896": {
   "hash": "eb6a196a4ecf06fe",
   "equipment": [
@@ -415,6 +474,68 @@
    }
   ]
  },
+ "5063d9de-8bde-4262-9930-09e31b778be5": {
+  "hash": "7e6b31f11628af95",
+  "equipment": [
+   "Geniş tencere, kapaklı",
+   "Süzgeç",
+   "Bıçak ve kesme tahtası",
+   "Tahta kaşık",
+   "Kaşık (köpüğü almak için)",
+   "Tabak (sucuğu geçici koymak için)"
+  ],
+  "prep": [
+   "Soğanı soy ve ince doğra.",
+   "Sarımsakları soy ve ez.",
+   "Sucuğu 1 cm kalınlığında dilimle."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Islattığın fasulyeleri süz.",
+     "Soğuk suyla iyice yıka, akan su berraklaşana kadar."
+    ]
+   },
+   {
+    "how": [
+     "Geniş tencerede {{4}} zeytinyağını orta ateşte ısıt.",
+     "Sucuk dilimlerini ekle, sayacı başlat.",
+     "Sayaç bitince sucuk dilimlerini tabağa al; yağ tencerede kalsın."
+    ],
+    "cue": "Dilimlerin kenarları kızarmış ve yağını salmış.",
+    "rescue": "Yağ çok sıçrıyorsa ateşi biraz kıs."
+   },
+   {
+    "how": [
+     "Aynı yağda soğanı ve sarımsağı ekle, sayacı başlat.",
+     "Ara sıra karıştırarak yumuşat; kahverengi olmasın."
+    ],
+    "cue": "Soğan yumuşayıp saydamlaşmış, mutfağa sarımsak kokusu yayılmış.",
+    "rescue": "Soğan kararmaya başlarsa ateşi kıs ve bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Ateşi kısık tut; {{6}} isli toz kırmızı biberi ve {{5}} safranı ekle, tahta kaşıkla rengini sosa verene kadar karıştır.",
+     "Sucuğu ve fasulyeleri parçalamadan tencereye geri al; {{8}} suyu da ekle, defne yaprağını en üste bırak."
+    ]
+   },
+   {
+    "how": [
+     "Kaynamaya bırak, köpüğünü kaşıkla al.",
+     "Ateşi kıs, kapağı yarı açık bırak ve sayacı başlat."
+    ],
+    "cue": "Fasulyeler yumuşak ama dağılmamış; kaşıkla bastırınca ezilir.",
+    "rescue": "Fasulyeler sudan çıkmaya başlarsa biraz sıcak su ekle."
+   },
+   {
+    "how": [
+     "Ateş kısık kalsın; tuz ve karabiberi ekle, tadına bak.",
+     "Sayacı başlat ve fasulyeler kremalaşıp sos koyulaşana kadar kısık ateşte beklet."
+    ],
+    "cue": "Fasulyeler kremalaşmış, sos koyulaşıp kaşığın arkasını ince bir tabaka ile kaplıyor."
+   }
+  ]
+ },
  "58dadcde-022f-410d-a9e3-98813d950a8e": {
   "hash": "4de1d649fb25a9b5",
   "equipment": [
@@ -485,6 +606,68 @@
     "how": [
      "Omleti tabağa al ve dilimlere ayır.",
      "Oda sıcaklığında ya da ılık olarak servis et."
+    ]
+   }
+  ]
+ },
+ "8f5184e1-4cb0-4314-9971-1e4aa51e09bb": {
+  "hash": "feb6d511cae251d5",
+  "equipment": [
+   "Geniş tava",
+   "Süzgeç",
+   "Bıçak ve kesme tahtası",
+   "Tahta kaşık",
+   "Kağıt havlu",
+   "Servis kasesi"
+  ],
+  "prep": [
+   "Konserve nohutları süzgece dök, bol suyla durulayıp yeniden süz.",
+   "Ispanağın iri saplarını ayıkla."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Bayat ekmek dilimlerini küçük küpler halinde doğra (yaklaşık 1 cm).",
+     "Sarımsakları soy ve ince dilimle.",
+     "Ispanakları iyice yıka, süzgece al ve akmasını bekle."
+    ]
+   },
+   {
+    "how": [
+     "Geniş tavada zeytinyağının büyük kısmını orta ateşte ısıt.",
+     "Ekmek küplerini ekle, sayacı başlat ve sık sık karıştır.",
+     "Sayaç bitince küpleri kağıt havluya al."
+    ],
+    "cue": "Küpler altın sarısı ve dışı çıtır.",
+    "rescue": "Ekmek hızla kararıyorsa ateşi kıs."
+   },
+   {
+    "how": [
+     "Aynı tavada kalan yağda sarımsakları kısık ateşte kavur, sayacı başlat.",
+     "{{5}} kimyonu ekle, hemen ardından {{6}} toz kırmızı biberi ekle, karıştır."
+    ],
+    "cue": "Sarımsak kokuyor, dilimleri sarıya dönmüş ama kararmamış.",
+    "rescue": "Sarımsak kararmaya başlarsa tavayı hemen ocaktan al."
+   },
+   {
+    "how": [
+     "Nohutları ve {{7}} sebze suyunu ekle, sayacı başlat.",
+     "Kısık ateşte, nohutlar yumuşayana kadar pişir."
+    ],
+    "cue": "Nohutlar içine kadar yumuşak; birini parmakla ezince dağılıyor.",
+    "rescue": "Sıvı çabuk azalırsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Ispanakları ekleyip solana kadar karıştır.",
+     "{{8}} sirkeyi ekle, tuzu azar azar at ve tadına bak."
+    ],
+    "cue": "Yapraklar koyu yeşil ve hacmi çok azalmış."
+   },
+   {
+    "how": [
+     "Kaşıkla nohutları kasenin ortasına yığ, ıspanağı yanlarına yerleştir.",
+     "Ekmek küplerini en son, sıcakken serp ki çıtır kalsın."
     ]
    }
   ]
