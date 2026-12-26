@@ -1,0 +1,45 @@
+{
+ "2644953c-3226-4e91-9ac1-dda94794a455": {
+  "hash": "0bdc1687a406660b",
+  "equipment": [
+   "Büyük kase",
+   "Çatal",
+   "Kesme tahtası ve keskin bıçak",
+   "Kaşık"
+  ],
+  "prep": [
+   "Sarımsağı soy, bıçağın yassı yüzüyle ez.",
+   "Dereotunu yıka, ince kıy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Beyaz peyniri çatalla ez.",
+     "{{0}} süzme yoğurdu ekleyip çatalla karıştır; küçük peynir parçaları kalabilir."
+    ],
+    "cue": "Peynir küçük parçalara ayrılmış, yoğurt karışmış."
+   },
+   {
+    "how": [
+     "Sarımsağı yoğurdun içine karıştır, kokusu yayılsın.",
+     "İnce kıyılmış dereotunu ekleyip tüm karışımı bir kez daha karıştır."
+    ],
+    "cue": "Yoğurt yeşil noktalı, dereotu her yere dağılmış."
+   },
+   {
+    "how": [
+     "Karışımı servis kasesine al ve üstünü kaşıkla düzelt.",
+     "Üstüne kuru naneyi serp, {{5}} zeytinyağını gezdir."
+    ]
+   },
+   {
+    "how": [
+     "Kaseyi buzdolabına koy ve sayacı 30 dakika için başlat.",
+     "Süre bitince çıkar ve soğuk servis et."
+    ],
+    "cue": "Yoğurt soğuk ve kıvamlı, tatlar birbirine karışmış.",
+    "rescue": "Yüzeyinde su toplanmışsa kaşıkla karıştır, sonra servis et."
+   }
+  ]
+ }
+}

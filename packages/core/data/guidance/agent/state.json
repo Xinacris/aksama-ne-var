@@ -69,7 +69,8 @@
   "B061",
   "B063",
   "B062",
-  "B064"
+  "B064",
+  "B067"
  ],
  "failed": {
   "dana-rosto": [
@@ -425,7 +426,8 @@
   "balik-pilaki": "EN step 2: \"Dice the tomatoes on the board so the juice stays on the board\": this reverses the Turkish line, which says the juice must NOT spill onto the board (\"suyu tahtaya dökülmesin diye\"). It should read \"so the juice doesn't spill onto the board\".",
   "ahtapot-izgara": "TR step 2: \"Kabarcıklar tam dolunca\": unnatural Turkish; no cook says bubbles \"fill up\". It should say \"Su iyice kaynayınca\" (when the water is boiling hard), as the EN line does.",
   "kabak-oturtma": "TR step 8: \"tutacaklı bir yere koy\": 'tutacaklı' means 'with a handle' and does not make sense as a place to set a hot tray; it should say the tray goes on a heat-proof surface, e.g. 'ısıya dayanıklı bir yüzeye koy'.",
-  "patates-yemegi": "TR step 2: \"Soğanı, sivri biberi ve domatesi ince doğra.\": the header tells the beginner to finely chop all three, but the lines under it say to slice the peppers into rings and dice the tomatoes into cubes (küp küp), and the EN line says 'slice the peppers and dice the tomatoes'. Right: \"Soğanı ince doğra, sivri biberi halka halka kes ve domatesi küp küp doğra.\""
+  "patates-yemegi": "TR step 2: \"Soğanı, sivri biberi ve domatesi ince doğra.\": the header tells the beginner to finely chop all three, but the lines under it say to slice the peppers into rings and dice the tomatoes into cubes (küp küp), and the EN line says 'slice the peppers and dice the tomatoes'. Right: \"Soğanı ince doğra, sivri biberi halka halka kes ve domatesi küp küp doğra.\"",
+  "piyaz": "TR step 2: \"Soğanı piyazlık doğra.\": \"piyazlık\" is a culinary term that nobody explains in the Turkish text (the EN gives \"half-moons\", the TR does not). Right: say how to cut it, e.g. \"Soğanı ince yarım ay şeklinde dilimle.\""
  },
  "repaired": {
   "palamut-izgara": "en.prep.1: an amount written out (\"Squeeze one lemon and keep the juice; slice the other for se…\"); use {{n}}",
