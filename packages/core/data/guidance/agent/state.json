@@ -93,7 +93,8 @@
   "B083",
   "B088",
   "B087",
-  "B089"
+  "B089",
+  "B086"
  ],
  "failed": {
   "dana-rosto": [
@@ -482,7 +483,8 @@
   "bakla-corbasi": "EN step 2: \"chop the onion finely on the board into it\": reads like a translation and says nothing clear; right: \"chop the onion finely on the board and add it to the pan\" (the TR line 'tahtada ince doğrayıp at' is correct).",
   "mas-fasulyesi-corbasi": "TR step 2: \"tereyağının yarısını erit\" leaves the other half of the butter with no instruction, yet step 6 says \"Küçük tavada kalan tereyağına\" as if it were already in the small pan: the beginner never moves it there; right: say at step 2 or step 6 to put the remaining butter in the small pan and melt it.",
   "siyez-bulguru-corbasi": "TR step 2: \"Tencerede tereyağını orta ateşte eritip soğanı ince doğra\" and EN step 2: \"finely chop the onion into it\": tells the cook to chop the onion inside the pot; right: chop the onion on the board, then add it to the melted butter.",
-  "semizotu-corbasi": "TR step 7: \"tuzunu ayarla\" (step) vs \"burada yeniden tuz ekleme\" (detail): the lines contradict each other; right: taste and add salt only if it needs it, and say so in one line. | EN step 7: \"season with salt\" (step) vs \"don't add more\" (detail): same contradiction; right: taste, then add salt only if needed."
+  "semizotu-corbasi": "TR step 7: \"tuzunu ayarla\" (step) vs \"burada yeniden tuz ekleme\" (detail): the lines contradict each other; right: taste and add salt only if it needs it, and say so in one line. | EN step 7: \"season with salt\" (step) vs \"don't add more\" (detail): same contradiction; right: taste, then add salt only if needed.",
+  "kemik-suyu-corbasi": "TR step 2: \"Ocağı yüksek ateşe koy\": the only line that turns the stove on sits under step 2, after \"Kaynayınca ilk köpüğü al\", and step 1 never heats the pot. A beginner is left waiting for a boil that nothing started. Right: say in step 1 (or first in step 2) to put the pot on high heat so the water comes to the boil. EN step 2 \"Turn the heat up\" has the same order problem. | TR step 3: \"Kaynama sertleşirse ateşi kıs\": unnatural Turkish, a boil does not \"harden\". Right: \"Kaynama çok sertleşirse ateşi kıs\" or \"Çok sert kaynarsa ateşi kıs\"."
  },
  "repaired": {
   "palamut-izgara": "en.prep.1: an amount written out (\"Squeeze one lemon and keep the juice; slice the other for se…\"); use {{n}}",

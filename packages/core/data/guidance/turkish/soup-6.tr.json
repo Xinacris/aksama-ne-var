@@ -1,4 +1,74 @@
 {
+ "21702c11-83b7-44bf-a330-a7202af301d9": {
+  "hash": "cd978485dc45bc39",
+  "equipment": [
+   "Büyük tencere (yaklaşık 3 litrelik)",
+   "Tahta kaşık",
+   "Kepçe",
+   "Küçük kase ve çırpıcı (yumurta için)",
+   "Kesme tahtası ve bıçak",
+   "Servis kaseleri ve küçük tabak (limon dilimi için)"
+  ],
+  "prep": [
+   "Balığın derisini varsa çıkar, parçalara ayır; elinle yokla, kılçık kalmasın.",
+   "Soğanı, havucu ve patatesi soy.",
+   "Dereotunu yıka ve ince kıy.",
+   "Çorbaya gidecek limonun suyunu sık, kenara al; servis için limonun geri kalanını ince dilimlere ayır.",
+   "Yumurtaları ayrı bir kaseye kır."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Balık parçalarını kaseye al, tuzu her yüzüne elinle sür.",
+     "Kaseyi bir kenara koy ve sayacı başlat; tuz balığın içine yavaşça işlesin."
+    ],
+    "cue": "Balık parçaları biraz nemlenmiş, yüzeyinde tuz tanesi kalmamış.",
+    "rescue": "Tuz fazla gelirse parçaları kısa süre soğuk suyla çalkala ve kurula."
+   },
+   {
+    "how": [
+     "Küpler yaklaşık fındık büyüklüğünde olsun.",
+     "Havuç halkaları ince olsun; kalın kalırsa geç yumuşar."
+    ]
+   },
+   {
+    "how": [
+     "Tencereyi orta ateşe koy, zeytinyağını ısıt ve soğanı ekle.",
+     "Havucu da ekle, tahta kaşıkla ara sıra karıştırarak yumuşatmaya devam et."
+    ],
+    "cue": "Soğan şeffaf ve yumuşak, havuç parlak."
+   },
+   {
+    "how": [
+     "Suyu dökerken tencerenin dibini kaşıkla sıyır; defne yaprağını ve patatesi ekle.",
+     "Kaynamaya başlayınca ateşi orta-kısık tut, kaynama sert olmasın.",
+     "Sayacı başlat ve pişirmeye devam et."
+    ],
+    "cue": "Patates küpleri çatalla kolayca batıyor, çorba sararmış."
+   },
+   {
+    "how": [
+     "Balık parçalarını suyuyla birlikte çorbaya kaydır; kaşıkla bozmadan yavaşça bırak.",
+     "Ateşi kısık tut, kapağı kapat ve sayacı başlat.",
+     "Balık dağılmasın diye çok karıştırma; tencereyi arada bir hafifçe salla."
+    ],
+    "rescue": "Balık dağılırsa çorba biraz bulanır, sorun değil; ateşi yükseltme."
+   },
+   {
+    "how": [
+     "Yumurtaları küçük kasede pürüzsüz çırp.",
+     "Ocağı kıs; çorbadan bir kepçe alıp yumurtaya yavaşça ekle, sürekli çırp.",
+     "Karışımı tencereye geri dök ve kısık ateşte karıştırarak kıvam alsın."
+    ]
+   },
+   {
+    "how": [
+     "Karabiberi serp; tuzu çok az ekle, balık zaten tuzlu.",
+     "Dereotunu yayıp bir kez karıştır; hemen kaselere al."
+    ]
+   }
+  ]
+ },
  "2d6de24e-cc41-42bb-9ce1-5232183d4deb": {
   "hash": "b06ba2af7e189923",
   "equipment": [
@@ -64,6 +134,135 @@
      "Bir kez nazikçe karıştır.",
      "Çorbayı kepçeyle kaselere al; limon dilimlerini kenara koy."
     ]
+   }
+  ]
+ },
+ "42a32bcf-73be-4acb-ad26-0eb5fa9c9a97": {
+  "hash": "0b169ad0b2d37924",
+  "equipment": [
+   "Büyük tencere (yaklaşık 3 litrelik)",
+   "Küçük tava",
+   "Tahta kaşık",
+   "Tel çırpıcı (mısır unu için)",
+   "Kesme tahtası ve bıçak",
+   "Eldiven (ısırgan otu için)"
+  ],
+  "prep": [
+   "Soğanı soy, çok küçük küpler halinde doğra.",
+   "Sarımsakları soy, bıçağın yassı yüzüyle ez. Yağa gidecek küçük bir parçayı ayır, kalanı çorbaya gider.",
+   "Mısır ununu bir kasede biraz soğuk suyla açıp pürüzsüz bir karışım yap, topak kalmasın."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Yaprakları bolca suda çalkala; suyu iki üç kez değiştirerek kumunu tamamen çıkar.",
+     "Kıyarken yaprakları üst üste koy, az az kes; parçalar eşit olsun."
+    ],
+    "cue": "Yıkama suyu berrak akıyor, yapraklarda toprak kalmamış."
+   },
+   {
+    "how": [
+     "Tencereyi orta ateşe koy, tereyağını ekle ve erimesini bekle.",
+     "Soğanı ekle; kenarları renk almadan tahta kaşıkla arada karıştır."
+    ],
+    "cue": "Soğan şeffaf ve yumuşak, kenarları camsı."
+   },
+   {
+    "how": [
+     "Ebegümeci ve ısırgan otunu tencereye boşalt; yapraklar solup küçülecek, karıştırmayı sürdür.",
+     "Sayacı başlat ve yaprakları tahta kaşıkla sürekli karıştır.",
+     "Süre dolunca sarımsağı ekle, bir kez karıştır."
+    ],
+    "cue": "Yapraklar solmuş ve çökmüş, tencerede su toplanmıyor.",
+    "rescue": "Yapraklar tencerenin dibine yapışıp yanmaya başlarsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Suyu yavaşça dök, dibini kaşıkla kazıyarak karıştır.",
+     "Kaynamaya başlayınca ateşi kıs; hiç taşmasın, yavaşça kabarsın.",
+     "Kapağı yarım aç ve sayacı başlat."
+    ],
+    "cue": "Yapraklar tamamen yumuşamış; çorba yeşil ve sulu, kepçeden kolayca akıyor.",
+    "rescue": "Köpük çok çıkarsa kaşıkla al; taşmasın."
+   },
+   {
+    "how": [
+     "Ateşi orta-kısık yap; çorba kaynamaya devam etsin ama taşmasın.",
+     "Mısır unu karışımını tel çırpıcıyla karıştırarak az az çorbaya dök.",
+     "Tuzu ve karabiberi ekle, sayacı başlat ve sürekli karıştır."
+    ],
+    "cue": "Çorba hafif koyulaşmış, kaşıktan yavaş yavaş akıyor, topak yok.",
+    "rescue": "Topak oluşursa çırpıcıyla hızlıca çırp; topaklar kaybolur."
+   },
+   {
+    "how": [
+     "Tavayı kısık ateşe koy, kalan tereyağını erit.",
+     "Ezilmiş sarımsağı ve pul biberi ekleyip bir an karıştır; sarımsak rengini değiştirmeden hemen ocaktan al."
+    ],
+    "cue": "Yağ kırmızımsı ve sarımsak kokusu çıkmış.",
+    "rescue": "Sarımsak kararırsa acılaşır; tavayı silip yağı yeniden erit, sarımsağı tekrar ekle."
+   }
+  ]
+ },
+ "48e3f602-760b-4dfd-b035-7410978a8eb0": {
+  "hash": "54af254255b0efce",
+  "equipment": [
+   "Kapaklı büyük tencere (yaklaşık 3 litrelik)",
+   "Süzgeç",
+   "Kepçe (köpük için)",
+   "Küçük tava",
+   "Tahta kaşık",
+   "Kesme tahtası ve bıçak"
+  ],
+  "prep": [
+   "Akşamdan ıslattığın nohudu ve buğdayı ayrı ayrı süz.",
+   "Soğanı soy ve ince doğra."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tereyağının bir kısmını tencerede ısıt, kuzu etlerini tek kat yay.",
+     "Et önce suyunu salar; su kuruyunca renk almaya başlar, o zaman çevir."
+    ]
+   },
+   {
+    "how": [
+     "Soğanı ekleyip kaşıkla kazıyarak kavur; etin dibine yapışmasın.",
+     "Salçaları ekle ve yağla iyice karıştır.",
+     "Sayacı başlat ve karıştırmaya devam et."
+    ],
+    "cue": "Salçalar yağda koyu kırmızı bir karışıma dönüştü, kokusu tatlı.",
+    "rescue": "Dibi tutmaya başlarsa bir kaşık su ekle ve dibini kazı."
+   },
+   {
+    "how": [
+     "Nohudu tencereye boşalt ve et ile soğanın üzerine dağıt.",
+     "Kaynayınca oluşan köpüğü kepçeyle üstten sıyır, köpüğü kenara at."
+    ]
+   },
+   {
+    "how": [
+     "Ateşi kıs; çorba sadece ara ara kabarcık versin.",
+     "Kapağı tencerenin üstüne yarım kapat, buharın bir kısmı çıksın.",
+     "Sayacı başlat ve arada bir dibini karıştır."
+    ],
+    "rescue": "Su azalıp dibi tutmaya başlarsa sıcak su ekle."
+   },
+   {
+    "how": [
+     "Buğdayı tencereye boşalt ve karıştır.",
+     "Tuzu ve karabiberi ekle, bir kez karıştır; sayacı başlat.",
+     "Aralarda dibini karıştırmaya devam et; buğday yapışmasın."
+    ],
+    "cue": "Buğday tanesi ağızda ezilince yumuşak; çorba koyu, kaşıktan yavaş akıyor.",
+    "rescue": "Buğday tanelerinin ortası hâlâ sertse ateşi kıs ve biraz daha bekle."
+   },
+   {
+    "how": [
+     "Küçük tavada kısık ateşte tereyağını erit.",
+     "Naneyi ve pul biberi yağa ekle, bir kez karıştırıp hemen ocaktan al."
+    ],
+    "cue": "Yağ kırmızımsı, nane kokusu çıkmış."
    }
   ]
  },
@@ -190,6 +389,77 @@
      "Üstüne pul biber serp; limon dilimlerini yanına koy, isteyen sıksın."
     ],
     "cue": "Sıcak çorba, üstünde kırmızı pul biber, yanında limon dilimleri."
+   }
+  ]
+ },
+ "84267274-534f-4294-b6fb-00482d92e7d4": {
+  "hash": "9763555f256545c3",
+  "equipment": [
+   "Büyük tencere (yaklaşık 4 litrelik)",
+   "İnce gözlü süzgeç",
+   "Büyük kase (suyu süzmek için)",
+   "Kepçe",
+   "Tahta kaşık",
+   "Küçük kase ve çırpıcı (yumurta için)",
+   "Kesme tahtası ve bıçak"
+  ],
+  "prep": [
+   "Soğanı soy ve ikiye kes.",
+   "Havucu soy, sap kerevizi yıka; ikisini de büyük parçalar halinde kes.",
+   "Sarımsağı soyma; kabuğuyla bütün bırak.",
+   "Dereotunu yıka ve ince kıy.",
+   "Limonun suyunu sık, kenara ayır; yumurtayı ayrı küçük bir kaseye kır."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Kemikleri tencereye yan yana yerleştir; üst üste yığma.",
+     "Su kemiklerin üstünü tamamen kaplasın; kemikler yüzeye çıkmasın.",
+     "Ocağı yüksek ateşe al ve suyun kaynamasını bekle."
+    ]
+   },
+   {
+    "how": [
+     "Yüzeyde kahverengimsi köpük çıkınca kepçeyle hepsini al.",
+     "Sebzeleri, baharatları ve kabuklu sarımsakları sırayla tencereye at."
+    ]
+   },
+   {
+    "how": [
+     "Ocağı en kısık ayara al; sadece ara ara kabarcık çıksın.",
+     "Kapağı yarım aç ve sayacı başlat.",
+     "Arada bir köpük çıkarsa kepçeyle al."
+    ],
+    "rescue": "Çok sert kaynarsa ateşi kıs; sert kaynama et suyunu bulandırır."
+   },
+   {
+    "how": [
+     "Suyu süzgecten büyük kaseye geçir; kemik ve sebzeler süzgecin üstünde kalsın.",
+     "Suyun üstünde toplanan yağı kaşıkla al."
+    ]
+   },
+   {
+    "how": [
+     "Süzdüğün suyu tencereye geri dök ve ocağı orta ateşe al.",
+     "Tuzu ekle; kaynayınca arpa şehriyeyi yavaşça serp.",
+     "Sayacı başlat ve ara ara karıştır; şehriye yapışmasın."
+    ],
+    "cue": "Şehriyeler şişip yumuşamış, tane tane yüzüyor.",
+    "rescue": "Şehriye tencerenin dibine yapışırsa kaşıkla karıştır ve ateşi biraz kıs."
+   },
+   {
+    "how": [
+     "Yumurtayı limon suyuyla küçük kasede çırp.",
+     "Ocağı kıs; çorbadan bir kepçe alıp yumurtaya ince bir akışla ekle, sürekli çırp.",
+     "Karışımı tencereye geri dök ve ocak kısıkken karıştır; kaynamasın."
+    ],
+    "cue": "Çorba hafif koyulaşmış, yüzeyinde kabarcık yok."
+   },
+   {
+    "how": [
+     "Çorbayı kepçeyle kaselere al.",
+     "Dereotunu en son kaselere ekle; uzun süre bekleyince rengi solar."
+    ]
    }
   ]
  },

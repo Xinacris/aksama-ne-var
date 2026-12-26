@@ -271,6 +271,68 @@
    }
   ]
  },
+ "46a2ff7f-79e1-4a7e-b9de-01db1a9b7e4d": {
+  "hash": "3991c1bf62c6bca3",
+  "equipment": [
+   "Havan ve tokmak",
+   "Tencere (yaklaşık 3 litrelik)",
+   "Süzgeç",
+   "Tahta kaşık",
+   "Küçük tava",
+   "Kepçe ve servis kaseleri"
+  ],
+  "prep": [
+   "Soğanı soy ve ince doğra.",
+   "Son servis için ayrılacak tereyağını kenara al."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Buğdayı havana az az koy ve tokmakla kabaca döv; toz olmasın.",
+     "Dövdükten sonra avuçlarında ovala, üstünden hafifçe üfle; hafif kabuklar uçar, taneler kalır."
+    ],
+    "cue": "Taneler ikiye bölünmüş, kabuklar hafif ve tozlu."
+   },
+   {
+    "how": [
+     "Tencereyi yüksek ateşe koy, tereyağını erit ve kuzu etlerini tek kat yay.",
+     "Bir yüzü renk alınca çevir; soğanı ekleyip tahta kaşıkla karıştır, yapışmasın."
+    ],
+    "cue": "Et kahverengi, soğan şeffaf ve yumuşak."
+   },
+   {
+    "how": [
+     "Biber salçasını ekle ve etin üzerine tahta kaşıkla yay.",
+     "Sayacı başlat; salça koyu kırmızı olana kadar karıştır.",
+     "Süre dolunca suyu dök ve kaynayana kadar karıştır."
+    ],
+    "cue": "Salça yağda koyu kırmızı, su eklendikten sonra kaynamaya başlamış.",
+    "rescue": "Salça tencerenin dibine yapışırsa biraz su ekleyip kazı."
+   },
+   {
+    "how": [
+     "Dövülmüş buğdayı tencereye boşalt, tahta kaşıkla karıştır.",
+     "Ateşi kıs; yüzeyde sadece ara ara kabarcık görünsün.",
+     "Sayacı başlat ve arada bir dibini karıştır."
+    ],
+    "rescue": "Su azalıp buğday koyulaşırsa sıcak su ekle."
+   },
+   {
+    "how": [
+     "Tuzu ve karabiberi azar azar ekle, her seferinde karıştır.",
+     "Tadına bak ve tuz yeterliyse eklemeyi bırak."
+    ]
+   },
+   {
+    "how": [
+     "Yoğurdu servis kaselerinin dibine koyup kaşıkla yay.",
+     "Çorbayı kepçeyle yoğurdun üstüne yavaşça al.",
+     "Son tereyağını küçük tavada erit, naneyi ve pul biberi ekle; yanmadan hemen ocaktan al."
+    ],
+    "cue": "Yoğurt beyaz bir tabaka, üzerinde sıcak çorba ve kırmızımsı yağ."
+   }
+  ]
+ },
  "8b6d561f-d3e2-4b7b-877f-8f914fc6f8cb": {
   "hash": "8340c7051bd3d271",
   "equipment": [
@@ -623,6 +685,78 @@
     "how": [
      "Şekeri ve bir tutam tuzu ekle, tahta kaşıkla çözülene kadar karıştır.",
      "Tarçını üstüne ince bir tabaka halinde serp ve sıcak servis yap."
+    ]
+   }
+  ]
+ },
+ "ff79e77c-650b-4257-99a3-eeb4c737a291": {
+  "hash": "4545aa6d7760f199",
+  "equipment": [
+   "Kalın tabanlı tencere (yaklaşık 3 litrelik)",
+   "Tahta kaşık",
+   "Kepçe (köpük için)",
+   "Kesme tahtası ve bıçak",
+   "Rende (domates için)",
+   "Kase (servis için)"
+  ],
+  "prep": [
+   "Dana etini küçük küpler halinde doğra; hepsi lokma boyunda olsun.",
+   "Soğanı soy ve ince doğra.",
+   "Havucu ve patatesleri soy, 2 cm'lik küpler halinde doğra.",
+   "Taze fasulyenin uçlarını kopar, 3 cm'lik parçalar halinde kes.",
+   "Domatesleri yıka, rendenin iri tarafında rendele; kabuğunu at.",
+   "Maydanozu yıka ve ince kıy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tencereyi yüksek ateşe koy, zeytinyağını ısıt ve etleri tek kat yay.",
+     "Et önce su salar; su buharlaşınca renk almaya başlar, o zaman karıştır."
+    ],
+    "cue": "Etten su kalmadı; etler sararmış, tencerenin dibinde cızırdıyor.",
+    "rescue": "Et çok kalabalıksa suyunu salar ve kavrulmaz; partiler halinde kavur."
+   },
+   {
+    "how": [
+     "Soğan ve havucu ekle, tahta kaşıkla sık sık karıştır.",
+     "Salçayı ekleyip bir kez çevir, sonra rendelediğin domatesi dök.",
+     "Domatesin suyu çekilene kadar karıştır."
+    ],
+    "cue": "Sebzeler yumuşamış, sos koyu kırmızı ve kenarında yağ var."
+   },
+   {
+    "how": [
+     "Suyu dökerken tencerenin dibini kaşıkla sıyır.",
+     "Kaynayınca üstteki köpüğü kepçeyle al; tekrar çıkarsa bir kez daha al."
+    ]
+   },
+   {
+    "how": [
+     "Ateşi kıs; çorba sadece ara ara kabarcık versin.",
+     "Kapağı yarım açık bırak ve sayacı başlat.",
+     "Arada bir dibini karıştır, et yapışmasın."
+    ],
+    "rescue": "Su çok azalırsa sıcak su ekle; et iyice yumuşamadan sebzeleri koyma."
+   },
+   {
+    "how": [
+     "Sebzeleri eklerken kepçeyle nazikçe karıştır.",
+     "Sayacı başlat; çorba hafifçe kaynasın ama taşmasın.",
+     "Patates küpleri dağılmasın diye karıştırmayı az tut."
+    ],
+    "cue": "Patates çatalla kolayca batıyor, fasulyeler yeşil ve yumuşak.",
+    "rescue": "Patates küpleri dağılıyorsa ateşi kıs ve daha az karıştır."
+   },
+   {
+    "how": [
+     "Tuzu ve karabiberi azar azar ekle, her seferinde karıştırıp tat.",
+     "Kaşıkla kıvamı kontrol et: kaşıktan yavaş yavaş akıyorsa tamam."
+    ]
+   },
+   {
+    "how": [
+     "Çorbayı kepçeyle kaselere al.",
+     "Maydanozu servis anında serp ki taze ve yeşil kalsın."
     ]
    }
   ]
