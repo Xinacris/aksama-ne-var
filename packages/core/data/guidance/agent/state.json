@@ -22,7 +22,8 @@
   "B015",
   "B017",
   "B018",
-  "R003"
+  "R003",
+  "B019"
  ],
  "failed": {
   "dana-rosto": [
@@ -303,6 +304,10 @@
   "opor-ayam": "TR step 1: \"Kırmızı soğan 2 (kabaca doğranmış)\" vs \"Soğanı, sarımsağı, zencefili ve limon otunu ince kıyıp\": the INGREDIENTS line says the onion is already roughly chopped, but STEP 1 asks to finely chop it and PREP does not chop it. Pick one: make the ingredient line say the onion is finely chopped, or let PREP say to chop it finely. | EN step 1: \"Red onion 2 (roughly chopped)\" vs \"Finely chop the onion, garlic, ginger and lemongrass\": the INGREDIENTS line says roughly chopped, the step says finely chop. Make both say the same (finely chopped) so the beginner knows what to do.",
   "sop-buntut": "EN step 7: \"Scatter the spring onion over the top by the pinch, then serve hot.\": \"by the pinch\" is a word-for-word translation of \"tutam tutam\"; a native speaker would say \"a pinch at a time\" instead.",
   "affogato": "EN step 5: \"Scatter the chopped chocolate and hazelnuts over the glasses by the pinch, so they cover the top.\": same translation artifact as \"tutam tutam\"; right would be \"a pinch at a time\".",
-  "vichyssoise": "TR step 4: \"Ocağı kapat; çubuk blenderin ucunu sıvının içine tam batırıp çalıştır.\": EQUIPMENT says \"Çubuk blender (yoksa normal blender)\", so a cook with a normal blender is offered an alternative, but this line only describes a stick blender dipped into the pot. Right: either describe the normal-blender way (blend in batches in the blender jug and pour back into the pan) or drop the alternative from EQUIPMENT, as the EN version does."
+  "vichyssoise": "TR step 4: \"Ocağı kapat; çubuk blenderin ucunu sıvının içine tam batırıp çalıştır.\": EQUIPMENT says \"Çubuk blender (yoksa normal blender)\", so a cook with a normal blender is offered an alternative, but this line only describes a stick blender dipped into the pot. Right: either describe the normal-blender way (blend in batches in the blender jug and pour back into the pan) or drop the alternative from EQUIPMENT, as the EN version does.",
+  "firinda-lazanya": "TR step 4: \"kapağı yarı açık halde\": the EQUIPMENT list has no lid, but step 4 and its sub-lines (\"kapağı yarım aç\") need one for the sauce pot. Add \"Geniş tencereye uyan kapak\" to EQUIPMENT. | TR step 3: \"500 ml passatayı dök\" (and \"passatayı ekle\"): passata is never explained, and the INGREDIENTS line calls the same item \"Domates püresi 500 ml\". Use the name from the ingredient list (\"domates püresi\") in the writer's lines, or explain passata once.",
+  "mantarli-risotto": "TR step 7: \"kapağını kapatarak\" and sub-line \"Kapağını kapat\": EQUIPMENT lists no lid, so a beginner cannot do this step. Add \"Tencereye uyan kapak\" to EQUIPMENT.",
+  "sebzeli-lazanya": "TR step 3: \"500 ml passatayı ekle\": passata is never explained, and the INGREDIENTS line calls the same item \"Domates püresi 500 ml\". Use \"domates püresi\" in this line, or explain passata once.",
+  "ispanakli-ricotta-cannelloni": "TR step 5: \"500 ml passatayı fırın kabının tabanına yay\": passata is never explained, and the INGREDIENTS line calls the same item \"Domates püresi 500 ml\". Use \"domates püresi\" in this line, or explain passata once."
  }
 }
