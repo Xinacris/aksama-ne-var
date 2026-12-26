@@ -133,6 +133,76 @@
    }
   ]
  },
+ "7cfb7311-cb1c-4801-962f-411bb006ec4c": {
+  "hash": "b5b3f01295ceb5d6",
+  "equipment": [
+   "Geniş tava",
+   "Havan",
+   "Küçük tencere",
+   "Kağıt havlu",
+   "Tahta kaşık",
+   "Tabak",
+   "Kesme tahtası ve bıçak"
+  ],
+  "prep": [
+   "Sarımsakları soy.",
+   "Kişniş tohumlarını havanda kaba kaba ez.",
+   "Tofuyu 1 cm kalınlığında dilimle.",
+   "Kırmızı biberleri yıka, ince doğra.",
+   "Misket limonunu sık, suyunu bir kenara koy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tofu dilimlerini kağıt havlunun arasına diz.",
+     "Üstlerine elinle bastır, sayacı başlat.",
+     "Tofu kağıt havluda beklesin; suyu çekilsin."
+    ],
+    "cue": "Kağıt havlu ıslanmış, tofu dilimleri daha sıkı duruyor."
+   },
+   {
+    "how": [
+     "Sarımsağı, ezilmiş kişniş tohumunu, {{3}} zerdeçalı ve tuzu havana koy.",
+     "Havan tokmağıyla hepsini ez, pürüzsüz bir macun olsun."
+    ],
+    "cue": "İnce, pürüzsüz bir macun; içinde parça kalmıyor."
+   },
+   {
+    "how": [
+     "Macunu tofu dilimlerinin iki yüzüne eşit yay, parmaklarınla bastırarak sür.",
+     "Üstüne {{4}} nişastayı bir tutam bir tutam serp; topak yapmasın."
+    ]
+   },
+   {
+    "how": [
+     "{{5}} yağı tavaya dök, orta-yüksek ateşte ısıt.",
+     "Tofu dilimlerini tek kat yay; sığmıyorsa iki partide kızart.",
+     "Bir yüzü altın renk alınca çevir, öbür yüzünü de kızart; sonra kağıt havluya al."
+    ],
+    "rescue": "Yapışıyorsa zorlama; biraz bekle, kabuk tutunca kendiliğinden ayrılır."
+   },
+   {
+    "how": [
+     "Küçük tencereye {{6}} fıstık ezmesini, {{7}} tatlı soya sosunu ve {{8}} suyu koy.",
+     "Ocağı kısık ateşe al, sayacı başlat.",
+     "Arada karıştır; sos tencerenin dibini tutmasın."
+    ],
+    "cue": "Sos koyulaşır, kaşıktan yavaş akar."
+   },
+   {
+    "how": [
+     "Limon suyunu ve ince doğranmış kırmızı biberleri sosa ekle.",
+     "Karıştır; sos çok koyuysa bir kaşık su ekle ve kıvamı açılana kadar karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Tofuları tabağa tek tek, üst üste yığmadan diz.",
+     "Sosu tofunun üstüne kaşıkla gezdir; kalanını yanına koy ve sıcakken servis et."
+    ]
+   }
+  ]
+ },
  "7f3d384b-b227-4b85-a7bc-83b1550ec7fc": {
   "hash": "0a32917079382374",
   "equipment": [
@@ -246,6 +316,73 @@
     "how": [
      "Salatalık dilimlerini ve kırmızı soğanı tabağın bir kenarına diz.",
      "Fıstık sosunu ayrı bir kaseye koy; şişleri sosa batırarak ye."
+    ]
+   }
+  ]
+ },
+ "a526e6b9-21b3-4833-81e4-9a781445ba0f": {
+  "hash": "89daecb1e531b5f5",
+  "equipment": [
+   "Geniş, kapaklı tencere",
+   "Blender",
+   "Tahta kaşık",
+   "Kesme tahtası ve bıçak"
+  ],
+  "prep": [
+   "Soğanı soy, kabaca doğra.",
+   "Sarımsakları soy.",
+   "Zencefili soy.",
+   "Limon otunun dış yapraklarını ayır, bıçağın yassı tarafıyla ez.",
+   "Kakuleyi bıçağın yassı tarafıyla hafifçe ez.",
+   "Tavuk butlarını kemikleriyle birlikte parçalara kes.",
+   "Patatesleri soy, küp doğra."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Soğanı, sarımsağı ve zencefili blender kasesine koy; kapağı sıkıca kapat.",
+     "Blender'ı kısa aralıklarla çalıştır; kaba bir macun olsun, pürüzsüz olmasın."
+    ],
+    "cue": "Macun kaba kalmalı; pürüzsüz değil, biraz taneli."
+   },
+   {
+    "how": [
+     "{{11}} yağı geniş tencereye dök, ısıt.",
+     "Macunu ekle, sayacı başlat ve karıştırarak kavur."
+    ],
+    "cue": "Macun koyulaşır, yağ kenarlarda parlar."
+   },
+   {
+    "how": [
+     "{{1}} köri tozunu, tarçın çubuğunu, kakuleyi, limon otunu ve kafir yapraklarını ekle.",
+     "Sayacı başlat, karıştırarak kavur."
+    ],
+    "cue": "Baharatların kokusu çıkar; her şey yağla parlar."
+   },
+   {
+    "how": [
+     "Tavuk parçalarını tencereye ekle.",
+     "Sayacı başlat ve baharatlarla iyice kaplanana kadar çevir."
+    ],
+    "cue": "Her parça baharat karışımına bulanmış, rengi değişmiş."
+   },
+   {
+    "how": [
+     "Patates küplerini ekle.",
+     "{{12}} suyu ve {{2}} hindistan cevizi sütünü tencereye dök.",
+     "Tuzla tatlandır ve karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Kapağını kapat, ateşi kıs.",
+     "Sayacı başlat ve patatesler yumuşayıp sos koyulaşana kadar pişir."
+    ]
+   },
+   {
+    "how": [
+     "Sosu tadına bakmak için temiz kaşık kullan; tuzu azar azar ekle.",
+     "Pirinci tabağa koy, sosu üstüne kaşıkla gezdirip sıcak servis et."
     ]
    }
   ]
@@ -393,6 +530,72 @@
     "how": [
      "Yeşil soğanı ekle ve iki kez karıştır.",
      "Ocaktan al ve sıcak sıcak tabaklara paylaştır."
+    ]
+   }
+  ]
+ },
+ "f48a8803-43a3-4584-b75d-d8ae2ec67928": {
+  "hash": "1db405e892895624",
+  "equipment": [
+   "Geniş, kalın tabanlı tencere",
+   "Kapak",
+   "Rende",
+   "Kesme tahtası ve bıçak",
+   "Tahta kaşık",
+   "Kase"
+  ],
+  "prep": [
+   "Arpacık soğanları soy, ince doğra.",
+   "Sarımsakları soy, ez.",
+   "Zencefili soy, rendele.",
+   "Domatesleri ikiye kes, kesik yüzünü rendenin iri tarafına sürt; kabuğunu at."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Dana etleri büyük bir kaseye koy.",
+     "Tuzu ve {{2}} soya sosunu ekleyip elinle karıştır.",
+     "Sayacı başlat ve eti beklet."
+    ],
+    "cue": "Etlerin her yüzü sosla kaplı ve rengi koyulaşmış."
+   },
+   {
+    "how": [
+     "{{11}} yağı geniş tencereye dök, ısıt.",
+     "Eti partiler halinde at; suyu çekilip yüzeyi kızarana kadar kavur."
+    ]
+   },
+   {
+    "how": [
+     "Arpacık soğanı, sarımsağı ve rendelenmiş zencefili etin üstüne ekle.",
+     "Sayacı başlat ve karıştırarak sotele."
+    ],
+    "cue": "Soğan yumuşar, sarımsak kokusu çıkar, etler parlar."
+   },
+   {
+    "how": [
+     "Rendelenmiş domatesi, defne yapraklarını, tarçın çubuğunu ve karanfilleri ekle.",
+     "Sayacı başlat ve karıştırarak kavur."
+    ],
+    "cue": "Domates eriyip dağılır, sos kıvam almaya başlar, yağ kenarlarda parlar."
+   },
+   {
+    "how": [
+     "{{12}} suyu dök, kaynamaya bırak.",
+     "Kapağını yarım açık bırak, ateşi kıs ve sayacı başlat; et iyice yumuşasın."
+    ]
+   },
+   {
+    "how": [
+     "{{1}} tatlı soya sosunu ve {{10}} esmer şekeri ekle, karıştır.",
+     "Şeker erisin diye arada karıştırarak sayacı başlat; sos koyulaşana kadar pişir."
+    ],
+    "cue": "Sos koyulaşmış, kaşıktan yavaşça akıyor, parlıyor."
+   },
+   {
+    "how": [
+     "Tadına bakmak için temiz kaşık kullan; tuz eksikse azar azar ekle, karıştır.",
+     "Ocaktan al, sos dinlensin; pilav ya da ekmekle sıcak servis et."
     ]
    }
   ]

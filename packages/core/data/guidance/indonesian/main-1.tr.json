@@ -1,4 +1,80 @@
 {
+ "1d067d83-da8f-40a8-ae86-fcdb93d7e4ad": {
+  "hash": "7289bfb59e6f3c11",
+  "equipment": [
+   "Tencere (patates için)",
+   "Patates ezici",
+   "Tava",
+   "Kase",
+   "Kağıt havlu",
+   "Delikli kepçe",
+   "Kesme tahtası ve bıçak"
+  ],
+  "prep": [
+   "Arpacık soğanları soy, ince doğra.",
+   "Sarımsakları soy, ez.",
+   "Yeşil soğanları ince doğra.",
+   "Salatalığı dilimle."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Patatesleri kabuklarıyla tencereye koy, üstünü geçecek kadar su ekle.",
+     "Kaynamaya bırak, sayacı başlat ve patatesler haşlansın.",
+     "Suyunu süz, kabuklarını soy ve patates ezici ile ez."
+    ],
+    "cue": "Çatal patatesin ortasına giriyor, kabuk kendiliğinden soyuluyor."
+   },
+   {
+    "how": [
+     "Tavaya biraz yağ koy, ısıt.",
+     "Arpacık soğanı ve sarımsağı ekle, sayacı başlat ve kavur.",
+     "Kavrulanları bir kaseye alıp soğumaya bırak."
+    ],
+    "cue": "Soğan altın renge çalar, sarımsağın kokusu hoş."
+   },
+   {
+    "how": [
+     "Ezilmiş patatesi bir kaseye al; soğumuş soteyi, yumurtaları ve yeşil soğanları ekle.",
+     "{{4}} unu, {{6}} muskadı, tuzu ve {{11}} karabiberi ekle.",
+     "Hepsini elinle iyice yoğur, düzgün bir hamur olsun."
+    ]
+   },
+   {
+    "how": [
+     "Hamurdan orta boy toplar yap.",
+     "Her topu avucunun içinde hafifçe bastırıp yassı perkedel şekli ver."
+    ]
+   },
+   {
+    "how": [
+     "Tavuk butlarını tuzla ve {{8}} zerdeçalla tatlandır.",
+     "Sayacı başlat ve tatlar içine işlesin."
+    ],
+    "cue": "Butların her yanı eşit sarı renkte, baharat yüzeyde kalmamış."
+   },
+   {
+    "how": [
+     "{{9}} yağı tavaya dök, ısıt.",
+     "Tavuk butlarını yağa koy, sayacı başlat ve altın renk alana kadar kızart.",
+     "Kağıt havluya al."
+    ]
+   },
+   {
+    "how": [
+     "Perkedelleri aynı yağa ekle, sayacı başlat.",
+     "İki yüzünü de altın renk alana kadar kızart.",
+     "Kağıt havluya al."
+    ]
+   },
+   {
+    "how": [
+     "Perkedel ve tavukları sıcak sıcak tabağa diz.",
+     "Yanına salatalık dilimlerini koy ve sıcak servis et."
+    ]
+   }
+  ]
+ },
  "4ba4f70a-8fe2-4623-9f2b-abbd684d8091": {
   "hash": "8e576be899455efc",
   "equipment": [
@@ -64,6 +140,150 @@
     "how": [
      "Ocağı kapat, yumurtaları sosuyla birlikte servis tabağına al.",
      "Sıcak servis et."
+    ]
+   }
+  ]
+ },
+ "9cfea71e-e6e4-4d30-a5e9-f32c8d01dc38": {
+  "hash": "b2e1a8c22a284dbe",
+  "equipment": [
+   "Geniş, kapaklı tava",
+   "Süzgeç",
+   "Kase",
+   "Kesme tahtası ve bıçak",
+   "Tahta kaşık",
+   "Çatal",
+   "Servis tabağı"
+  ],
+  "prep": [
+   "Zerdeçalın yarısını ayır: biri tavuk, biri pirinç için.",
+   "Arpacık soğanları soy, ince doğra.",
+   "Sarımsakları soy, ince doğra.",
+   "Zencefili soy, ince dilimle.",
+   "Limon otunu bıçağın yassı tarafıyla ez.",
+   "Salatalığı dilimle."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Pirinci süzgece koy, soğuk suyu açıp elinle ovalayarak yıka.",
+     "Akan su berrak olana kadar yıkamaya devam et.",
+     "Süzgeci kenara koy ve sayacı başlat."
+    ],
+    "cue": "Süzgecin altından akan su artık bulanık değil, berrak."
+   },
+   {
+    "how": [
+     "Tavuk butlarını bir kaba koy.",
+     "Tuzu ve zerdeçalın ayırdığın yarısını ekle; elinle iyice karıştır.",
+     "Sayacı başlat ve tavuk baharatları içine çeksin."
+    ],
+    "cue": "Her parçanın her yanı eşit sarı renkte."
+   },
+   {
+    "how": [
+     "{{10}} yağı tavaya dök, ısıt.",
+     "Tavuk parçalarını iki yüzü altın renk alana kadar kızart.",
+     "Ateşi kıs, kapağı kapat, sayacı başlat ve içinde pembelik kalmayana kadar pişir.",
+     "Tavuğu tabağa alıp kenara koy."
+    ]
+   },
+   {
+    "how": [
+     "Arpacık soğanları, sarımsağı, zencefili, limon otunu ve defne yapraklarını aynı tavaya ekle.",
+     "Ara ara karıştırarak sayacı başlat ve kavur."
+    ],
+    "cue": "Soğan yumuşayıp parlar, zencefil ve limon otu kokusu çıkar.",
+    "rescue": "Kararmaya başlarsa bir kaşık su ekle ve karıştır."
+   },
+   {
+    "how": [
+     "{{0}} pirinci, kalan zerdeçalı, {{1}} hindistan cevizi sütünü ve {{2}} suyu tavaya ekle.",
+     "Tahta kaşıkla iyice karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Tuzu ekle, karıştır.",
+     "Kaynayınca ateşi kıs, kapağını kapat ve sayacı başlat."
+    ],
+    "cue": "Su tamamen çekilmiş, yüzeyde küçük delikler var.",
+    "rescue": "Kapağı sık sık açma; buhar çıkınca pirinç kuruyabilir."
+   },
+   {
+    "how": [
+     "Ocaktan al, kapağı kapalı bırak; tencere sıcak kalsın.",
+     "Sayacı başlat; pirinç kendi buharında dinlensin.",
+     "Çatalı pilavın dibinden yukarı doğru götürerek kabart."
+    ],
+    "cue": "Pilav kabarmış, taneler birbirinden ayrılıyor."
+   },
+   {
+    "how": [
+     "Pilavı bir kaşıkla tabağa al, ortadan toplu bırakma.",
+     "Tavuğu pilavın yanına diz, salatalık dilimlerini kenara koy ve sıcak servis et."
+    ]
+   }
+  ]
+ },
+ "a2bcb062-4e4e-4532-b438-43da9fb901f1": {
+  "hash": "e9dd10bbcc7c23f7",
+  "equipment": [
+   "Havan",
+   "Geniş kase",
+   "Derin tava",
+   "Kağıt havlu",
+   "Et tokmağı (yoksa tavanın tabanı)",
+   "Küçük kase",
+   "Kesme tahtası ve bıçak"
+  ],
+  "prep": [
+   "Zencefili soy.",
+   "Limon otunun dış yapraklarını ayır, ince doğra.",
+   "Sarımsakları soy.",
+   "Limonun yarısını takoz şeklinde kes.",
+   "Salatalığı dilimle."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Sarımsak, zencefil, limon otu, zerdeçal ve tuzu havanda ez.",
+     "Macunu tavuğun her yerine ovala.",
+     "Tavuğu buzdolabında beklet ve sayacı başlat."
+    ],
+    "cue": "Her parçanın üstü sarı bir macunla kaplı."
+   },
+   {
+    "how": [
+     "Geniş kasede {{5}} toz kişnişi ve {{6}} unu karıştır.",
+     "Tavuk parçalarını unlu karışımda çevir, her yanını iyice kapla."
+    ]
+   },
+   {
+    "how": [
+     "{{7}} yağı derin tavaya dök, orta ateşte ısıt.",
+     "Unlu tavukları sıcak yağa tek tek bırak.",
+     "Sayacı başlat ve ara ara çevirerek iyice pişir."
+    ]
+   },
+   {
+    "how": [
+     "Tavukları kağıt havluya al.",
+     "Et tokmağıyla ya da tavanın tabanıyla kemiğe değil, etin kalın yerine hafifçe vurup yassılaştır."
+    ]
+   },
+   {
+    "how": [
+     "Yassılaştırdığın tavukları tekrar sıcak yağa bırak.",
+     "Sayacı başlat ve kenarları gevrekleşene kadar kızart."
+    ],
+    "cue": "Kenarları koyu altın renk, gevrek ve sert."
+   },
+   {
+    "how": [
+     "{{8}} sambalı küçük kaseye al.",
+     "Tavukları, limon takozlarını ve salatalık dilimlerini yanına koy; limonu isteyen kendi sıksın.",
+     "Hepsini sıcakken servis et."
     ]
    }
   ]
@@ -178,6 +398,80 @@
    }
   ]
  },
+ "ce41c92a-da4b-4077-bcea-c83d1a8423c7": {
+  "hash": "437bb55f2b0ab2ab",
+  "equipment": [
+   "Kapaklı tencere",
+   "Tava",
+   "Süzgeç",
+   "Kağıt havlu",
+   "Kesme tahtası ve bıçak",
+   "Tahta kaşık",
+   "Çatal",
+   "Servis tabağı"
+  ],
+  "prep": [
+   "Pirinci iyice yıka.",
+   "Arpacık soğanları soy; yarısını ince dilimle, kalan yarısını ince doğra.",
+   "Sarımsakları soy, ince doğra.",
+   "Yumurtaları sarısı tamamen katılaşana kadar haşla, soğuk suya al, kabuklarını soy ve ikiye kes.",
+   "Salatalığı dilimle."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Yıkadığın pirinci süzgece koy.",
+     "Sayacı başlat ve pirinç suyunu tamamen süzsün."
+    ],
+    "cue": "Süzgecin altından artık su damlamıyor."
+   },
+   {
+    "how": [
+     "Yağın yarısını tavada ısıt.",
+     "İnce dilimlenmiş arpacık soğanları tavaya tek tek ayırarak at, altın renk alana kadar kızart.",
+     "Kızaran soğanları kağıt havluya al."
+    ],
+    "cue": "Soğanlar altın sarısı ve gevrek.",
+    "rescue": "Soğanlar çabuk kararırsa ateşi kıs."
+   },
+   {
+    "how": [
+     "Tavada kalan yağda ince doğranmış arpacık soğan ve sarımsağı ekle; sayacı başlat.",
+     "Yumuşayana kadar sotele.",
+     "{{5}} tarçını, karanfilleri, limon otunu ve defne yapraklarını ekle, karıştır."
+    ],
+    "cue": "Soğan ve sarımsak yumuşar, baharat kokusu tavayı sarar.",
+    "rescue": "Kararmaya başlarsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Tavadaki baharatlı karışımı ve {{0}} pirinci tencereye al.",
+     "{{1}} hindistan cevizi sütünü, {{2}} suyu ve tuzu ekle, karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Kapağını kapat, ateşi kıs.",
+     "Sayacı başlat ve suyu tamamen çekene kadar pişir."
+    ],
+    "cue": "Yüzeyde su kalmamış, pirinç kabarmış."
+   },
+   {
+    "how": [
+     "Tavuk bagetlerini tuzla tatlandır.",
+     "Tavaya biraz yağ koy, orta ateşte ısıt; tavukları ekle.",
+     "Sayacı başlat ve ara ara çevirerek kızart."
+    ]
+   },
+   {
+    "how": [
+     "Pirinci çatalla kabartıp tabağa al.",
+     "Üstüne kızarmış soğanları, yumurta yarımlarını ve tavukları koy.",
+     "Salatalık dilimleriyle birlikte servis et."
+    ]
+   }
+  ]
+ },
  "eb655322-725c-4a4a-8d7c-a9b9f5a166a5": {
   "hash": "1f97e1fb732d3a8f",
   "equipment": [
@@ -286,6 +580,76 @@
     "how": [
      "Yeşil soğan halkalarını ekle, bir kez karıştır ve ocağı kapat.",
      "Hemen sıcak servis et."
+    ]
+   }
+  ]
+ },
+ "fcc3e5f4-c87b-44e7-8bbb-fa2e664e1b04": {
+  "hash": "79e42d518503bee5",
+  "equipment": [
+   "Geniş tava",
+   "Orta boy tencere (erişte için)",
+   "Süzgeç",
+   "Tahta kaşık",
+   "Kesme tahtası ve bıçak",
+   "Kase (tavuk için)"
+  ],
+  "prep": [
+   "Tavuk göğsünü ince dilimle.",
+   "Sarımsakları soy, ince doğra.",
+   "Arpacık soğanları soy, ince doğra.",
+   "Yeşil soğanları ince doğra.",
+   "Karabiberi değirmende taze öğüt."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tavuk dilimlerini kaseye koy, üstüne soya sosundan bir yemek kaşığını dök.",
+     "Elinle karıştır, sayacı başlat ve tavuğu beklet."
+    ],
+    "cue": "Her dilim sosla kaplanmış, rengi koyulaşmış."
+   },
+   {
+    "how": [
+     "{{7}} yağı tavaya dök, orta ateşte ısıt.",
+     "Sarımsak ve arpacık soğanı ekle, sayacı başlat; yumuşayana kadar sotele.",
+     "Tavuk dilimlerini tavaya ekle."
+    ],
+    "cue": "Soğan yumuşar, sarımsağın kokusu yükselir; rengi koyulaşmaz."
+   },
+   {
+    "how": [
+     "Tavuk dilimlerini ara ara karıştırarak kavur.",
+     "Sayacı başlat ve dilimler artık pembe olmayana kadar devam et."
+    ]
+   },
+   {
+    "how": [
+     "Kalan soya sosunu ekle.",
+     "{{5}} tatlı soya sosunu ve {{10}} karabiberi ekle.",
+     "Hepsini karıştır."
+    ]
+   },
+   {
+    "how": [
+     "{{8}} tavuk suyunu tavaya dök, kaynamaya bırak.",
+     "Ateşi kıs, sayacı başlat ve hafifçe pişir."
+    ],
+    "cue": "Sos hafifçe kaynıyor, yüzeyinde küçük kabarcıklar var."
+   },
+   {
+    "how": [
+     "Ayrı tencerede suyu kaynat, {{0}} erişteyi içine at ve sayacı başlat.",
+     "Erişteyi haşla; bitince süzgeçle süz.",
+     "Soslu tavuğun içine ekle ve karıştır."
+    ],
+    "cue": "Erişte yumuşak ve dağılmamış, dişinde sert kalmamış."
+   },
+   {
+    "how": [
+     "{{6}} susam yağını erişte üstüne kaşıkla ince bir çizgi halinde gezdir.",
+     "Yeşil soğanları avucunla tabağın her yerine dağılacak şekilde serp.",
+     "Erişte bekledikçe yapışır; hemen servis et."
     ]
    }
   ]
