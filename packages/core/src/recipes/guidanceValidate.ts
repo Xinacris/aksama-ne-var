@@ -27,9 +27,9 @@ const JARGON: Record<Locale, RegExp> = {
 const FORMAL = /(?<!\p{L})(?:ekleyin|pişirin|karıştırın|eritin|doğrayın|bekletin|bırakın|kapatın|açın|dökün|sürün|serpin|yoğurun|çırpın|süzün|yıkayın|soyun|haşlayın|kavurun|kızartın|çevirin|yerleştirin|dizin|ısıtın|çıkarın|servis edin|yapın|kullanın|ayarlayın|dilimleyin|rendeleyin|dinlendirin|(?:koyun|alın|kesin)(?=\s*(?:[.,;:]|$)))(?!\p{L})/iu;
 
 /** An onion that nobody peels: beginners do exactly what the text says. */
-const PEEL: [RegExp, RegExp, string][] = [
-  [/^(?:kuru |kırmızı |beyaz |arpacık )?soğan(?!\p{L})(?! tozu| halka)/iu, /soğan/iu, "onion"],
-  [/^sarımsak(?!\p{L})(?! tozu| granül)/iu, /sarımsa/iu, "garlic"],
+const PEEL: [RegExp, RegExp][] = [
+  [/^(?:kuru |kırmızı |beyaz |arpacık )?soğan(?!\p{L})(?! tozu| halka)/iu, /soğan/iu],
+  [/^sarımsak(?!\p{L})(?! tozu| granül)/iu, /sarımsa/iu],
 ];
 
 const PEELED = /(?<!\p{L})(?:soy|soyup|soyul\p{L}*|soyma\p{L}*|soyar\p{L}*|soyduğ\p{L}*|soyun|kabuğu\p{L}*|kabuklar\p{L}*|kabuklu)(?!\p{L})/iu;
@@ -226,10 +226,15 @@ export function guidanceProblems(c: CatalogRecipe, raw: unknown, scaling: Recipe
     size("prep", g[l].prep.length, LIMITS.prep);
     g[l].equipment.forEach((x, i) => check(`equipment.${i}`, x, LIMITS.equipment[2], null));
     g[l].prep.forEach((x, i) => check(`prep.${i}`, x, LIMITS.prep[2], null));
-    if (l === "tr") for (const [ing, named, what] of PEEL) {
-      const it = c.ingredients.find((x) => ing.test(x.name.tr));
-      const all = [...g.tr.prep, ...g.tr.steps.flatMap((s) => s.how), ...c.steps.map((s) => s.text.tr)].filter((t) => named.test(t));
-      if (it && !c.prepAhead?.some((p) => named.test(p.text.tr)) && !PEELED.test([...all, it.note?.tr ?? ""].join(" "))) out.push(`prep: nobody says to peel the ${what} (TR and EN)`);
+    if (l === "tr") {
+      const said = [...g.tr.prep, ...g.tr.steps.flatMap((s) => s.how), ...c.steps.map((s) => s.text.tr)];
+      const peeled = (named: RegExp) => c.prepAhead?.some((p) => named.test(p.text.tr)) || said.some((t) => named.test(t) && PEELED.test(t));
+      for (const x of c.ingredients) {
+        const known = PEEL.find(([ing]) => ing.test(x.name.tr));
+        const last = x.name.tr.trim().split(/\s+/).at(-1)!;
+        const named = known?.[1] ?? (/soyul/iu.test(x.note?.tr ?? "") && !/konserve|soyulmuş badem/iu.test(x.name.tr) ? new RegExp(last.slice(0, Math.max(4, last.length - 1)).replace(/[^\p{L}]/gu, "."), "iu") : null);
+        if (named && !peeled(named)) out.push(`prep: nobody says to peel "${x.name.tr}" (TR and EN)`);
+      }
     }
     g[l].steps.forEach((s, i) => {
       if (onlyRepeats(c.steps[i].text[l], s.how, l)) out.push(`${l}.steps.${i}.how: only repeats the headline; add what it leaves out (pan, heat, how big, how to stir, lid)`);
