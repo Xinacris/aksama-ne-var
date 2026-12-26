@@ -36,6 +36,7 @@ The app shows each recipe step as a headline. Under it goes YOUR text: how to ac
 
 ## Safety and mistakes in the recipe
 - Don't write food-safety advice (washing hands, safe temperatures, storing): the app adds it. Practical care with heat is fine ("tencereyi kendinden uzağa doğru dök").
+- Never tell the cook to taste something that has raw egg, raw meat or raw fish in it: season and taste BEFORE the egg goes in, or just say how much is sensible ("az tuz at, peynir zaten tuzlu").
 - Never call meat, chicken, fish or egg ready while it is pink, raw or runny unless the recipe itself asks for it.
 - If a recipe looks unsafe or wrong, or can't be done as written (an ingredient that no step uses, a step that needs something not in the list, a missing cooking step), add `"issue"`: one English sentence saying what and where. Still write the guidance as well as you can, without working around it. Salt or pepper that is in the list but in no step: name it in the step where it belongs, no issue. Half a lemon or a bit of butter left over is not an issue. Don't use `issue` for taste or for small gaps your own text can fill.
 
