@@ -58,8 +58,25 @@ const stored = (c: CatalogRecipe, l: "tr" | "en") => json<GuidanceFile>(dataFile
 const scalingFor = (c: CatalogRecipe) => scalingOf(catalogToRecipe(c));
 const done = (c: CatalogRecipe) => stored(c, "tr")?.hash === guidanceHash(catalogToRecipe(c));
 
+/** A tool the text uses but the list forgot. Both languages get it, so the lists stay the same length. */
+const TOOLS: [RegExp, RegExp, string, string][] = [
+  [/(?<!\p{L})rendele(?!nmiş)/iu, /rende/iu, "Rende", "A grater"],
+  [/süzge/iu, /süzg|kevgir/iu, "Süzgeç", "A sieve"],
+  [/fırça(?:yla|la)/iu, /fırça/iu, "Mutfak fırçası", "A pastry brush"],
+];
+function withTools(g: { tr: GuidanceText; en: GuidanceText }) {
+  if (!Array.isArray(g.tr?.equipment) || !Array.isArray(g.en?.equipment)) return;
+  const text = [...(g.tr.prep ?? []), ...(g.tr.steps ?? []).flatMap((s) => s.how ?? [])].join(" ");
+  for (const [used, listed, tr, en] of TOOLS)
+    if (g.tr.equipment.length < 10 && used.test(text) && !g.tr.equipment.some((e) => listed.test(e))) {
+      g.tr.equipment.push(tr);
+      g.en.equipment.push(en);
+    }
+}
+
 /** The step label's own cue is always on screen, so a second one is dropped rather than sent back. */
 function tidy(c: CatalogRecipe, s: Staged): Guidance {
+  withTools(s);
   const labels = scalingFor(c)?.steps ?? {};
   const one = (t: GuidanceText): GuidanceText => ({ equipment: t?.equipment, prep: t?.prep, steps: t?.steps?.map?.((x, i) => (labels[String(i)]?.cue && x.cue ? { ...x, cue: undefined } : x)) });
   return { hash: guidanceHash(catalogToRecipe(c)), tr: one(s.tr), en: one(s.en) };
@@ -247,6 +264,20 @@ if (cmd === "plan") {
   save(PLAN, all);
   save(STATE, { ...st, rewriting: [...st.rewriting, ...again] });
   console.log(`${again.length} recipes in ${made.join(" ") || "no batch"}`);
+} else if (cmd === "tools") {
+  let n = 0;
+  for (const c of recipes.values()) {
+    const tr = stored(c, "tr");
+    const en = stored(c, "en");
+    if (!tr || !en) continue;
+    const { hash } = tr;
+    const g = { tr: { equipment: [...tr.equipment], prep: tr.prep, steps: tr.steps }, en: { equipment: [...en.equipment], prep: en.prep, steps: en.steps } };
+    withTools(g);
+    if (g.tr.equipment.length === tr.equipment.length) continue;
+    put(c, { hash, ...g });
+    n++;
+  }
+  console.log(`${n} tool lists completed`);
 } else if (cmd === "drop") {
   for (const s of args) put(recipes.get(s)!, null);
   writeIndex();
