@@ -120,7 +120,12 @@ function describe(c: CatalogRecipe): string {
   const labels = scalingFor(c)?.steps ?? {};
   const out = [`## ${c.slug} — ${c.title.tr} / ${c.title.en} (${c.cuisine} ${c.category}, for ${c.servings})`];
   const before = state().failed[c.slug];
-  if (before) out.push(`AN EARLIER TEXT FAILED THE REVIEW. Write a new one without these mistakes: ${before.at(-1)!.join(" | ")}`);
+  if (before) {
+    const batch = Object.entries(plan()).find(([, slugs]) => slugs.includes(c.slug))![0];
+    const old = json<Record<string, Staged>>(path.join(AGENT, "staging", `${batch}.json`), {})[c.slug];
+    out.push(`AN EARLIER TEXT FAILED THE REVIEW: ${before.at(-1)!.join(" | ")}`);
+    if (old) out.push(`EARLIER TEXT (fix the mistakes in TR and EN and anything else you find wrong, keep what is good): ${JSON.stringify({ tr: old.tr, en: old.en })}`);
+  }
   c.ingredients.forEach((i, n) => {
     const amount = i.amount ? `${i.amount} ${i.unit ?? ""}`.trim() : "no amount: never write {{" + n + "}}";
     out.push(`I${n}: ${i.name.tr} / ${i.name.en} [${amount}]${i.note ? ` (${i.note.tr} / ${i.note.en})` : ""}`);
