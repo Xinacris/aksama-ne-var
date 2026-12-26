@@ -111,5 +111,107 @@
     "cue": "Biberlerin ve domateslerin kabuğu siyah lekeli, kabarmış."
    }
   ]
+ },
+ "ad77d373-8a93-4cce-9d8e-2e60230d5ab7": {
+  "hash": "e0f25990626d6224",
+  "equipment": [
+   "Kapaklı derin tencere",
+   "Kesme tahtası ve keskin bıçak",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Lahanayı yıka, bozuk dış yapraklarını ayır.",
+   "Soğanı soy, küçük küp doğra.",
+   "Pirinci ölç, kenara koy.",
+   "Suyu ısıt ve sıcak tut."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Lahananın sert, kalın damarını kes ve at.",
+     "Yaprakları üst üste katla, sıkıca tut; şeritler dağılmasın."
+    ],
+    "cue": "Şeritler ince ve birbirine yakın boyda."
+   },
+   {
+    "how": [
+     "Tencereyi orta ateşe koy, soğanı ekle ve yumuşayana kadar tahta kaşıkla karıştır.",
+     "{{1}} kıymayı ekle ve suyunu çekene kadar sık sık karıştırarak pişir."
+    ],
+    "cue": "Kıyma dağılmış, tencerenin dibinde su kalmamış.",
+    "rescue": "Soğan kararmaya başlarsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "{{4}} domates salçasını ve {{5}} biber salçasını ekle, bir kez karıştır.",
+     "Lahanayı ekle, sönene kadar karıştır."
+    ],
+    "cue": "Lahana yumuşamış ve hacmi küçülmüş."
+   },
+   {
+    "how": [
+     "{{3}} pirinci ekle, karıştır.",
+     "Üstüne sıcak suyu dök, bir kez karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Tuzu azar azar ekle, karıştır ve tadına bak.",
+     "Ateşi kısık ateşe al, kapağı kapat ve sayacı başlat; 25 dakika pişsin.",
+     "Sayaç bitince kapağı aç, pul biberi üstüne serpip sıcak servis et."
+    ],
+    "rescue": "Pirinç hâlâ sertse bir kaşık sıcak su ekle, kapağı kapatıp biraz daha beklet."
+   }
+  ]
+ },
+ "b690ae66-9dc2-4bb1-bb1c-bce17e9e985d": {
+  "hash": "b9fedeb44c38c070",
+  "equipment": [
+   "Derin tencere (suyu kaynatmak için)",
+   "Kevgir",
+   "Çırpıcı",
+   "Kâse",
+   "Küçük tava",
+   "Servis tabakları"
+  ],
+  "prep": [
+   "Sarımsağı soy ve bıçağın yassı yüzüyle ez.",
+   "Süzme yoğurdu buzdolabından al.",
+   "Tereyağını buzdolabından al, küçük tavaya koy; henüz ısıtma."
+  ],
+  "steps": [
+   {
+    "how": [
+     "{{1}} süzme yoğurdu ezilmiş sarımsak ve tuzla birlikte çırpıcıyla pürüzsüz olana kadar karıştır.",
+     "Yoğurdu servis tabaklarına eşit yay, ortasını kaşığın arkasıyla hafifçe çukurlaştır."
+    ],
+    "cue": "Yoğurt krema gibi, kaşıktan yavaş akıyor."
+   },
+   {
+    "how": [
+     "Derin tencerede suyu doldur, {{4}} sirkeyi ekle ve orta-yüksek ateşte ısıt.",
+     "Su kaynamaya yakınlaşınca ocağı kıs; yüzeyde sadece ince kabarcıklar kalsın.",
+     "Yumurtaları birer birer önce kâseye kır, sonra suya yavaşça kaydır.",
+     "Son yumurtayı da koyunca sayacı başlat ve bekle."
+    ],
+    "rescue": "Yumurta dağılıyorsa su kaynıyordur; ocağı biraz daha kıs."
+   },
+   {
+    "how": [
+     "Yumurtaları kevgirle nazikçe çıkar ve suyu süzdür.",
+     "Her yumurtayı yoğurdun üstüne koy."
+    ],
+    "cue": "Yumurtalar yoğurdun üstünde, dağılmadan duruyor."
+   },
+   {
+    "how": [
+     "{{3}} tereyağını küçük tavada kısık ateşte erit.",
+     "Yağ köpürünce pul biberi at, bir kez karıştır ve tavayı hemen ocaktan al.",
+     "Yağı yumurtaların ve yoğurdun üstüne kaşıkla gezdir."
+    ],
+    "cue": "Yağ kırmızıya döner ve biber kokar.",
+    "rescue": "Pul biber karardıysa tavayı hemen ocaktan al; yağ acılaşabilir."
+   }
+  ]
  }
 }

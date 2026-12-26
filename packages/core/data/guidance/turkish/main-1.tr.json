@@ -1,4 +1,51 @@
 {
+ "7975cdf5-3df6-41bf-962e-32100a1dfdbc": {
+  "hash": "ead6db0363790537",
+  "equipment": [
+   "Orta boy tava",
+   "Rende",
+   "Tel çırpıcı",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Kaşar peynirini rendele.",
+   "Tereyağını buzdolabından al.",
+   "Suyu ısıt, sıcak hazır olsun."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tavayı orta ateşe koy, {{1}} tereyağını ekle ve eriyene kadar bekle.",
+     "{{0}} mısır ununu ekle, tahta kaşıkla sürekli karıştır.",
+     "Un tereyağını emip kokusu çıkana kadar kavur."
+    ],
+    "cue": "Un tereyağına karışmış, pişmiş mısır kokusu var.",
+    "rescue": "Un koyu renk almaya başlarsa ateşi kıs."
+   },
+   {
+    "how": [
+     "Ocağı kısık ateşe al; sıcak suyu azar azar ekle, her seferinde çırp.",
+     "Karışım koyulaşıp yapışkan bir kıvam alana kadar çırpmaya devam et."
+    ],
+    "cue": "Karışım koyulaşmış ve topak yok.",
+    "rescue": "Topak kalırsa tel çırpıcıyla hızlı çırp."
+   },
+   {
+    "how": [
+     "{{2}} kaşarı ekle ve karıştırmadan erimeye bırak.",
+     "Peynir eridikçe bir çatalın ucuyla çekip uzayıp uzamadığına bak; uzamıyorsa biraz daha bekle.",
+     "Tadına bak, gerekirse bir tutam tuz at."
+    ],
+    "cue": "Kaşar erimiş, bir çatalın ucuyla çekince uzuyor.",
+    "rescue": "Peynir tavanın dibine yapışıp kavrulmaya başlarsa ocağı kıs."
+   },
+   {
+    "how": [
+     "Tavayı ocaktan al ve tavada, sıcak servis et."
+    ]
+   }
+  ]
+ },
  "ea6b0b8a-a336-4306-bb7f-2fceb38d729b": {
   "hash": "108406549243df08",
   "equipment": [

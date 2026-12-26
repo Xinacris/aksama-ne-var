@@ -1,4 +1,51 @@
 {
+ "7975cdf5-3df6-41bf-962e-32100a1dfdbc": {
+  "hash": "ead6db0363790537",
+  "equipment": [
+   "Medium pan",
+   "Grater",
+   "Whisk",
+   "Wooden spoon"
+  ],
+  "prep": [
+   "Grate the kaşar cheese.",
+   "Take the butter out of the fridge.",
+   "Heat the water so it is hot and ready."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Set the pan on medium heat, add {{1}} of butter and wait until it melts.",
+     "Add {{0}} of cornmeal and stir constantly with the wooden spoon.",
+     "Toast it until the butter is soaked up and it smells toasted."
+    ],
+    "cue": "The cornmeal is evenly coated and smells toasted.",
+    "rescue": "If the cornmeal starts to darken, turn the heat down."
+   },
+   {
+    "how": [
+     "Turn the heat down to low, then add the hot water little by little, whisking each time.",
+     "Keep whisking until the mixture thickens into a sticky paste."
+    ],
+    "cue": "The mixture is thick and smooth, with no lumps.",
+    "rescue": "If lumps form, whisk fast until they break up."
+   },
+   {
+    "how": [
+     "Add {{2}} of kaşar cheese and leave it to melt without stirring.",
+     "As it melts, lift a little with a fork: if it stretches, it's ready. If not, wait a little longer.",
+     "Taste it and, if needed, add a pinch of salt."
+    ],
+    "cue": "The cheese has melted and stretches when lifted with a fork.",
+    "rescue": "If the cheese sticks to the bottom and starts to brown, turn the heat down."
+   },
+   {
+    "how": [
+     "Take the pan off the heat and serve it hot, straight from the pan."
+    ]
+   }
+  ]
+ },
  "ea6b0b8a-a336-4306-bb7f-2fceb38d729b": {
   "hash": "108406549243df08",
   "equipment": [

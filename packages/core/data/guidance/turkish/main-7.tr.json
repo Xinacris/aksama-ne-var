@@ -96,5 +96,54 @@
     "rescue": "Su çok azaldıysa bir kaşık sıcak su ekle."
    }
   ]
+ },
+ "adf328e5-5ad4-4f51-a09a-d5f4d25f729b": {
+  "hash": "3abf8b4ae9f9b9ae",
+  "equipment": [
+   "Geniş tava (yaklaşık 28 cm)",
+   "Kesme tahtası ve bıçak",
+   "Kâse (harç için)",
+   "Küçük kap (tereyağı için)",
+   "Fırça"
+  ],
+  "prep": [
+   "Yufkaları paketten çıkar ve kurumasın diye nemli bir bezle ört.",
+   "Ispanağı bol suda yıka, süzülmesini bekle.",
+   "Beyaz peyniri elinle ufala.",
+   "Tereyağını buzdolabından al, yumuşasın."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Ispanağın kalın sapını at, yaprakları kesme tahtasında ince kıy.",
+     "Kıyılan ıspanağı ufalanmış peynirle kâsede elinle karıştır."
+    ],
+    "cue": "Karışım yeşil, kolay şekil alıyor ve dağılmıyor."
+   },
+   {
+    "how": [
+     "Yufkaları tezgâhta düz aç.",
+     "Her birini ortadan ikiye kes; her parça yarım ay şeklinde olsun."
+    ],
+    "cue": "Her parça yarım daire, kenarları düz."
+   },
+   {
+    "how": [
+     "Her yarım ayın bir yarısına kaşıkla harcı yay, kenardan bir parmak boş bırak.",
+     "Boş yarısını üstüne kapatıp kenarlarını parmaklarınla bastırarak kapat."
+    ],
+    "cue": "Kenarlar kapalı, harç dışarı taşmamış.",
+    "rescue": "Harç taşarsa fazlasını kaşıkla al, kenarı sıkıca kapat."
+   },
+   {
+    "how": [
+     "{{3}} tereyağını küçük kapta kısık ateşte eritip bir kenara al.",
+     "Geniş tavayı orta ateşe koy, gözlemeleri tek tek yerleştir ve alt yüzü hafif kızarana kadar bekle.",
+     "Gözlemeleri çevir, üst yüzüne fırçayla tereyağı sür ve diğer yüzü de kızarsın."
+    ],
+    "cue": "İki yüzü de altın sarısı, kabarcıklı ve sıcak.",
+    "rescue": "Yufka hızla kararıyorsa ateşi kıs."
+   }
+  ]
  }
 }

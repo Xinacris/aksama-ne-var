@@ -52,5 +52,93 @@
     ]
    }
   ]
+ },
+ "55b88e2e-4d1d-433a-a868-b5323c16bff2": {
+  "hash": "3b814757a6b4db43",
+  "equipment": [
+   "Kapaklı orta boy tava",
+   "Kesme tahtası ve bıçak",
+   "Spatula"
+  ],
+  "prep": [
+   "Tavayı, kapağı ve spatulayı ocağın yanına koy.",
+   "Yumurtaları buzdolabından al, tezgâha koy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "{{0}} sucuğu ince dilimle: madeni para kalınlığında olsun.",
+     "Tavayı orta ateşe koy; yağ eklemene gerek yok. Dilimleri tek kat dizip iki yüzünü çevir."
+    ],
+    "cue": "Dilimlerin iki yüzü de kızarmış, kenarları hafif kıvrılmış.",
+    "rescue": "Sucuk yapışıyorsa biraz bekle; yağını salınca kendiliğinden ayrılır."
+   },
+   {
+    "how": [
+     "Sucuklar yağ salmaya başlayınca dilimlerin arasında boş yerler aç.",
+     "Yumurtaları birer birer kırıp boşluklara koy."
+    ],
+    "cue": "Yumurtaların akı sucuk yağının içinde yayılıyor.",
+    "rescue": "Yumurta tavaya yapışıyorsa ateşi kıs."
+   },
+   {
+    "how": [
+     "Ateşi kısık ateşe al ve kapağı kapat.",
+     "Beyazlar katılaşana kadar kapağı açmadan bekle."
+    ]
+   },
+   {
+    "how": [
+     "Pul biberi üstüne serp.",
+     "Tavada, sıcakken servis et."
+    ]
+   }
+  ]
+ },
+ "b56c9be6-8bcc-480c-9d0f-3aec105a8f96": {
+  "hash": "2c089572be7c7d5e",
+  "equipment": [
+   "Küçük tava (yaklaşık 20 cm)",
+   "Kâse",
+   "Çatal",
+   "Kesme tahtası ve bıçak",
+   "Spatula"
+  ],
+  "prep": [
+   "Beyaz peyniri elinle ufala.",
+   "Maydanozu yıka, yapraklarını ince kıy.",
+   "Tereyağını buzdolabından al."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Yumurtaları kâseye kır.",
+     "Çatalla hızlıca çırp; üstü köpüklenene kadar."
+    ],
+    "cue": "Sarı ve ak karışmış, üstünde köpük var."
+   },
+   {
+    "how": [
+     "Tavayı orta ateşe koy, {{3}} tereyağını ekle ve erimesini bekle.",
+     "Çırptığın yumurtayı tavaya dök; tavayı hafifçe salla ki yayılsın."
+    ],
+    "cue": "Yumurta tavaya yayılmış, kenarları kabarmaya başlamış.",
+    "rescue": "Yumurta yapışıyorsa ateşi kıs."
+   },
+   {
+    "how": [
+     "Kenarlar kuruyup tavadan ayrılmaya başlayınca spatulayla hafifçe kaldır.",
+     "Peyniri ve maydanozu yumurtanın bir yarısının üstüne serp."
+    ],
+    "cue": "Kenarlar kuru ve tutuyor; ortası henüz hafif akışkan.",
+    "rescue": "Kenarlar hemen yanıyorsa ateşi kıs."
+   },
+   {
+    "how": [
+     "Omleti spatulayla ikiye katla ve sayacı başlat.",
+     "Bir dakika daha pişir; üstüne karabiberi serp ve sıcak servis et."
+    ]
+   }
+  ]
  }
 }
