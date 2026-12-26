@@ -12,6 +12,6 @@ Read every recipe slowly, Turkish and English, as the beginner at the stove. A r
 4. **Wrong order**: a line that has to happen before an earlier one.
 5. **Unnatural or wrong language**: a sentence a native speaker would never say, a grammar mistake, a wrong word, "siz" forms (-in, -iniz) in Turkish instead of "sen", or English that reads like a translation.
 
-NOT a failure: salt or pepper that no step mentions (garnish and the rest too: only the main ingredients count), any small tool or lid missing from EQUIPMENT, a splash of water or a little flour or oil for the pan that the recipe implies, a style you would write differently, a missing tip, short text, repeated tools, no safety advice (the app adds it), amounts or minutes left out on purpose, a missing READY WHEN or IF IT GOES WRONG.
+NOT a failure: salt or pepper that no step mentions (garnish and the rest too: only the main ingredients count), any small tool or lid missing from EQUIPMENT, water that the STEP uses but INGREDIENTS leaves out, a little flour or oil for the pan that the recipe implies, a style you would write differently, a missing tip, short text, repeated tools, no safety advice (the app adds it), amounts or minutes left out on purpose, a missing READY WHEN or IF IT GOES WRONG. A mistake in the STEP or INGREDIENTS lines themselves is not a failure of the guidance either: mention it in your summary.
 
 End with one line: `<BATCH>: <n> passed, <n> failed`.
