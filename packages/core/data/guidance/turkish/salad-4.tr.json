@@ -285,7 +285,7 @@
   ]
  },
  "3a63fd72-525a-4286-843f-74658d3e2834": {
-  "hash": "4c415a25ac8ebb21",
+  "hash": "0f667284807852e0",
   "equipment": [
    "Rende",
    "Büyük kase",
@@ -1017,6 +1017,66 @@
      "Ezmeyi küçük servis kasesine al; kaşığın arkasıyla ortasını hafifçe çukurlaştır.",
      "Üstüne biraz zeytinyağı gezdir ve pul biber serp."
     ]
+   }
+  ]
+ },
+ "d5efc1ad-055c-41ec-bff4-e53a29c9cc4f": {
+  "hash": "06fb143ffb654543",
+  "equipment": [
+   "Büyük, kapaklı tencere",
+   "Süzgeç",
+   "Kesme tahtası ve bıçak",
+   "Küçük kase",
+   "Büyük kase"
+  ],
+  "prep": [
+   "Limonun suyunu sık, bir kenara koy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Ahtapotu soğuk su altında iyice yıka.",
+     "Tencerede {{1}} suyu kaynat.",
+     "Suyun kaynamasını bekleyip ahtapotu defne yapraklarıyla birlikte suya bırak."
+    ]
+   },
+   {
+    "how": [
+     "Ateşi kıs; su sadece hafifçe kabarsın.",
+     "Kapağını kapat, sayacı 45 dakikaya kur ve başlat.",
+     "Süre bitince bıçağın ucunu ahtapotun en kalın yerine sok; kolayca giriyorsa ahtapotu sudan çıkarıp soğumaya bırak."
+    ],
+    "rescue": "Bıçak zor giriyorsa ahtapotu suya geri koy, kapağını kapatıp biraz daha pişir."
+   },
+   {
+    "how": [
+     "Ahtapot elinde tutulacak kadar soğuyunca derisini soy.",
+     "Ahtapotu yaklaşık 2 cm'lik ağız boyutunda dilimlere kes."
+    ],
+    "cue": "Dış deri kolayca kayıp çıkıyor."
+   },
+   {
+    "how": [
+     "Kırmızı soğanı soy, ikiye kes ve yarım parçaları ince dilimle.",
+     "Domatesi ikiye kesip sapını çıkar, küçük küp doğra.",
+     "Maydanozun yapraklarını sapından ayır, ince ince kıy."
+    ]
+   },
+   {
+    "how": [
+     "Küçük kasede {{3}} zeytinyağını ve limonun suyunu çırp.",
+     "{{7}} kekiği ekle ve karıştır.",
+     "Tuz ekleyip tadına bak."
+    ]
+   },
+   {
+    "how": [
+     "Ahtapotu, domatesi, soğanı ve maydanozu büyük kaseye al.",
+     "Sosu üstüne dök ve nazikçe karıştır.",
+     "Kaseyi bir kenara koy; sayacı 15 dakikaya kur ve başlat.",
+     "Süre bitince servis et."
+    ],
+    "cue": "Ahtapot sosu emmiş; soğan ve domates parlak görünüyor."
    }
   ]
  },

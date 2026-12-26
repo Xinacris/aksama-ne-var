@@ -208,6 +208,59 @@
    }
   ]
  },
+ "2e24b50a-de9b-41c2-b5a1-6744b94a072a": {
+  "hash": "8960a331c31b717d",
+  "equipment": [
+   "Kapaklı derin tencere",
+   "Soyacak",
+   "Kesme tahtası",
+   "Bıçak",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Soğanı soy, yemeklik doğra: nohut büyüklüğünde küpler.",
+   "Patatesleri ve havucu soy, küçük küpler halinde doğra.",
+   "Bezelyeyi yıkayıp süz."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tencereyi orta-yüksek ateşe koy, {{8}} yağı ısıt ve etleri tek kat yay.",
+     "Et suyunu salıp kenarları kızarmaya başlayınca karıştır.",
+     "Soğanı ekle, tahta kaşıkla karıştır."
+    ],
+    "cue": "Etin kenarları kahverengi, soğan camsı olmuş."
+   },
+   {
+    "how": [
+     "Salçayı ekle, bir kez çevirerek etlerin ve soğanın arasına yay.",
+     "Sayacı başlat ve salçayı sürekli karıştırarak kavur; rengi koyulaşsın."
+    ],
+    "cue": "Salça koyu kırmızı-kahverengi olur ve tencerenin dibine yapışmaz.",
+    "rescue": "Salça yapışıyorsa bir kaşık su ekle ve dibini sıyır."
+   },
+   {
+    "how": [
+     "Patatesleri, havucu ve bezelyeyi tencereye ekle.",
+     "Hepsini bir kez karıştır ki salça her birine bulaşsın."
+    ]
+   },
+   {
+    "how": [
+     "Suyu kenardan dök ve kaşıkla bir kez karıştır.",
+     "Tuzu ve karabiberi azar azar ekle, her seferinde tadına bak."
+    ]
+   },
+   {
+    "how": [
+     "Kapağı kapat, ateşi kıs ve sayacı başlat.",
+     "Ara sıra karıştır; dibi tutmasın, sos azalırsa biraz sıcak su ekle.",
+     "Sayaç bitince ocağı kapat ve sıcak servis et."
+    ],
+    "rescue": "Sos çok sulu kalırsa kapağı açıp ateşi biraz yükselt."
+   }
+  ]
+ },
  "2ea7dfb9-6833-4342-a468-85d81192f9c9": {
   "hash": "1a687bd3ab5cb14f",
   "equipment": [
@@ -529,7 +582,7 @@
   ]
  },
  "83e33cbd-8d07-47db-a39e-6cfd40c4b817": {
-  "hash": "05f75765e91d5941",
+  "hash": "4d9fcb14cc361080",
   "equipment": [
    "Orta boy tencere",
    "Soyacak",

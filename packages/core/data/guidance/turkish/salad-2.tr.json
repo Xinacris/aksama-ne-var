@@ -398,7 +398,7 @@
   ]
  },
  "580be440-f153-411d-bc50-5b243d760d2b": {
-  "hash": "eb7367059542b0c9",
+  "hash": "895e642946436345",
   "equipment": [
    "Süzgeç",
    "Kesme tahtası ve bıçak",
@@ -651,7 +651,7 @@
   ]
  },
  "a30070bb-6a76-4e65-9ac5-dc1af5bbd402": {
-  "hash": "ffaf9bbc822c46d0",
+  "hash": "253162439e837a8f",
   "equipment": [
    "Süzgeç",
    "Kesme tahtası ve bıçak",
@@ -704,6 +704,60 @@
      "Süre bitince servis et."
     ],
     "cue": "Sos nohudun ve sebzelerin arasına karışmış; salata parlak görünüyor."
+   }
+  ]
+ },
+ "a53351df-70da-492f-94cf-ec0d4f924da5": {
+  "hash": "ce37d81bad2d6d7f",
+  "equipment": [
+   "Büyük karıştırma kabı",
+   "Kapaklı kase ya da tabak (bulguru örtmek için)",
+   "Keskin bıçak ve kesme tahtası",
+   "Çaydanlık ya da tencere (suyu kaynatmak için)",
+   "Kaşık"
+  ],
+  "prep": [
+   "Bulguru ölç, büyük kaseye koy.",
+   "Suyu ocakta kaynat.",
+   "Yeşil soğanı, maydanozu ve naneyi yıka, kurulat ve ince kıy.",
+   "Domatesi yıka, küçük küpler halinde doğra.",
+   "Limonu ikiye kes.",
+   "Salçaları, nar ekşisini ve zeytinyağını tezgâha çıkar.",
+   "Marulun yapraklarını ayır, yıka ve kurula."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Kaynar suyu bulgurun üzerine yavaşça dök.",
+     "Kaseyi kapakla ya da tabakla ört ve 15 dakika için sayacı başlat.",
+     "Sayaç bitene kadar kaseyi açma; bulgur suyu içsin."
+    ],
+    "cue": "Bulgur suyu içmiş, tane tane ve yumuşak; kasede su kalmamış.",
+    "rescue": "Bulgur hâlâ sert ve kasede su varsa üzerini tekrar ört ve biraz daha beklet."
+   },
+   {
+    "how": [
+     "{{1}} domates salçasını, {{2}} biber salçasını ve {{9}} zeytinyağını ekle.",
+     "Avuçlarınla bastırarak, salça her tanesine yapışana kadar yoğur."
+    ],
+    "cue": "Bulgur kırmızımsı ve her yeri aynı renkte."
+   },
+   {
+    "how": [
+     "Yeşillikleri ve küp küp doğradığın domatesi bulgura ekle.",
+     "Elinle ya da kaşıkla iyice karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Limonun suyunu sık ve {{8}} nar ekşisini ekle.",
+     "Kimyonu ve tuzu ekle, tadına bak."
+    ]
+   },
+   {
+    "how": [
+     "Kısırı marul yapraklarının üstüne al ve hemen servis et."
+    ]
    }
   ]
  },

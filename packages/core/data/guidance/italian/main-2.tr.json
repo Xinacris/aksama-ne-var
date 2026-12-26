@@ -322,8 +322,96 @@
    }
   ]
  },
+ "56c82693-a5d7-4979-ab9d-6077227e5c23": {
+  "hash": "53c74926a3ad985a",
+  "equipment": [
+   "Geniş tencere, kapaklı (yaklaşık 28 cm)",
+   "Tahta kaşık",
+   "Kâse (un için)",
+   "Kağıt havlu",
+   "Tabak"
+  ],
+  "prep": [
+   "Tavuk parçalarını kağıt havluyla kurula; ıslak tavuk kızarmaz.",
+   "Soğanı soy, ince doğra: küçük, düzgün parçalar olsun.",
+   "Biberin sapını ve çekirdeklerini çıkar, şerit şerit kes.",
+   "Mantarları nemli kağıt havluyla sil, ince dilimle. Suya koyma, su çeker.",
+   "Sarımsağı soy, ince doğra.",
+   "Unu bir kâseye koy.",
+   "Beyaz şarabı ve domates püresini ölçüp kenara koy.",
+   "Maydanozu yıka, kurula ve ince kıy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tuzu ve karabiberi tavuk parçalarının her yüzüne serp.",
+     "Parçaları una bulayıp elinle çevir; her yeri ince bir tabaka un kaplasın.",
+     "Fazla unu silkele ve parçaları tabağa koy."
+    ],
+    "cue": "Parçalar ince bir un tabakasıyla kaplı, üstlerinde topaklı un yok."
+   },
+   {
+    "how": [
+     "Geniş tencereyi orta-yüksek ateşte ısıt, {{4}} zeytinyağını ekle ve ısınmasını bekle.",
+     "Tavuğu derisi aşağı gelecek şekilde tek kat diz.",
+     "Deri altın olana kadar kıpırdatma; çevirip diğer yüzünü de kızart, tabağa al."
+    ],
+    "cue": "Deri altın sarısı olunca parçalar tavanın dibinden kendiliğinden ayrılır.",
+    "rescue": "Parçalar üst üste biniyorsa ya da tava doluysa tavuk buharda pişer, kızarmaz; iki seferde yap."
+   },
+   {
+    "how": [
+     "Ateşi orta yap.",
+     "Soğanı, biberi ve mantarı tencereye ekle; bir kez karıştır.",
+     "Sayacı başlat, ara sıra karıştırarak yumuşamasını bekle."
+    ],
+    "cue": "Soğan yumuşayıp camsı oldu, biber yumuşamış ama dağılmamış.",
+    "rescue": "Dibi kararmaya başlarsa bir kaşık su ekle ve tahta kaşıkla dibini sıyır."
+   },
+   {
+    "how": [
+     "Sarımsağı ekle ve tahta kaşıkla sürekli karıştır.",
+     "Sarımsak çabuk kızarır, bu kısa sürede tencerenin başından ayrılma.",
+     "Sayacı başlat."
+    ],
+    "cue": "Mutfağa sarımsak kokusu yayılıyor, rengi hâlâ açık.",
+    "rescue": "Sarımsak koyulaşmaya başlarsa bir kaşık su ekle ve ateşi kıs."
+   },
+   {
+    "how": [
+     "Beyaz şarabı tencereye dök.",
+     "Tahta kaşıkla dibi ve kenarları sıyır; kahverengi parçalar sosa karışsın.",
+     "Sayacı başlat ve şarabın kaynamasını bekle."
+    ],
+    "cue": "Sert alkol kokusu azalır, tencerenin dibi temizlenir, kahverengi parçalar kalkar."
+   },
+   {
+    "how": [
+     "Domates püresini, suyu, kekiği ve defne yapraklarını ekle, karıştır.",
+     "Tavuk parçalarını sosun içine geri koy; derisi üstte kalsın.",
+     "Kapağı kapat, ateşi kıs ve sayacı başlat."
+    ],
+    "rescue": "Sos çok azalıp dibi tutuyorsa bir kaşık su ekle ve karıştır."
+   },
+   {
+    "how": [
+     "Kapağı kaldır ve defne yapraklarını sosun içinden çıkar.",
+     "Kaşıkla sosu tadına bak; tuzunu azar azar ayarla.",
+     "Kapağı açık bırakıp kısık ateşte bekle; sosu gözünle takip et."
+    ],
+    "cue": "Sos kaşığın arkasını ince bir tabaka gibi kaplar; parmağınla çizince iz kalır."
+   },
+   {
+    "how": [
+     "Tavuğu tabağa koy, sosu üstüne kaşıkla gezdir.",
+     "Tabakları ocaktan hemen sonra servis et."
+    ],
+    "cue": "Sos tabakta yayılmadan durur, tavuk parçaları sosla kaplı."
+   }
+  ]
+ },
  "60b15e31-cba8-4e28-8280-394a29aa6766": {
-  "hash": "072406bfc1dd7b23",
+  "hash": "ba295858ec9048bc",
   "equipment": [
    "Geniş tencere (risotto için)",
    "İkinci tencere (sebze suyu için)",

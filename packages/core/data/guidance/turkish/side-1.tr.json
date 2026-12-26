@@ -52,6 +52,61 @@
    }
   ]
  },
+ "20b0829b-7a49-40eb-8f51-0040823fc406": {
+  "hash": "ecf51bca2440605e",
+  "equipment": [
+   "Kenarlı fırın tepsisi",
+   "Büyük tencere",
+   "Süzgeç",
+   "Kesme tahtası ve bıçak",
+   "Çırpma teli",
+   "Fırça ya da kaşık",
+   "Folyo"
+  ],
+  "prep": [
+   "Beyaz peyniri elinle ufala.",
+   "Maydanozu yıka, ince kıy.",
+   "Tereyağını ocakta eritip bir kenara al."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Her yufkayı tepsinin üstüne koy, kenarlarını bıçakla kes ki tepsiye sığsın.",
+     "Büyük tencerede tuzlu suyu kaynat; yufkaları birer birer kısa süre haşla.",
+     "Her birini süzgeçle çıkarıp soğuk suya al, bir kenara diz."
+    ],
+    "cue": "Yufka esnemiş, yumuşamış ve bükülebiliyor.",
+    "rescue": "Yufka yapışırsa zorlama; biraz bekle, kendiliğinden ayrılır."
+   },
+   {
+    "how": [
+     "Bir kaba yumurtaları kır, {{3}} sütü ekle.",
+     "Eritilmiş tereyağının yarısını da ekle ve çırpma teliyle iyice çırp."
+    ],
+    "cue": "Karışım açık sarı, köpüklü ve pürüzsüz."
+   },
+   {
+    "how": [
+     "Tepsiye ilk yufkayı koy, üstünü karışımla fırçala.",
+     "Bu şekilde birkaç yufka daha kat kat diz.",
+     "Peyniri ve maydanozu karıştırıp yufkaların ortasına yay."
+    ]
+   },
+   {
+    "how": [
+     "Kalan yufkaları da karışımla yağlayarak üst üste kapat, üstünü de fırçala. Kalan eritilmiş tereyağını en üste gezdir.",
+     "Fırını şimdi 180 dereceye aç; tepsi girene kadar ısınsın."
+    ]
+   },
+   {
+    "how": [
+     "Tepsiyi ısınmış fırının orta rafına koy, sayacı başlat.",
+     "Üstü altın rengi olana kadar fırını sık açma, ısı kaçar."
+    ],
+    "rescue": "Üstü erken kararıyorsa tepsinin üstünü folyoyla gevşekçe ört."
+   }
+  ]
+ },
  "27da02ec-4505-4efa-b518-35f39998fd33": {
   "hash": "39b627eb9bd0f147",
   "equipment": [
@@ -510,6 +565,55 @@
    }
   ]
  },
+ "c166da6d-ff29-451c-a970-8b6b6f74886d": {
+  "hash": "4ed99b82df3d75de",
+  "equipment": [
+   "Büyük tencere (patates için)",
+   "Geniş tava (soğan için)",
+   "Derin kâse",
+   "Çatal",
+   "Kesme tahtası ve bıçak",
+   "Fırın tepsisi (yaklaşık 25x35 cm)",
+   "Silikon fırça ya da kaşık"
+  ],
+  "prep": [
+   "Soğanı soy, ince doğra.",
+   "Patatesleri yıka, kabuklarını soy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tavada yağın birazını ısıtıp soğanı pembeleşene kadar kavur, ocaktan al.",
+     "Patatesleri üstünü geçecek kadar suyla haşla; çatal rahatça girince süz.",
+     "Patatesleri sıcakken çatalla ez; kavrulmuş soğanı, pul biberi ve tuzu ekle, karıştır."
+    ],
+    "cue": "Patates çatalla kolayca girer ve ezilince pürüzsüz dağılır."
+   },
+   {
+    "how": [
+     "Yumurtayı küçük bir kâseye kır, sütü ve kalan yağı ekleyip çatalla pürüzsüz olana kadar çırp."
+    ]
+   },
+   {
+    "how": [
+     "Yufkayı tezgâha düz serip karışımı kenarlarına kadar tüm yüzeyine sürerek yağla.",
+     "Kenarına patatesli harcı koy ve sıkıca rulo yap."
+    ]
+   },
+   {
+    "how": [
+     "Ruloları fırın tepsisine yan yana diz, üzerine karışımın kalanını sür.",
+     "Fırını şimdi 180°C'ye ayarla, tepsi girene kadar ısınsın."
+    ]
+   },
+   {
+    "how": [
+     "Tepsiyi ısınmış fırının orta rafına koy ve 35 dakika sayacı başlat."
+    ],
+    "rescue": "Üstü çok çabuk kararıyorsa tepsinin üstünü folyoyla gevşekçe ört."
+   }
+  ]
+ },
  "db26ac0b-505f-4dd4-ba52-b5b0b5b22ca0": {
   "hash": "24bee6d6f600eb42",
   "equipment": [
@@ -708,7 +812,7 @@
   ]
  },
  "ea87224e-9f73-452d-8a29-3652c3ca3bb1": {
-  "hash": "2764170abdabfc96",
+  "hash": "c0dbb871ee91fc35",
   "equipment": [
    "Kaşık (kabakların içini oymak için)",
    "Geniş tava (soğan ve pirinç için)",

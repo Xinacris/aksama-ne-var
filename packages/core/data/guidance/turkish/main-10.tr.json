@@ -641,7 +641,7 @@
   ]
  },
  "65625252-6618-48e7-880e-c31d6c1c0328": {
-  "hash": "002e9e7571ad7419",
+  "hash": "c03f93e7714086bb",
   "equipment": [
    "Geniş, kapaklı tava",
    "Tahta kaşık",
@@ -1183,6 +1183,72 @@
    }
   ]
  },
+ "b5686386-11c3-423a-bfdc-451734a2f30a": {
+  "hash": "94e2358d78e00641",
+  "equipment": [
+   "Büyük karıştırma kabı",
+   "Rende",
+   "Geniş tava (yaklaşık 28 cm)",
+   "Maşa ya da spatula",
+   "Servis tabağı",
+   "Küçük kase"
+  ],
+  "prep": [
+   "Soğanı soy, ince tarafından rendele.",
+   "Bayat ekmeğin kabuğunu ayır, içini küçük parçalara böl.",
+   "Yeşil biberleri yıka, sapını kes.",
+   "Yoğurdu buzdolabından çıkar.",
+   "Kimyon, toz kırmızı biber, tuz ve karabiberi elinin altına koy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Bayat ekmek parçalarını bir kâseye koy, suyla kapla ve iyice ıslansın.",
+     "Ekmeği avucunda sık, fazla su kalmasın.",
+     "Kıymayı büyük kaba koy; soğanı, ekmeği, yumurtayı, kimyonu, toz kırmızı biberi, tuzu ve karabiberi üstüne ekle.",
+     "Elinle bastırıp katlayarak yoğur, her yeri aynı renk olsun."
+    ],
+    "cue": "Harç ele yapışıyor ama tek bir topak halinde duruyor.",
+    "rescue": "Harç hâlâ çok yumuşaksa, bir sonraki adımda buzdolabında dinlenince toparlanır."
+   },
+   {
+    "how": [
+     "Ellerini suyla ıslat, harçtan bir parça al ve avuçla parmak kalınlığında, uzunca bir köfte yap.",
+     "Köfteleri tabağa diz, üstünü ört, buzdolabına koy ve sayacı 30 dakika için başlat."
+    ],
+    "cue": "Soğuyunca köfteler uzun şeklini koruyor, dokununca dağılmıyor.",
+    "rescue": "Köfteler dağılıyorsa harç hâlâ yumuşaktır; buzdolabında biraz daha beklet."
+   },
+   {
+    "how": [
+     "Tavayı orta-yüksek ateşe koy, {{8}} yağı ekle.",
+     "Yağın ısınmasını bekle, sonra köfteye geç."
+    ],
+    "cue": "Yağ kızınca tavanın dibinde hafif dalgalar oluşur."
+   },
+   {
+    "how": [
+     "Köfteleri aralarında boşluk kalacak şekilde tavaya diz; sığmıyorsa iki seferde yap.",
+     "Altı kızarana kadar dokunma, sonra maşayla bir kez çevir.",
+     "Öbür yüzünü de kızart; kenarları da kahverengi olsun.",
+     "Biberleri de tavada, köftelerin yanında çevirerek yumuşayana kadar kavur."
+    ],
+    "rescue": "Köfte tavaya yapışıyorsa altı henüz kızarmamıştır; biraz daha bekle, kendiliğinden ayrılır."
+   },
+   {
+    "how": [
+     "Domatesleri kalın dilimler halinde kes.",
+     "Dilimleri ve tavada kavrulmuş biberleri servis tabağına yan yana diz."
+    ]
+   },
+   {
+    "how": [
+     "Köfteleri sıcakken tabağa al; yanına domates dilimlerini ve biberleri koy.",
+     "Yoğurdu küçük kaseye koy ve köftelerle birlikte servis et."
+    ]
+   }
+  ]
+ },
  "b56c9be6-8bcc-480c-9d0f-3aec105a8f96": {
   "hash": "2c089572be7c7d5e",
   "equipment": [
@@ -1430,7 +1496,7 @@
   ]
  },
  "e14f79a5-ba36-4dec-bbbc-d0471ae815f7": {
-  "hash": "e4b213d079a77bf4",
+  "hash": "cc2b0becc4d2bb60",
   "equipment": [
    "Geniş tava (yaklaşık 28 cm)",
    "Kağıt havlu",

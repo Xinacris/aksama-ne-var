@@ -499,7 +499,7 @@
   ]
  },
  "6ad4fbb9-3a6f-404e-9cf8-715af593356f": {
-  "hash": "cdb90dd757a42383",
+  "hash": "29cad3a22fa6255e",
   "equipment": [
    "A baking tray",
    "A pastry brush",
@@ -1082,6 +1082,82 @@
      "When the timer goes off, serve it cold."
     ],
     "cue": "The fruit is soft, the syrup is cold, and it spoons out easily."
+   }
+  ]
+ },
+ "fdd2f805-501a-444b-a4bf-db9b43d537db": {
+  "hash": "e7d6d656d1424d3a",
+  "equipment": [
+   "A heavy-based pan (about 3 litres)",
+   "A wooden spoon",
+   "A small bowl",
+   "An oven dish (about 20x25 cm)",
+   "A small sieve (for the cinnamon)",
+   "Oven gloves",
+   "A sieve"
+  ],
+  "prep": [
+   "Rinse the rice well under cold water, put it in a sieve and drain it.",
+   "Pour a part of the milk into a small bowl for the cornflour; the rest goes into the pan later.",
+   "Get the sugar, cornflour, cinnamon and vanilla out and ready on the counter.",
+   "Keep a small piece of the butter aside for greasing the baking dish."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Put the rice and the water in the pan and set it on medium heat.",
+     "When it starts to boil, turn the heat down and leave the lid off.",
+     "Start the timer and stir now and then so it doesn't stick."
+    ],
+    "cue": "The rice is soft and most of the water has been absorbed.",
+    "rescue": "If the water runs out and the rice is still hard, add a splash of water."
+   },
+   {
+    "how": [
+     "Put the cornflour in the small bowl and pour in the part of the milk you set aside.",
+     "Stir with a spoon, pressing out any lumps, and check the sides of the bowl."
+    ],
+    "cue": "The mixture is smooth with no lumps and slightly thicker than milk."
+   },
+   {
+    "how": [
+     "Add the rest of the milk, the sugar and a pinch of salt to the rice pan.",
+     "Keep the heat on medium and stir constantly so it doesn't catch.",
+     "Start the timer and keep stirring."
+    ],
+    "cue": "The mixture is starting to thicken; a spoon drawn through it leaves a trail on the bottom.",
+    "rescue": "If it starts to catch, turn the heat down a little and scrape the bottom with the spoon."
+   },
+   {
+    "how": [
+     "Pour the cornflour mixture into the pan slowly and don't stop stirring.",
+     "Keep stirring until it thickens; check there are no lumps.",
+     "Turn off the heat, add the butter and vanilla and stir once more."
+    ],
+    "cue": "The mixture is thick enough to coat the back of the spoon."
+   },
+   {
+    "how": [
+     "Switch the oven on now and set it to 180 degrees; it takes a while to heat up.",
+     "Rub the butter you kept aside over the inside of the baking dish.",
+     "Pour the pudding into the dish and smooth the top with a spoon."
+    ]
+   },
+   {
+    "how": [
+     "Sprinkle the cinnamon evenly over the top through a small sieve.",
+     "Put the dish in the middle of the oven and start the timer."
+    ],
+    "rescue": "If the top darkens too fast, lay foil loosely over the dish."
+   },
+   {
+    "how": [
+     "Take the dish out of the oven and leave it on the counter until it reaches room temperature.",
+     "Cover it, put it in the fridge and start the timer.",
+     "When the timer goes off, serve it cold."
+    ],
+    "cue": "A slice holds its shape at the edges and doesn't fall apart.",
+    "rescue": "If you chill it while still warm, water collects on the surface; let it cool fully first."
    }
   ]
  }

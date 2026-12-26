@@ -1,6 +1,6 @@
 {
  "01be81ac-971f-4ecb-802e-c8e87db8d918": {
-  "hash": "066a1d9fa7414bdb",
+  "hash": "2edf343ea0b74bb2",
   "equipment": [
    "Büyük kase",
    "Geniş tencere (yaklaşık 28 cm)",
@@ -404,6 +404,50 @@
    }
   ]
  },
+ "2bc40c1a-8703-4d99-be3a-7a65fefaea99": {
+  "hash": "965a2933773f4907",
+  "equipment": [
+   "Kapaklı derin tencere",
+   "Soyacak",
+   "Kesme tahtası",
+   "Bıçak",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Soğanı soy, yemeklik doğra: nohut büyüklüğünde küpler.",
+   "Patatesleri soy, küp doğra.",
+   "Sivri biberlerin sapını kes, yıka, ince halka doğra."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tencereyi orta ateşe koy, {{7}} yağı ısıt; soğanı at ve tahta kaşıkla karıştır.",
+     "Soğan yumuşayınca kıymayı ekle, topaklarını kaşıkla ufala.",
+     "Ara sıra karıştır, dibi tutmasın."
+    ],
+    "cue": "Tencerede su kalmadığında kıyma ufalanmış ve kahverengi olur.",
+    "rescue": "Dibi tutmaya başlarsa bir kaşık su ekle ve dibini sıyır."
+   },
+   {
+    "how": [
+     "Salçayı ekle, kıymaya karıştır.",
+     "Biberleri ve pul biberi ekle; tahta kaşıkla karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Küp patatesleri tencereye ekle, tahta kaşıkla karıştır.",
+     "Suyu kenardan dök; patatesler suyun altında hafifçe kalsın, dibi bir kez daha karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Kapağı kapat, ateşi orta seviyede tut ve sayacı başlat.",
+     "Sayaç bitince tuzu azar azar ekle, tadına bak."
+    ]
+   }
+  ]
+ },
  "2d0c6e91-3d3b-4929-9134-1efd3c7257a3": {
   "hash": "66b73fec2469c650",
   "equipment": [
@@ -458,7 +502,7 @@
   ]
  },
  "31cd83be-3763-4271-87be-d08d63a15e21": {
-  "hash": "323e6eed2648c3d1",
+  "hash": "449059a82baa5404",
   "equipment": [
    "Kenarlı fırın tepsisi",
    "Geniş tava",
@@ -526,7 +570,7 @@
    {
     "how": [
      "Et suyunu ekledikten sonra ateşi kıs; sos sadece hafif kaynasın.",
-     "Tahta kaşığın arkasıyla sebzeleri tencerenin dibinde ez; parça kalmasın.",
+     "Tahta kaşığın arkasıyla sebzeleri tencerenin dibinde ez; sonra kalan tereyağını ekleyip erit.",
      "Tuzu ve karabiberi azar azar ekle, her seferinde tadına bak."
     ],
     "cue": "Sos kaşıktan yavaş akıyor ve kaşığın arkasına yapışıyor.",

@@ -285,7 +285,7 @@
   ]
  },
  "37d7ee69-6a98-4f90-9fa2-9afb6e1a121b": {
-  "hash": "4fe55eb549122d01",
+  "hash": "d450f4e508730671",
   "equipment": [
    "Fırın tepsisi",
    "Kesme tahtası",
@@ -864,6 +864,63 @@
      "Fırın eldiveniyle tepsiyi çıkar ve pideleri hemen tabağa al.",
      "Eritilmiş tereyağını fırçayla yüzeyine ve kenarlarına ince sür.",
      "Sıcakken servis et; soğuyunca hamur sertleşir."
+    ]
+   }
+  ]
+ },
+ "7ed42962-dd78-4c28-b555-282f6e187582": {
+  "hash": "d68b0cfa67b57c56",
+  "equipment": [
+   "Kapaklı derin tencere",
+   "İkinci tava",
+   "Süzgeç",
+   "Kesme tahtası",
+   "Bıçak",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Mercimeği süzgece al, küçük taş varsa ayıkla.",
+   "Soğanı soy, yemeklik doğra: nohut büyüklüğünde küpler.",
+   "Sarımsakları soy, ince doğra.",
+   "Bulguru bir kaseye, iki salçayı ayrı bir kaseye al.",
+   "Yoğurdu buzdolabından çıkar."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Mercimeği süzgecin altında yıka, tencereye al ve üzerini geçecek kadar su ekle.",
+     "Ateşi yükselt; kaynayınca orta ateşe indir.",
+     "Sayacı başlat ve ara sıra karıştır; suyunu süzme, tencerede kalsın."
+    ],
+    "cue": "Mercimek taneleri yumuşamış, parmakla ezilebiliyor; tencerede sıvı kalmış.",
+    "rescue": "Su çok azalırsa biraz sıcak su ekle."
+   },
+   {
+    "how": [
+     "Ayrı tavayı ocağa koy, {{6}} yağı ısıt.",
+     "Soğanı ve sarımsağı ekle; tahta kaşıkla karıştırarak yumuşat.",
+     "Salçaları ekle, kısık ateşte yağla karıştır."
+    ],
+    "cue": "Soğan yumuşak, salçanın kokusu çıkar ve rengi koyulaşır.",
+    "rescue": "Salça yapışırsa bir kaşık su ekle ve dibini sıyır."
+   },
+   {
+    "how": [
+     "Tavadaki karışımı mercimeğin üstüne dök.",
+     "Bulguru da ekle ve tahta kaşıkla iyice karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Sayacı başlat ve ara sıra karıştır; dibi tutmasın.",
+     "Kıvam fazla sulu kalırsa azar azar su ekle; sonunda kaşıktan yavaş akan koyu bir kıvam olsun."
+    ],
+    "cue": "Bulgur taneleri yumuşamış, kaşıktan yavaş akan koyu bir kıvam almış."
+   },
+   {
+    "how": [
+     "Ocağı kapat; tuzu azar azar ekle, tadına bak.",
+     "Pul biberi üstüne serp, karıştır; yanında yoğurtla sıcak servis et."
     ]
    }
   ]

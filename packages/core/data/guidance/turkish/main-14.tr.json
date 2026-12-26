@@ -191,6 +191,108 @@
    }
   ]
  },
+ "3be13463-ced0-455b-a4a5-cb77f34e5a38": {
+  "hash": "5964ab0e31c8e50a",
+  "equipment": [
+   "Kapaklı orta boy tava",
+   "Kesme tahtası ve bıçak",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Soğanı soy, küçük küp doğra.",
+   "Domatesi yıka, küçük küp doğra.",
+   "Kıymayı buzdolabından al."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tavayı orta ateşe koy, {{6}} yağı ısıt; soğanı ekle ve yumuşayana kadar karıştır.",
+     "{{0}} kıymayı ekle; tahta kaşıkla parçalayarak suyunu çekene kadar pişir."
+    ],
+    "cue": "Kıyma dağılmış, tavada su kalmamış.",
+    "rescue": "Soğan kararmaya başlarsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Domatesi tavaya ekle ve karıştır.",
+     "Tuzu azar azar ekle; domates yumuşayıp suyunu salana kadar pişir."
+    ],
+    "cue": "Domatesler dağılmış, sos gibi olmuş."
+   },
+   {
+    "how": [
+     "Kıymanın ve domatesin üstünde boşluklar aç, yumurtaları tek tek kır.",
+     "Kapağı kapat, ateşi kıs ve aklar katılaşana kadar bekle."
+    ],
+    "cue": "Aklar beyaz ve katı, dokununca dağılmıyor."
+   },
+   {
+    "how": [
+     "Pul biberi üstüne serp.",
+     "Sıcak sıcak servis et."
+    ]
+   }
+  ]
+ },
+ "3d406f45-9809-4c53-afab-fdccd49fbb79": {
+  "hash": "5273a3fd29b14331",
+  "equipment": [
+   "Büyük tencere",
+   "Süzgeç",
+   "Büyük karıştırma kabı",
+   "Rende",
+   "Bıçak ve kesme tahtası",
+   "Tahta kaşık",
+   "Kepçe",
+   "Küçük kase",
+   "Tabak"
+  ],
+  "prep": [
+   "Pirinci süzgeçte yıka.",
+   "Soğanı soy, rendele.",
+   "Patatesleri soy, küp doğra.",
+   "Havucu soy, küp doğra.",
+   "Limonu ikiye kes, suyunu küçük bir kaseye sık.",
+   "Unu tabağa koy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Kıymayı büyük kaba koy; rendelenmiş soğanı, {{1}} pirinci, tuzu ve karabiberi ekle.",
+     "Elinle yoğur, bir topak olsun.",
+     "Nohut büyüklüğünde toplar yuvarla ve unla hafifçe bula."
+    ],
+    "cue": "Toplar elde tutunuyor, dağılmıyor."
+   },
+   {
+    "how": [
+     "Tencereyi orta ateşe koy, {{11}} yağı ısıt; {{5}} salçayı ekle ve çevirerek kavur.",
+     "Sıcak suyu ekle, karıştır."
+    ],
+    "cue": "Salça koyu kırmızıya döner, kokusu tatlılaşır."
+   },
+   {
+    "how": [
+     "Küp doğranmış patatesi ve havucu suya ekle.",
+     "Su kaynayınca köfteleri tek tek bırak."
+    ]
+   },
+   {
+    "how": [
+     "Ateşi kıs.",
+     "Sayacı 20 dakikaya kur, arada bir dibini karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Yumurtayı limon suyuyla birlikte kaseye koy, iyice çırp.",
+     "Kepçeyle tencereden çorba alıp yumurtaya azar azar ekle, sürekli çırp.",
+     "Karışımı tencereye dök, bir kez karıştır ve ocağı kapat."
+    ],
+    "rescue": "Yumurtayı direkt tencereye dökersen topaklanır; önce çorbadan alıp ılıştır."
+   }
+  ]
+ },
  "490c43b2-f552-4cf1-a6b6-f3a1cc2d813c": {
   "hash": "af037b6feb2ee2fb",
   "equipment": [
@@ -457,7 +559,7 @@
   ]
  },
  "8a6cd198-7f1a-47d5-9777-edd5b0ac5ce2": {
-  "hash": "ae6832b6ef6eda22",
+  "hash": "1a2f7e37018182fb",
   "equipment": [
    "Tava",
    "Tahta kaşık",

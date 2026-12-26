@@ -208,6 +208,59 @@
    }
   ]
  },
+ "2e24b50a-de9b-41c2-b5a1-6744b94a072a": {
+  "hash": "8960a331c31b717d",
+  "equipment": [
+   "A lidded deep pot",
+   "A peeler",
+   "A chopping board",
+   "A knife",
+   "A wooden spoon"
+  ],
+  "prep": [
+   "Peel the onion and dice it: pieces the size of a chickpea.",
+   "Peel the potatoes and carrot and dice them into small cubes.",
+   "Rinse the peas and drain them."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Put the pan on medium-high heat, warm {{8}} of oil and spread the meat in one layer.",
+     "When the meat releases its juice and the edges start to brown, stir it.",
+     "Add the onion and stir it with a wooden spoon."
+    ],
+    "cue": "The meat edges are brown and the onion looks glassy."
+   },
+   {
+    "how": [
+     "Add the tomato paste and spread it over the meat and onion.",
+     "Start the timer and keep stirring the paste as it cooks so it turns darker red."
+    ],
+    "cue": "The paste turns dark red-brown, smells cooked and doesn't stick to the pot.",
+    "rescue": "If the paste sticks, add a spoonful of water and scrape the bottom."
+   },
+   {
+    "how": [
+     "Add the diced potato, carrot and peas to the pot.",
+     "Stir everything once so the paste coats it all."
+    ]
+   },
+   {
+    "how": [
+     "Pour the hot water in at the side and stir once with the spoon.",
+     "Add the salt and black pepper little by little, tasting as you go."
+    ]
+   },
+   {
+    "how": [
+     "Put the lid on, turn the heat to low and start the timer.",
+     "Stir now and then so it doesn't stick, and add a splash of hot water if the sauce gets too thin.",
+     "When the timer goes off, turn off the heat and serve hot."
+    ],
+    "rescue": "If the sauce is still too watery, take the lid off and turn the heat up a little."
+   }
+  ]
+ },
  "2ea7dfb9-6833-4342-a468-85d81192f9c9": {
   "hash": "1a687bd3ab5cb14f",
   "equipment": [
@@ -529,7 +582,7 @@
   ]
  },
  "83e33cbd-8d07-47db-a39e-6cfd40c4b817": {
-  "hash": "05f75765e91d5941",
+  "hash": "4d9fcb14cc361080",
   "equipment": [
    "A medium pot",
    "A peeler",

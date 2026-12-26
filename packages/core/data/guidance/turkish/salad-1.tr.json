@@ -253,6 +253,66 @@
    }
   ]
  },
+ "2d110a15-2138-494a-a1fd-8998ba02471f": {
+  "hash": "7343d88e8e5d2002",
+  "equipment": [
+   "Büyük tencere",
+   "Kâse (yoğurt için)",
+   "Kesme tahtası ve bıçak",
+   "Küçük tava",
+   "Çatal ya da küçük çırpıcı",
+   "Kaşık"
+  ],
+  "prep": [
+   "Pancarların toprağını iyice yıka, yapraklı sapları 2 cm kalacak şekilde kes.",
+   "Sarımsağı soy, bıçağın yassı yüzüyle ez.",
+   "Dereotunu yıka, kurula ve ince ince kıy.",
+   "Cevizleri elinle kabaca kır."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Büyük tencereye pancarları kapatacak kadar su koy ve kaynat.",
+     "Pancarları kaşıkla dikkatle suya bırak, ateşi orta yap ve sayacı başlat.",
+     "Kapağını kapalı tut; su azalırsa sıcak su ekle."
+    ],
+    "cue": "Çatal pancarın içine rahatça giriyor.",
+    "rescue": "Pancar sertse haşlamayı uzat; su kaynamıyorsa ateşi biraz artır."
+   },
+   {
+    "how": [
+     "Pancarlar elinde tutulacak kadar soğuyunca kabuklarını parmaklarınla çek.",
+     "Pancarları ikiye kes, her yarımı küçük küpler halinde doğra.",
+     "Küpleri kaseye al; elinde kırmızı leke kalması normal."
+    ],
+    "rescue": "Kabuk çıkmıyorsa pancarı biraz daha soğutup tekrar dene."
+   },
+   {
+    "how": [
+     "Süzme yoğurdu kaseye al.",
+     "Ezilmiş sarımsağı ve bir tutam tuzu ekle.",
+     "Çatalla ya da çırpıcıyla pürüzsüz olana kadar çırp."
+    ],
+    "cue": "Yoğurt pürüzsüz, bembeyaz ve sarımsak kokuyor."
+   },
+   {
+    "how": [
+     "Tavayı orta ateşe koy, {{4}} zeytinyağını ekle ve ısınmasını bekle.",
+     "Cevizleri tavaya dök, sayacı başlat ve sık sık sallayarak çevir.",
+     "Süre dolunca ocağı kapat; cevizleri hemen tabağa al, tavada bırakma."
+    ],
+    "cue": "Cevizler hafif esmerleşmiş, yağ parlıyor ve kavrulmuş koku geliyor.",
+    "rescue": "Yanık koku gelirse cevizleri hemen tabağa al ve yanmış parçaları ayıkla."
+   },
+   {
+    "how": [
+     "Pancarları yoğurdun içine ekle ve çatalla yavaşça karıştır.",
+     "Üstüne cevizleri ve dereotunu serp."
+    ],
+    "cue": "Yoğurt pembe-mor renge bulanmış; üstünde yeşil dereotu ve ceviz parçaları görünüyor."
+   }
+  ]
+ },
  "4a7f1e26-0ed6-4f1f-a782-62cba98077f4": {
   "hash": "229c625b0ce6c6b7",
   "equipment": [
@@ -606,7 +666,7 @@
   ]
  },
  "634d5e91-612a-4c1f-b787-95958de523be": {
-  "hash": "8e0c29e032d2d5d4",
+  "hash": "6ffdf296e52a8b8a",
   "equipment": [
    "Büyük kase",
    "Süzgeç",

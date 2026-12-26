@@ -67,7 +67,7 @@
   ]
  },
  "21702c11-83b7-44bf-a330-a7202af301d9": {
-  "hash": "cd978485dc45bc39",
+  "hash": "aa68ec9017bb3f14",
   "equipment": [
    "Büyük tencere (yaklaşık 3 litrelik)",
    "Tahta kaşık",
@@ -648,7 +648,7 @@
   ]
  },
  "84267274-534f-4294-b6fb-00482d92e7d4": {
-  "hash": "9763555f256545c3",
+  "hash": "67a6733b8a3707e7",
   "equipment": [
    "Büyük tencere (yaklaşık 4 litrelik)",
    "İnce gözlü süzgeç",
@@ -714,6 +714,78 @@
     "how": [
      "Çorbayı kepçeyle kaselere al.",
      "Dereotunu en son kaselere ekle; uzun süre bekleyince rengi solar."
+    ]
+   }
+  ]
+ },
+ "a558c62c-b763-49cf-b082-5a3f79c5464b": {
+  "hash": "d7638bdd78a85439",
+  "equipment": [
+   "Derin, kapaklı tencere",
+   "Tahta kaşık",
+   "Kepçe",
+   "Süzgeç (nohut için)",
+   "Tabak (tavuk için)",
+   "Kesme tahtası ve bıçak",
+   "Kağıt havlu"
+  ],
+  "prep": [
+   "Tavuk butlarının derisini çıkar.",
+   "Tavuğu kağıt havluyla kurula; ıslak tavuk kızarmaz.",
+   "Soğanı ve havucu soy.",
+   "Limonu ikiye kes, suyunu sık ve bir kenara ayır."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tavuk butlarını 2 cm'lik küpler halinde kes.",
+     "Soğanı ince doğra; havucu da küçük küpler halinde kes.",
+     "Nohutu süzgece dök, süzgeci bir kez salla ve suyunu iyice çektir."
+    ]
+   },
+   {
+    "how": [
+     "Tencereyi orta-yüksek ateşe koy; yağlar ısınınca tavuğu ekle.",
+     "Tavukları tek kat yay; sığmıyorsa iki partide kavur.",
+     "Sayacı başlat ve arada bir çevir."
+    ],
+    "cue": "Parçaların dış yüzü açık kahverengi olur.",
+    "rescue": "Tavuk suyunda haşlanıyorsa ateşi artır ve suyunun uçmasını bekle."
+   },
+   {
+    "how": [
+     "Soğanı ve havucu tavuğun üstüne ekle, karıştır.",
+     "Ateşi orta yap; sayacı başlat ve arada karıştır."
+    ],
+    "cue": "Soğan şeffaflaşıp yumuşar, havuç küpleri biraz yumuşar.",
+    "rescue": "Dibi tutmaya başlarsa bir kaşık su ekle ve dibini kaşıkla sıyır."
+   },
+   {
+    "how": [
+     "Salçayı ekleyip tahta kaşıkla iyice karıştır.",
+     "Kimyonu serp ve sayacı başlat; yanmasın diye hemen karıştır."
+    ],
+    "cue": "Salça koyu kırmızıya döner, kimyonun kokusu çıkar.",
+    "rescue": "Salça yapışıp kararmaya başlarsa ateşi kıs ve bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Tavuk suyunu yavaşça dök, dibini kaşıkla sıyır.",
+     "Nohutu da ekle ve karıştır.",
+     "Ateşi yükselt; kaynayınca ateşi kıs, kapağı kapatıp sayacı başlat."
+    ],
+    "rescue": "Taşacak kadar köpürürse kapağı biraz aralayıp ateşi kıs."
+   },
+   {
+    "how": [
+     "Tavukları kepçeyle tabağa al.",
+     "İki tahta kaşıkla lifleri boyunca çekip ayır; ayrılan eti çorbaya geri koy ve karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Tuz ve karabiberi ekle, karıştır ve tadına bak.",
+     "Limon suyunu ekle, son bir kez karıştır ve sıcak servis et."
     ]
    }
   ]
@@ -1084,7 +1156,7 @@
   ]
  },
  "e8d4a203-5c98-46db-9ba4-d3ff3e491657": {
-  "hash": "cefd925cdf300080",
+  "hash": "f19c1264d552fe88",
   "equipment": [
    "Kapaklı derin tencere (yaklaşık 3 litrelik)",
    "Süzgeç (pirinç için)",

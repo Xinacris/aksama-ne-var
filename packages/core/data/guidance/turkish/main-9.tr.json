@@ -1181,5 +1181,79 @@
     "rescue": "Sos hâlâ çok sulu ise kapağı açık bırakıp biraz daha bekle."
    }
   ]
+ },
+ "fd7034eb-20f4-4414-a73b-0b0a889314b0": {
+  "hash": "4fb8f58ff7b459e3",
+  "equipment": [
+   "Kapaklı tencere (orta boy)",
+   "İki kesme tahtası: biri tavuk, biri sebze için",
+   "Keskin bıçak",
+   "Tahta kaşık",
+   "Kase"
+  ],
+  "prep": [
+   "Soğanı soy.",
+   "Sarımsağı soy, ez.",
+   "Domatesleri yıka, küp küp doğra.",
+   "Kabakları yıka.",
+   "Maydanozu yıka, kurula ve ince kıy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tavuk göğsünü kendi tahtasında küçük küpler halinde doğra.",
+     "Tuz ve karabiberle tatlandır."
+    ],
+    "cue": "Parçalar yaklaşık aynı boyda, küçük küpler."
+   },
+   {
+    "how": [
+     "Soğanı ince doğra.",
+     "Tencereyi orta ateşe koy, {{5}} zeytinyağını ekle ve ısınsın.",
+     "Soğanı at, sayacı başlat ve tahta kaşıkla ara sıra karıştırarak kavur."
+    ],
+    "cue": "Soğan yumuşadı, rengi solgunlaştı; kahverengi olmadı.",
+    "rescue": "Soğan hızla kararıyorsa ateşi kıs ve bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Tavukları tencereye ekle.",
+     "Sayacı başlat ve rengi değişene kadar ara ara çevir."
+    ],
+    "cue": "Tavuk parçalarının dış yüzü beyazlaştı; parlak pembe yer kalmadı.",
+    "rescue": "Tavuk kendi suyunda haşlanıyorsa ateşi biraz yükselt."
+   },
+   {
+    "how": [
+     "Kabakları yarım ay dilim kes ve tencereye ekle.",
+     "Ezilmiş sarımsağı ve küp doğranmış domatesleri de at.",
+     "Sayacı başlat ve karıştırarak çevir."
+    ],
+    "cue": "Kabaklar yumuşamaya başladı, domatesler dağılıp sosa karıştı.",
+    "rescue": "Tencere kuruyorsa ve dibi tutmaya başlarsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Sıcak suyu tencereye dök.",
+     "Kapağını kapat, ateşi kıs ve sayacı başlat.",
+     "Ara sıra kapağı kaldırıp dibini karıştır."
+    ],
+    "rescue": "Su çok azalırsa bir kaşık sıcak su ekle."
+   },
+   {
+    "how": [
+     "{{7}} kuru naneyi ekle.",
+     "Tuzunu kontrol et, gerekirse tuz ekle ve tadına bak.",
+     "Sayacı başlat ve karıştırmaya devam et."
+    ],
+    "cue": "Sos biraz koyulaştı, kabaklar yumuşak ve nane kokusu yükseldi."
+   },
+   {
+    "how": [
+     "Yoğurdu kaseye al, bir tutam tuzla çırp.",
+     "Kabakların üstüne maydanozu serp, yoğurdu yanına koyup servis et."
+    ]
+   }
+  ]
  }
 }

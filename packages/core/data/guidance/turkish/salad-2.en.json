@@ -398,7 +398,7 @@
   ]
  },
  "580be440-f153-411d-bc50-5b243d760d2b": {
-  "hash": "eb7367059542b0c9",
+  "hash": "895e642946436345",
   "equipment": [
    "A sieve",
    "A chopping board and knife",
@@ -651,7 +651,7 @@
   ]
  },
  "a30070bb-6a76-4e65-9ac5-dc1af5bbd402": {
-  "hash": "ffaf9bbc822c46d0",
+  "hash": "253162439e837a8f",
   "equipment": [
    "A sieve",
    "A chopping board and knife",
@@ -704,6 +704,60 @@
      "When the timer goes, serve."
     ],
     "cue": "The dressing has spread through the chickpeas and vegetables, and the salad looks glossy."
+   }
+  ]
+ },
+ "a53351df-70da-492f-94cf-ec0d4f924da5": {
+  "hash": "ce37d81bad2d6d7f",
+  "equipment": [
+   "A large mixing bowl",
+   "A lidded bowl or plate (to cover the bulgur)",
+   "A sharp knife and a chopping board",
+   "A kettle or pan (to boil the water)",
+   "A spoon"
+  ],
+  "prep": [
+   "Measure out the bulgur and put it in the large bowl.",
+   "Boil the water in a kettle or pan.",
+   "Wash the spring onions, parsley and mint, dry them and chop them finely.",
+   "Wash the tomato and cut it into small cubes.",
+   "Cut the lemon in half.",
+   "Get out the pastes, pomegranate molasses and olive oil.",
+   "Separate the lettuce leaves, wash and dry them."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Pour the boiling water slowly over the bulgur.",
+     "Cover the bowl and start the timer for 15 minutes.",
+     "Leave it covered until the timer beeps; the bulgur soaks up the water."
+    ],
+    "cue": "The bulgur has drunk the water, so it is soft and loose, with no water left in the bowl.",
+    "rescue": "If it is still hard and there is water in the bowl, cover it again and leave it a little longer."
+   },
+   {
+    "how": [
+     "Add {{1}} of tomato paste, {{2}} of pepper paste and {{9}} of olive oil.",
+     "Press and knead with your hands until the paste coats every grain."
+    ],
+    "cue": "The bulgur is an even reddish colour with no dry patches."
+   },
+   {
+    "how": [
+     "Add the prepared herbs and the diced tomato to the bulgur.",
+     "Mix well with your hands or a spoon."
+    ]
+   },
+   {
+    "how": [
+     "Squeeze in the lemon juice and add {{8}} of pomegranate molasses.",
+     "Add the cumin and salt, then taste."
+    ]
+   },
+   {
+    "how": [
+     "Spoon the kisir onto the lettuce leaves and serve straight away."
+    ]
    }
   ]
  },

@@ -499,7 +499,7 @@
   ]
  },
  "6ad4fbb9-3a6f-404e-9cf8-715af593356f": {
-  "hash": "cdb90dd757a42383",
+  "hash": "29cad3a22fa6255e",
   "equipment": [
    "Fırın tepsisi",
    "Yağ fırçası",
@@ -1082,6 +1082,82 @@
      "Sayaç bitince soğuk servis yap."
     ],
     "cue": "Meyveler yumuşak, şerbet soğuk ve kaşıkla rahatça alınabiliyor."
+   }
+  ]
+ },
+ "fdd2f805-501a-444b-a4bf-db9b43d537db": {
+  "hash": "e7d6d656d1424d3a",
+  "equipment": [
+   "Kalın tabanlı tencere (yaklaşık 3 litre)",
+   "Tahta kaşık",
+   "Küçük kase",
+   "Fırın kabı (yaklaşık 20x25 cm)",
+   "Küçük elek (tarçını serpmek için)",
+   "Fırın eldiveni",
+   "Süzgeç"
+  ],
+  "prep": [
+   "Pirinci soğuk suyla iyice yıka, süzgece al ve süz.",
+   "Sütün bir kısmını küçük bir kaseye ayır; nişasta onunla karışacak, kalanı sonra tencereye girecek.",
+   "Şekeri, nişastayı, tarçını ve vanilyayı tezgâhta hazır bulundur.",
+   "Tereyağından küçük bir parça ayır; fırın kabını onunla yağlayacaksın."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Pirinci ve suyu tencereye koy, ocağı orta ateşe al.",
+     "Kaynamaya başlayınca ateşi kıs ve kapağını açık bırak.",
+     "Sayacı başlat; ara sıra karıştır ki dibi tutmasın."
+    ],
+    "cue": "Pirinçler yumuşamış, suyun neredeyse tamamı çekilmiş.",
+    "rescue": "Su bitip pirinç hâlâ sertse bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Nişastayı küçük kaseye koy, sütün ayırdığın kısmını üstüne dök.",
+     "Kaşıkla ezerek karıştır; topak kalmasın, kasenin kenarlarına da bak."
+    ],
+    "cue": "Karışım pürüzsüz ve topaksız, sütten biraz kalın."
+   },
+   {
+    "how": [
+     "Kalan sütü, şekeri ve bir tutam tuzu pirinçli tencereye ekle.",
+     "Ateşi orta yap ve sürekli karıştır; dip tutmasın.",
+     "Sayacı başlat ve karıştırmaya devam et."
+    ],
+    "cue": "Karışım kıvamlanmaya başlamış; kaşıkla sıyırınca dipte iz kalıyor.",
+    "rescue": "Dibi tutmaya başlarsa ateşi biraz düşür ve kaşıkla dibini sıyır."
+   },
+   {
+    "how": [
+     "Nişastalı sütü tencereye yavaşça dök ve karıştırmayı bırakma.",
+     "Karışım koyulaşana kadar karıştır; topaklanmadığından emin ol.",
+     "Ateşi kapat, tereyağını ve vanilyayı ekleyip bir kez karıştır."
+    ],
+    "cue": "Muhallebi kaşığın arkasını kaplayacak kadar koyulaşmış."
+   },
+   {
+    "how": [
+     "Fırını şimdi aç, 180 dereceye ayarla; ısınması biraz zaman alır.",
+     "Fırın kabının içine ayırdığın tereyağını sür.",
+     "Muhallebiyi kabın içine dök ve yüzeyini kaşıkla düzelt."
+    ]
+   },
+   {
+    "how": [
+     "Tarçını ince bir elekten üstüne eşit biçimde serp.",
+     "Kabı fırının ortasına koy ve sayacı başlat."
+    ],
+    "rescue": "Üstü çabuk koyulaşırsa kabı alüminyum folyoyla gevşekçe ört."
+   },
+   {
+    "how": [
+     "Kabı fırından çıkar ve oda sıcaklığına gelene kadar tezgâhta soğut.",
+     "Üstünü ört, buzdolabına koy ve sayacı başlat.",
+     "Sayaç bitince soğuk olarak servis et."
+    ],
+    "cue": "Dilim kesildiğinde kenarları dik duruyor, dağılmıyor.",
+    "rescue": "Sıcakken buzdolabına koyarsan yüzeyinde su toplanır; önce tamamen soğumasını bekle."
    }
   ]
  }

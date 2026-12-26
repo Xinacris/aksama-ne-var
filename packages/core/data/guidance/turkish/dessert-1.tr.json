@@ -42,6 +42,78 @@
    }
   ]
  },
+ "0e5bc2ad-d6b1-407c-bcd3-d5a92ba27dc2": {
+  "hash": "1dc5ab330d09a1bf",
+  "equipment": [
+   "Tencere (hamur için)",
+   "Tahta kaşık",
+   "Yıldız uçlu sıkma torbası",
+   "Derin tencere (kızartmak için)",
+   "Süzgeçli kepçe",
+   "Kağıt havlu",
+   "Küçük tencere (şerbet için)",
+   "Servis tabağı"
+  ],
+  "prep": [
+   "Unu elekten geçir.",
+   "Yumurtaları ayrı bir kaseye kır ve kenarda hazır tut.",
+   "Yıldız uçlu ucu sıkma torbasına tak."
+  ],
+  "steps": [
+   {
+    "how": [
+     "{{6}} şekeri, {{7}} suyu ve {{8}} limon suyunu küçük tencereye koy.",
+     "Ocağa koy, karıştırarak kaynat; kaynayınca sayacı başlat.",
+     "Ocaktan al ve tamamen soğumasını bekle."
+    ],
+    "cue": "Şerbet şeffaf ve akıcı; kaşıktan su gibi akıyor."
+   },
+   {
+    "how": [
+     "Tencereyi orta ateşe koy ve {{1}} tereyağının tamamen erimesini bekle.",
+     "Kaşığı sürekli çevir; topaklarını kaşığın arkasıyla ez."
+    ],
+    "cue": "Hamur tencerenin kenarından ayrılıyor ve kaşığa toplanıyor.",
+    "rescue": "Topak kalırsa ocağa geri koymadan kaşıkla iyice ez."
+   },
+   {
+    "how": [
+     "Hamur ılıyana kadar bekle; elini yakmayacak kadar soğumalı.",
+     "Her yumurtadan sonra hamuru kaşıkla sert karıştır; hamur ayrılmasın."
+    ],
+    "cue": "Hamur parlak ve kalın; kaşıktan yavaşça kıvrılarak düşüyor.",
+    "rescue": "Hamur ayrılıp yağlı görünürse kaşıkla hızla karıştır; toparlanır."
+   },
+   {
+    "how": [
+     "{{5}} yağı derin tencereye dök ve orta ateşte ısınmasını bekle.",
+     "Hamuru yıldız uçlu sıkma torbasına doldur, üst kısmını katlayıp kapat.",
+     "Torbanın ucunu yağın hemen üstünde tut; sık ve hamuru koparıp yağa bırak."
+    ],
+    "rescue": "Hamur yağda dağılıyorsa hamur çok yumuşaktır ya da yağ yeterince sıcak değildir."
+   },
+   {
+    "how": [
+     "Tulumbalar yağda birbirine değmesin; sığmıyorsa birkaç seferde kızart.",
+     "Bir yüzü koyulaşınca tahta kaşıkla çevir ve kızarmasını bekle."
+    ],
+    "rescue": "Dış yüzü hızla koyulaşıp içi pişmemiş kalıyorsa yağ çok sıcaktır; ateşi biraz kıs."
+   },
+   {
+    "how": [
+     "Tulumbaları şerbete tek tek ya da küçük gruplar halinde yerleştir.",
+     "Sayacı başlat ve tulumbaları şerbetin içinde birkaç kez çevirerek her yanı ıslat."
+    ],
+    "cue": "Tulumbalar şerbeti çekmiş, her yanı parlak ve ıslak."
+   },
+   {
+    "how": [
+     "Kaşıkla çıkarırken kısa bir an şerbetin üstünde tut, fazla şerbet süzülsün.",
+     "Servis tabağına fazla birikmeyecek şekilde yan yana diz."
+    ]
+   }
+  ]
+ },
  "13d8cf8d-229c-4fed-bdc8-46326bbc836a": {
   "hash": "91b1d75c124dc6c0",
   "equipment": [

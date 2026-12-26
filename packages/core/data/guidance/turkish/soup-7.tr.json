@@ -412,6 +412,70 @@
    }
   ]
  },
+ "89a4a652-3b69-4756-a37c-1d73da858455": {
+  "hash": "61559b0bb1294f6f",
+  "equipment": [
+   "Derin tencere",
+   "Tahta kaşık",
+   "Kepçe",
+   "Rende (ince taraf)",
+   "Kase (yoğurt için)",
+   "Çırpma teli",
+   "Küçük tava",
+   "Kesme tahtası ve bıçak"
+  ],
+  "prep": [
+   "Sarımsağı soy ve ez.",
+   "Yoğurdu buzdolabından önceden çıkar; oda sıcaklığına gelsin.",
+   "Baldo pirinci musluk altında yıka ve süz.",
+   "Dereotunu yıka ve ince kıy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Pancarın kökünü ve sap kısmını kes, kabuğunu soy.",
+     "Rendenin ince tarafında rendele; pancar lapa gibi ince olsun."
+    ]
+   },
+   {
+    "how": [
+     "Suyu tencerede orta-yüksek ateşte kaynat.",
+     "Kaynayınca rendelenmiş pancarı ve yıkanmış pirinci ekle, karıştır.",
+     "Ateşi kıs, sayacı başlat ve ara sıra karıştır."
+    ],
+    "cue": "Pirinç taneleri yumuşar, pancar suyu koyu bordo bir renge döner.",
+    "rescue": "Çorba çok koyulaşırsa biraz sıcak su ekle."
+   },
+   {
+    "how": [
+     "Yoğurdu kaseye al, unu azar azar serpip çırp.",
+     "Topak kalmasın diye çırpmaya devam et; sarımsağı en sonda ekleyip karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Ocağı kıs; kaynama olmasın.",
+     "Yoğurt kasesine bir kepçe sıcak çorba ekle, hemen çırp.",
+     "Karışımı tencereye dök ve ısınana kadar tahta kaşıkla karıştır; tuzu azar azar ekle."
+    ],
+    "rescue": "Kaynarsa yoğurt ayrılır; ocağı hemen kıs ve karıştır."
+   },
+   {
+    "how": [
+     "Tereyağını kısık ateşte küçük tavada erit.",
+     "Erir erimez kuru naneyi ve pul biberi ekle; sayacı başlat ve tavayı ocakta beklet."
+    ],
+    "cue": "Tereyağı kırmızımsı bir renge döner ve nane kokusu çıkar.",
+    "rescue": "Pul biber yanarsa tereyağı acılaşır; tavayı hemen ocaktan al."
+   },
+   {
+    "how": [
+     "Çorbayı kepçeyle kâselere doldur.",
+     "Nane yağını kaşıkla üstüne gezdir, dereotunu da serp."
+    ]
+   }
+  ]
+ },
  "8f6dfcf7-4539-4566-a31d-68e65f880c85": {
   "hash": "715ff836ad9da29a",
   "equipment": [
@@ -633,7 +697,7 @@
   ]
  },
  "be056f20-223b-442a-954f-d4dc02cf4d02": {
-  "hash": "4af00f5a97dacf2e",
+  "hash": "854b2e52d70ec9c6",
   "equipment": [
    "Geniş kâse (hamur için)",
    "Orta boy tava (iç harcı için)",

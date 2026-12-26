@@ -396,6 +396,72 @@
    }
   ]
  },
+ "84b533ba-e14b-4852-96ec-52438f364688": {
+  "hash": "ddaf7327e5bf93e3",
+  "equipment": [
+   "Geniş tencere",
+   "Küçük tava",
+   "Tahta kaşık",
+   "Keskin bıçak ve kesme tahtası"
+  ],
+  "prep": [
+   "Soğanı ve sarımsakları soy.",
+   "{{3}} tereyağını dolaptan çıkar; birazını en son gezdirmek için ayır.",
+   "Suyu ölçüp ayrı bir kapta hazır tut.",
+   "Kuru naneyi ve pul biberi tezgâha çıkar."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Bayat ekmeği 2 cm'lik küpler halinde doğra; bıçağı ileri geri oynatarak kes.",
+     "Soğanı ince ince doğra, sarımsakları bıçağın yassı yüzüyle ez."
+    ],
+    "cue": "Ekmek küpleri, ince soğan ve ezilmiş sarımsak tezgâhta ayrı ayrı hazır."
+   },
+   {
+    "how": [
+     "Tencereyi orta ateşe koy, tereyağının büyük kısmını ve {{4}} zeytinyağını ekleyip eritmeye başla.",
+     "Soğanı ekle, tahta kaşıkla karıştır ve sayacı başlat."
+    ],
+    "cue": "Soğan yumuşar, kenarları camsı olur; kahverengi olmaz.",
+    "rescue": "Soğan kararmaya başlarsa ateşi kıs."
+   },
+   {
+    "how": [
+     "Ezilmiş sarımsağı, {{5}} biber salçasını ve {{6}} domates salçasını ekle.",
+     "Sürekli karıştır ve sayacı başlat; salça dibe yapışıp yanmasın."
+    ],
+    "cue": "Salçalar yağla iyice karışmış, koyu kırmızı ve mutfağı salça kokusu sarmış.",
+    "rescue": "Salça yapışıp yanıyorsa bir kaşık su ekle ve karıştır."
+   },
+   {
+    "how": [
+     "{{7}} suyu ekle ve dibini kaşıkla sıyırarak karıştır.",
+     "Kaynayınca ateşi kıs ve sayacı başlat."
+    ],
+    "cue": "Çorba kırmızımsı bir renk aldı; kısık ateşte yavaşça kabarıyor.",
+    "rescue": "Çok köpürürse kaşıkla köpüğü al."
+   },
+   {
+    "how": [
+     "Ekmek küplerini tencereye ekle ve karıştır.",
+     "Sayacı başlat; ara sıra karıştır ki ekmek dibe yapışmasın."
+    ],
+    "cue": "Ekmek küpleri suyu emip şişmiş ve yumuşamış; kaşıkla ezilebiliyor.",
+    "rescue": "Çok koyulaşırsa bir kaşık sıcak su ekle."
+   },
+   {
+    "how": [
+     "Ocağı kapat, kuru naneyi ekle ve karıştır.",
+     "Tuz ve karabiberle tatlandır, tadına bak.",
+     "Küçük tavada kalan tereyağını kısık ateşte eritip pul biberi ekle, bir kez karıştır ve çorbanın üstüne gezdir.",
+     "Ilık sıcaklıkta servis et."
+    ],
+    "cue": "Çorba koyu kıvamlı; üstünde kırmızı biberli yağ parlıyor.",
+    "rescue": "Pul biber kararırsa tavayı hemen ocaktan al."
+   }
+  ]
+ },
  "89912071-27cc-4ddb-b5ae-dcb3132797a8": {
   "hash": "40a2370c19bf9000",
   "equipment": [
@@ -619,7 +685,7 @@
   ]
  },
  "d42fc5e7-888a-46b5-887e-4fe3cb4eea24": {
-  "hash": "c72e08859c5c4ad9",
+  "hash": "626adf68bfe41564",
   "equipment": [
    "Derin tencere (yaklaşık 3 litrelik, kapaklı)",
    "Küçük tava",

@@ -269,6 +269,66 @@
    }
   ]
  },
+ "1bbbb286-7049-40db-a6ff-e186181925a2": {
+  "hash": "b7dac777dc19a5ab",
+  "equipment": [
+   "Büyük salata kasesi",
+   "Küçük kase (sos için)",
+   "Süzgeç",
+   "Kesme tahtası ve keskin bıçak",
+   "Orta boy tava (kuru kavurma için)",
+   "Çatal veya çırpma teli",
+   "Kağıt havlu"
+  ],
+  "prep": [
+   "Ispanağın sap kısımlarını ayır, sadece yaprakları kullan.",
+   "Rokayı, marulu ve ıspanağı soğuk suda yıka, süzgeçte iyice kurut.",
+   "Yeşil soğanı ve dereotunu yıka, kurula.",
+   "Limonu sık, suyunu ayır."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Semizotunun köklerini elinle kopar.",
+     "Yapraklarını soğuk suda iki kez çalkala; kum kalmasın.",
+     "Süzgece al ve kuruması için bir kenarda beklet."
+    ]
+   },
+   {
+    "how": [
+     "Marulu elinle parçala; bıçakla kesme, yapraklar kırılmasın.",
+     "Ispanağı, rokayı ve süzülen semizotunu da büyük kâseye, marulun yanına al."
+    ]
+   },
+   {
+    "how": [
+     "Yeşil soğanın kök ucunu ve kuru uçlarını kes, ince halkalar halinde doğra.",
+     "Dereotunun yapraklarını ince kıy.",
+     "Hepsini yeşilliklerin üstüne serp."
+    ]
+   },
+   {
+    "how": [
+     "Tavayı kısık ateşe koy, {{6}} cevizi tek kat dök.",
+     "Sayacı başlat, tavayı sallayarak cevizleri çevir; kokusu çıkınca tavadan al.",
+     "Soğuyunca elinle kabaca kır."
+    ],
+    "cue": "Cevizler açık kahverengi olmuş, kavrulmuş bir koku yayılıyor."
+   },
+   {
+    "how": [
+     "Limonun suyunu, {{8}} zeytinyağını ve tuzu küçük bir kapta çırp.",
+     "Sosu yeşilliklerin üzerine dök."
+    ]
+   },
+   {
+    "how": [
+     "Yeşillikleri elinle ya da iki kaşıkla nazikçe karıştır; yapraklar ezilmesin.",
+     "Cevizleri üstüne serp ve hemen servis et."
+    ]
+   }
+  ]
+ },
  "32c20d1e-24a7-48df-a446-30ac7f26d8c5": {
   "hash": "a0b2eb21546a0f3d",
   "equipment": [
@@ -592,6 +652,63 @@
      "Nane kokusu çıkınca ateşten al ve sıcak yağı ispanağın üstüne gezdir."
     ],
     "cue": "Yağ kırmızı renk almış, nane kokusu yayılmış."
+   }
+  ]
+ },
+ "89f7cfe2-e807-4d7d-bb18-44dc418c2882": {
+  "hash": "5c8a73244a3666c8",
+  "equipment": [
+   "Su dolu kase",
+   "Kuru tava",
+   "Kesme tahtası ve bıçak",
+   "Blender",
+   "Kaşık",
+   "Servis kasesi"
+  ],
+  "prep": [
+   "Bayat ekmeğin kabuğunu ayır.",
+   "Sarımsağın kabuğunu soy ve bıçağın düz yüzüyle ez.",
+   "Dereotunu yıka, kurula ve ince kıy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Ekmek dilimlerini su dolu kaseye batır; iyice ıslansınlar.",
+     "Avucunda sıkıp suyunu al."
+    ]
+   },
+   {
+    "how": [
+     "Cevizi kuru tavaya koy, orta ateşte ara ara salla ve sayacı başlat.",
+     "Sayaç bitince tabağa al, soğumaya bırak; sonra kabaca dövüp blendere koy."
+    ],
+    "cue": "Cevizler hafif kızarmış ve kokusu çıkmış.",
+    "rescue": "Koyu kahverengi olur ya da yanık kokarsa hemen tavadan al."
+   },
+   {
+    "how": [
+     "Ekmeği küçük parçalar halinde blendere koy; sarımsağı, sirkeyi ve tuzu üstüne ekle.",
+     "Suyu azar azar ekleyerek blenderde çalıştır."
+    ]
+   },
+   {
+    "how": [
+     "Blender çalışırken zeytinyağını ince bir akışla ekle.",
+     "Kremsi, akışkan bir sos olunca dur."
+    ],
+    "cue": "Sos kremsi ve kaşıktan yavaşça akıyor; topak kalmamış."
+   },
+   {
+    "how": [
+     "Sosu servis kasesine al, ince kıydığın dereotunu üstüne serp.",
+     "Sayacı başlat ve sosun dinlenmesini bekle."
+    ],
+    "cue": "Sos biraz koyulaşmış ve kaşığın arkasında yapışıyor."
+   },
+   {
+    "how": [
+     "Sosu soğuk servis et; yanına ekmek ya da kızarmış sebze koyabilirsin."
+    ]
    }
   ]
  },

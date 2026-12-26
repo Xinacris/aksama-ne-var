@@ -610,6 +610,95 @@
    }
   ]
  },
+ "76af9807-2f0d-4148-b71d-1d56d6634fe9": {
+  "hash": "60bb5423f680c1e7",
+  "equipment": [
+   "Paella tavası (yoksa geniş tava)",
+   "Küçük tencere (tavuk suyu için)",
+   "Kase (kavrulmuş spagetti için)",
+   "Kesme tahtası ve keskin bıçak",
+   "Rende",
+   "Tahta kaşık",
+   "Folyo"
+  ],
+  "prep": [
+   "Karidesleri kabuklarından soy.",
+   "Kalamarları temizle: içini ve sert plastik kemiğini çıkar, yıka.",
+   "Spagettiyi 3 cm'lik parçalar halinde kır.",
+   "Soğanı soy, ince doğra.",
+   "Biberi yıka, sapını ve çekirdeklerini çıkar, küp küp doğra.",
+   "Domatesi ikiye kes; kesik yüzünü iri delikli rendede rendele, kabuğunu at.",
+   "Sarımsağı soy, ince doğra.",
+   "Limonu dilimle, servis için ayır.",
+   "Maydanozu yıka, kurula ve ince kıy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Karidesin sırtını bıçakla boyunca çiz; siyah damarını çıkar.",
+     "Kalamar gövdelerini yuvarlak halkalar halinde kes."
+    ]
+   },
+   {
+    "how": [
+     "Tavuk suyunu küçük tencerede kaynat.",
+     "Ocağı kıs, safranı ekle ve sıcak kalsın diye kenarda tut."
+    ],
+    "cue": "Suyun rengi sarıya döner ve ocakta sıcak durur."
+   },
+   {
+    "how": [
+     "Paella tavasında zeytinyağını orta ateşte ısıt.",
+     "Kırdığın spagettileri ekle ve sürekli karıştırarak kavur.",
+     "Altın rengi alınca kaseye boşalt."
+    ],
+    "cue": "Spagetti altın sarısı olur ve kavrulmuş kokar.",
+    "rescue": "Koyu kahverengiye dönerse acılaşır; hemen kaseye al."
+   },
+   {
+    "how": [
+     "Soğan ve biberi aynı yağa ekle, sayacı başlat.",
+     "Tahta kaşıkla karıştır; dibi tutmasın."
+    ],
+    "cue": "Soğan yumuşayıp kenarları camsı olur, biber yumuşar."
+   },
+   {
+    "how": [
+     "Sarımsağı ekleyip bir kez karıştır.",
+     "Rendelediğin domatesi dök; sıvısı çekilene kadar ara sıra karıştırarak pişir.",
+     "Füme kırmızı biberi serp ve karıştır."
+    ],
+    "cue": "Sos koyulaşır, tavada sıvı kalmaz."
+   },
+   {
+    "how": [
+     "Kalamarları ve karidesleri ekle, sayacı başlat.",
+     "Sürekli karıştırarak kavur."
+    ],
+    "cue": "Kalamarlar beyazlaşıp kıvrılmaya başlar, karidesler pembeleşir."
+   },
+   {
+    "how": [
+     "Kavrulmuş spagettiyi tavaya geri koy; safranlı suyun tamamını dök.",
+     "Tuzu ekle ve tadına bak.",
+     "Kaynayınca ateşi orta-kısık yap, ara sıra karıştır ve sayacı başlat."
+    ]
+   },
+   {
+    "how": [
+     "Ocağı kapat ve folyoyu tavanın üstüne gevşekçe ört.",
+     "Sayacı başlat ve bekle."
+    ],
+    "cue": "Tavada sıvı kalmamış, spagettiler yumuşamış."
+   },
+   {
+    "how": [
+     "Limon dilimlerini tabağın kenarına koy.",
+     "Sıcak servis et."
+    ]
+   }
+  ]
+ },
  "8f5184e1-4cb0-4314-9971-1e4aa51e09bb": {
   "hash": "feb6d511cae251d5",
   "equipment": [
@@ -668,6 +757,64 @@
     "how": [
      "Kaşıkla nohutları kasenin ortasına yığ, ıspanağı yanlarına yerleştir.",
      "Ekmek küplerini en son, sıcakken serp ki çıtır kalsın."
+    ]
+   }
+  ]
+ },
+ "92f79de3-35f9-4787-b7f1-5dc69db62eb5": {
+  "hash": "ae9b1e8d240ecb09",
+  "equipment": [
+   "Kapaklı geniş tava (yaklaşık 28 cm)",
+   "Süzgeç",
+   "Servis tabağı",
+   "Kesme tahtası ve keskin bıçak",
+   "Tahta kaşık",
+   "Kağıt havlu"
+  ],
+  "prep": [
+   "Sarımsağı soy, ince dilimle.",
+   "Maydanozu yıka, ince kıy.",
+   "Salamı ince dilimle."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Her dilimi aynı kalınlıkta tut ki hepsi aynı anda kızarsın.",
+     "Kâğıt havluyla iyice kurula; ıslak patates yağı sıçratır."
+    ]
+   },
+   {
+    "how": [
+     "Geniş tavada yağı orta-yüksek ateşte iyice ısıt; patatesleri partiler halinde ekle.",
+     "Ara sıra çevirerek kızart ve sayacı başlat."
+    ]
+   },
+   {
+    "how": [
+     "Patatesleri süzgece al; üstüne tuz ve karabiber serp.",
+     "Tavada kalan yağı kısık ateşe al, sarımsağı ekle ve kokusu çıkana kadar gezdir."
+    ],
+    "cue": "Sarımsağın kokusu çıkmış, açık sarı renkte."
+   },
+   {
+    "how": [
+     "Salam dilimlerini tavanın bir kenarına diz ve sayacı başlat.",
+     "Süre dolunca dilimleri kenara al."
+    ],
+    "cue": "Salamın kenarları kıvrılmış, yağını salmış ve parlak kırmızı."
+   },
+   {
+    "how": [
+     "Yumurtaları tek tek tavaya kır; birbirine değmesin.",
+     "Kapağı kapat ve sayacı başlat.",
+     "Sarısı da katılsın istiyorsan, sayaç bitince kapağı kapalı tutup sarısına bak."
+    ],
+    "rescue": "Akı hâlâ akıyorsa kapağı kapalı tutup biraz daha bekle."
+   },
+   {
+    "how": [
+     "Patatesleri servis tabağına kenarlarından başlayıp yay; üst üste yığma.",
+     "Yumurtaları ve salamı patateslerin üstüne koy; füme kırmızı biberi ve maydanozu serpip tabağı hemen masaya götür."
     ]
    }
   ]
