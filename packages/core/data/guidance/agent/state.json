@@ -2,7 +2,8 @@
  "settled": [
   "P1",
   "P2",
-  "B002"
+  "B002",
+  "B001"
  ],
  "failed": {
   "dana-rosto": [
@@ -35,6 +36,21 @@
   "mac-and-cheese": [
    [
     "TR step 2: \"Aynı tencerede\" vs EQUIPMENT \"Orta boy tencere (sos için)\": the equipment list asks for a second pan for the sauce, but the step and its sub-lines reuse the macaroni pot. Right: remove the medium pan from EQUIPMENT (or name the macaroni pot as the sauce pot) so there is one clear pan for the sauce."
+   ]
+  ],
+  "balkabagi-turtasi": [
+   [
+    "TR step 3: \"Fırının ayarını 180 dereceye çevir; tepsi girmeden önce ısınsın.\": step 2 already put the blind-baked pastry case in the oven and no line takes it out, so \"before the tray goes in\" and step 5's \"Kalıbı fırının rafına kaydır\" contradict each other. Right: say whether the case stays in the oven (turn the oven down, then pour the filling in there) or is taken out to fill and put back in."
+   ]
+  ],
+  "havuclu-kek": [
+   [
+    "TR step 2: \"Kabartma tozunu elinle ufalayıp unun içine dağıt\": baking powder is already a fine powder and cannot be crumbled; the real aim is to break up lumps. Right: \"Kabartma tozunu unla iyice karıştır; topak varsa parmaklarınla ezip dağıt\", or sift it with the flour."
+   ]
+  ],
+  "klasik-hamburger": [
+   [
+    "TR step 4: \"Ateş kısıkken peynir erir ve yanmaz; kapağı kapat.\": step 3 cooks the patties on medium-high and no line tells the cook to turn the heat down before the cheese goes on, so \"ateş kısıkken\" is a condition nobody is asked to create. Right: add \"ateşi kıs\" to this step before the lid goes on."
    ]
   ]
  },

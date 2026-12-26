@@ -3,6 +3,7 @@ import type { GuidanceFile } from "../../src/domain/guidance";
 
 /** How many files a cuisine/category is split into; which one a recipe is in follows from its id (recipes/guidance.ts). */
 export const GUIDANCE_PARTS: Record<string, number> = {
+  "american/dessert": 1,
   "american/main": 2,
   "british/main": 1,
   "indian/main": 2,
@@ -18,6 +19,7 @@ export const GUIDANCE_PARTS: Record<string, number> = {
 
 type Load = () => Promise<{ default: GuidanceFile }>;
 export const GUIDANCE_FILES: Record<string, { tr: Load; en: Load }> = {
+  "american/dessert-1": { tr: () => import("./american/dessert-1.tr.json"), en: () => import("./american/dessert-1.en.json") },
   "american/main-1": { tr: () => import("./american/main-1.tr.json"), en: () => import("./american/main-1.en.json") },
   "american/main-2": { tr: () => import("./american/main-2.tr.json"), en: () => import("./american/main-2.en.json") },
   "british/main-1": { tr: () => import("./british/main-1.tr.json"), en: () => import("./british/main-1.en.json") },
