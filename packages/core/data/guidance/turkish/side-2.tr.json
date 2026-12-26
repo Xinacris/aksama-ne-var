@@ -1,4 +1,64 @@
 {
+ "460df767-1025-4acf-b11c-d5154fb608eb": {
+  "hash": "ffe9d67cc83e04b0",
+  "equipment": [
+   "Büyük kase",
+   "Küçük kase",
+   "Rende (iri ve ince taraflı)",
+   "Tahta kaşık",
+   "Geniş tava",
+   "Kağıt havlu"
+  ],
+  "prep": [
+   "Kabakları yıka.",
+   "Soğanı soy ve rendenin ince tarafıyla rendele.",
+   "Sarımsağı soy, ezici ya da bıçağın yassı yüzüyle ez.",
+   "Dereotunu yıka ve ince kıy.",
+   "Nanenin yapraklarını saplarından ayır, yıka ve ince kıy.",
+   "Beyaz peyniri elinle ufala."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Kabakları rendenin iri tarafında rendele ve büyük kaseye al.",
+     "Üstüne tuzu serp, karıştır, sayacı başlat ve 10 dakika beklet.",
+     "Süre dolunca kabağı avucunda sık; sıktığın suyu at, kabakları kenara al."
+    ],
+    "cue": "Sıktığın kabak elinde kuru bir topak gibi duruyor, damlamıyor.",
+    "rescue": "Hâlâ su damlıyorsa bir kez daha sık; ıslak kabak mücveri dağıtır."
+   },
+   {
+    "how": [
+     "Yumurtaları küçük kaseye kır ve çırp.",
+     "Beyaz peyniri, dereotunu, naneyi, soğanı ve sarımsağı ekle, karıştır."
+    ],
+    "cue": "Yumurta iyice karışmış, yeşil otlar her yerde görünüyor."
+   },
+   {
+    "how": [
+     "Yumurtalı karışımın olduğu kaseye {{2}} unu, {{8}} kabartma tozunu ve karabiberi ekle, karıştır.",
+     "Sıktığın kabakları da ekle ve kaşıkla karıştır.",
+     "Yumuşak ama kaşıktan dökülmeyecek bir hamur olana kadar karıştır."
+    ],
+    "cue": "Kaşıkla alınca hamur akmıyor, şeklini koruyor.",
+    "rescue": "Hamur çok sulu geliyorsa biraz un ekle."
+   },
+   {
+    "how": [
+     "Geniş tavaya {{11}} yağı koy ve orta-yüksek ateşte ısıt.",
+     "Kaşıkla hamurdan bir parça al, kaşığın arkasıyla yassılaştırıp yağa bırak.",
+     "Alt yüzü altın renk alınca maşa ya da spatulayla çevir."
+    ],
+    "rescue": "Dağılıyorsa hamur çok sulu demektir; sonraki partiden önce hamura biraz un karıştır."
+   },
+   {
+    "how": [
+     "Kızaran mücverleri tavadan çıkarıp kağıt havlunun üstüne koy.",
+     "Yağları süzülsün, sonra sıcak servis et."
+    ]
+   }
+  ]
+ },
  "49556e99-73df-4892-b8ab-5d7f9b718bf3": {
   "hash": "53751eca80a9bece",
   "equipment": [
@@ -117,6 +177,195 @@
     "how": [
      "Tuzu ve karabiberi azar azar ekle.",
      "Her seferinde karıştır ve tadına bak."
+    ]
+   }
+  ]
+ },
+ "d49a6adf-fb18-4159-9446-44be8d6009f5": {
+  "hash": "f7fbc9c26b0a58de",
+  "equipment": [
+   "Küçük tencere",
+   "Fırça",
+   "Kesme tahtası",
+   "Bıçak",
+   "Derin tava",
+   "Maşa",
+   "Kağıt havlu",
+   "Küçük kase"
+  ],
+  "prep": [
+   "Pastırmayı ince dilimle.",
+   "Kaşarı ince dilimle.",
+   "Tereyağını küçük tencerede kısık ateşte eritip soğumaya bırak.",
+   "Yumurtayı küçük kaseye kır ve çırp."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Yufkaları tezgâha düz ser, fırçayla üstlerine eritilmiş tereyağı sür.",
+     "Her yufkayı ikiye kes."
+    ]
+   },
+   {
+    "how": [
+     "Her parçanın üstüne pastırma ve kaşar dilimlerini yay.",
+     "Karabiberi serp. Tuza gerek yok, pastırma zaten tuzlu.",
+     "Kısa kenarından başlayıp sıkıca rulo yap."
+    ]
+   },
+   {
+    "how": [
+     "Çırpılmış yumurtayı fırçayla rulolara sür.",
+     "{{5}} susamı rulo üstlerine serp."
+    ]
+   },
+   {
+    "how": [
+     "Derin tavaya {{8}} yağı koy, orta-yüksek ateşte ısıt.",
+     "Ruloları yağa tek tek bırak; üst üste koyma.",
+     "Bir yüzü altın renk alınca maşayla çevir, öbür yüzünü de kızart."
+    ],
+    "rescue": "Yağ çok sıcaksa dış yüzü hemen kararır; ateşi biraz kıs."
+   },
+   {
+    "how": [
+     "Ruloları maşayla çıkarıp kağıt havluya al, yağları süzülsün.",
+     "Süzülünce kesme tahtasında dilimle ve sıcak servis et."
+    ]
+   }
+  ]
+ },
+ "e3f60607-a571-402c-98e4-f126939c7f50": {
+  "hash": "3594bf5b78f1264f",
+  "equipment": [
+   "Kapaklı tencere",
+   "Süzgeç",
+   "Büyük kase",
+   "Patates ezici ya da çatal",
+   "Rende",
+   "Tabak",
+   "Derin tava",
+   "Delikli kepçe",
+   "Kağıt havlu"
+  ],
+  "prep": [
+   "Patatesleri kabuklarıyla iyice yıka.",
+   "Soğanı soy ve rendenin ince tarafıyla rendele.",
+   "Maydanozu yıka, ince kıy.",
+   "Kaşarı rendele."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Patatesleri kabuklarıyla tencereye koy; üstünü geçecek kadar su ve tuz ekle.",
+     "Ocağı orta ateşe al; kaynayınca ateşi kıs, kapağını kapat ve sayacı başlat; 25 dakika haşla.",
+     "Süzgeçte süz; sıcakken kabuklarını soy. Elin yanmasın diye kabuğu kağıt havluyla tut."
+    ],
+    "cue": "Çatal patatesin ortasına hiç zorlanmadan giriyor."
+   },
+   {
+    "how": [
+     "Patatesleri büyük kaseye al ve patates ezici ya da çatalla sıcakken ez.",
+     "Rendelediğin soğanı avucunda sık; suyunu at, soğanı patateslere ekle."
+    ]
+   },
+   {
+    "how": [
+     "Maydanozu, {{3}} kuru naneyi, {{4}} rendelenmiş kaşarı ve yumurtayı ekle.",
+     "{{6}} unu, tuzu ve karabiberi ekle.",
+     "Hepsi aynı renk olana kadar elinle yoğur."
+    ],
+    "cue": "Hamur bir top oluyor, elden çok az yapışıyor.",
+    "rescue": "Hamur ele fazla yapışıyorsa biraz un ekle."
+   },
+   {
+    "how": [
+     "Hamuru kaseye koy, üstünü ört, buzdolabına koy ve sayacı başlat; 15 dakika beklet.",
+     "Süre dolunca hamurdan ceviz büyüklüğünde parçalar kopar.",
+     "Her parçayı avuçlarında oval köfte şekline getir."
+    ],
+    "cue": "Hamur soğumuş ve sertleşmiş, avuçta kolayca şekil alıyor.",
+    "rescue": "Hâlâ çok yumuşaksa biraz daha buzdolabında beklet."
+   },
+   {
+    "how": [
+     "{{7}} galeta ununu tabağa dök.",
+     "Her köfteyi galeta ununa bulayıp tabağa diz."
+    ]
+   },
+   {
+    "how": [
+     "Derin tavaya {{10}} yağı koy ve orta ateşte ısıt.",
+     "Yağ ısınınca köfteleri tek tek bırak, tavaya çok sığdırma.",
+     "Delikli kepçeyle bir yüzü kızarınca çevir, öbür yüzünü de kızart."
+    ],
+    "rescue": "Yağ çok sıcaksa dış yüzü hemen kararır; ateşi biraz kıs."
+   },
+   {
+    "how": [
+     "Köfteleri delikli kepçeyle çıkarıp kağıt havluya al.",
+     "Yağı süzülsün, sonra sıcak ya da ılık servis et."
+    ]
+   }
+  ]
+ },
+ "f86978aa-a8a3-4e89-ab39-721eea777cd7": {
+  "hash": "863519be9696543a",
+  "equipment": [
+   "Küçük tencere",
+   "Büyük kase",
+   "Çatal",
+   "Fırça",
+   "Fırın tepsisi",
+   "Kesme tahtası",
+   "Bıçak",
+   "Küçük kase"
+  ],
+  "prep": [
+   "Maydanozu yıka, ince kıy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tereyağını küçük tencerede kısık ateşte eritip ocaktan al; hafif soğumaya bırak.",
+     "Fırını şimdi 200 dereceye aç, tepsi girene kadar ısınsın."
+    ]
+   },
+   {
+    "how": [
+     "Beyaz peyniri büyük kaseye koyup elinle ya da çatalla ufala.",
+     "Yumurtalardan birini kır, maydanozu ve karabiberi ekle, iyice karıştır.",
+     "Tuzu azar azar ekle ve tadına bak; peynir tuzlu olabilir."
+    ],
+    "cue": "Harç dağılmıyor, yeşil maydanoz parçaları her yerde görünüyor."
+   },
+   {
+    "how": [
+     "Yufkayı uzun kenarı sana bakacak şekilde tezgâha koy.",
+     "Uzun kenarına harcı yay, üstünü tereyağıyla fırçala.",
+     "Sıkıca sararak uzun bir rulo yap."
+    ]
+   },
+   {
+    "how": [
+     "Ruloları fırın tepsisine yan yana diz.",
+     "Kalan yumurtayı küçük kasede {{5}} sütüyle çırpıp rulolara fırçayla sür."
+    ]
+   },
+   {
+    "how": [
+     "Tepsiyi ısınmış fırının orta rafına koy, sayacı başlat ve 25 dakika pişir."
+    ]
+   },
+   {
+    "how": [
+     "Tepsiyi fırından çıkarıp tezgâha koy; sayacı başlat, 5 dakika dinlensin."
+    ],
+    "cue": "Dilimlerken harç dağılmıyor, börek ayrı ayrı kesiliyor."
+   },
+   {
+    "how": [
+     "Börekleri kesme tahtasında dilimleyip sıcak ya da ılık servis et."
     ]
    }
   ]

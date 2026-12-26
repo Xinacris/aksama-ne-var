@@ -143,5 +143,118 @@
     ]
    }
   ]
+ },
+ "9754a20a-5805-483c-92c5-ae90a3e7af63": {
+  "hash": "3c42e9fed61a5462",
+  "equipment": [
+   "Büyük tencere",
+   "Süzgeç",
+   "Küçük tava",
+   "Tahta kaşık",
+   "Büyük servis kabı"
+  ],
+  "prep": [
+   "Büyük tencereye bol su doldur."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Suyu kaynat, tuzu at ve erişteyi ekle.",
+     "Yapışmasın diye ara ara karıştır.",
+     "Sayacı başlat ve 10 dakika haşla, sonra süzgece dök."
+    ],
+    "cue": "Bir parça erişte ısırınca yumuşak, ortası sert değil."
+   },
+   {
+    "how": [
+     "Tavayı kısık ateşe koy, {{1}} tereyağını ekle ve erimesini bekle.",
+     "Cevizleri ekle, tahta kaşıkla karıştırarak hafifçe kavur."
+    ],
+    "cue": "Cevizler kokmaya ve hafifçe sararmaya başlar.",
+    "rescue": "Ceviz koyulaşmaya başlarsa ateşi biraz daha kıs."
+   },
+   {
+    "how": [
+     "Süzdüğün erişteyi büyük servis kabına al.",
+     "Tavadaki cevizli tereyağını eriştenin üzerine dök.",
+     "Tahta kaşıkla iki üç kez çevir; her tel tereyağıyla kaplansın."
+    ],
+    "cue": "Teller parlak ve birbirinden ayrı, yapışmıyor."
+   },
+   {
+    "how": [
+     "Bir tel erişte alıp tadına bak.",
+     "Tuz azsa azar azar ekle, karıştır.",
+     "Sıcak sıcak tabaklara al ve servis et."
+    ]
+   }
+  ]
+ },
+ "f14becb1-fff7-4791-9ad8-3f6771ed439c": {
+  "hash": "cdca94340d36ed70",
+  "equipment": [
+   "Tava",
+   "Tahta kaşık",
+   "Kesme tahtası",
+   "Bıçak",
+   "Fırın tepsisi",
+   "Fırça",
+   "Küçük kase",
+   "Küçük tencere"
+  ],
+  "prep": [
+   "Soğanı soy.",
+   "Maydanozu yıka, ince kıy.",
+   "Tereyağını küçük tencerede eritip ılımaya bırak.",
+   "Yumurtayı küçük kaseye kır ve çırp."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Soğanı kesme tahtasında ince ince doğra; büyük parça kalmasın."
+    ]
+   },
+   {
+    "how": [
+     "Tavaya {{3}} yağı koy, orta ateşte ısıt.",
+     "Soğanı ekle, tahta kaşıkla ara ara karıştırıp sayacı başlat; 4 dakika kavur."
+    ],
+    "cue": "Soğan yumuşamış, soluk sarı ve kahverengi olmamış.",
+    "rescue": "Soğan kararmaya başlarsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Kıymayı tavaya ekle, tahta kaşıkla parçalara ayırarak karıştır.",
+     "Suyu çekilene kadar sık sık karıştırarak kavur.",
+     "Tuzu, karabiberi ve {{4}} pul biberi ekle, bir kez karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Tavayı ocaktan al, maydanozu ekleyip karıştır.",
+     "Harcı kenara alıp soğumaya bırak."
+    ]
+   },
+   {
+    "how": [
+     "Yufkaları tezgâha koyup ikiye kes.",
+     "Her parçanın kısa kenarına harcı yerleştir, sıkıca sarıp rulo yap.",
+     "Ruloların üstünü eritilmiş tereyağıyla fırçala."
+    ]
+   },
+   {
+    "how": [
+     "Ruloları fırın tepsisine yan yana diz; aralarında boşluk kalsın.",
+     "Fırçayla çırpılmış yumurtayı, sonra {{8}} sütü rulonun üstüne ve yanlarına sür."
+    ]
+   },
+   {
+    "how": [
+     "Fırını şimdi 200 dereceye aç, ısınmasını bekle.",
+     "Tepsiyi ısınmış fırının orta rafına koy, sayacı başlat ve 25 dakika pişir."
+    ],
+    "cue": "Börekler üstten altın renk, kenarları kabarık ve kuru görünüyor."
+   }
+  ]
  }
 }

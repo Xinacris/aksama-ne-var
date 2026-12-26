@@ -39,6 +39,128 @@
    }
   ]
  },
+ "33e61f76-2f2d-43f0-83c8-0b6599c2faad": {
+  "hash": "093bb25253328486",
+  "equipment": [
+   "A small pan",
+   "A large mixing bowl",
+   "A clean cloth",
+   "A deep frying pan",
+   "A slotted spoon",
+   "Kitchen paper"
+  ],
+  "prep": [
+   "Pour {{4}} of oil into the deep pan, but don't heat it yet.",
+   "Put the kitchen paper next to the stove."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Warm {{2}} of milk in the small pan over low heat; it should feel warm, not hot, when you dip a finger in.",
+     "Turn off the heat, add the yeast and sugar and stir.",
+     "Start the timer and wait 5 minutes; a foam should form on top."
+    ],
+    "cue": "A foam has formed on top of the milk."
+   },
+   {
+    "how": [
+     "Pour the yeast mixture into the large mixing bowl.",
+     "Add {{0}} of flour and the salt, and mix with your hand.",
+     "Knead until the dough is soft and smooth and only just sticks to your hand."
+    ],
+    "cue": "The dough is soft and smooth and comes away from your hand easily."
+   },
+   {
+    "how": [
+     "Cover the dough with the clean cloth.",
+     "Put it in a warm spot, start the timer and leave it for an hour."
+    ],
+    "cue": "The dough has risen to about twice its size and the top is bubbly.",
+    "rescue": "If it doesn't rise at all, the place is too cold; move it somewhere warmer."
+   },
+   {
+    "how": [
+     "Pinch off walnut-sized pieces of dough and roll each one into a ball in your hands.",
+     "Flatten each ball in your palm and press a hole in the middle with your finger."
+    ],
+    "cue": "Each one is a flat ring with a hole in the middle.",
+    "rescue": "If the dough sticks to your hands, dust them with a little flour."
+   },
+   {
+    "how": [
+     "Heat the oil in the deep pan over medium-high heat.",
+     "Drop in a small piece of dough; if it rises straight to the top, the oil is ready.",
+     "Fry the rings one at a time, turning them once, then lift them out with the slotted spoon onto kitchen paper."
+    ],
+    "cue": "Both sides are golden and the rings have puffed up.",
+    "rescue": "If the oil is too hot, the outside browns fast and the inside stays raw: turn the heat down."
+   }
+  ]
+ },
+ "4d11ae94-d895-41ae-ad07-053b45fcaa33": {
+  "hash": "6a9aba0ee7e8fdfa",
+  "equipment": [
+   "A pot with a lid",
+   "A sieve",
+   "A frying pan",
+   "A wooden spoon",
+   "A large mixing bowl",
+   "A chopping board",
+   "A knife",
+   "A serving plate"
+  ],
+  "prep": [
+   "Put the lentils in the sieve, rinse them and pick out any stones.",
+   "Peel the onion and chop it finely.",
+   "Wash the spring onions and parsley and chop them finely.",
+   "Separate the lettuce leaves, wash them and dry them.",
+   "Wash the lemon and cut it into slices."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Put the lentils in the pot and add the water.",
+     "Bring to the boil on medium heat, then turn the heat down to low.",
+     "Keep the lid half open so it doesn't boil over, stir now and then, and cook until the lentils fall apart."
+    ],
+    "cue": "The lentils have fallen apart and turn to a purée when you press them with a spoon."
+   },
+   {
+    "how": [
+     "Take the pot off the heat.",
+     "Stir in the bulgur.",
+     "Put the lid on, start the timer and leave it for 20 minutes so the bulgur swells."
+    ],
+    "cue": "The bulgur has swollen and gone soft, and there's no water standing in the pot."
+   },
+   {
+    "how": [
+     "Put the pan on medium heat, add {{9}} of olive oil and let it warm.",
+     "Add the onion and stir with the wooden spoon until soft.",
+     "Add {{3}} of tomato paste and {{4}} of pepper paste and stir once.",
+     "Scrape the onion mixture from the pan into the pot and stir gently."
+    ],
+    "cue": "The onion is soft and glossy, and the pastes have darkened in the oil."
+   },
+   {
+    "how": [
+     "Add the cumin, chilli flakes and salt.",
+     "Add the spring onion and parsley.",
+     "Knead it well with your hands until the colour is the same all through."
+    ],
+    "cue": "The mixture is one even colour and holds together in your hand.",
+    "rescue": "If it crumbles, wet your hands with a little water and keep kneading."
+   },
+   {
+    "how": [
+     "Take a piece in your hand and squeeze it into an oval patty.",
+     "Lay the patties on the lettuce leaves and put a lemon slice next to them."
+    ],
+    "cue": "They hold their shape and leave a print when you press them.",
+    "rescue": "If they crumble, wet your hands and squeeze them again."
+   }
+  ]
+ },
  "52559fc1-060d-4907-880e-4528a24b75c1": {
   "hash": "b35281e139ecabf5",
   "equipment": [
@@ -117,6 +239,51 @@
      "Turn the heat to low, put the lid on and cook until the water is absorbed.",
      "Turn off the heat, sprinkle the dill on top and let it rest with the lid on."
     ]
+   }
+  ]
+ },
+ "6f657213-c6de-4c00-892d-35cec4fb02c9": {
+  "hash": "f4ef5d55359e80c9",
+  "equipment": [
+   "An oven tray",
+   "A large bowl",
+   "A knife",
+   "A chopping board",
+   "Kitchen paper",
+   "A garlic press or the flat side of a knife"
+  ],
+  "prep": [
+   "Wash the potatoes well, leaving the skins on.",
+   "Peel the garlic and crush it with a garlic press or the flat side of a knife."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Cut each potato in half lengthways, then cut each half into four wedges like apple slices.",
+     "Pat the wedges dry with kitchen paper; wet potato doesn't hold the spices."
+    ]
+   },
+   {
+    "how": [
+     "Put the potatoes in the large bowl and add {{2}} of olive oil.",
+     "Add the crushed garlic, the paprika, the thyme and the salt.",
+     "Mix with your hands until every wedge is coated with oil and spice."
+    ],
+    "cue": "Every wedge is glossy with oil and has red paprika on it."
+   },
+   {
+    "how": [
+     "Turn the oven on to 220°C now, so it is hot when the tray goes in.",
+     "Spread the potatoes on the tray in one layer and don't pile them up."
+    ]
+   },
+   {
+    "how": [
+     "Put the tray on the middle shelf, start the timer and bake for 35 minutes.",
+     "Halfway through, turn the potatoes once with a spatula and loosen any that are stuck."
+    ],
+    "cue": "The outsides are golden and a knife slides in easily.",
+    "rescue": "If the tops darken too fast, move the tray one shelf lower."
    }
   ]
  },
@@ -214,6 +381,64 @@
     ],
     "cue": "Golden all over, not dark brown.",
     "rescue": "If too many rolls go in at once, the oil cools and the rolls get greasy; add them one at a time."
+   }
+  ]
+ },
+ "c2bc882b-b17b-4535-8542-59a9d97f9b2a": {
+  "hash": "24475df8b90b5b3c",
+  "equipment": [
+   "An oven tray",
+   "A small pan",
+   "A large bowl",
+   "A fork",
+   "A pastry brush",
+   "A knife",
+   "A chopping board"
+  ],
+  "prep": [
+   "Wash the parsley and chop it finely."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Turn the oven on to 180°C now, so it is hot when the tray goes in.",
+     "Melt the butter in the small pan over low heat, then take it off the heat and let it cool slightly."
+    ]
+   },
+   {
+    "how": [
+     "Put the white cheese in the large bowl and mash it with a fork until there are no lumps.",
+     "Crack in the egg, add the parsley and black pepper, and mix well with the fork.",
+     "Add the salt little by little and taste; the cheese is salty already, so go carefully."
+    ],
+    "cue": "The filling is smooth with green flecks of parsley all through it."
+   },
+   {
+    "how": [
+     "Stack the sheets two at a time and brush each pair with the melted butter.",
+     "Spread a long strip of filling along one short edge of each stack."
+    ]
+   },
+   {
+    "how": [
+     "Starting from the filled edge, roll the sheets up tightly into a long log.",
+     "Coil the log into a spiral, like an arm, and place it in the tray."
+    ]
+   },
+   {
+    "how": [
+     "Brush the remaining butter and {{5}} of milk over the top.",
+     "Sprinkle {{6}} of sesame seeds on top.",
+     "Put the tray on the middle shelf of the hot oven and start the timer."
+    ],
+    "rescue": "If the top darkens too fast, loosely cover the tray with foil."
+   },
+   {
+    "how": [
+     "Take the tray out with oven gloves and put it on the counter; start the timer and let it rest for 5 minutes.",
+     "Then slice it on the chopping board and serve."
+    ],
+    "cue": "The slices cut cleanly without crumbling and the top is golden."
    }
   ]
  }
