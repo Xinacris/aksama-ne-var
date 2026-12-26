@@ -105,6 +105,56 @@
    }
   ]
  },
+ "6b608e14-89a1-4905-adf6-5b2caac89060": {
+  "hash": "6739c22b9d30886f",
+  "equipment": [
+   "Büyük, kapaklı tencere",
+   "Süzgeç",
+   "Kâse (tavuk suyu için)",
+   "Tahta kaşık",
+   "Servis tabağı"
+  ],
+  "prep": [
+   "Islattığın pirinci süzgeçte süz.",
+   "Tuzu ve karabiberi ocağın yanına al."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tavuğu tencereye koy, suyu ekle ve kaynatmaya başla; kaynayınca ocağı kısık ateşe al.",
+     "Tavuk piştiğinde süzgeçle süz; suyunu bir kâseye al, tavuğu tahtaya koy.",
+     "Tavuk ılınınca elinle lif lif ayır."
+    ]
+   },
+   {
+    "how": [
+     "{{3}} tereyağını tencerede orta ateşte erit.",
+     "Pirinci ekle ve tahta kaşıkla sık sık karıştır; taneler yağı emip parlamaya başlasın."
+    ],
+    "cue": "Pirinç taneleri kenarlarından saydamlaşmış ve yağla parlıyor."
+   },
+   {
+    "how": [
+     "{{2}} nohudu ekle ve tuzu azar azar serp.",
+     "Sıcak tavuk suyunu yavaşça dök, karıştır ve kaynamasını bekle."
+    ]
+   },
+   {
+    "how": [
+     "Kapağı kapat, ocağı kısık ateşe al ve suyunu çekene kadar kapağı açma.",
+     "Suyu çekince ocağı kapat, kapağı kapalı tut ve sayacı 10 dakika olarak başlat."
+    ],
+    "cue": "Pilavın yüzünde küçük delikler oluşmuş, içinde sıvı kalmamış.",
+    "rescue": "Hâlâ sulu ise kapağı kapalı tutup kısık ateşte biraz daha bekle."
+   },
+   {
+    "how": [
+     "Didiklediğin tavuğu pilavın üstüne yay.",
+     "Karabiberi üstüne serp ve sıcak sıcak servis et."
+    ]
+   }
+  ]
+ },
  "6bed6e0d-6407-42db-b5df-fdc34df5d456": {
   "hash": "4c16cf5b65f44267",
   "equipment": [
@@ -162,6 +212,51 @@
     "how": [
      "Sarmaları bir servis tabağına dizip yanına yoğurdu koy."
     ]
+   }
+  ]
+ },
+ "7c193185-ef47-4bf4-a7d7-98c9aad6e134": {
+  "hash": "ede4b80ddc6d7f69",
+  "equipment": [
+   "Kalın tabanlı, kapaklı tencere",
+   "Tahta kaşık",
+   "Keskin bıçak",
+   "Kesme tahtası",
+   "Soyacak"
+  ],
+  "prep": [
+   "Soğanı soy, yemeklik doğra: nohut büyüklüğünde küpler.",
+   "Havucu ve patatesi soy, küçük küpler halinde doğra.",
+   "Bezelyeyi yıka."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Kuzu etini kuru tencereye koy ve orta-yüksek ateşte karıştırarak kızart.",
+     "Et önce kendi suyunu salar; suyu çekilene kadar karıştırmaya devam et.",
+     "Soğanı ekle, tahta kaşıkla karıştır; soğan yumuşayana kadar devam et."
+    ],
+    "rescue": "Dibi tutmaya başlarsa bir kaşık su ekle ve dibini sıyır."
+   },
+   {
+    "how": [
+     "{{5}} salçayı ekle ve etle iyice karıştır.",
+     "Sıcak suyu ekle, defne yaprağını at; kapağı kapat, ocağı kısık ateşe al ve sayacı 45 dakika olarak başlat."
+    ]
+   },
+   {
+    "how": [
+     "Havuç ve patatesi tencereye ekle, karıştır.",
+     "Kapağı kapatıp ocağı kısık tut; sayacı 15 dakika olarak başlat ve ara ara karıştır."
+    ],
+    "cue": "Havuç ve patates çatalla kolayca giriyor, kenarları yumuşamış."
+   },
+   {
+    "how": [
+     "{{3}} bezelyeyi ekle ve karıştır; sayacı 10 dakika olarak başlat.",
+     "Tuz ve karabiberi azar azar ekle; sayaç bitince tadına bak."
+    ],
+    "cue": "Bezelyeler yumuşamış, sos koyulaşmış ve yeşil renk parlıyor."
    }
   ]
  },
