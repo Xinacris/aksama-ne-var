@@ -95,6 +95,7 @@ const FAMILIES: Record<Locale, string[]> = {
   tr: "tavuk hindi balık kıyma peynir krema ceviz fındık fıstık badem biber fasulye pirinç makarna salça sirke maydanoz".split(" "),
   en: "chicken turkey fish beef lamb mince cheese cream walnut hazelnut pistachio almond nut pepper bean rice pasta vinegar bacon ham pork wine".split(" "),
 };
+const PASTA = /penne|spag|lingui|fettu|taglia|rigat|farfal|fusil|orecch|bucat|trofie|lasag|gnocc|tortell|ravio|pappard|maca|eriste|erişte|noodle|orzo|şehriye/iu;
 const FAMILY: Record<Locale, RegExp[]> = { tr: FAMILIES.tr.map((n) => nameRe(n, "tr")), en: FAMILIES.en.map((n) => nameRe(n, "en")) };
 
 /** Everything the recipe itself says in this language: a word that stands there may stand in the guidance. */
@@ -122,7 +123,8 @@ export function foreignIngredients(text: string, c: CatalogRecipe, l: Locale): s
   }
   FAMILY[l].forEach((re, i) => {
     const m = re.exec(low);
-    if (m && !own.includes(FAMILIES[l][i]) && !out.some((x) => x.includes(FAMILIES[l][i]))) out.push(m[0]);
+    const known = own.includes(FAMILIES[l][i].replace(/k$/, "")) || (/^(?:makarna|pasta)$/.test(FAMILIES[l][i]) && PASTA.test(own));
+    if (m && !known && !out.some((x) => x.includes(FAMILIES[l][i]))) out.push(m[0]);
   });
   return [...new Set(out)];
 }
