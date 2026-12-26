@@ -39,6 +39,86 @@
    }
   ]
  },
+ "2210d1d6-c4ac-4a7b-95a1-1a4abf67878f": {
+  "hash": "ed37647a7f2edbc6",
+  "equipment": [
+   "Kapaklı küçük tencere (pirinç için)",
+   "Geniş kapaklı tencere (midye için)",
+   "Sert fırça",
+   "Tahta kaşık",
+   "Süzgeç",
+   "Kase",
+   "Servis tepsisi",
+   "Bıçak ve kesme tahtası"
+  ],
+  "prep": [
+   "Pirinci soğuk suyla yıka ve süz.",
+   "Soğanı soy, ince doğra.",
+   "Çam fıstığı, kuş üzümü, kuru nane, yenibahar, tuz ve karabiberi ölçüp kaseye koy.",
+   "Limonları dilimle.",
+   "Sıcak suyu ısıtıp hazır tut."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Midyeleri sert fırçayla musluk altında tek tek ovala.",
+     "Kabuklardan çıkan siyah sakalları parmaklarınla çekip kopar."
+    ],
+    "cue": "Kabuklar pürüzsüz, sakalı kalmamış."
+   },
+   {
+    "how": [
+     "{{3}} zeytinyağını küçük tencereye koy, orta ateşte ısıt.",
+     "Soğanı ekle; sayacı başlat ve 5 dakika ara ara karıştırarak sote et."
+    ],
+    "cue": "Soğan tamamen yumuşamış, renk almamış.",
+    "rescue": "Soğan kararmaya başlarsa ateşi kıs ve bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Yıkadığın pirinci soğanın üstüne ekle, tahta kaşıkla karıştır.",
+     "Çam fıstığını, kuş üzümünü, kuru naneyi, yenibaharı, tuzu ve karabiberi de ekle.",
+     "Pirinç yağla kaplanana kadar iyice karıştır."
+    ],
+    "cue": "Pirinç taneleri yağla kaplı ve parlıyor."
+   },
+   {
+    "how": [
+     "{{10}} sıcak suyu yavaşça dök ve karıştır.",
+     "Kapağı kapat, ateşi kıs ve sayacı başlat; 10 dakika pişir."
+    ],
+    "cue": "Su çekilmiş; pirinçler yumuşamış, tencerede su kalmamış.",
+    "rescue": "Su çabuk biter ve tencerenin dibi tutarsa bir kaşık sıcak su ekle."
+   },
+   {
+    "how": [
+     "Tencereyi ocaktan al, kapağını kapalı tut.",
+     "Sayacı başlat ve 15 dakika kapağı açmadan bekle."
+    ],
+    "cue": "Pirinç yumuşamış, taneler ayrı ve dolgun."
+   },
+   {
+    "how": [
+     "Midyeleri geniş kapaklı tencereye yan yana diz, üst üste yığma.",
+     "Kapağını kapat, orta ateşte sayacı başlat ve 3 dakika buharda açılmasını bekle."
+    ],
+    "rescue": "Kapak aralık kalırsa buhar kaçar; kapağı sıkı kapat."
+   },
+   {
+    "how": [
+     "Açılan midyeleri tencereden al, kabuklarını iki yana ayır.",
+     "Her birinin içine bir tatlı kaşık harç koy, kabuğunu kapatıp servis tepsisine diz."
+    ],
+    "rescue": "Midyeler çok sıcaksa biraz bekle, sonra eline al."
+   },
+   {
+    "how": [
+     "Midyeler soğuyunca limon dilimlerini yanlarına koy.",
+     "Soğuk servis et."
+    ]
+   }
+  ]
+ },
  "33e61f76-2f2d-43f0-83c8-0b6599c2faad": {
   "hash": "093bb25253328486",
   "equipment": [
@@ -158,6 +238,77 @@
     ],
     "cue": "Köfteler dağılmadan duruyor, bastırınca iz bırakıyor.",
     "rescue": "Dağılırsa ellerini nemlendirip tekrar sık."
+   }
+  ]
+ },
+ "4f7b2357-fe0f-424e-887a-a9e072a47096": {
+  "hash": "520aeffeec335fc2",
+  "equipment": [
+   "Fırın tepsisi",
+   "Çatal",
+   "Bıçak ve kesme tahtası",
+   "Rende",
+   "Süzgeç",
+   "Servis tabağı",
+   "Kağıt havlu",
+   "Kalın bez (sıcak patatesi tutmak için)"
+  ],
+  "prep": [
+   "Roka demetini yıka, kurula.",
+   "Tereyağını buzdolabından çıkar, yumuşasın."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Patatesleri musluk altında elinle ovalayıp toprağını çıkar.",
+     "Kağıt havluyla iyice kurula.",
+     "Çatalın uçlarıyla her patatesin birkaç yerine delik aç."
+    ]
+   },
+   {
+    "how": [
+     "{{1}} zeytinyağını patateslerin üstüne sür, tuzu da serp; elinle ovala.",
+     "Patatesleri fırın tepsisine yan yana diz."
+    ]
+   },
+   {
+    "how": [
+     "Fırını şimdi aç, tepsi girene kadar ısınsın.",
+     "Tepsiyi fırının orta rafına koy, sayacı 60 dakikaya kur ve başlat."
+    ],
+    "cue": "Çatal patatesin ortasına rahatça giriyor; kabuk hafif buruşmuş.",
+    "rescue": "Ortası hâlâ sertse biraz daha bekle ve kabuğun yanmadığını kontrol et."
+   },
+   {
+    "how": [
+     "Kaşarı rendeyle rendele; küçük bir kaseye al.",
+     "Mısırı süzgeçte süz.",
+     "Kornişonu küçük küpler halinde doğra; zeytinleri halka halinde kes."
+    ]
+   },
+   {
+    "how": [
+     "Patatesleri fırından çıkar; kalın bezle tutarak al.",
+     "Bıçakla üst kısmını uzunlamasına kes; kesik kenarları açık tut.",
+     "Çatalla iç kısmı hafifçe kabart, {{3}} tereyağını ve tuzu ekleyip karıştır."
+    ],
+    "cue": "İçi kar gibi dağılmış, tereyağı erimiş.",
+    "rescue": "Patates çok sıcak; buhar çıkar, yüzünü kesikten uzak tut."
+   },
+   {
+    "how": [
+     "Rendelediğin kaşarın tamamını patateslerin üstüne serp.",
+     "Tepsiyi fırına geri koy, sayacı 3 dakikaya kur ve başlat."
+    ],
+    "cue": "Kaşar tamamen erimiş, hafif altın rengi olmuş.",
+    "rescue": "Kaşar yanmaya başlarsa tepsiyi hemen çıkar."
+   },
+   {
+    "how": [
+     "Patatesleri mısır, kornişon ve zeytinlerle doldur.",
+     "Üstüne mayonez ve ketçap gezdir, karabiber serp.",
+     "Rokayı üstüne koy ve sıcak sıcak servis et."
+    ]
    }
   ]
  },
