@@ -272,6 +272,89 @@
    }
   ]
  },
+ "4f015195-f239-4353-ac3e-cbe66fee34dd": {
+  "hash": "fa1420fb064baa27",
+  "equipment": [
+   "Büyük tencere (yaklaşık 4 litrelik)",
+   "İkinci orta boy tencere",
+   "Kepçe",
+   "Tahta kaşık",
+   "Tabak",
+   "Süzgeç",
+   "Küçük kase ve tel çırpıcı",
+   "Keskin bıçak ve kesme tahtası"
+  ],
+  "prep": [
+   "Soğanı ve havucu soy, büyük parçalar halinde doğra.",
+   "Maydanozu yıka, ince doğra.",
+   "Limonun suyunu sık, bir kenara ayır."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tavuk butlarını büyük tencereye koy.",
+     "{{3}} suyu üstüne dök.",
+     "Orta ateşte kaynat; kaynarken çıkan köpüğü kepçeyle al."
+    ]
+   },
+   {
+    "how": [
+     "Soğanı ve havucu tencereye ekle.",
+     "Ateşi kıs ve 35 dakika pişir."
+    ],
+    "rescue": "Çorba çok hızlı kaynıyorsa ateşi biraz daha kıs."
+   },
+   {
+    "how": [
+     "Tavuğu bir tabağa al ve biraz soğumaya bırak.",
+     "Soğuyunca derisini ve kemiklerini ayır; eti liflerinin yönünde elinle parçala.",
+     "Suyu süzgeçten geçirip sıcak tut; sebzeleri at."
+    ],
+    "cue": "Et kemikten kolayca ayrılıyor, lifleri belli."
+   },
+   {
+    "how": [
+     "İkinci tencereyi orta ateşe koy, {{5}} tereyağını erit.",
+     "{{6}} unu ekle, tahta kaşıkla karıştır.",
+     "2 dakika karıştırarak kavur; rengi açık kalsın."
+    ],
+    "cue": "Karışım pürüzsüz, açık renkli bir hamur gibi; un kokusu gitmiş.",
+    "rescue": "Renk koyulaşırsa hemen ocaktan al."
+   },
+   {
+    "how": [
+     "Sıcak suyu azar azar ekle, topak kalmayana kadar çırp.",
+     "{{4}} arpa şehriyeyi ekle.",
+     "Orta ateşte sayacı başlat ve ara ara karıştırarak pişir."
+    ],
+    "cue": "Şehriyeler yumuşamış, çorba kremsi bir kıvam almış.",
+    "rescue": "Çorba çok koyulaşırsa bir kaşık sıcak su ekle."
+   },
+   {
+    "how": [
+     "Ayırdığın tavuk etini çorbaya geri koy.",
+     "Kısık ateşte, çorba ısınana kadar karıştır.",
+     "Tuzu ve karabiberi şimdi azar azar ekleyip tadına bak; yumurta girmeden ayarlamak en iyisi."
+    ]
+   },
+   {
+    "how": [
+     "Yumurtayı küçük kaseye kır, limon suyunu ekleyip çırp.",
+     "Tencereden bir kepçe çorba al, kaseye ekleyip karıştır.",
+     "Karışımı tencereye dök, kısık ateşte 1 dakika ısıt; kaynamasın."
+    ],
+    "cue": "Çorba hafifçe koyulaşır, kremsi görünür; kaynamamış olur.",
+    "rescue": "Çorba kaynarsa yumurta topaklanır; hemen ocağı kapat."
+   },
+   {
+    "how": [
+     "Ocağı kapat.",
+     "Tuzu ve karabiberi yumurtadan önce ayarladığın için şimdi eklemen gerekmez.",
+     "Doğranmış maydanozu üstüne serp ve sıcak servis et."
+    ]
+   }
+  ]
+ },
  "5f4251b9-26e8-4165-87b0-dd5203eca1c8": {
   "hash": "cf70c400b57d57fc",
   "equipment": [

@@ -717,6 +717,73 @@
    }
   ]
  },
+ "8c222943-ead1-45c9-825d-48a060bfa659": {
+  "hash": "dbbd7fd867d5336c",
+  "equipment": [
+   "Büyük, kapaklı tencere (yaklaşık 3 litrelik)",
+   "Orta boy ikinci tencere",
+   "Tahta kaşık",
+   "Tel çırpıcı",
+   "Kepçe",
+   "Süzgeç",
+   "Keskin bıçak ve kesme tahtası"
+  ],
+  "prep": [
+   "Ispanağı iyice yıka, kalın sapını kes ve kabaca doğra.",
+   "Soğanı soy, ince doğra.",
+   "Sarımsağı soy, bıçağın yassı tarafıyla ez.",
+   "Limonun suyunu sık, bir kaseye al.",
+   "Tuzu, karabiberi ve kuru naneyi tezgâha çıkar."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Islattığın nohudu süz.",
+     "Nohudu tencereye koy, {{6}} suyu üstüne dök.",
+     "Orta ateşte kaynat; kaynayınca ateşi kıs ve 40 dakika pişir."
+    ],
+    "cue": "Nohut tanesi parmak ucuyla kolayca ezilir.",
+    "rescue": "Kaynarken köpük çıkarsa kaşıkla al."
+   },
+   {
+    "how": [
+     "Ayrı, ikinci tencereyi orta ateşe koy, {{4}} zeytinyağını ekle.",
+     "Soğanı ve ezdiğin sarımsağı ekle, tahta kaşıkla karıştırarak 5 dakika kavur."
+    ],
+    "cue": "Soğan yumuşayıp şeffaflaşır, sarımsağın kokusu çıkar.",
+    "rescue": "Sarımsak kararırsa acılaşır; ateşi hemen kıs."
+   },
+   {
+    "how": [
+     "{{5}} unu ekle, hızlıca karıştır.",
+     "Nohutu pişiren sudan bir kepçe al; azar azar ekleyip çırp, topak kalmasın."
+    ],
+    "rescue": "Topak olursa biraz daha su ekleyip çırpmaya devam et."
+   },
+   {
+    "how": [
+     "Karışımı nohutun olduğu tencereye yavaşça dök ve karıştır.",
+     "Ara ara karıştırarak 10 dakika kaynat."
+    ],
+    "cue": "Çorba hafif koyulaşmış, kaşığın üstünde ince bir tabaka bırakıyor.",
+    "rescue": "Çok koyu olursa biraz sıcak su ekle."
+   },
+   {
+    "how": [
+     "{{1}} ıspanağı ekle.",
+     "Ara ara karıştırarak ıspanak solana kadar 3 dakika pişir."
+    ],
+    "cue": "Yapraklar koyu yeşil, küçülmüş ve yumuşamış."
+   },
+   {
+    "how": [
+     "Ocağı kapat, limon suyunu ve {{8}} kuru naneyi ekle, karıştır.",
+     "Tuz ve karabiberi ekle, tadına bak.",
+     "Sıcakken kaselere al ve servis et."
+    ]
+   }
+  ]
+ },
  "9a4f5c52-0c1d-4275-a09a-50e976a112be": {
   "hash": "f477c41acec03d86",
   "equipment": [
@@ -981,6 +1048,75 @@
    {
     "how": [
      "Çorbayı kepçeyle kâselere koy; etler dibe çöker, kepçeyi dipten daldır ki her kâseye et gelsin."
+    ]
+   }
+  ]
+ },
+ "acfe4c43-c07f-4a68-a01b-f720b42f1939": {
+  "hash": "bad8e6e3ac6eee57",
+  "equipment": [
+   "Büyük, kapaklı tencere (yaklaşık 3 litrelik)",
+   "Keskin bıçak ve kesme tahtası",
+   "Tahta kaşık",
+   "Kağıt havlu",
+   "Çatal",
+   "Tabak",
+   "Kepçe",
+   "Kase"
+  ],
+  "prep": [
+   "Limonu ikiye kes: bir yarısının suyunu sık, öbür yarısını kama kama dilimle.",
+   "Dereotunu yıka ve kurula."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Alabalıkları musluk altında iyice yıka, kağıt havluyla kurula.",
+     "İki yüzüne az tuz ve karabiber serp."
+    ]
+   },
+   {
+    "how": [
+     "Soğanı soy, ince doğra; patatesleri kalın parçalar halinde kes, havucu halka halinde dilimle.",
+     "Tencereyi orta ateşe koy, {{4}} zeytinyağını ısıt ve soğanı ekle.",
+     "4 dakika karıştırarak kavur."
+    ],
+    "cue": "Soğan yumuşamış ve şeffaflaşmış."
+   },
+   {
+    "how": [
+     "Hepsini tencereye koy, {{5}} suyu dök ve bir kez karıştır.",
+     "Kaynayınca ateşi orta-kısık yap ve sayacı başlat; ara sıra karıştır."
+    ],
+    "cue": "Patateslerin kenarları yumuşamış, havuç çatalla kolayca batıyor."
+   },
+   {
+    "how": [
+     "Alabalıkları çorbaya yavaşça koy.",
+     "Kapağını kapat, ateşi kıs ve sayacı başlat; balık dağılmasın diye karıştırma."
+    ]
+   },
+   {
+    "how": [
+     "Alabalıkları dikkatle tabağa al ve biraz soğumaya bırak.",
+     "Etleri çatalla kemiklerinden ayır; kılçıkları ve kemikleri at.",
+     "Etleri tencereye geri koy."
+    ],
+    "cue": "Et çatalla kolayca lif lif ayrılıyor.",
+    "rescue": "Kılçıkları tek tek parmağınla yokla, bulduğunu çıkar."
+   },
+   {
+    "how": [
+     "Sıktığın limon suyunu ekle ve karıştır.",
+     "Tuzu azar azar ekle, tadına bak.",
+     "Dereotunun yarısını ince kıyıp çorbaya karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Çorbayı kepçeyle kaselere al.",
+     "Kalan dereotunu üstüne serp, limon dilimlerini yanına koy.",
+     "Sıcak servis et."
     ]
    }
   ]

@@ -330,6 +330,78 @@
    }
   ]
  },
+ "366d3857-4c8b-4b7d-ad80-12f34e6ecb49": {
+  "hash": "4c867135d49512b1",
+  "equipment": [
+   "Kapaklı, orta boy tencere (yaklaşık 3 litrelik)",
+   "Küçük tava",
+   "Büyük kase",
+   "Küçük kase ve çatal (yumurta için)",
+   "Tel çırpıcı",
+   "Tahta kaşık",
+   "Kepçe",
+   "Süzgeç"
+  ],
+  "prep": [
+   "Soğanı soy, ince doğra.",
+   "Tereyağını bıçakla ikiye kes: yarısı çorba için, yarısı naneli yağ için.",
+   "Yoğurdu buzdolabından çıkar, oda sıcaklığına gelsin diye tezgâhta beklet.",
+   "Yumurtayı küçük kaseye kır, çatalla çırp.",
+   "Tuzu, karabiberi, kuru naneyi ve pul biberi tezgâha çıkar."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Arpayı süzgeçte musluk altında yıka, iyice süz.",
+     "Tencereyi orta ateşe koy, tereyağının çorba için ayırdığın yarısını erit.",
+     "Soğanı ekle, yumuşayana kadar tahta kaşıkla karıştırarak kavur."
+    ],
+    "cue": "Soğan yumuşar, kenarları şeffaflaşır; kahverengi olmaz."
+   },
+   {
+    "how": [
+     "{{7}} domates salçasını ekle, bir kez karıştır.",
+     "Arpayı ekle, üstüne {{3}} sebze suyunu dök.",
+     "Kaynayınca ateşi kıs ve 30 dakika pişir."
+    ],
+    "cue": "Arpa yumuşamış, tanesi dişle ezilebiliyor ama dağılmamış.",
+    "rescue": "Su hızla çekiliyorsa ateşi kıs ve ara ara karıştır, dibi tutmasın."
+   },
+   {
+    "how": [
+     "Tuzu ve karabiberi şimdi azar azar ekleyip tadına bak; yumurta girmeden ayarlamak en iyisi.",
+     "{{4}} yoğurdu, çırptığın yumurtayı ve {{6}} unu büyük kaseye koy.",
+     "Pürüzsüz olana kadar tel çırpıcıyla çırp; topak kalmasın.",
+     "Çorbadan bir kepçe al, yavaş yavaş karıştırarak yoğurdun içine ekle."
+    ],
+    "rescue": "Çorba çok sıcaksa yoğurt topaklanır; kepçeyi azar azar ekle ve sürekli çırp."
+   },
+   {
+    "how": [
+     "Ocağı en düşük ateşe kıs.",
+     "Yoğurt karışımını çorbaya yavaşça dök, sürekli karıştır.",
+     "Kaynamasına izin verme; sıcak ama kaynamamış kalsın."
+    ],
+    "rescue": "Kaynarsa yoğurt topaklanır; ocağı hemen kapat ve çırpmaya devam et."
+   },
+   {
+    "how": [
+     "Tuzu ve karabiberi yumurtadan önce ayarladığın için şimdi eklemen gerekmez.",
+     "Kalan tereyağını küçük tavada kısık ateşte erit, {{8}} kuru naneyi ekle.",
+     "Sayacı başlat ve 30 saniye karıştır."
+    ],
+    "cue": "Tereyağı erimiş, nane yağa karışmış ve kokusu çıkmış.",
+    "rescue": "Nane kararırsa yağ acılaşır; ocağı hemen kapat."
+   },
+   {
+    "how": [
+     "Sıcakken çorbayı kaselere al.",
+     "Naneli tereyağını üstüne gezdir.",
+     "{{9}} pul biberi serp."
+    ]
+   }
+  ]
+ },
  "3c5f8402-fcff-4bd3-8e4f-6bcd91fd328d": {
   "hash": "e24fafa463cb41d0",
   "equipment": [
@@ -1095,6 +1167,82 @@
     "how": [
      "Karabiberi serp ve bir kez karıştır.",
      "Çorbayı hemen kaselere al ve servis et."
+    ]
+   }
+  ]
+ },
+ "d2e9f2e5-2426-4a26-8e14-6a7de0712799": {
+  "hash": "599ada3a427813be",
+  "equipment": [
+   "Büyük, kapaklı tencere (yaklaşık 4 litrelik)",
+   "Süzgeç ve temiz bir kap",
+   "Tel çırpıcı",
+   "Kepçe",
+   "Küçük kase (yumurta için)",
+   "Keskin bıçak ve kesme tahtası"
+  ],
+  "prep": [
+   "Soğanı soy; bütün kalacak.",
+   "Yumurtaları kır; yalnızca sarılarını küçük kaseye al, beyazlarını at.",
+   "Limonun suyunu sık, bir kenara ayır.",
+   "Tuzu ve karabiberi tezgâha çıkar."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Dili soğuk suyun altında yıka.",
+     "Büyük tencereye koy ve üzerini geçecek kadar su dök; dil tamamen suyun altında kalsın."
+    ]
+   },
+   {
+    "how": [
+     "Tencereyi ocağa koy, kaynamasını bekle; kaynayınca çıkan köpüğü kaşıkla al.",
+     "Soğanı bütün olarak ve defne yapraklarını ekle, ateşi kıs.",
+     "Kısık ateşte, hafif hafif kaynayarak 2 saat pişir."
+    ],
+    "rescue": "Köpüğü tam almazsan çorba bulanık olur; yüzeyde köpük kalmasın."
+   },
+   {
+    "how": [
+     "Dili tencereden çıkar, biraz soğumaya bırak.",
+     "Dış derisini soy, sert zarlarını kes ve küçük küpler halinde doğra.",
+     "Suyu süzgecten geçirip temiz bir kaba al; tencereyi boş bırak."
+    ],
+    "cue": "Süzülen su açık sarı ve berraktır."
+   },
+   {
+    "how": [
+     "Tencereyi orta ateşe koy, {{4}} tereyağını ekle ve erimesini bekle.",
+     "{{5}} unu ekle, tel çırpıcıyla sürekli karıştır; topak kalmasın.",
+     "2 dakika karıştırarak kavur; renk almasın, açık kalsın."
+    ],
+    "cue": "Karışım açık sarı, pürüzsüz ve un kokusu gitmiş.",
+    "rescue": "Renk koyulaşmaya başlarsa hemen ocaktan al."
+   },
+   {
+    "how": [
+     "Dil suyundan 2 kepçe ekle, topaklanmasın diye hemen çırp.",
+     "Kalan suyu azar azar ekleyip sürekli çırp; pürüzsüz olsun.",
+     "Orta ateşte sayacı başlat ve ara ara karıştırarak pişir.",
+     "Tuzu ve karabiberi şimdi azar azar ekleyip tadına bak; yumurta girmeden ayarlamak en iyisi."
+    ],
+    "cue": "Çorba krem gibi kıvam almış, kepçeden yavaşça akıyor.",
+    "rescue": "Topaklar çıkarsa çorbayı süzgeçten geçir."
+   },
+   {
+    "how": [
+     "Yumurta sarılarını limon suyuyla küçük kasede çırp.",
+     "Ocağı kapat, çorba kaynamasın.",
+     "Çırptığın sarıları çorbaya yavaşça dök ve sürekli karıştır."
+    ],
+    "cue": "Çorba hafifçe koyulaşır ve kremsi görünür.",
+    "rescue": "Çorba kaynarsa yumurta topaklanır; hemen tencereyi ocaktan al."
+   },
+   {
+    "how": [
+     "Doğradığın dili çorbaya ekle, bir kez karıştır.",
+     "Tuzu ve karabiberi yumurtadan önce ayarladığın için şimdi eklemen gerekmez.",
+     "Sıcakken kaselere al ve servis et."
     ]
    }
   ]

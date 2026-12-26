@@ -101,7 +101,8 @@
   "B090",
   "B098",
   "B095",
-  "B094"
+  "B094",
+  "B096"
  ],
  "failed": {
   "dana-rosto": [
@@ -506,7 +507,10 @@
   "kuskuslu-tavuk-corbasi": "TR step 3: \"Suyu süzgeçten geçirip tencereye geri dök\": the stock is still in the same pot, so the beginner has no empty vessel to strain into. Say to pour the stock through the süzgeç into a kâse (or the second pot) and then return it to the pot.",
   "sutlu-pirinc-corbasi": "TR step 5: \"Nanalı tereyağını her kâsenin üzerine eşit gezdir.\": wrong word form (vowel harmony). It should be \"naneli tereyağını\" (or \"nane yağını\").",
   "patlicanli-yogurt-corbasi": "TR step 4: \"blenderi tencerenin dibine sokup yavaş yavaş çalıştır\": only works with a stick blender, but EQUIPMENT also allows a normal blender, which cannot go into the pot. A beginner with a jug blender would be stuck. Either drop the normal blender from EQUIPMENT or say to pour the soup into the jug in batches and blend, then return it to the pot.",
-  "ekmek-asi-corbasi": "TR step 6: \"Küçük tavada tereyağını kısık ateşte eritip\": step 2 (\"50 g tereyağını ... ekleyip\") already puts the whole 50 g of butter into the pot, so no butter is left for this drizzle and a beginner gets stuck. Right: step 2 should keep part of the butter aside and step 6 should say to melt that reserved butter, or the INGREDIENTS amount must cover both uses."
+  "ekmek-asi-corbasi": "TR step 6: \"Küçük tavada tereyağını kısık ateşte eritip\": step 2 (\"50 g tereyağını ... ekleyip\") already puts the whole 50 g of butter into the pot, so no butter is left for this drizzle and a beginner gets stuck. Right: step 2 should keep part of the butter aside and step 6 should say to melt that reserved butter, or the INGREDIENTS amount must cover both uses.",
+  "dil-corbasi": "TR step 7: \"Az tuz ve karabiber ekle; yumurta girdiği için tadına bakmadan az at.\": the STEP says \"tuz ve karabiberle tatlandır\" (season to taste), so telling the beginner not to taste contradicts it. The reason is also wrong: the egg is cooked in the hot soup and is safe to taste. Right: add salt and pepper a little at a time and taste after each addition.",
+  "yogurtlu-arpa-corbasi": "TR step 5: \"Tuz ve karabiberi az miktarda ekle; çorbada yumurta var, tadına bakma.\": the STEP says \"tuz ve karabiberle tatlandırın\" (season to taste), so \"tadına bakma\" contradicts it and leaves the beginner unable to season. The egg is cooked and safe to taste. Right: add salt and pepper a little at a time and taste between additions.",
+  "arpa-sehriyeli-tavuk-corbasi": "TR step 8: \"Az tuz ve karabiber ekle, karıştır; yumurta girdiği için tadına bakma.\": the STEP says \"tuz ve karabiberle tatlandırın\" (season to taste), so \"tadına bakma\" contradicts it. The egg is cooked and safe to taste. Right: add salt and pepper a little at a time and taste between additions."
  },
  "repaired": {
   "palamut-izgara": "en.prep.1: an amount written out (\"Squeeze one lemon and keep the juice; slice the other for se…\"); use {{n}}",
