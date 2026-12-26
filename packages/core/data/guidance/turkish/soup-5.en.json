@@ -1,4 +1,54 @@
 {
+ "0cc5ea20-399d-49e0-9479-bb23929381c9": {
+  "hash": "ab148f0b0fecaa37",
+  "equipment": [
+   "A deep pot (about 3 litres)",
+   "A sieve",
+   "A bowl",
+   "A whisk",
+   "A ladle",
+   "A small frying pan",
+   "A wooden spoon"
+  ],
+  "prep": [
+   "Put the chickpeas in the sieve and drain them.",
+   "Crack the egg and separate the yolk into a bowl.",
+   "Take the butter out of the fridge and put it by the small frying pan."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Put the bulgur in the pot, add the water and set the heat to high.",
+     "When it boils, turn the heat down, leave the lid slightly open, start the timer and stir now and then.",
+     "When the timer goes off, add the chickpeas and stir once."
+    ],
+    "cue": "The bulgur grains are soft and squash between your fingers.",
+    "rescue": "If the water drops too low, add a little hot water."
+   },
+   {
+    "how": [
+     "Whisk the yoghurt, flour and egg yolk in the bowl until smooth.",
+     "Take some hot water from the pot with the ladle, add it to the bowl little by little and whisk each time."
+    ]
+   },
+   {
+    "how": [
+     "Turn the heat low, then pour the egg mixture into the pot in a thin stream while stirring all the time.",
+     "Keep stirring until the soup thickens and comes to a simmer."
+    ],
+    "rescue": "If the egg forms lumps, turn the heat down and whisk hard."
+   },
+   {
+    "how": [
+     "Melt {{5}} of butter in the small frying pan over medium heat.",
+     "When it foams, add the dried mint and take the pan off the heat straight away; mint burns quickly.",
+     "Ladle the soup into bowls and spoon the mint butter over the top."
+    ],
+    "cue": "The butter turns greenish and smells of mint.",
+    "rescue": "If the mint turns black it goes bitter: don't pour the butter over the soup."
+   }
+  ]
+ },
  "43b0aa04-ffae-461d-b72a-e34b5023c614": {
   "hash": "4c46614f8b3e07db",
   "equipment": [
@@ -72,6 +122,79 @@
     ],
     "cue": "The butter turns red and smells of chilli.",
     "rescue": "If the chilli flakes turn black, the butter is bitter: leave it out and eat the soup plain."
+   }
+  ]
+ },
+ "67124f17-3f4d-4250-b769-72e807637a23": {
+  "hash": "f6e211b59e491da1",
+  "equipment": [
+   "A large pot (at least 4 litres, with a lid)",
+   "A chopping board",
+   "A sharp knife",
+   "A ladle",
+   "A small frying pan",
+   "A wooden spoon",
+   "A bowl"
+  ],
+  "prep": [
+   "Peel the garlic and crush it under the flat side of the knife.",
+   "Measure the flour into a bowl and keep it nearby.",
+   "Cut the lemon into wedges and keep them for serving.",
+   "Take the butter out of the fridge and put it by the small frying pan.",
+   "Measure the chilli flakes and dried mint into a small dish."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Rinse the tripe well under plenty of water, several times.",
+     "On the chopping board, cut the tripe into cubes about 2 cm."
+    ],
+    "rescue": "If it still smells strong, rinse it once more in plenty of water."
+   },
+   {
+    "how": [
+     "Put the tripe in the pot, add the water and {{2}} of vinegar, then set the heat to high.",
+     "Once it boils, skim off the foam that rises to the surface with the ladle."
+    ],
+    "cue": "A grey foam gathers on the surface while it heats."
+   },
+   {
+    "how": [
+     "Turn the heat low, leave the lid slightly open and start the timer.",
+     "Don't let it boil hard; only a gentle bubble. Skim off any foam now and then with the ladle.",
+     "Keep the tripe covered with water; if the level drops, add hot water."
+    ],
+    "rescue": "If it starts to spill over, take the lid off and turn the heat down further."
+   },
+   {
+    "how": [
+     "Put {{4}} of flour in a bowl, add a spoon of cold water and stir until smooth with no lumps.",
+     "Add the flour mixture to the soup little by little, stir with the wooden spoon and start the timer."
+    ],
+    "cue": "The soup thickens slightly and runs slowly off the spoon; no flour lumps remain.",
+    "rescue": "If lumps form, keep mashing them with the spoon."
+   },
+   {
+    "how": [
+     "Stir the crushed garlic into the soup.",
+     "Keep it at a boil and start the timer."
+    ],
+    "cue": "The smell of garlic fills the kitchen and the soup bubbles up again."
+   },
+   {
+    "how": [
+     "Melt {{5}} of butter in the small frying pan over low heat.",
+     "When the butter has melted, add {{6}} of chilli flakes and {{7}} of dried mint, stir and take the pan off the heat.",
+     "Drizzle the hot butter over the soup."
+    ],
+    "cue": "The butter turns deep red and smells of chilli and mint.",
+    "rescue": "If the chilli goes black it tastes bitter: don't pour the butter in; serve the soup plain."
+   },
+   {
+    "how": [
+     "Add salt little by little, stir and taste.",
+     "Ladle into bowls and serve hot, with the lemon wedges on the side for squeezing."
+    ]
    }
   ]
  },

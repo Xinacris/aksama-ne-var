@@ -51,5 +51,65 @@
     ]
    }
   ]
+ },
+ "80519337-5a59-428a-81f4-2436b668c627": {
+  "hash": "9252ab7b31cbe9d7",
+  "equipment": [
+   "Orta boy tencere (yaklaşık 2 litrelik)",
+   "Kesme tahtası",
+   "Keskin bıçak",
+   "Kağıt havlu",
+   "Tahta kaşık",
+   "Çırpıcı",
+   "Kase"
+  ],
+  "prep": [
+   "Soğanı soy.",
+   "Unu ölçüp bir kaseye al, yanında hazır tut.",
+   "Tereyağını dolaptan çıkar, ocağın yanında hazır tut.",
+   "Sütü ve kremayı ocağın yanına koy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Mantarları nemli kağıt havluyla sil; suya tutma, su çeker.",
+     "Sap ucunu kes, mantarları ince dilimle.",
+     "Soğanı ikiye bölüp küçük küpler halinde doğra."
+    ],
+    "cue": "Mantar dilimleri ince, soğan küçük parçalar halinde."
+   },
+   {
+    "how": [
+     "Tencereyi orta ateşe koy, {{3}} tereyağını erit, soğanı ekle ve tahta kaşıkla karıştır.",
+     "Soğan yumuşayınca mantarları ekle; ara ara karıştırarak mantarların suyu uçana kadar pişir."
+    ],
+    "cue": "Tencerede su kalmaz, mantarlar küçülür ve hafifçe cızırdar.",
+    "rescue": "Mantarlar kendi suyunda haşlanıp soluyorsa ateşi biraz yükselt."
+   },
+   {
+    "how": [
+     "Unu tencereye serp, tahta kaşıkla karıştırarak kavur ve sayacı başlat.",
+     "Sayaç bitince sıcak suyu azar azar ekle; çırpıcıyla sürekli çırp."
+    ],
+    "cue": "Sos pürüzsüz ve kremsi, tencerenin kenarlarında topak kalmamış.",
+    "rescue": "Topak oluşursa ocağı kısıp çırpmaya devam et; topaklar yavaş yavaş kalkar."
+   },
+   {
+    "how": [
+     "Ocağı kısık ateşe al, kapağı açık bırakıp sayacı başlat; ara ara karıştır.",
+     "Sayaç bitince sütü ekle ve karıştır.",
+     "Çorba ilk kez kabarınca ocağı kıs; kaynamasın, yalnızca hafifçe kabarsın."
+    ],
+    "cue": "Çorba kaşıktan yavaş akar ve yüzeyinde ince bir köpük olur."
+   },
+   {
+    "how": [
+     "Ocağı kısık tutarak {{5}} kremayı ekle ve karıştır, sonra ocağı kapat.",
+     "Tuz ve karabiberi azar azar ekle, tadına bak.",
+     "Sıcak sıcak kaselere al ve servis et."
+    ],
+    "rescue": "Krema kaynarsa ayrılabilir; ocağı mutlaka kıs."
+   }
+  ]
  }
 }

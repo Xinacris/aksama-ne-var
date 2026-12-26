@@ -1,4 +1,65 @@
 {
+ "309f07da-78b5-4913-a6a9-e32e956e8f9e": {
+  "hash": "4afa31572be1a34b",
+  "equipment": [
+   "Büyük tencere (kapaklı, yaklaşık 3 litrelik)",
+   "Kesme tahtası",
+   "Keskin bıçak",
+   "Soyacak",
+   "Kepçe",
+   "Kase",
+   "Blender (çubuk ya da normal)",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Patatesleri ve havucu soy.",
+   "Soğanı soy.",
+   "Kabağı yıka.",
+   "Bezelyeyi hazır et: kabuklu ise tanelerini ayır.",
+   "Tereyağını dolaptan çıkar, ocağın yanına koy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Kesme tahtasında patatesi, havucu ve kabağı yaklaşık 1 cm'lik küpler halinde kes.",
+     "Soğanı küçük doğra. Bezelyeye dokunma, taneleri olduğu gibi kalsın."
+    ],
+    "cue": "Küpler birbirine yakın boyda; tahtada küçük parçalar birikir."
+   },
+   {
+    "how": [
+     "Tencereyi orta ateşe koy, {{5}} tereyağını erit, soğanı ekle ve tahta kaşıkla karıştır.",
+     "Patatesi, havucu, kabağı ve bezelyeyi de ekle; sayacı başlat ve sık sık çevir."
+    ],
+    "cue": "Soğan yumuşar ve camsı görünür; sebzeler yağla parlar, yapışmaz.",
+    "rescue": "Dibi kararmaya başlarsa bir kaşık su ekle ve tahta kaşıkla dibini kazı."
+   },
+   {
+    "how": [
+     "Sıcak suyu yavaşça dök, tencerenin dibini kaşıkla sıyırarak karıştır.",
+     "Ateşi açıp suyu kaynat, sonra kısık ateşe al; kapağını aralık bırakıp sayacı başlat.",
+     "Ara ara karıştır, dibi tutmasın."
+    ],
+    "cue": "Havuç küpüne çatal rahatça batıyor, sebzeler dağılmaya başlamış.",
+    "rescue": "Çok köpürüp taşacak gibi olursa kapağı tamamen aç ve ateşi biraz kıs."
+   },
+   {
+    "how": [
+     "Pürüzsüz istersen ocağı kapat ve kepçeyle çorbanın yarısını bir kaseye al.",
+     "Blenderdan geçirip tencereye geri dök.",
+     "Kıvamını açmak için {{6}} sütü ekle ve bir kez karıştır."
+    ],
+    "rescue": "Çok koyu olursa biraz sıcak su ekle."
+   },
+   {
+    "how": [
+     "Tuzu ve karabiberi azar azar ekle; her seferinde karıştır, tadına bak.",
+     "Sıcak sıcak kaselere al ve servis et."
+    ],
+    "rescue": "Tuz fazla kaçarsa biraz sıcak su ekleyip karıştır."
+   }
+  ]
+ },
  "5f4251b9-26e8-4165-87b0-dd5203eca1c8": {
   "hash": "cf70c400b57d57fc",
   "equipment": [

@@ -57,5 +57,105 @@
     ]
    }
   ]
+ },
+ "8b6d561f-d3e2-4b7b-877f-8f914fc6f8cb": {
+  "hash": "8340c7051bd3d271",
+  "equipment": [
+   "Derin tencere (yaklaşık 3 litrelik)",
+   "Kesme tahtası",
+   "Keskin bıçak",
+   "Soyacak",
+   "Rende",
+   "Çubuk blender (yoksa normal blender)",
+   "Kepçe",
+   "Tahta kaşık",
+   "Kase"
+  ],
+  "prep": [
+   "Patatesleri, soğanı ve havucu soy.",
+   "Kaşarı rendele, bir kaseye al.",
+   "Tereyağını dolaptan çıkar, ocağın yanına koy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Patatesleri ve havucu yaklaşık 1 cm'lik küpler halinde kes, soğanı küçük doğra.",
+     "Tencereyi orta ateşe koy, {{3}} tereyağını erit ve doğradığın sebzeleri ekle.",
+     "Tahta kaşıkla sık sık çevir ve sayacı başlat."
+    ],
+    "cue": "Soğan yumuşamış, sebzeler yağla parlıyor; kahverengi olmamış.",
+    "rescue": "Dibi tutmaya başlarsa bir kaşık su ekle ve kaşıkla dibini sıyır."
+   },
+   {
+    "how": [
+     "Sıcak suyu yavaşça dök, tencerenin dibini kaşıkla sıyır.",
+     "Ateşi açıp kaynat, sonra kısık ateşte kapağı aralık bırakarak pişir.",
+     "Patatesler dağılana kadar ara ara karıştır."
+    ],
+    "rescue": "Patatesler hâlâ sertse ateşi kısık tutup biraz daha pişir."
+   },
+   {
+    "how": [
+     "Ocağı kapat; çubuk blenderi çorbaya daldırıp pürüzsüz olana kadar çalıştır, çıkarmadan önce kapat.",
+     "Kıvamını açmak için {{4}} sütü ekle ve karıştır."
+    ],
+    "rescue": "Çok koyu olursa biraz sıcak su ekle."
+   },
+   {
+    "how": [
+     "Tuzu ve karabiberi azar azar ekle, her seferinde tadına bak.",
+     "Çorbayı kaselere al, üstüne {{5}} kaşarı serp ve sıcak servis et."
+    ]
+   }
+  ]
+ },
+ "a90f3eb0-a59c-4fd9-b6e8-4e8e0ca45dc4": {
+  "hash": "2dacbf93550796bf",
+  "equipment": [
+   "Derin tencere (yaklaşık 3 litrelik)",
+   "Kesme tahtası",
+   "Keskin bıçak",
+   "Soyacak",
+   "Çubuk blender (yoksa normal blender)",
+   "Kepçe",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Brokoliyi yıka.",
+   "Patatesi ve soğanı soy.",
+   "Tereyağını dolaptan çıkar, ocağın yanına koy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Brokolinin sapını kesip çiçeklerini küçük parçalara ayır.",
+     "Patatesi ve soğanı küçük küpler halinde doğra; patates parçaları yaklaşık 1 cm olsun."
+    ]
+   },
+   {
+    "how": [
+     "Tencereyi orta ateşe koy, {{3}} tereyağını erit, soğanı ekle ve tahta kaşıkla karıştır.",
+     "Soğan yumuşayınca patatesi ve brokoliyi ekle, iki kez karıştır."
+    ],
+    "cue": "Soğan camsı olur, brokolinin rengi parlak yeşile döner.",
+    "rescue": "Soğan kararmaya başlarsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Sıcak suyu ekle ve tencerenin dibini kaşıkla sıyırarak karıştır.",
+     "Ateşi açıp kaynat, sonra kısık ateşte kapağı aralık bırakarak pişir.",
+     "Patates ve brokoli yumuşayana kadar ara ara karıştır."
+    ],
+    "rescue": "Brokoli kahverengileşmeye başlarsa ateşi kıs."
+   },
+   {
+    "how": [
+     "Ocağı kapat; çubuk blenderi çorbaya daldırıp pürüzsüz olana kadar çalıştır, çıkarmadan önce kapat.",
+     "Ocağı tekrar aç, {{4}} kremayı ekle ve karıştır; kenarları kabarınca ocağı kıs.",
+     "Tuzu ve karabiberi azar azar ekle, tadına bak."
+    ],
+    "cue": "Çorba açık yeşil ve kremsi bir renk alır."
+   }
+  ]
  }
 }

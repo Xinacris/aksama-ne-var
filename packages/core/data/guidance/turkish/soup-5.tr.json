@@ -1,4 +1,54 @@
 {
+ "0cc5ea20-399d-49e0-9479-bb23929381c9": {
+  "hash": "ab148f0b0fecaa37",
+  "equipment": [
+   "Derin tencere (yaklaşık 3 litrelik)",
+   "Süzgeç",
+   "Kase",
+   "Çırpıcı",
+   "Kepçe",
+   "Küçük tava",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Nohudu süzgece koy ve suyunu süz.",
+   "Yumurtayı kır, sarısını beyazından ayırıp bir kaseye al.",
+   "Tereyağını dolaptan çıkar, küçük tavanın yanına koy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Bulguru tencereye koy, suyu ekle ve ocağı yüksek ateşe al.",
+     "Kaynayınca ocağı kıs, kapağı aralık bırak; sayacı başlat ve ara ara karıştır.",
+     "Sayaç bitince nohudu ekle ve bir kez karıştır."
+    ],
+    "cue": "Bulgur tanesi yumuşamış, parmakla ezilebiliyor.",
+    "rescue": "Su çok çekilirse biraz sıcak su ekle."
+   },
+   {
+    "how": [
+     "Yoğurdu, unu ve yumurta sarısını kaseye koy; çırpıcıyla pürüzsüz olana kadar çırp.",
+     "Tencereden kepçeyle biraz sıcak su al, azar azar kaseye ekle ve her seferinde çırp."
+    ]
+   },
+   {
+    "how": [
+     "Ocağı kısık ateşe al; terbiyeyi ince bir akışla tencereye dök, bu sırada sürekli karıştır.",
+     "Çorba kıvam alıp kaynayana kadar karıştırmaya devam et."
+    ],
+    "rescue": "Yumurta topaklanırsa ocağı kıs ve çırpıcıyla hızla çırp."
+   },
+   {
+    "how": [
+     "Küçük tavada {{5}} tereyağını orta ateşte erit.",
+     "Tereyağı köpürünce kuru naneyi ekle ve hemen ocaktan al; nane çabuk yanar.",
+     "Çorbayı kaselere al, naneli yağı kaşıkla üstüne gezdir."
+    ],
+    "cue": "Yağ yeşilimsi bir renk alır ve nane kokar.",
+    "rescue": "Nane kararırsa acılaşır; yağı çorbaya dökme."
+   }
+  ]
+ },
  "43b0aa04-ffae-461d-b72a-e34b5023c614": {
   "hash": "4c46614f8b3e07db",
   "equipment": [
@@ -72,6 +122,79 @@
     ],
     "cue": "Yağ kırmızıya döner ve biber kokar.",
     "rescue": "Pul biber karardıysa yağ acılaşmıştır; onu dökme, çorbayı sade ye."
+   }
+  ]
+ },
+ "67124f17-3f4d-4250-b769-72e807637a23": {
+  "hash": "f6e211b59e491da1",
+  "equipment": [
+   "Büyük tencere (en az 4 litrelik, kapaklı)",
+   "Kesme tahtası",
+   "Keskin bıçak",
+   "Kepçe",
+   "Küçük tava",
+   "Tahta kaşık",
+   "Kase"
+  ],
+  "prep": [
+   "Sarımsakları soy ve bıçağın yan yüzüyle ez.",
+   "Unu bir kaseye ölç, yanında hazır tut.",
+   "Limonu çeyrek dilimlere ayır, servise hazır tut.",
+   "Tereyağını dolaptan çıkar, küçük tavanın yanına koy.",
+   "Pul biberi ve kuru naneyi küçük bir kaba ölç."
+  ],
+  "steps": [
+   {
+    "how": [
+     "İşkembeyi bol suyla birkaç kez iyice yıka.",
+     "Temizlenmiş işkembeyi kesme tahtasında yaklaşık 2 cm'lik küpler halinde kes."
+    ],
+    "rescue": "Kokusu hâlâ güçlüyse bir kez daha bol suyla yıka."
+   },
+   {
+    "how": [
+     "İşkembeyi tencereye koy, suyu ekle ve üstüne {{2}} sirkeyi ekle; ocağı yüksek ateşe al.",
+     "Kaynamaya başlayınca yüzeye çıkan köpükleri kepçeyle al."
+    ],
+    "cue": "Yüzeyde gri bir köpük toplanır."
+   },
+   {
+    "how": [
+     "Ateşi kısık ateşe al, kapağı aralık bırak ve sayacı başlat.",
+     "Su sert kaynamasın; yüzeyde yalnızca hafif kabarcık olsun. Köpük çıkarsa ara ara kepçeyle al.",
+     "İşkembenin üstü su ile kaplı kalsın; su azalırsa sıcak su ekle."
+    ],
+    "rescue": "Taşmaya başlarsa kapağı tamamen aç ve ateşi daha da kıs."
+   },
+   {
+    "how": [
+     "{{4}} unu bir kaseye al, bir kaşık soğuk su ekleyip topaksız bir karışım olana kadar karıştır.",
+     "Karışımı çorbaya azar azar dök, tahta kaşıkla karıştır ve sayacı başlat."
+    ],
+    "cue": "Çorba biraz koyulaşır, kaşıktan yavaş akar; un topağı kalmaz.",
+    "rescue": "Topak kalırsa kaşıkla ezmeye devam et."
+   },
+   {
+    "how": [
+     "Ezdiğin sarımsakları çorbaya ekle ve iyice karıştır.",
+     "Çorbayı kaynamaya devam ettir ve sayacı başlat."
+    ],
+    "cue": "Sarımsak kokusu mutfağa yayılır ve çorba bir kez daha kabarır."
+   },
+   {
+    "how": [
+     "Küçük tavada {{5}} tereyağını kısık ateşte erit.",
+     "Tereyağı eridiğinde {{6}} pul biberi ve {{7}} kuru naneyi ekle, tahta kaşıkla karıştır ve ocaktan al.",
+     "Sıcak yağı çorbanın üstüne gezdir."
+    ],
+    "cue": "Yağ koyu kırmızıya döner, nane ve biber kokusu gelir.",
+    "rescue": "Biber kararırsa acılaşır; yağı çorbaya dökme, sade servis et."
+   },
+   {
+    "how": [
+     "Tuzu azar azar ekle, karıştır ve tadına bak.",
+     "Kaselere al, sıcak sıcak servis et; limon çeyreklerini yanına koy, isteyen sıksın."
+    ]
    }
   ]
  },
