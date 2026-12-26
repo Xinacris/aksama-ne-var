@@ -46,6 +46,7 @@ export const anaYemekler2 = [
       st("Sıvı yağ", 3, "yemek kaşığı"),
       st("Pul biber"),
       st("Tuz"),
+      i("Yoğurt", 200, "g", "servis için"),
     ],
     steps: [
       "Mercimeği yıkayıp 15 dakika haşla, suyunu süzme.",
@@ -146,6 +147,7 @@ export const anaYemekler2 = [
       i("Sivri biber", 2, "adet"),
       st("Pul biber"),
       st("Tuz"),
+      i("Sıvı yağ", 2, "yemek kaşığı"),
     ],
     steps: [
       "Soğanı az yağda kavur, kıymayı ekleyip suyunu çekene kadar pişir.",

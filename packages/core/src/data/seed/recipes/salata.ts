@@ -192,6 +192,7 @@ export const salatalar = [
       st("Zeytinyağı", 0.5, "çay bardağı"),
       st("Kimyon"),
       st("Tuz"),
+      i("Marul", 1, "adet", "servis için"),
     ],
     steps: [
       "Bulgurun üzerine 1,5 su bardağı kaynar su döküp kapağı kapalı 15 dakika beklet.",

@@ -1103,6 +1103,19 @@
     "amount": null,
     "unit": null,
     "pantryKey": "salt"
+   },
+   {
+    "name": {
+     "tr": "Marul",
+     "en": "Lettuce"
+    },
+    "amount": 1,
+    "unit": "adet",
+    "note": {
+     "tr": "servis için",
+     "en": "to serve"
+    },
+    "pantryKey": "lettuce"
    }
   ],
   "steps": [
@@ -2747,7 +2760,7 @@
   "steps": [
    {
     "text": {
-     "tr": "Rokayı soğuk suda yıkayıp sapları ayır, süzgeçte iyice kurulat.",
+     "tr": "Rokayı soğuk suda yıkayıp sapları ayır, süzgeçte iyice kurula.",
      "en": "Rinse the rocket in cold water, pull off the tough stems and dry it well in a colander."
     },
     "timerSeconds": null
@@ -3593,8 +3606,8 @@
     "amount": 4,
     "unit": "adet",
     "note": {
-     "tr": "orta boy, haşlanmış ve soyulmuş",
-     "en": "medium, boiled and peeled"
+     "tr": "orta boy",
+     "en": "medium"
     },
     "pantryKey": "beetroot",
     "substitute": null
@@ -3883,7 +3896,7 @@
    },
    {
     "text": {
-     "tr": "Rendelenmiş keresin üzerine limonun suyunu sık, bir tutam tuz serp ve 10 dakika bekle.",
+     "tr": "Rendelenmiş kerevizin üzerine limonun suyunu sık, bir tutam tuz serp ve 10 dakika bekle.",
      "en": "Squeeze the lemon juice over the grated celeriac, add a pinch of salt and leave it for 10 minutes."
     },
     "timerSeconds": 600
@@ -3897,7 +3910,7 @@
    },
    {
     "text": {
-     "tr": "Keresizi süzgeçte süzüp sosla iyice karıştır.",
+     "tr": "Kerevizi süzgeçte süzüp sosla iyice karıştır.",
      "en": "Drain the celeriac in a colander, then toss it well with the dressing."
     },
     "timerSeconds": null
@@ -4061,7 +4074,7 @@
   "steps": [
    {
     "text": {
-     "tr": "Közlenmiş biberleri süzgecde süzüp şeritler halinde kes.",
+     "tr": "Közlenmiş biberleri süzgeçte süzüp şeritler halinde kes.",
      "en": "Drain the roasted peppers in a sieve and cut them into strips."
     },
     "timerSeconds": null
@@ -5433,8 +5446,8 @@
    },
    {
     "text": {
-     "tr": "Kızartılmış patlıcan ya da kabakla birlikte servis et.",
-     "en": "Serve with fried aubergine or courgette."
+     "tr": "İstersen kızartılmış patlıcan ya da kabağın yanında servis et.",
+     "en": "Serve it on its own, or next to fried aubergine or courgette if you like."
     },
     "timerSeconds": null
    }
@@ -5811,7 +5824,7 @@
   "steps": [
    {
     "text": {
-     "tr": "Nohudu süzüp akan suyun altında yıka ve iyice kurulat.",
+     "tr": "Nohudu süzüp akan suyun altında yıka ve iyice kurula.",
      "en": "Drain the chickpeas, rinse them under running water and let them dry well."
     },
     "timerSeconds": null
@@ -5825,7 +5838,7 @@
    },
    {
     "text": {
-     "tr": "Kırmızı soğanı ince doğrayıp 5 dakika soğuk suda bekletip süzüyoruz.",
+     "tr": "Kırmızı soğanı ince doğrayıp 5 dakika soğuk suda bekletip süz.",
      "en": "Finely chop the red onion, soak it in cold water for 5 minutes, then drain."
     },
     "timerSeconds": 300
@@ -8144,8 +8157,8 @@
    },
    {
     "text": {
-     "tr": "Ahtapot, domates ve soğanı kaseye al, sosla karıştır, 15 dakika dinlendirip servis et.",
-     "en": "Combine the octopus, tomato and onion in a bowl, toss with the dressing, rest for 15 minutes and serve."
+     "tr": "Ahtapot, domates, soğan ve maydanozu kaseye al, sosla karıştır, 15 dakika dinlendirip servis et.",
+     "en": "Combine the octopus, tomato, onion and parsley in a bowl, toss with the dressing, rest for 15 minutes and serve."
     },
     "timerSeconds": 900
    }
@@ -9367,7 +9380,7 @@
   "steps": [
    {
     "text": {
-     "tr": "Salatalık ve domatesi yıkayıp kurulat; salatalığı ince, domatesi kalın dilimlere kes.",
+     "tr": "Salatalık ve domatesi yıkayıp kurula; salatalığı ince, domatesi kalın dilimlere kes.",
      "en": "Wash and dry the cucumber and tomatoes. Slice the cucumber thinly and the tomatoes a little thicker."
     },
     "timerSeconds": null
@@ -9599,8 +9612,8 @@
    },
    {
     "text": {
-     "tr": "Marulu elle parçalayıp ıspanak ve rokayla birlikte büyük bir kaseye al.",
-     "en": "Tear the lettuce by hand and put it in a large bowl with the spinach and rocket."
+     "tr": "Marulu elle parçalayıp ıspanak, roka ve semizotuyla birlikte büyük bir kaseye al.",
+     "en": "Tear the lettuce by hand and put it in a large bowl with the spinach, rocket and purslane."
     },
     "timerSeconds": null
    },

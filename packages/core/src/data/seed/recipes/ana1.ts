@@ -410,6 +410,7 @@ export const anaYemekler1 = [
       i("Un", 2, "yemek kaşığı"),
       st("Tuz"),
       st("Karabiber"),
+      i("Sıvı yağ", 1, "yemek kaşığı"),
     ],
     steps: [
       "Kıymayı rendelenmiş soğan, pirinç, tuz ve karabiberle yoğur; nohut büyüklüğünde yuvarla, una bula.",
@@ -442,7 +443,7 @@ export const anaYemekler1 = [
       "Biberlerin kapaklarını kesip çekirdeklerini temizle.",
       "Kıyma, yıkanmış pirinç, rendelenmiş soğan ve domatesin biri, maydanoz, salçanın yarısı ve baharatları yoğur.",
       "Biberleri harçla dörtte üçüne kadar doldur, kapaklarını kapat.",
-      "Tencereye dik diz, kalan salçayı 2 su bardağı sıcak suyla açıp ekle.",
+      "Tencereye dik diz, kalan salçayı ve rendelenmiş ikinci domatesi 2 su bardağı sıcak suyla açıp ekle.",
       "Üzerine ters bir tabak koy, kısık ateşte 40 dakika pişir.",
       "Yoğurtla servis et.",
     ],
@@ -538,6 +539,7 @@ export const anaYemekler1 = [
       i("Domates salçası", 1, "yemek kaşığı"),
       st("Tuz"),
       st("Karabiber"),
+      i("Sıvı yağ", 2, "yemek kaşığı"),
     ],
     steps: [
       "Eti az yağda suyunu çekene kadar kavur, soğanı ekle.",

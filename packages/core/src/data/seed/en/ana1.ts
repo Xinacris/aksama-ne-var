@@ -197,7 +197,7 @@ export const ana1En: Record<string, EnRecipe> = {
       "Cut the tops off the peppers and remove the seeds.",
       "Knead the mince, rinsed rice, grated onion and one tomato, parsley, half the tomato paste and the spices.",
       "Fill the peppers three-quarters full and put their tops back on.",
-      "Stand them in a pot; loosen the rest of the paste in 2 cups of hot water and pour it in.",
+      "Stand them in a pot; loosen the rest of the paste and the second tomato, grated, in 2 cups of hot water and pour it in.",
       "Put an upside-down plate on top and cook over low heat for 40 minutes.",
       "Serve with yoghurt.",
     ],

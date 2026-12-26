@@ -2404,6 +2404,15 @@
     "amount": null,
     "unit": null,
     "pantryKey": "black-pepper"
+   },
+   {
+    "name": {
+     "tr": "Sıvı yağ",
+     "en": "Vegetable oil"
+    },
+    "amount": 1,
+    "unit": "yemek kaşığı",
+    "pantryKey": "vegetable-oil"
    }
   ],
   "steps": [
@@ -2593,8 +2602,8 @@
    },
    {
     "text": {
-     "tr": "Tencereye dik diz, kalan salçayı 2 su bardağı sıcak suyla açıp ekle.",
-     "en": "Stand them in a pot; loosen the rest of the paste in 2 cups of hot water and pour it in."
+     "tr": "Tencereye dik diz, kalan salçayı ve rendelenmiş ikinci domatesi 2 su bardağı sıcak suyla açıp ekle.",
+     "en": "Stand them in a pot; loosen the rest of the paste and the second tomato, grated, in 2 cups of hot water and pour it in."
     }
    },
    {
@@ -3154,6 +3163,15 @@
     "amount": null,
     "unit": null,
     "pantryKey": "black-pepper"
+   },
+   {
+    "name": {
+     "tr": "Sıvı yağ",
+     "en": "Vegetable oil"
+    },
+    "amount": 2,
+    "unit": "yemek kaşığı",
+    "pantryKey": "vegetable-oil"
    }
   ],
   "steps": [
@@ -3479,6 +3497,19 @@
     "amount": null,
     "unit": null,
     "pantryKey": "salt"
+   },
+   {
+    "name": {
+     "tr": "Yoğurt",
+     "en": "Yoghurt"
+    },
+    "amount": 200,
+    "unit": "g",
+    "note": {
+     "tr": "servis için",
+     "en": "to serve"
+    },
+    "pantryKey": "yoghurt"
    }
   ],
   "steps": [
@@ -4058,6 +4089,15 @@
     "amount": null,
     "unit": null,
     "pantryKey": "salt"
+   },
+   {
+    "name": {
+     "tr": "Sıvı yağ",
+     "en": "Vegetable oil"
+    },
+    "amount": 2,
+    "unit": "yemek kaşığı",
+    "pantryKey": "vegetable-oil"
    }
   ],
   "steps": [
@@ -6941,6 +6981,15 @@
     "amount": null,
     "unit": null,
     "pantryKey": "salt"
+   },
+   {
+    "name": {
+     "tr": "Sıvı yağ",
+     "en": "Vegetable oil"
+    },
+    "amount": 1,
+    "unit": "yemek kaşığı",
+    "pantryKey": "vegetable-oil"
    }
   ],
   "steps": [
@@ -7915,10 +7964,6 @@
     },
     "amount": 2,
     "unit": "adet",
-    "note": {
-     "tr": "kızartılmış",
-     "en": "fried"
-    },
     "pantryKey": "long-green-pepper",
     "substitute": null
    }
@@ -7940,8 +7985,8 @@
    },
    {
     "text": {
-     "tr": "Domates sosunu küçük tencerede kaynayana kadar ısıt.",
-     "en": "Heat the tomato sauce in a small pan until it simmers."
+     "tr": "Domates sosunu küçük tencerede kaynayana kadar ısıt. Biberleri kuru tavada her yanı kızarana kadar çevir.",
+     "en": "Heat the tomato sauce in a small pan until it simmers. Turn the peppers in a dry pan until browned all over."
     },
     "timerSeconds": null
    },
@@ -11458,8 +11503,8 @@
     "amount": 1,
     "unit": "çay kaşığı",
     "note": {
-     "tr": "soğan salatası için",
-     "en": "for the onion salad"
+     "tr": "servis için",
+     "en": "to serve"
     },
     "pantryKey": "sumac",
     "substitute": null
@@ -16925,8 +16970,8 @@
    },
    {
     "text": {
-     "tr": "Tavuğu tavaya geri al, defne yapraklarını ekle ve kapağı kapalı kısık ateşte 30 dakika pişir.",
-     "en": "Return the chicken to the pan, add the bay leaves and cook covered on low heat for 30 minutes."
+     "tr": "Defne yapraklarını ekle, tavuğu baharatlı soğanla karıştır ve kapağı kapalı kısık ateşte 30 dakika pişir.",
+     "en": "Add the bay leaves, mix the chicken through the spiced onion and cook covered on low heat for 30 minutes."
     },
     "timerSeconds": 1800
    },
@@ -17441,8 +17486,8 @@
    },
    {
     "text": {
-     "tr": "Yoğurdu kasede hafif tuzla çırpıp sıcak kabağın yanında servis et.",
-     "en": "Whisk the yoghurt with a pinch of salt in a bowl and serve it alongside the hot courgettes."
+     "tr": "Yoğurdu kasede hafif tuzla çırpıp üzerine maydanoz serptiğin sıcak kabağın yanında servis et.",
+     "en": "Whisk the yoghurt with a pinch of salt in a bowl. Scatter the parsley over the hot courgettes and serve the yoghurt alongside."
     },
     "timerSeconds": null
    }
@@ -18962,7 +19007,7 @@
    },
    {
     "text": {
-     "tr": "Ateşi azaltıp ezilmiş sarımsağı, kekiği ve tereyağını ekle; tereyağını bıldırcınların üzerine gezdirerek 10-12 dakika, but dibi pembe kalmayana kadar (74°C) pişir.",
+     "tr": "Ateşi azaltıp ezilmiş sarımsağı, kekiği ve tereyağını ekle; tereyağını bıldırcınların üzerine gezdirerek 10-12 dakika, butun dibinde pembelik kalmayana kadar (74°C) pişir.",
      "en": "Lower the heat, add the garlic, thyme and butter, and spoon the foaming butter over the quail as they cook for 10-12 minutes, until no pink remains at the thigh joint (74°C)."
     },
     "timerSeconds": 720
@@ -19269,8 +19314,8 @@
    },
    {
     "text": {
-     "tr": "Et suyunu ekle, sosu kısık ateşte 5 dakika kaynat. Sebzeleri ezip sosu koyulaştır, tuz ve karabiberle tatlandır.",
-     "en": "Add the beef stock and simmer gently for 5 minutes. Mash the vegetables into the sauce to thicken it, then season with salt and pepper."
+     "tr": "Et suyunu ekle, sosu kısık ateşte 5 dakika kaynat. Sebzeleri ezip sosu koyulaştır, kalan tereyağını ekle, tuz ve karabiberle tatlandır.",
+     "en": "Add the beef stock and simmer gently for 5 minutes. Mash the vegetables into the sauce to thicken it, stir in the rest of the butter, then season with salt and pepper."
     },
     "timerSeconds": 300
    },

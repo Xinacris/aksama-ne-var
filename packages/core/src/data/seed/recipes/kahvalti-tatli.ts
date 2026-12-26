@@ -137,6 +137,7 @@ export const kahvaltilar = [
       i("Domates", 1, "adet"),
       st("Pul biber"),
       st("Tuz"),
+      i("Sıvı yağ", 1, "yemek kaşığı"),
     ],
     steps: [
       "Soğanı az yağda kavur, kıymayı ekleyip suyunu çekene kadar pişir.",
