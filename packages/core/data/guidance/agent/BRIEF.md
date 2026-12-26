@@ -24,7 +24,7 @@ The app shows each recipe step as a headline. Under it goes YOUR text: how to ac
 - Never add, remove or change an ingredient, amount, temperature, time or the order of steps. Name only ingredients of THIS recipe (water, and "biraz un / biraz yağ" only if the recipe has it).
 - Amounts: never write one ("2 yumurta", "1 kaşık yağ", "500 g"). Leave it out ("yağı ekle"), or write `{{n}}`: the app puts the whole amount of ingredient I<n> with its unit there, for any number of people. Good: "{{8}} yağı ekle" → "2 yemek kaşığı yağı ekle". In English always with "of" for a spoon, cup or weight: "add {{8}} of oil"; for counted pieces without: "the {{2}} onions" is wrong, write "the onions". Don't use `{{n}}` when the step takes only part of it: say "yağın yarısını". Not for ingredients marked "no amount".
 - A splash of water to save something is fine: "bir kaşık su ekle".
-- Minutes: only where the work file allows them, and only the step's own. Otherwise "sayacı başlat" / "start the timer" (only if the step has a timer) or what to look for.
+- Minutes: only where the work file allows them, and only the step's own. If you write "sayaç bitince", an earlier item must say "sayacı başlat". A count in the headline ("iki biber") stays that count, not "birkaç". Otherwise "sayacı başlat" / "start the timer" (only if the step has a timer) or what to look for.
 - Degrees: only the recipe's own.
 - Other numbers: sizes in cm, small counts of actions ("iki kez çevir", "3 eşit parçaya böl").
 - Lengths: equipment 110 characters, prep 260, how 240, cue 200, rescue 260.
