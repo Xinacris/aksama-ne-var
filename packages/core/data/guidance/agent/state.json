@@ -23,7 +23,8 @@
   "B017",
   "B018",
   "R003",
-  "B019"
+  "B019",
+  "B020"
  ],
  "failed": {
   "dana-rosto": [
@@ -254,6 +255,11 @@
    [
     "TR step 3: \"Yağlı kağıt ve ağırlık koyup 15 dakika kör pişir\": nothing tells the cook to take the baking paper and weights out after the 15 minutes, yet step 4 says to pour the custard into the shell. A beginner would pour the custard onto the weights. Right: add a line such as \"Ağırlıkları ve yağlı kağıdı çıkar\" before the custard step.",
     "EN step 3: \"Line with baking paper, add weights and blind bake for 15 minutes\": the same gap. No line removes the paper and weights before the custard goes in (step 6 pours it into the baked shell). Right: add \"Take out the weights and paper\" after the blind bake."
+   ]
+  ],
+  "penne-alla-vodka": [
+   [
+    "TR step 7: \"Penneyi paket süresine göre al dente haşlayıp süzün, sosun içine ekleyin. Bir kepçe pişirme suyuyla gevşetip karıştırın.\" and line \"Süzüp sosa ekle; bir kepçe pişirme suyuyla sosu gevşetip karıştır.\": the cooking water is never set aside before draining, so after the penne is drained there is no water left to loosen the sauce. Right: say to keep a ladle of the pasta water before draining, as the other recipes in this batch do (\"Süzmeden önce bir kepçe pişirme suyu ayırın\")."
    ]
   ]
  },

@@ -71,6 +71,77 @@
    }
   ]
  },
+ "3badd1cd-49ae-4c06-ab83-1ee62c3f4d0b": {
+  "hash": "e892ef3db38ca029",
+  "equipment": [
+   "Büyük tencere (makarna için)",
+   "Geniş tava",
+   "Kağıt havlu",
+   "Kepçe",
+   "Tahta kaşık",
+   "Süzgeç"
+  ],
+  "prep": [
+   "Karidesleri soy ve sırtındaki siyah damarı al.",
+   "Çeri domatesleri ikiye kes.",
+   "Sarımsağı soy, ince doğra.",
+   "Maydanozu ince doğra.",
+   "Limonu sık, suyunu bir kaseye al.",
+   "Tereyağını ikiye böl: yarısı karidesler için, yarısı makarna için."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Makarnayı kaynayan suya ekle ve ilk anlarda bir iki kez karıştır ki yapışmasın.",
+     "Dişe bak: ortasında beyaz bir çizgi kalmamalı."
+    ],
+    "cue": "Makarna parlak görünüyor ve dişte hafif direnç var."
+   },
+   {
+    "how": [
+     "Karidesleri kağıt havluyla iyice kurula; ıslak karides tavada kızarmaz, haşlanır.",
+     "Tuz ve karabiberi üstüne serp, parmaklarınla çevirerek hafifçe kaplat."
+    ],
+    "cue": "Karidesler kuru ve mat, baharat yüzeyine tutunmuş."
+   },
+   {
+    "how": [
+     "Tavayı orta-yüksek ateşe koy; zeytinyağını ve tereyağının yarısını ekle, erimesini bekle.",
+     "Karidesleri tek kat yay; sığmıyorsa iki seferde yap.",
+     "Sayacı başlat; karidesleri çevirmeden bekle, sonra tabağa al."
+    ],
+    "rescue": "Karidesler yapışırsa zorlama; biraz bekle, kabuk tutunca kendiliğinden ayrılır."
+   },
+   {
+    "how": [
+     "Karidesleri tavadan aldıktan sonra tavada kalan yağa sarımsağı ekle.",
+     "Pul biberi at ve tahta kaşıkla karıştır; sarımsak kararmasın, sadece kokusu çıksın.",
+     "Sayacı başlat."
+    ],
+    "cue": "Sarımsağın kokusu tavanın her yerine yayılmış, rengi açık sarı."
+   },
+   {
+    "how": [
+     "Domates yarılarını kesik yüzü aşağı gelecek şekilde tavaya yay.",
+     "Sayacı başlat; suyunu salıp dağılmaya başlayınca tahta kaşıkla hafifçe bas."
+    ],
+    "cue": "Domatesler yumuşamış, kabukları çatlamış ve sosa dönüşmeye başlamış."
+   },
+   {
+    "how": [
+     "Makarnayı tavaya al ve pişirme suyunu azar azar ekle.",
+     "Kalan tereyağını ekleyip hızla karıştır; sos makarnaya yapışsın."
+    ],
+    "cue": "Sos parlak, koyulaşmış ve makarnanın üstünü kaplamış."
+   },
+   {
+    "how": [
+     "Karidesleri tavaya geri koy ve makarnayla nazikçe karıştır; ezilmesinler.",
+     "Ocağı kapat ve hemen tabaklara al; beklerse makarna sosu çeker."
+    ]
+   }
+  ]
+ },
  "3ef76a3b-1c2e-4400-abfd-e04563e26c87": {
   "hash": "0fb7b33f2fbe19db",
   "equipment": [
@@ -309,6 +380,73 @@
     "how": [
      "Eldiveni tak, kabı fırından çıkarıp ocağın üstüne bırak.",
      "Biraz dinlendir, sonra sıcak servis et."
+    ]
+   }
+  ]
+ },
+ "f54a6b71-91f3-4141-beae-2ed5229576ab": {
+  "hash": "9bda3cd5093d2ce9",
+  "equipment": [
+   "Geniş tava",
+   "Büyük tencere (makarna için)",
+   "Çatal",
+   "Tahta kaşık",
+   "Kepçe",
+   "Süzgeç",
+   "Kesme tahtası ve keskin bıçak"
+  ],
+  "prep": [
+   "Ton balıklarının suyunu süz.",
+   "Kaparileri süz.",
+   "Konserve domatesi çatalla kabaca ez.",
+   "Maydanozu ince doğra."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Soğanın kabuğunu soy, ikiye kes ve her yarıyı ince ince doğra.",
+     "Sarımsağın kabuğunu soy ve ince doğra."
+    ],
+    "cue": "Soğan parçaları ince ve eşit boyda."
+   },
+   {
+    "how": [
+     "Zeytinyağını tavaya dök ve orta ateşte ısıt.",
+     "Soğanı ekle, sayacı başlat ve ara ara karıştır; rengi açık kalsın."
+    ],
+    "cue": "Soğan şeffaf ve yumuşak, kenarları parlıyor."
+   },
+   {
+    "how": [
+     "Sarımsağı ve pul biberi tavaya ekle, tahta kaşıkla çevir.",
+     "Sayacı başlat; sarımsak koyulaşmasın, sadece kokusu çıksın."
+    ],
+    "cue": "Mutfağa sarımsak ve pul biber kokusu yayılıyor; sarımsak açık sarı."
+   },
+   {
+    "how": [
+     "Konserve domatesi tavaya dök ve tahta kaşıkla soğanla iyice karıştır.",
+     "Ateşi kıs, sayacı başlat; ara ara karıştır ki sos dibe yapışmasın."
+    ],
+    "cue": "Sos koyulaşmış; kaşığın bıraktığı iz kısa sürede kapanmıyor."
+   },
+   {
+    "how": [
+     "Ton balığını çatalla parçalayarak tavaya ekle; kaparileri de at.",
+     "Karabiberi serp, sayacı başlat ve sos kıvam alırken karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Penneyi kaynayan tuzlu suya at ve ilk anlarda bir iki kez karıştır.",
+     "Süzüp tavaya al; sayacı başlat ve sosla birlikte karıştır, makarna sosu emsin."
+    ],
+    "cue": "Makarna sosun içinde parlıyor ve dişte hafif direnç var."
+   },
+   {
+    "how": [
+     "Maydanozu tavaya serp ve bir kez karıştır.",
+     "Ocağı kapat, hemen tabaklara al."
     ]
    }
   ]

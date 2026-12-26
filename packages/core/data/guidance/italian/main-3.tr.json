@@ -85,6 +85,81 @@
    }
   ]
  },
+ "5876abeb-5705-4459-af3d-0fb1db4cb33a": {
+  "hash": "3fa85231f7623605",
+  "equipment": [
+   "Büyük tencere",
+   "Süzgeç",
+   "Kepçe",
+   "Mutfak robotu",
+   "Kesme tahtası ve keskin bıçak",
+   "Kağıt havlu",
+   "Büyük kase",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Fesleğenin yapraklarını sapından ayır.",
+   "Parmesanı ince rendele.",
+   "Sarımsağı soy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Yaprakları soğuk suyun altında tut ve elinle nazikçe çalkala; ezilmesinler.",
+     "Kağıt havluya yay, iyice kurula; ıslak yaprak pestoyu sulandırır."
+    ],
+    "cue": "Yapraklar mat ve kuru; kağıt havluya ıslak iz bırakmıyor."
+   },
+   {
+    "how": [
+     "Patatesin kabuğunu soy, sonra 1 cm'lik küpler halinde doğra.",
+     "Fasulyelerin iki ucunu elinle kopar, sonra 3 cm'lik parçalara böl."
+    ],
+    "cue": "Patates küpleri birbirine yakın boyda; fasulye parçaları kısa ve yeşil."
+   },
+   {
+    "how": [
+     "Patatesleri kaynayan suya yavaşça bırak ki su sıçramasın.",
+     "Sayacı başlat; su kaynamaya devam etsin."
+    ],
+    "cue": "Patates küpleri çatala hafifçe direnç veriyor, dağılmıyor."
+   },
+   {
+    "how": [
+     "Fasulyeleri patateslerin üstüne bırak ve suyun yeniden kaynamasını bekle.",
+     "Sayacı başlat; fasulyeler parlak yeşil kalsın."
+    ],
+    "cue": "Fasulyeler parlak yeşil ve çatalla dişte hafif sert."
+   },
+   {
+    "how": [
+     "Trofieyi aynı suya ekle ve birbirine yapışmasın diye bir iki kez karıştır.",
+     "Paketteki süreyi takip et; süre dolmadan bir tanesini dişle."
+    ],
+    "cue": "Trofie dişte hafif direnç veriyor."
+   },
+   {
+    "how": [
+     "Yaprakları, sarımsağı ve çam fıstıklarını robota koy.",
+     "Robotu kısa aralıklarla çalıştır; tamamen püre olmasın, kabaca kalsın."
+    ],
+    "cue": "Pesto koyu yeşil, kremsi; çam fıstığı parçaları hâlâ görünüyor."
+   },
+   {
+    "how": [
+     "Süzdüğün makarna ve sebzeleri tencerede bırakma; sıcakken büyük kaseye al.",
+     "Pestoyu ekle, tahta kaşıkla karıştır; her parçaya yapışsın."
+    ],
+    "cue": "Makarna ve sebzeler pestoyla kaplı, yeşil ve kremsi."
+   },
+   {
+    "how": [
+     "Parmesanı üstüne serp ve bir kez daha karıştır.",
+     "Hemen servis et; pesto soğudukça koyulaşır."
+    ]
+   }
+  ]
+ },
  "6b5e2139-9e14-4333-9448-09faf231e4ae": {
   "hash": "33f98a55d822b441",
   "equipment": [
@@ -175,6 +250,72 @@
      "Sayacı başlat ve lazanya dinlensin; sonra dilimle ve servis yap."
     ],
     "cue": "Dilimlendiğinde katlar ayrılmadan düzgün kesilir."
+   }
+  ]
+ },
+ "90b55b53-3a81-41e3-8c1d-4a4ddbe7f8ec": {
+  "hash": "0b694b17db9f015b",
+  "equipment": [
+   "Büyük tencere (makarna için)",
+   "Geniş tava",
+   "Kase",
+   "Çırpıcı ya da çatal",
+   "Tahta kaşık",
+   "Süzgeç",
+   "Rende",
+   "Kesme tahtası ve keskin bıçak"
+  ],
+  "prep": [
+   "Parmesanı ince rendele.",
+   "Karabiberi taze çek; bu tarifte bol kullanılır."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Füme etin yağlı kenarlarını kes; dilimleri üst üste dizip kes.",
+     "Küpleri eşit boyda tut ki aynı anda gevrekleşsin."
+    ],
+    "cue": "Küpler küçük ve birbirine yakın boyda, bir lokmalık."
+   },
+   {
+    "how": [
+     "Yumurtaları kaseye kır; kabuk parçası varsa çıkar.",
+     "Çırparken sarı ile akın tamamen karışmasını sağla; topak kalmasın."
+    ],
+    "cue": "Karışım pürüzsüz, sarı ve kaşıktan yavaş akıyor."
+   },
+   {
+    "how": [
+     "Zeytinyağını tavaya dök, orta ateşte ısıt.",
+     "Füme eti ekle, sayacı başlat; ara ara çevir ki her yanı kızarsın."
+    ],
+    "cue": "Kenarları gevrek, yağı tavaya salmış."
+   },
+   {
+    "how": [
+     "Spagettiyi kaynayan tuzlu suya yavaşça ekle; ilk anlarda bir iki kez çevir.",
+     "Dişe bak: ortası hafif direnç göstermeli."
+    ],
+    "cue": "Spagetti dişte hafif direnç veriyor, beyaz çizgi yok."
+   },
+   {
+    "how": [
+     "Tavayı ocaktan uzağa al; yumurta pişip kesilmesin diye ocak kapalı olsun.",
+     "Süzülmüş makarnayı tavaya ekle ve füme etle, yağı her makarnaya bulaşacak şekilde karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Yumurta karışımını makarnanın üstüne dök ve hemen karıştır.",
+     "Pişirme suyundan biraz ekle, hızla karıştır; yumurta topaklanmasın."
+    ],
+    "rescue": "Yumurta topaklanırsa tavayı tekrar ocağa koyma; biraz pişirme suyu ekleyip çevirmeye devam et."
+   },
+   {
+    "how": [
+     "Karabiberi üstüne bolca serp ve bir kez karıştır.",
+     "Hemen tabaklara al; sos bekledikçe katılaşır."
+    ]
    }
   ]
  },
