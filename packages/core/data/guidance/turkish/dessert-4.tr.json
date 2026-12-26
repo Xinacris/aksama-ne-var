@@ -1,4 +1,70 @@
 {
+ "1937ebdc-bd4b-4015-88a3-7974711e1958": {
+  "hash": "b7fd40c044ed7a7c",
+  "equipment": [
+   "Büyük tencere",
+   "Kuru tava",
+   "Tahta kaşık",
+   "Süzgeç",
+   "Bıçak",
+   "Kesme tahtası",
+   "Kaseler (servis için)"
+  ],
+  "prep": [
+   "Islattığın nohut ve kuru fasulyeyi süz; buğdayı ayrı bir kaseye al.",
+   "Kuru kayısıyı ince doğra.",
+   "Kuru üzümü yıka ve süz.",
+   "Cevizi kabaca kır.",
+   "Narı kes, taneleri bir kaseye ayır."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Nohut ve kuru fasulyeyi büyük tencereye koy ve üstünü bol suyla kapla.",
+     "Kaynamaya başlayınca ateşi orta yap, köpüğünü kaşıkla al ve sayacı başlat."
+    ],
+    "cue": "Nohut ve fasulye çatalla bastırınca kolayca ezilip dağılıyor.",
+    "rescue": "Su azalıp taneler açıkta kalırsa biraz sıcak su ekle."
+   },
+   {
+    "how": [
+     "Buğdayı tencereye ekle ve karıştır; sayacı başlat.",
+     "Su azaldıysa biraz sıcak su ekle ki buğdayın üstü hep su altında kalsın."
+    ],
+    "cue": "Buğday taneleri dişle ezilince yumuşak, içi sert değil.",
+    "rescue": "Dibi tutmaya başlarsa karıştırmayı sık yap."
+   },
+   {
+    "how": [
+     "{{3}} şekeri ve {{4}} kuru kayısıyı tencereye ekle.",
+     "Kısık ateşte ara ara karıştırarak sayacı başlat ve pişmesini bekle."
+    ],
+    "cue": "Kayısılar yumuşamış, şeker erimiş ve tencerede koyu bir sıvı oluşmuş.",
+    "rescue": "Dibi tutmaya başlarsa bir kaşık su ekle ve kazıyarak karıştır."
+   },
+   {
+    "how": [
+     "{{5}} kuru üzümü ekle ve karıştırmaya başla; sayacı başlat.",
+     "Üzümler şişince tencereyi kısık tut."
+    ],
+    "cue": "Üzümler şişmiş ve dolgun görünüyor."
+   },
+   {
+    "how": [
+     "Kuru tavayı orta ateşte ısıt, {{6}} cevizi ve {{7}} fındığı koy; sayacı başlat.",
+     "Tavayı sık sık salla ki kavrulsun, yanmasın.",
+     "Kavrulan cevizleri ve fındıkları {{9}} tarçınla birlikte aşureye karıştır ve ocaktan al."
+    ],
+    "cue": "Cevizler ve fındıklar açık kahverengi, kokusu kavrulmuş."
+   },
+   {
+    "how": [
+     "Aşureyi kaselere eşit paylaştır.",
+     "Nar tanelerini üstüne serp ve soğuk ya da ılık servis et."
+    ]
+   }
+  ]
+ },
  "1e3424d5-a82c-43e3-b738-c11dd4439695": {
   "hash": "5558bc9e80ab2a3a",
   "equipment": [

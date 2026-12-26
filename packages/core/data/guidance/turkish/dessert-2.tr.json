@@ -55,6 +55,66 @@
    }
   ]
  },
+ "0d5b0b55-80c0-413e-a262-45b1b71662a5": {
+  "hash": "256f638f1573096b",
+  "equipment": [
+   "Orta boy tencere",
+   "Küçük kap (nişasta için)",
+   "Geniş ve düz tepsi",
+   "Yumuşak fırça",
+   "Bıçak",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Cevizi kırıp küçük parçalar yap.",
+   "Antep fıstığını kır.",
+   "Pirinç kâğıtlarını paketten çıkar ve kenarda hazır tut."
+  ],
+  "steps": [
+   {
+    "how": [
+     "{{3}} nişastayı küçük kaba koy, sütü azar azar ekleyerek çırp.",
+     "Topak kalmasın; kaşıkla ez."
+    ]
+   },
+   {
+    "how": [
+     "Kalan sütü {{2}} şekerle birlikte tencereye koy ve orta ateşte ısıt.",
+     "Nişastalı sütü ince bir akışla dök ve sayacı başlat.",
+     "Sürekli karıştır; dibi tutmasın, topak yapmasın."
+    ],
+    "cue": "Karışım koyulaşmış, kaşığın arkasını kaplıyor ve pürüzsüz.",
+    "rescue": "Topak oluşursa ocağı kısıp çırparak düzelt."
+   },
+   {
+    "how": [
+     "{{4}} gül suyunu ekle ve hızlıca karıştır.",
+     "Tencereyi kenara al ve ılımasını bekle."
+    ]
+   },
+   {
+    "how": [
+     "Her yaprağı sütlü karışıma kısa süre batır ve hemen tepsiye al; uzun bırakırsan dağılır.",
+     "Yaprağın üstünü fırçayla hafifçe sütle kapla, sonra bir sonrakini ekle."
+    ],
+    "cue": "Yaprak yumuşak, sütü çekmiş ve katlanabilecek kadar esnek.",
+    "rescue": "Yaprak yırtılırsa yerine koy; katlar üst üste kapanınca görünmez."
+   },
+   {
+    "how": [
+     "Katları aynı şekilde tamamla; her katın üstüne biraz süt sür.",
+     "Kalan sütlü karışımı kaşıkla üstüne azar azar gezdir, yaprakları fazla ıslatma."
+    ]
+   },
+   {
+    "how": [
+     "Tepsiyi düz şekilde buzdolabına koy ve sayacı başlat.",
+     "Süre bitince bıçağı ılık suya batırıp kes; dilimler dağılmasın."
+    ],
+    "cue": "Yapraklar yumuşamış, katlar birbirine yapışmış; dilimlerin kenarları düzgün."
+   }
+  ]
+ },
  "642fa74b-cdd1-4229-9569-92b654f0e621": {
   "hash": "95beff3449cbaf08",
   "equipment": [
@@ -111,6 +171,72 @@
      "Tepsideki sosu kaşıkla alıp elmaların üstüne dök.",
      "Ilık ya da oda sıcaklığında süzme yoğurtla servis et."
     ]
+   }
+  ]
+ },
+ "6d275a32-1c92-4969-acd8-d96c5c456e6c": {
+  "hash": "dba01eb76a907c03",
+  "equipment": [
+   "Geniş tencere",
+   "Süzgeç",
+   "Küçük kap (safran için)",
+   "Tahta kaşık",
+   "Bıçak",
+   "Kesme tahtası",
+   "Servis kapları"
+  ],
+  "prep": [
+   "Bademi ince dilimle.",
+   "Antep fıstığını iri iri doğra."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Pirinci süzgece koy ve suyu berrak akana kadar elinle karıştırarak yıka.",
+     "Son yıkamadan sonra süzgeçte iyice süzülsün."
+    ]
+   },
+   {
+    "how": [
+     "Safranı küçük kaba al, üzerine sıcak su dök ve kenarda bekle.",
+     "Su parlak sarı renge dönünce hazır."
+    ],
+    "cue": "Su parlak sarı renk almış."
+   },
+   {
+    "how": [
+     "{{2}} suyu geniş tencereye koy ve kaynamasını bekle.",
+     "Pirinci ekleyip ateşi kıs ve sayacı başlat.",
+     "Ara ara karıştır, pirinç dibe yapışmasın."
+    ],
+    "cue": "Pirinç taneleri şişmiş, yumuşamış; dişle ezince kolayca dağılıyor.",
+    "rescue": "Su çok azalırsa biraz sıcak su ekle."
+   },
+   {
+    "how": [
+     "{{1}} şekeri tencereye ekle ve iyice karıştır.",
+     "Sayacı başlat; bu sırada tencereyi ara ara karıştır."
+    ],
+    "cue": "Karışım koyulaşıyor ve kaşığın arkasına yapışıyor."
+   },
+   {
+    "how": [
+     "Ocak kısıkken safranlı suyu yavaşça dök ve karıştır.",
+     "{{4}} tereyağını ekle ve eriyene kadar karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Kapları sıraya dizip zerdeyi eşit paylaştır.",
+     "Tarçını en üste serp, bademi ve fıstığı bunun üstüne dağıt."
+    ]
+   },
+   {
+    "how": [
+     "Kapları oda sıcaklığında kenara al ve soğumasını bekle.",
+     "Sonra buzdolabına koy ve sayacı başlat."
+    ],
+    "cue": "Zerde soğuk ve kıvamlı, üstü sert değil; kaşıkla alınca düzgün kalıyor."
    }
   ]
  },
@@ -175,6 +301,69 @@
      "Sayaç bitince dilimleri servis tabağına al ve servis et."
     ],
     "cue": "Şerbet dilimlere iyice işlemiş; dilimler ıslak ve parlak görünüyor."
+   }
+  ]
+ },
+ "d6191759-808b-491f-8c78-6def0918b702": {
+  "hash": "287387b1dd844b85",
+  "equipment": [
+   "Orta boy tencere (süt için)",
+   "Geniş tencere (karamel için)",
+   "Küçük kap (nişasta için)",
+   "Tahta kaşık",
+   "Servis kapları (kaseler)"
+  ],
+  "prep": [
+   "Tereyağını ve vanilyayı ocağın yanında hazır tut.",
+   "Tarçını küçük bir kaba koy.",
+   "Servis kaselerini hazırla."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Nişastayı kaba al ve sütü azar azar ekleyerek çırp.",
+     "Topak kalırsa kaşıkla ez; tamamen pürüzsüz olsun."
+    ]
+   },
+   {
+    "how": [
+     "Sütü orta ateşe koy ve ısınmasını bekle.",
+     "Nişastalı sütü ve muhallebi için ayırdığın şekeri ekle; sayacı başlat.",
+     "Kaşığı bırakmadan karıştır; dibi tutmasın."
+    ],
+    "cue": "Muhallebi koyulaşmış, kaşığın arkasında kalıyor ve iz bırakıyor.",
+    "rescue": "Topak çıkarsa ocağı kısıp kuvvetle çırparak düzelt."
+   },
+   {
+    "how": [
+     "Ocağı kapat, tereyağını ve vanilyayı ekle.",
+     "Tereyağı eriyene kadar karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Geniş tencerede karamel için ayırdığın şekeri ve suyu koy; tahta kaşıkla karıştırma, tencereyi çevirerek ısıt.",
+     "Ateşi orta tut; koyu kahverengi olmadan ocaktan alma.",
+     "Koyu kahverengi olunca hemen ocaktan al, yoksa acılaşır."
+    ],
+    "cue": "Karamel koyu kahverengi, sıcak ve kokusu kavrulmuş tatlı.",
+    "rescue": "Karamel siyaha yakınlaşırsa bir kaşık su ekle ve hemen ocaktan al."
+   },
+   {
+    "how": [
+     "Muhallebiyi karamelli tencereye yavaşça dök; karamel sıçrayabilir.",
+     "Ateşi kıs ve sayacı başlat.",
+     "Tahta kaşıkla dibi kazıyarak karıştır; kenara yapışanları da içine kat."
+    ],
+    "cue": "Muhallebi karamelle kahverengileşmiş, kaşıkla dibi çizilince iz bırakıyor; yanık kokusu yok.",
+    "rescue": "Dibi tutmaya başlarsa ateşi biraz daha kıs ve kazıyarak karıştır."
+   },
+   {
+    "how": [
+     "{{6}} tarçını üstüne eşit serp.",
+     "Kaseleri buzdolabına koy, sayacı başlat ve soğumasını bekle."
+    ],
+    "cue": "Muhallebi soğuk ve toparlanmış; kaşıkla kesilince dağılmıyor."
    }
   ]
  }

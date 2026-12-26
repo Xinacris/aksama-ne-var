@@ -36,7 +36,8 @@
   "R004",
   "B030",
   "B029",
-  "B032"
+  "B032",
+  "B031"
  ],
  "failed": {
   "dana-rosto": [
@@ -353,6 +354,7 @@
   "ensalada-mixta": "TR step 6: \"ağzı açık kalmasın\": Türkçede kullanılmayan, anlamı belirsiz bir cümle. Doğrusu: \"Sosu kaşıkla yavaşça gezdir, bekletmeden hemen sofraya götür.\"",
   "penne-alla-vodka": "TR step 7: \"Penneyi kaynayan tuzlu suya at\": makarna için büyük tencerede tuzlu suyu kaynatmak hiçbir adımda söylenmiyor, EQUIPMENT'ta sadece tencere var. Yeni başlayan kişi adım 7'ye geldiğinde su hazır olmuyor. Doğrusu: adım 6 civarında ya da adım 7'nin başında \"Büyük tencereye bol tuzlu su koy ve kaynat\" gibi bir satır eklemek. | EN step 7: \"Put the penne into the boiling salted water\": nobody says to fill the large pan with salted water and bring it to the boil before this step. Right: add a line such as \"Fill the large pan with plenty of salted water and bring it to the boil\" before step 7.",
   "irmik-helvasi": "TR step 1: \"Süt, bir su bardağı su ve şekeri\": the step uses 1 cup of water, but the INGREDIENTS line has no water. Add \"Su 1 su bardağı\" (EN: Water 1 cup (200 ml)) to INGREDIENTS.",
-  "revani": "TR step 1: \"İki su bardağı şekeri 2,5 su bardağı su ve limonla\": the step uses 2.5 cups of water, but the INGREDIENTS line has no water. Add \"Su 2,5 su bardağı\" (EN: Water 2.5 cups (500 ml)) to INGREDIENTS."
+  "revani": "TR step 1: \"İki su bardağı şekeri 2,5 su bardağı su ve limonla\": the step uses 2.5 cups of water, but the INGREDIENTS line has no water. Add \"Su 2,5 su bardağı\" (EN: Water 2.5 cups (500 ml)) to INGREDIENTS.",
+  "tulumba-tatlisi": "TR step 4: \"kızgın yağın üzerine 6 cm uzunluğunda sık\": the oil is only poured and heated later, in step 5 (\"1 l yağı derin tencereye dök\", \"Yağı orta ateşte ısıt\"), so the beginner has no hot oil when this step starts. Right: the oil is poured into the deep pan and heated over medium heat (until hot) inside step 4, before piping starts."
  }
 }
