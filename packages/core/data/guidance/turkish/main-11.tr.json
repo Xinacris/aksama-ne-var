@@ -254,6 +254,84 @@
    }
   ]
  },
+ "4d75e40a-a27b-4266-96ed-7ad52bb09377": {
+  "hash": "527f0401b1ff3e35",
+  "equipment": [
+   "Geniş tencere",
+   "Fırına uygun derin kap",
+   "Küçük tava",
+   "Tahta kaşık",
+   "Tel çırpıcı",
+   "Süzgeç",
+   "Alüminyum folyo",
+   "Fırın eldiveni",
+   "Rende"
+  ],
+  "prep": [
+   "Pirinci bir süzgeçte soğuk suyun altında yıka.",
+   "Tavuk butlarının derisini al, iri parçalara kes.",
+   "Kaşarı rendele.",
+   "Maydanozu yıka, ince doğra.",
+   "Tavuk suyunu ölç ve yanına koy.",
+   "Sütü ılıt; parmağını batırdığında sıcak ama yakmayan bir ılıklıkta olsun.",
+   "Tereyağını iki eşit parçaya böl: biri tavuk, biri sos için."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Pirinci ılık suyla dolu bir kaba koy ve sayacı başlat.",
+     "20 dakika ılık suda beklet.",
+     "Süzgece dök ve suyunu iyice süz."
+    ],
+    "cue": "Pirinç taneleri biraz şişmiş; su bulanıklaşmış."
+   },
+   {
+    "how": [
+     "Tavuk parçalarının her yüzüne tuz, karabiber ve {{8}} paprika serp.",
+     "Ellerinle ovalayıp baharatı her yere yay."
+    ]
+   },
+   {
+    "how": [
+     "Geniş tencereyi orta ateşe koy, tereyağının yarısını ekleyip erit.",
+     "Tavuk parçalarını tek kat yay; iki yüzü altın renk alana kadar kavur."
+    ],
+    "cue": "İki yüzü de altın sarısı, tavada yapışmadan çevrilebiliyor.",
+    "rescue": "Tereyağı kararmaya başlarsa ateşi biraz kıs ve tavuğu çevirmeye devam et."
+   },
+   {
+    "how": [
+     "Fırın kabının dibine pirinci eşit olacak şekilde yay.",
+     "Kavrulmuş tavuk parçalarını pirincin üstüne diz."
+    ]
+   },
+   {
+    "how": [
+     "Fırını şimdi 180 dereceye ayarla, tepsi girene kadar ısınsın.",
+     "Küçük tavada tereyağının kalan yarısını eritip {{5}} unu ekle, kısa süre çevir.",
+     "Ilık sütü ve tavuk suyunu azar azar ekle, sürekli çırparak pürüzsüz bir sos yap."
+    ],
+    "cue": "Sos pürüzsüz ve kaşıktan yavaş yavaş akıyor.",
+    "rescue": "Sos topaklanırsa ateşi kıs ve çırparak topakları dağıt."
+   },
+   {
+    "how": [
+     "Sosu fırın kabına, pirincin ve tavuğun üstüne dök.",
+     "{{9}} kaşarı üstüne serp; folyoyla kabı sıkıca ört.",
+     "Kabı fırının orta rafına koy, sayacı başlat ve fırın 180 derecedeyken pişmeye bırak."
+    ]
+   },
+   {
+    "how": [
+     "Fırın eldiveni tak, folyoyu dikkatle aç; sıcak buhar çıkar.",
+     "Sayacı başlat ve üst yüzü kızarıp kaşar eriyene kadar 10 dakika daha pişir.",
+     "Maydanozu üstüne serp ve servis et."
+    ],
+    "cue": "Üst yüzü kabarmış ve altın rengi; kaşar tamamen erimiş.",
+    "rescue": "Üst kısım çok çabuk kararırsa folyoyu geri ört."
+   }
+  ]
+ },
  "64628ee9-240b-4869-94e7-a8b0f7b785d6": {
   "hash": "aa0be324987bba08",
   "equipment": [

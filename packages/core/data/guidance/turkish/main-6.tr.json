@@ -200,6 +200,76 @@
    }
   ]
  },
+ "1b8c796e-9fa9-4e94-adc3-ec013e0d4af7": {
+  "hash": "886e6331145cad35",
+  "equipment": [
+   "Orta boy tencere",
+   "Küçük tava",
+   "Geniş kâse",
+   "İki çatal",
+   "Tahta kaşık",
+   "Kesme tahtası ve bıçak"
+  ],
+  "prep": [
+   "Ekmeğin kenarlarını kes.",
+   "Sarımsağı soy ve ez.",
+   "Maydanozu yıka, ince doğra.",
+   "Limonu dilim dilim kes.",
+   "Tavuk suyunu üç kısma ayır: yarısı tavuğu haşlamak, bir kısmı ekmek, kalanı en sona bırakmak için."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tavuk suyunun yarısını orta boy tencereye dök ve ocağa koy.",
+     "Tavuk göğsünü suya koy, ocağı kısık ateşe al ve sayacı başlat; 20 dakika haşla."
+    ],
+    "rescue": "Su şiddetli kaynıyorsa tavuk sertleşir; ateşi kıs."
+   },
+   {
+    "how": [
+     "Tavuğu tencereden çıkarıp bir tabağa al.",
+     "İki çatalla lifler halinde didikle."
+    ]
+   },
+   {
+    "how": [
+     "Ekmek parçalarını geniş kâseye koy.",
+     "Üzerine ekmek için ayırdığın tavuk suyunu dök, sayacı başlat ve 10 dakika beklet."
+    ],
+    "cue": "Ekmek suyu çekmiş, parmaklarınla kolayca dağılıyor."
+   },
+   {
+    "how": [
+     "{{4}} tereyağını ve {{5}} zeytinyağını küçük tavada orta-kısık ateşte ısıt, tereyağı erisin.",
+     "Ezilmiş sarımsağı ve {{6}} pul biberi ekle; sayacı başlat ve 1 dakika çevir."
+    ],
+    "cue": "Tereyağı köpüklenmiş, sarımsağın kokusu gelmiş; pul biber yağa kızıllık vermiş.",
+    "rescue": "Sarımsak kararmaya başlarsa ateşi kıs ve tavayı hemen ocaktan al."
+   },
+   {
+    "how": [
+     "Didiklediğin tavuğu tavaya ekle.",
+     "Sayacı başlat ve 3 dakika sotele; ara ara karıştır."
+    ],
+    "cue": "Tavuk yağla kaplanmış, parçaların kenarları hafifçe renk almış.",
+    "rescue": "Tavuk kuruyup yapışıyorsa ateşi kıs ve kaşıkla çevir."
+   },
+   {
+    "how": [
+     "Tavadaki tavuğu ve sarımsaklı yağı yumuşayan ekmeğin üstüne dök, karıştır.",
+     "Kalan sıcak tavuk suyuyla kıvamını ayarla; yapışkan ama dağılmayan olsun."
+    ],
+    "cue": "Ekmek ve tavuk birbirine karışmış, kaşıkta dağılmadan tutuyor."
+   },
+   {
+    "how": [
+     "Tuz ve karabiberle tatlandır, tadına bak.",
+     "{{7}} kuru naneyi avuçlarında ovalayıp üstüne serp.",
+     "Maydanozu serp; limon dilimleriyle birlikte sıcak servis et."
+    ]
+   }
+  ]
+ },
  "262c05a2-f5f9-4a4b-a8e9-e075d3dfa6e1": {
   "hash": "23279a47d04a95c3",
   "equipment": [

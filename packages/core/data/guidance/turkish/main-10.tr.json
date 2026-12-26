@@ -845,6 +845,58 @@
    }
   ]
  },
+ "855b3a7f-2209-4623-b10c-db65e51a9867": {
+  "hash": "ce857aeaee3698de",
+  "equipment": [
+   "Yapışmaz tava",
+   "Spatula",
+   "Kesme tahtası ve bıçak"
+  ],
+  "prep": [
+   "Maydanozu yıka ve ince kıy.",
+   "Tuzu, karabiberi ve pul biberi tavanın yanında hazır tut."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Tavayı orta ateşe koy ve ısınmasını bekle.",
+     "{{1}} tereyağını ekle ve köpürene kadar bekle."
+    ],
+    "cue": "Tereyağı erimiş, yüzeyi kabarcıklanıp köpürmüş."
+   },
+   {
+    "how": [
+     "Yumurtaları tek tek kır ve tavanın farklı yerlerine yerleştir.",
+     "Aralarında boşluk bırak ki birbirine karışmasınlar."
+    ]
+   },
+   {
+    "how": [
+     "Sayacı başlat ve beyazlar katılaşıp kenarları çıtırlaşana kadar bekle.",
+     "Hamileler, küçük çocuklar, yaşlılar ve bağışıklığı zayıf olanlar için sarısı da katılaşana kadar bekle."
+    ],
+    "rescue": "Yumurta yapışırsa zorlama; kenarları pişince spatulayla altına kaydır."
+   },
+   {
+    "how": [
+     "Ekmek dilimlerini tavanın yumurtalara değmeyen kenarına yerleştir.",
+     "Aynı tereyağında iki yüzü de altın renk alana kadar kızart."
+    ]
+   },
+   {
+    "how": [
+     "Yumurtaların üstüne tuz ve karabiber serp.",
+     "Üzerine pul biberi tutam tutam serp."
+    ]
+   },
+   {
+    "how": [
+     "Maydanozu yumurtaların üstüne serp.",
+     "Ekmekle birlikte sıcak servis et."
+    ]
+   }
+  ]
+ },
  "89620873-0345-4a9e-95c8-e0bff0a00f07": {
   "hash": "6bae8d66d7c8d142",
   "equipment": [
@@ -903,6 +955,94 @@
     "how": [
      "Ocağı kapat ve tencereyi ocaktan al.",
      "Dereotunu ve kalan limon suyunu ekleyip karıştır; kapağı açık bırakarak oda sıcaklığına soğumasını bekle."
+    ]
+   }
+  ]
+ },
+ "90305c39-280a-4fcc-bcf8-f02ea2381930": {
+  "hash": "ef9e6f8ea2f7fd82",
+  "equipment": [
+   "Fırına uygun derin kap",
+   "Geniş tava",
+   "Süzgeç",
+   "Kağıt havlu",
+   "Tahta kaşık",
+   "Küçük kâse",
+   "Fırın eldiveni",
+   "Kesme tahtası ve bıçak",
+   "Rende"
+  ],
+  "prep": [
+   "Patlıcanların sapını kes ve yıka.",
+   "Tavuk butlarının kemiklerini ayır, lokma büyüklüğünde küpler halinde kes.",
+   "Soğanı soy, halka halka doğra.",
+   "Sarımsağı soy ve ez.",
+   "Dolmalık biberi yıka, sapını kes, şerit şerit doğra.",
+   "Domatesleri yıka, kalın dilimler halinde kes.",
+   "Kaşarı rendele; maydanozu yıka ve ince doğra.",
+   "Zeytinyağını ikiye ayır: yarısı patlıcanlar için, kalan yarısı tavuk ve sebzeler için."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Patlıcanları halka dilim kes ve tuzlu suya koy.",
+     "Sayacı başlat ve 20 dakika tuzlu suda beklet.",
+     "Süz ve kağıt havluyla iyice kurula."
+    ],
+    "cue": "Dilimler yumuşamış; kağıt havlu dokununca nemi çekiyor."
+   },
+   {
+    "how": [
+     "Fırını şimdi 200 dereceye ayarla; patlıcanları kızartırken ısınsın."
+    ]
+   },
+   {
+    "how": [
+     "Tuz, karabiber ve kekiği tavuk küplerinin üstüne serp, elinle karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Geniş tavada zeytinyağının yarısını orta ateşte ısıt.",
+     "Patlıcan dilimlerini tek tek yay, iki yüzü altın renk alana kadar kızart.",
+     "Kızaran dilimleri süzgece al ve yağının akması için beklet."
+    ],
+    "cue": "Dilimlerin iki yüzü de altın sarısı, çatala yumuşak gelir."
+   },
+   {
+    "how": [
+     "Tavaya kalan yağı ekle, ısınmasını bekle.",
+     "Ateşi orta-yüksek yap, tavuk küplerini tek kat yay.",
+     "Sayacı başlat ve 5 dakika mühürle; arada karıştırarak yüzeyleri renk alsın."
+    ],
+    "cue": "Küplerin dış yüzü açık kahverengi, tavaya yapışmadan kendiliğinden ayrılıyor.",
+    "rescue": "Tavuk tavaya yapışıyorsa zorlama; biraz bekle, kenarları tutunca kendiliğinden ayrılır."
+   },
+   {
+    "how": [
+     "Ateşi orta yap, soğan, biber ve sarımsağı tavaya ekle.",
+     "Sayacı başlat ve 5 dakika sotele; ara ara karıştır.",
+     "Sayacı bitince {{6}} salçayı ve domatesleri ekle, karıştır."
+    ],
+    "cue": "Soğan şeffaflaşmış, biberler yumuşamış; sarımsağın kokusu gelir.",
+    "rescue": "Tavanın dibi tutmaya başlarsa bir kaşık su ekle, kaşıkla sıyır."
+   },
+   {
+    "how": [
+     "Fırın kabının dibine patlıcanları yay; üstüne tavuk ve sebzeleri katman katman diz.",
+     "{{13}} sıcak suyu üstüne gezdir."
+    ]
+   },
+   {
+    "how": [
+     "{{7}} kaşarı üstüne serp.",
+     "Kabı fırının orta rafına koy, sayacı başlat ve 200 derecedeki fırında pişmeye bırak."
+    ]
+   },
+   {
+    "how": [
+     "Fırın eldivenini tak ve kabı dikkatle fırından çıkar; çok sıcaktır.",
+     "Maydanozu üstüne serp ve sıcak servis et."
     ]
    }
   ]
@@ -968,6 +1108,78 @@
      "Çıkardıktan sonra üstüne maydanozu serp ve hemen servis et."
     ],
     "cue": "Üstü hafif kızarmış; sos koyulaşmış."
+   }
+  ]
+ },
+ "b4cbd798-de60-4399-be29-5230efe53fc0": {
+  "hash": "555c457d4c8df4c9",
+  "equipment": [
+   "Geniş tencere",
+   "Kapak",
+   "Tahta kaşık",
+   "Kesme tahtası ve bıçak",
+   "Kâse"
+  ],
+  "prep": [
+   "Dana etini 2-3 cm'lik küpler halinde doğra.",
+   "Soğanı soy, kalın doğra; büyük parçalar yeter.",
+   "Yeşil biberleri yıka, sapını kes ve dilim dilim doğra.",
+   "Kabağı yıka, küp doğra.",
+   "Patatesleri soy ve küp doğra.",
+   "Domatesleri yıka, küp doğra.",
+   "Sarımsağı soy ve ez.",
+   "Maydanozu yıka, ince doğra."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Küp etleri kâseye koy ve tuz, karabiber ile {{11}} paprikayı üstüne serp.",
+     "Elinle karıştırarak her parçaya baharatı bulaştır."
+    ]
+   },
+   {
+    "how": [
+     "Geniş tencereyi orta-yüksek ateşe koy, {{8}} sıvı yağı ekle ve ısınsın.",
+     "Etleri tek kat yay; sayacı başlat ve suyunu çekip renk alana kadar kavur."
+    ],
+    "cue": "Etin suyu çekilmiş, parçaların dış yüzü kahverengi.",
+    "rescue": "Et suyunu salıp haşlanıyorsa tencere kalabalıktır; iki seferde kavur."
+   },
+   {
+    "how": [
+     "Soğanı tencereye ekle, karıştır.",
+     "Sayacı başlat ve 5 dakika sotele; soğan yumuşayıp renk alsın."
+    ],
+    "cue": "Soğan yumuşamış, parlak ve hafif sarı.",
+    "rescue": "Dibi yapışıyorsa bir kaşık su ekle ve kaşıkla sıyır."
+   },
+   {
+    "how": [
+     "{{5}} salçayı ekle, tahta kaşıkla karıştır.",
+     "Ezilmiş sarımsağı ve küp domatesleri ekle, karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Patatesi, yeşil biberi ve kabağı tencereye ekle, karıştır.",
+     "{{12}} sıcak suyu dök, kapağı kapat, ateşi kıs ve sayacı başlat; 25 dakika kısık ateşte pişir."
+    ],
+    "rescue": "Su çok azalır ve dibi tutarsa bir kaşık sıcak su ekle."
+   },
+   {
+    "how": [
+     "Kapağı aç, ateş kısık kalsın.",
+     "Sayacı başlat ve sos koyulaşana kadar 5 dakika pişir.",
+     "Sayacı bitince tuzunu tadına bakarak ayarla."
+    ],
+    "cue": "Sos koyulaşmış, kaşıktan kalın bir damla akıyor.",
+    "rescue": "Sos hâlâ çok sulu ise kapağı açık tut ve kısık ateşte dibini sıyırarak karıştır."
+   },
+   {
+    "how": [
+     "İnce doğranmış maydanozu tencerenin üstüne serp.",
+     "Sıcak servis et."
+    ]
    }
   ]
  },
