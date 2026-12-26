@@ -243,7 +243,7 @@ export function guidanceProblems(c: CatalogRecipe, raw: unknown, scaling: Recipe
       const peeled = (named: RegExp) => c.prepAhead?.some((p) => named.test(p.text.tr)) || said.some((t) => named.test(t) && PEELED.test(t));
       for (const x of c.ingredients) {
         const known = PEEL.find(([ing]) => ing.test(x.name.tr));
-        const last = x.name.tr.trim().split(/\s+/).at(-1)!;
+        const last = x.name.tr.trim().split(/\s+/).at(-1)!.replace(/(?<=\p{L}{4})s[ıiuü]$/u, "");
         const named = known?.[1] ?? (/soyul/iu.test(x.note?.tr ?? "") && !/konserve|soyulmuş badem/iu.test(x.name.tr) ? new RegExp(last.slice(0, Math.max(4, last.length - 1)).replace(/[^\p{L}]/gu, "."), "iu") : null);
         if (named && !peeled(named)) out.push(`prep: nobody says to peel "${x.name.tr}" (TR and EN)`);
       }
