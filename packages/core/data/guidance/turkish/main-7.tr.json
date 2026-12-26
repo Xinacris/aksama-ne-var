@@ -45,6 +45,80 @@
    }
   ]
  },
+ "094e72eb-2e20-4060-b77b-27c2d1726e07": {
+  "hash": "6e6dfda58af2a159",
+  "equipment": [
+   "Kapaklı tencere",
+   "Kesme tahtası",
+   "Keskin bıçak",
+   "Soyacak",
+   "Tahta kaşık",
+   "Kase",
+   "Temiz bez"
+  ],
+  "prep": [
+   "Maydanozu yıka, ince kıy.",
+   "Zeytinyağını, şekeri ve tuzu ocağın yanına koy.",
+   "Patlıcanları koyabileceğin bir kase su hazırla, içine tuz at ve karıştır."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Patlıcanların sap kısmını kes.",
+     "Boyuna şeritler halinde soy: bir şerit soyulmuş, bir şerit kabuklu kalsın.",
+     "Patlıcanları tuzlu suya koy, sayacı başlat ve 10 dakika beklet."
+    ],
+    "cue": "Patlıcanların hepsi suyun altında kalmış.",
+    "rescue": "Patlıcan yüzüyorsa üstüne bir tabak koyup bastır."
+   },
+   {
+    "how": [
+     "Patlıcanları suyundan süz.",
+     "Temiz bezle kurula.",
+     "Her birini 4 parçaya kes."
+    ]
+   },
+   {
+    "how": [
+     "Soğanı soy, ince doğra.",
+     "Sivri biberleri halka halka kes.",
+     "Sarımsakları soy ve ince kıy.",
+     "Domatesi küp doğra."
+    ]
+   },
+   {
+    "how": [
+     "Tencereyi kısık ateşe koy, zeytinyağını ısıt.",
+     "Soğanı ekle, sayacı başlat ve yumuşayana kadar ara sıra karıştır."
+    ],
+    "cue": "Soğan yumuşar ve camsı görünür; kahverengi olmaz.",
+    "rescue": "Kararmaya başlarsa bir kaşık su ekle ve dibini sıyır."
+   },
+   {
+    "how": [
+     "Patlıcanları, biberleri ve sarımsağı tencereye ekle.",
+     "Sayacı başlat ve 5 dakika boyunca ara ara çevirerek kavur."
+    ],
+    "cue": "Patlıcanlar yumuşamış, kenarları hafifçe kızarmış; biberler canlı yeşil kalır.",
+    "rescue": "Patlıcanlar yağı çekip dibi tutuyorsa bir kaşık su ekle ve karıştır."
+   },
+   {
+    "how": [
+     "Domatesi, şekeri ve tuzu tencereye ekle, karıştır.",
+     "Suyu dök, kapağını kapat, sayacı başlat ve 25 dakika kısık ateşte pişir."
+    ],
+    "cue": "Patlıcan yumuşamış, çatalla kolayca girer; sos koyulaşmış.",
+    "rescue": "Sos hâlâ çok sulu kalırsa kapağı aç ve ateşi biraz yükselt."
+   },
+   {
+    "how": [
+     "Ocağı kapat.",
+     "Kalan zeytinyağını ve ince kıyılmış maydanozu ekle; karıştır.",
+     "Oda ısısına gelince servis et."
+    ]
+   }
+  ]
+ },
  "95f05bf8-9539-41c1-9864-199f626175fd": {
   "hash": "3f897c5eb7267882",
   "equipment": [
@@ -143,6 +217,77 @@
     ],
     "cue": "İki yüzü de altın sarısı, kabarcıklı ve sıcak.",
     "rescue": "Yufka hızla kararıyorsa ateşi kıs."
+   }
+  ]
+ },
+ "c72b86de-6671-4761-a224-50369721ac86": {
+  "hash": "f61d9d0b3146d52f",
+  "equipment": [
+   "Kapaklı geniş tencere",
+   "Kesme tahtası",
+   "Keskin bıçak",
+   "Tahta kaşık",
+   "Kase"
+  ],
+  "prep": [
+   "Maydanozu yıka, ince kıy.",
+   "Limonu dilimle, servise ayır.",
+   "Zeytinyağını, şekeri ve tuzu ocağın yanına koy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Karnabaharı küçük çiçeklere ayır.",
+     "Sapını bıçakla soy ve küçük parçalar halinde doğra.",
+     "Hepsini iyice yıka."
+    ],
+    "cue": "Çiçekler küçük, sapı soyulmuş; hepsi temiz."
+   },
+   {
+    "how": [
+     "Soğanı soy ve ince doğra.",
+     "Havucu soy, küp küp kes.",
+     "Domatesleri küçük küp doğra.",
+     "Sarımsakları soy ve dilimle."
+    ]
+   },
+   {
+    "how": [
+     "Geniş tencereyi orta ateşe koy, zeytinyağını ısıt.",
+     "Soğanı ve havucu ekle, sayacı başlat ve 5 dakika ara ara karıştırarak kavur."
+    ],
+    "cue": "Soğan yumuşar, havuç kenarlarından yumuşamaya başlar; kahverengi olmaz.",
+    "rescue": "Kararmaya başlarsa bir kaşık su ekle ve dibini sıyır."
+   },
+   {
+    "how": [
+     "Sarımsağı, domatesi, şekeri ve tuzu ekle.",
+     "Sayacı başlat ve 3 dakika daha karıştırarak kavur."
+    ],
+    "cue": "Domates suya dönüşür, karışım sulu ve kırmızımsı olur."
+   },
+   {
+    "how": [
+     "Karnabaharı tencereye ekle, üstüne suyu dök ve karıştır.",
+     "Kapağını kapat, sayacı başlat ve kısık ateşte 20 dakika pişir."
+    ],
+    "cue": "Karnabaharın kenarları yumuşamış; kapağı açınca tencerede sulu bir sos var.",
+    "rescue": "Su çok azalıp karnabahar kuruyorsa bir kaşık su ekle, kapağı kapalı pişirmeye devam et."
+   },
+   {
+    "how": [
+     "Kapağı aç ve tahta kaşıkla bir kez karıştır.",
+     "Sos koyulaşıp karnabahar yumuşayınca ocağı kapat.",
+     "Tencereyi üstü açık, ocağın yanında soğumaya bırak."
+    ],
+    "cue": "Sos kaşığa tutunuyor, karnabahar yumuşak.",
+    "rescue": "Sos hâlâ sulu ise açık kapakla ateşi biraz yükselterek koyulaştır."
+   },
+   {
+    "how": [
+     "Maydanozu elinle üstüne serp.",
+     "Limon dilimleriyle birlikte servis et."
+    ]
    }
   ]
  }
