@@ -1,4 +1,60 @@
 {
+ "18deb773-0ea9-4fbe-b00d-c2809fc6b35d": {
+  "hash": "08f838d74ee1e8cb",
+  "equipment": [
+   "Büyük kase",
+   "Keskin bıçak ve kesme tahtası",
+   "Rende",
+   "Küçük kase (sirke ve şeker için)",
+   "Çatal ya da küçük çırpıcı"
+  ],
+  "prep": [
+   "Havucu soy.",
+   "Yeşil elmayı yıka ve kurula.",
+   "Maydanozu yıka, kurula ve ince ince kıy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Mor lahananın dış yapraklarını koparıp at.",
+     "Lahananın sapını bıçakla kama şeklinde kesip çıkar.",
+     "Lahanayı ince şeritler halinde doğra; şeritler iplik gibi olsun."
+    ],
+    "cue": "Şeritler ince ve birbirine yapışmıyor."
+   },
+   {
+    "how": [
+     "Lahanayı büyük kaseye al, üzerine tuzu serp.",
+     "Sayacı başlat ve ellerinle lahanayı kaseye bastırarak ovala.",
+     "Lahana mor renkli su salmaya başlar; bu normal."
+    ],
+    "cue": "Lahana yumuşamış, dokusu çökmüş, kasede mor su toplanmış.",
+    "rescue": "Lahana hâlâ sert kalıyorsa biraz daha ovala."
+   },
+   {
+    "how": [
+     "Havucu rendenin ince tarafında rendele, lahananın üstüne ekle.",
+     "Yeşil elmanın çekirdek kısmını kes at, elmayı dört parçaya ayır.",
+     "Elma parçalarını ince çubuklar halinde kes ve lahanaya ekle, karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Elma sirkesini küçük kaseye dök, üzerine toz şekeri ekle.",
+     "Şeker tamamen eriyene kadar çatalla karıştır.",
+     "Sosu lahananın üzerine dök, ellerinle iyice harmanla."
+    ]
+   },
+   {
+    "how": [
+     "Üzerine {{4}} zeytinyağını gezdir.",
+     "Kıyılmış maydanozu salatanın üstüne ser ve karıştır.",
+     "Sayacı başlat; salata tezgâhta dinlensin."
+    ],
+    "cue": "Lahana yumuşamış, tatlı-ekşi bir koku var; sos yapraklara işlemiş."
+   }
+  ]
+ },
  "5fbeab66-899b-4528-9fd1-6963aa87646c": {
   "hash": "654d4ff699388472",
   "equipment": [
@@ -42,6 +98,80 @@
     ],
     "cue": "Karışım kıvamlı, sulanmamış ve kaşıkta toplanıyor.",
     "rescue": "Çok sulandıysa fazla suyunu kaşıkla dök."
+   }
+  ]
+ },
+ "634d5e91-612a-4c1f-b787-95958de523be": {
+  "hash": "8e0c29e032d2d5d4",
+  "equipment": [
+   "Büyük kase",
+   "Süzgeç",
+   "Kuru tava",
+   "Kesme tahtası ve keskin bıçak",
+   "Küçük kase (sos için)",
+   "Çatal ya da küçük çırpıcı",
+   "Soyacak (parmesan talaşı için)",
+   "Kağıt havlu"
+  ],
+  "prep": [
+   "Kiraz domatesleri yıka.",
+   "Kırmızı soğanı soy.",
+   "Limonun suyunu sık ve bir kenara koy.",
+   "Parmesanı soyacakla ince talaşlar halinde soy, tabağa koy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Rokayı soğuk suyun altında yıka; yaprakları tek tek elinde tut.",
+     "Sert sapları parmaklarınla kopar, ince dallar kalsa sorun değil.",
+     "Süzgece al, iyice süz ve kağıt havluyla kurula."
+    ],
+    "cue": "Yapraklar kuru, sert saplar ayrılmış."
+   },
+   {
+    "how": [
+     "Kırmızı soğanı ikiye kes, yarımları ince halkalar halinde doğra.",
+     "Halkaları kaseye koy, üzerine soğuk su doldur ve sayacı başlat.",
+     "Süre dolunca süzgece dök; sıkmadan süz, kağıt havluyla kurula."
+    ],
+    "cue": "Halkalar pembemsi beyaz, keskin kokusu azalmış.",
+    "rescue": "Soğan hâlâ çok acıysa bir kez daha yıka ve iyice süz."
+   },
+   {
+    "how": [
+     "Domateslerin sapını kopar.",
+     "Her birini tahtaya düz yüzü aşağı gelecek şekilde koy ve ikiye kes."
+    ]
+   },
+   {
+    "how": [
+     "Cevizleri kuru tavaya al, orta ateşte koy ve sayacı başlat.",
+     "Tavayı ara sıra salla, cevizleri çevir ki bir yerde yanmasın.",
+     "Süre dolunca ocağı kapat, cevizleri hemen tabağa al."
+    ],
+    "cue": "Cevizler hafif esmerleşmiş, kavrulmuş kokuyor.",
+    "rescue": "Yanık koku gelirse cevizleri hemen tabağa al ve kararmış parçaları ayıkla."
+   },
+   {
+    "how": [
+     "Limon suyunu küçük kaseye dök, üzerine {{5}} zeytinyağını ekle.",
+     "Bir tutam tuz ve karabiberi ekle, çatalla hızlıca çırp.",
+     "Sumağı en son ekle ve bir kez çırp."
+    ]
+   },
+   {
+    "how": [
+     "Büyük kaseye roka yapraklarını koy.",
+     "Üzerine domates, soğan ve cevizleri ekle, ellerinle nazikçe karıştır."
+    ],
+    "cue": "Yapraklar domates ve soğanın arasında dağılmış, kase kabarık duruyor."
+   },
+   {
+    "how": [
+     "Sosu salatanın üzerine gezdir ve bir kez karıştır.",
+     "Parmesan talaşlarını elinle üstüne dağıt, hemen tabağa al."
+    ],
+    "cue": "Yapraklar parlak, parmesan talaşları üstte beyaz kıvrımlar gibi."
    }
   ]
  },

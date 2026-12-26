@@ -73,7 +73,8 @@
   "B067",
   "B068",
   "B065",
-  "B066"
+  "B066",
+  "B069"
  ],
  "failed": {
   "dana-rosto": [
@@ -433,7 +434,11 @@
   "piyaz": "TR step 2: \"Soğanı piyazlık doğra.\": \"piyazlık\" is a culinary term that nobody explains in the Turkish text (the EN gives \"half-moons\", the TR does not). Right: say how to cut it, e.g. \"Soğanı ince yarım ay şeklinde dilimle.\"",
   "acili-ezme": "TR step 4: \"kaşıktan yavaşça akana kadar kesmeye devam et\": this says to keep chopping until the mixture slowly runs off the spoon, but READY WHEN (and the EN line) says it must hold together on the spoon and not run. Right: \"kaşıkta toplanana kadar kesmeye devam et\".",
   "saksuka": "TR step 2 READY WHEN: \"kenarında yağ görünüyor\": the sauce is cooked in a separate pot (EQUIPMENT) and no oil is ever added to it, so the beginner will never see oil at its edges. Remove this sign, or say to add a spoon of the frying oil to the sauce.",
-  "tavuklu-pide": "TR step 1: \"Ilık suyu ve zeytinyağını kuru karışımın ortasındaki çukura yavaşça dök.\": the line refers to a well in the middle of the flour, but no step tells the beginner to make one. Add before it: \"Unun ortasında bir çukur aç.\" (EN: \"Make a well in the middle of the dry mix before adding the liquid.\")"
+  "tavuklu-pide": "TR step 1: \"Ilık suyu ve zeytinyağını kuru karışımın ortasındaki çukura yavaşça dök.\": the line refers to a well in the middle of the flour, but no step tells the beginner to make one. Add before it: \"Unun ortasında bir çukur aç.\" (EN: \"Make a well in the middle of the dry mix before adding the liquid.\")",
+  "roka-salatasi": "TR step 1: \"süzgeçte iyice kurulat\": \"kurulat\" is not a Turkish word; the imperative for \"sen\" is \"kurula\" (as in the other lines of the same step).",
+  "pancar-salatasi": "TR step 1: \"kaynayan suya at\" tells the cook to drop the beetroot into water that is already boiling, but the bullets say to cover the beetroot with water in the pan, switch the hob on and let it boil. The two lines disagree; the step should say the beetroot goes into cold water in the pan, then the water is brought to the boil.",
+  "kereviz-salatasi": "TR step 2: \"Rendelenmiş keresin üzerine\": \"keresin\" is a misspelling of \"kerevizin\" (the grated celeriac). | TR step 4: \"Keresizi süzgeçte süzüp\": \"Keresizi\" is a misspelling of \"kerevizi\".",
+  "kozlenmis-biber-salatasi": "TR step 1: \"süzgecde süzüp\": wrong locative form; it must be \"süzgeçte\" (the sieve)."
  },
  "repaired": {
   "palamut-izgara": "en.prep.1: an amount written out (\"Squeeze one lemon and keep the juice; slice the other for se…\"); use {{n}}",
