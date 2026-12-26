@@ -682,5 +682,78 @@
     "cue": "Çiçekler ne sıcak ne soğuk; sos tencerede koyulaşmış."
    }
   ]
+ },
+ "e529c1c5-1e1e-46a8-ac00-9e9ce0bec19d": {
+  "hash": "deb044f712e2a7db",
+  "equipment": [
+   "Geniş tencere (yaklaşık 28 cm)",
+   "Kapak",
+   "Keskin bıçak",
+   "Kesme tahtası",
+   "Süzgeç",
+   "Tahta kaşık"
+  ],
+  "prep": [],
+  "steps": [
+   {
+    "how": [
+     "Fasulyenin iki ucunu elinle kopar ve at.",
+     "Fasulyeleri kesme tahtasında 4-5 cm'lik parçalara böl; parçalar yaklaşık aynı boyda olsun.",
+     "Parçaları süzgece koy, soğuk suyun altında iyice yıka ve süzülmeye bırak."
+    ]
+   },
+   {
+    "how": [
+     "Soğanın kabuğunu soy, kesme tahtasında ince ince doğra.",
+     "Domatesin sap yerini çıkar, ikiye kes ve her yarıyı küp küp doğra.",
+     "Sarımsağın kabuğunu soy ve ince dilimler halinde kes."
+    ]
+   },
+   {
+    "how": [
+     "Geniş tencereyi orta ateşe koy, {{4}} zeytinyağını ekle ve ısınmasını bekle.",
+     "Soğanı ekle, sayacı 5 dakikaya kur ve ara sıra karıştır."
+    ],
+    "cue": "Soğan şeffaflaşmış, parlak ve kahverengi olmamış."
+   },
+   {
+    "how": [
+     "Sarımsak dilimlerini ve {{5}} pul biberi tencereye at, tahta kaşıkla bir kez karıştır.",
+     "Sayacı 1 dakikaya kur; sarımsak kararmaya başlarsa ateşi kıs."
+    ],
+    "cue": "Sarımsak kokusu çıkmış, dilimler hafif sararmış, kahverengi değil.",
+    "rescue": "Sarımsak kararırsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Fasulye parçalarını tencereye boşalt ve tuzu serp.",
+     "Fasulyeleri yağa bulayacak şekilde karıştır; sayacı 5 dakikaya kur ve ara sıra çevir."
+    ],
+    "cue": "Fasulyeler parlamış, yağla kaplanmış ve rengi biraz koyulaşmış.",
+    "rescue": "Tencere kuruyor ve fasulye yapışıyorsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Domates küplerini fasulyenin üstüne dök ve karıştır.",
+     "Sayacı 3 dakikaya kur; domatesler suyunu salıp kavrulurken ara sıra karıştır."
+    ],
+    "cue": "Domatesler dağılmış, sosa yakın bir kıvam almış.",
+    "rescue": "Domatesler yapışıyorsa ateşi kıs ve kaşıkla dibini sıyır."
+   },
+   {
+    "how": [
+     "{{7}} suyu tencereye dök ve karıştır.",
+     "Kapağı kapat, ateşi kısık tut ve sayacı 35 dakikaya kur.",
+     "Süre dolmadan fasulye parçalarını çatalla yokla; yumuşaklığını kontrol et."
+    ],
+    "cue": "Fasulye parçasını çatalla ezince kolay dağılıyor, içi sert değil.",
+    "rescue": "Su bitip tencere kuruyorsa bir kaşık su ekle; fasulye yanmasın."
+   },
+   {
+    "how": [
+     "Fasulyeleri bir servis kasesine al ve ılık ya da oda sıcaklığında servis et."
+    ]
+   }
+  ]
  }
 }

@@ -65,7 +65,8 @@
   "B056",
   "B060",
   "B059",
-  "B057"
+  "B057",
+  "B061"
  ],
  "failed": {
   "dana-rosto": [
@@ -419,7 +420,8 @@
   "perde-pilavi": "TR step 2: \"1 yemek kaşığı tereyağında\" ile \"Tavaya ayırdığın tereyağını koy\" çelişiyor: PREP'te 80 g tereyağının yarısı tavaya ayrılıyor (yaklaşık 40 g, bir yemek kaşığından çok fazla). Miktar tek bir değerde netleştirilmeli. | TR step 8: \"Pasta altın renkli ve sert\": \"pasta\" bu yufkalı hamur işi için yanlış kelime; \"perde\" ya da \"hamur\" denmeli.",
   "tirit": "TR step 6: \"köpürüp sararınca hemen ocaktan alma\" yanlış ve EN satırıyla çelişiyor (\"when it foams and turns golden, take it off the heat straight away\"). Doğrusu: köpürüp sararınca hemen ocaktan al.",
   "balik-pilaki": "EN step 2: \"Dice the tomatoes on the board so the juice stays on the board\": this reverses the Turkish line, which says the juice must NOT spill onto the board (\"suyu tahtaya dökülmesin diye\"). It should read \"so the juice doesn't spill onto the board\".",
-  "ahtapot-izgara": "TR step 2: \"Kabarcıklar tam dolunca\": unnatural Turkish; no cook says bubbles \"fill up\". It should say \"Su iyice kaynayınca\" (when the water is boiling hard), as the EN line does."
+  "ahtapot-izgara": "TR step 2: \"Kabarcıklar tam dolunca\": unnatural Turkish; no cook says bubbles \"fill up\". It should say \"Su iyice kaynayınca\" (when the water is boiling hard), as the EN line does.",
+  "kabak-oturtma": "TR step 8: \"tutacaklı bir yere koy\": 'tutacaklı' means 'with a handle' and does not make sense as a place to set a hot tray; it should say the tray goes on a heat-proof surface, e.g. 'ısıya dayanıklı bir yüzeye koy'."
  },
  "repaired": {
   "palamut-izgara": "en.prep.1: an amount written out (\"Squeeze one lemon and keep the juice; slice the other for se…\"); use {{n}}",

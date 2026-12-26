@@ -725,6 +725,73 @@
    }
   ]
  },
+ "aaa91dac-09bc-4621-a17a-b5e0998fed0f": {
+  "hash": "85e0c51ba8f2dd47",
+  "equipment": [
+   "Büyük tencere",
+   "Geniş tava",
+   "Süzgeç",
+   "Kesme tahtası",
+   "Keskin bıçak",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Soğanın kabuğunu soy, ince doğra.",
+   "Havucun kabuğunu soy, küp küp doğra.",
+   "Maydanozu yıka, ince kıy.",
+   "Limonu yıka, sıkmak için kenara al."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Akşamdan ıslattığın nohudu süzgece dök ve bol suyla iyice yıka.",
+     "Büyük tencereye al, üstünü geçecek kadar su ekle ve ateşe koy."
+    ]
+   },
+   {
+    "how": [
+     "Su kaynayınca ateşi kıs ve yüzeydeki köpüğü kaşıkla al.",
+     "Sayacı 40 dakikaya kur ve kapağını yarı açık bırak."
+    ],
+    "cue": "Nohutlar yumuşamaya başlamış; bir tanesini parmakla bastırınca ezilir.",
+    "rescue": "Su nohudun üstünü geçmiyorsa sıcak su ekle; nohut kuruyup sertleşmesin."
+   },
+   {
+    "how": [
+     "Ayrı bir tavada {{4}} zeytinyağını orta ateşte ısıt.",
+     "Soğanı ve havucu ekle, sayacı 8 dakikaya kur ve ara sıra karıştır."
+    ],
+    "cue": "Soğan şeffaflaşmış, havuç yumuşamış; kahverengi olmamış."
+   },
+   {
+    "how": [
+     "Ateşi kıs; {{3}} domates salçasını ve {{5}} şekerini ekle.",
+     "Tahta kaşıkla iyice karıştır, salça sebzelere eşit yayılsın."
+    ],
+    "rescue": "Salça yapışıyorsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Sebze karışımını nohutların olduğu tencereye aktar ve karıştır.",
+     "Tuzu ekle, sayacı 30 dakikaya kur ve ateşi kısık tut."
+    ],
+    "cue": "Nohutlar ve sebzeler birlikte yumuşamış, sos koyulaşmaya başlamış.",
+    "rescue": "Sos fazla sulu kalırsa kapağı aç ve ateşi biraz yükselt."
+   },
+   {
+    "how": [
+     "Nohutlar yumuşayıp sos kıvamlanınca ocağı kapat.",
+     "Tencereyi tezgâha al ve tamamen soğumasını bekle."
+    ]
+   },
+   {
+    "how": [
+     "Kıyılmış maydanozu üstüne serp.",
+     "Limonu sıkıp suyunu üstüne gezdir ve servis et."
+    ]
+   }
+  ]
+ },
  "adf328e5-5ad4-4f51-a09a-d5f4d25f729b": {
   "hash": "3abf8b4ae9f9b9ae",
   "equipment": [
@@ -905,6 +972,75 @@
     "how": [
      "Maydanozu elinle üstüne serp.",
      "Limon dilimleriyle birlikte servis et."
+    ]
+   }
+  ]
+ },
+ "cb542142-9a0c-4cef-8cc3-cd35d4b11043": {
+  "hash": "8e1a54a74fba84c3",
+  "equipment": [
+   "Fırın tepsisi",
+   "Orta boy tava",
+   "Kâse",
+   "Çatal",
+   "Tahta kaşık",
+   "Rende"
+  ],
+  "prep": [
+   "Patlıcanları yıka ve kurula.",
+   "Kaşarı rendele.",
+   "Domatesi ince dilimle."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Fırını şimdi aç, tepsi girene kadar ısınsın.",
+     "Patlıcanları bütün halde tepsiye koy, aralarında boşluk olsun; tepsiyi orta rafa yerleştir.",
+     "Sayacı 25 dakikaya kur; kabuk buruşup yumuşayana kadar bekle."
+    ],
+    "cue": "Kabuk buruşmuş ve kararmış; bir çatal rahatça giriyor.",
+    "rescue": "Kabuk çok çabuk kararıyorsa tepsiyi bir raf aşağı al."
+   },
+   {
+    "how": [
+     "Patlıcanlar elinde tutulacak kadar soğuyunca kabuklarını elinle soy.",
+     "Etini kâseye al ve çatalla iyice ezip pürüzsüz bir püre yap."
+    ]
+   },
+   {
+    "how": [
+     "Tavayı orta ateşe koy, {{1}} tereyağını ekle ve erimesini bekle.",
+     "{{2}} mısır ununu ekle, sayacı 1 dakikaya kur ve sürekli karıştır."
+    ],
+    "cue": "Un açık sarı, tereyağıyla macun gibi ve kokusu değişmiş; koyu renk almamış.",
+    "rescue": "Un koyulaşmaya başlarsa ateşi biraz kıs."
+   },
+   {
+    "how": [
+     "Suyu parça parça ekle, her eklemede karıştır ki topaklanmasın.",
+     "Patlıcan püresini ekle, sayacı 2 dakikaya kur ve sürekli karıştır."
+    ],
+    "cue": "Karışım kaşıktan ağır ağır akıyor, topak yok ve yüzeyinde kabarcıklar çıkıyor.",
+    "rescue": "Karışım çok koyu gelirse biraz su ekle."
+   },
+   {
+    "how": [
+     "Ateşi kıs ve rendelediğin kaşarı yavaş yavaş serp.",
+     "Peynir eriyip karışımla birleşinceye kadar tahta kaşıkla karıştır."
+    ],
+    "cue": "Peynir tamamen erimiş, ipliksi parça kalmamış, karışım pürüzsüz."
+   },
+   {
+    "how": [
+     "Yumurtaları kâseye kır, tuzu serp ve çatalla iyice çırp.",
+     "Çırpılmış yumurtayı tavaya dök, sürekli karıştırarak sayacı 3 dakikaya kur."
+    ],
+    "rescue": "Yumurta yanmaya başlarsa ateşi kıs ve hemen karıştır."
+   },
+   {
+    "how": [
+     "Domates dilimlerini üstüne yerleştir, {{7}} pul biberi serp.",
+     "Hemen sıcak olarak servis et."
     ]
    }
   ]

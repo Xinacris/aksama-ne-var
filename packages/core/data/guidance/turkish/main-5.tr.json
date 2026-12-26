@@ -486,6 +486,74 @@
    }
   ]
  },
+ "4aa40998-13a1-4732-8e74-7322022aa665": {
+  "hash": "25c9d33bbae98a0f",
+  "equipment": [
+   "Büyük tencere, kapaklı",
+   "Tava",
+   "Süzgeç",
+   "Kesme tahtası",
+   "Keskin bıçak",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Soğanın kabuğunu soy, ince doğra.",
+   "Sarımsağın kabuğunu soy, bıçağın yan tarafıyla ez.",
+   "Domatesi küp küp doğra."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Akşamdan ıslattığın nohudu süzgece dök ve musluk altında soğuk suyla iyice yıka.",
+     "Suyunun tamamen süzülmesini bekle."
+    ]
+   },
+   {
+    "how": [
+     "Nohudu {{7}} suyla birlikte büyük tencereye koy, ocağa al ve kaynayınca yüzeyindeki köpüğü kaşıkla al.",
+     "Ateşi kıs, kapağını yarı açık bırak ve sayacı 1 saate kur."
+    ],
+    "cue": "Nohutlar çok yumuşamış; bir tanesini parmakla bastırınca dağılıyor.",
+    "rescue": "Su nohudun üstünü geçmiyorsa sıcak su ekle; nohut kuruyup sertleşmesin."
+   },
+   {
+    "how": [
+     "Tavayı orta ateşe koy, {{2}} sıvı yağı ekle ve ısınmasını bekle.",
+     "Soğanı ekle, sayacı 5 dakikaya kur ve ara sıra karıştır."
+    ],
+    "cue": "Soğan yumuşamış, parlak ve şeffaflaşmış."
+   },
+   {
+    "how": [
+     "Ezdiğin sarımsağı soğanın üstüne ekle, sayacı 1 dakikaya kur ve sürekli karıştır."
+    ],
+    "cue": "Sarımsağın kokusu çıkmış, rengi açık kalmış.",
+    "rescue": "Sarımsak kararırsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Ateşi biraz kıs, {{4}} domates salçasını ekle ve yağda bir kez çevir.",
+     "Küp doğradığın domatesi ekle, sayacı 5 dakikaya kur ve ara sıra karıştır."
+    ],
+    "cue": "Domatesler dağılmış, sos koyu kırmızı ve yağ üste çıkmış."
+   },
+   {
+    "how": [
+     "Sosu tavadan nohutların olduğu tencereye dök ve karıştır.",
+     "Tuzu ekle, kapağı kapat ve sayacı 20 dakikaya kur; ateş kısık kalsın."
+    ],
+    "cue": "Sos nohudun içine işlemiş, kaşıkla kalınca bir kıvam var.",
+    "rescue": "Sos çok sulu kalırsa kapağı aç ve ateşi biraz yükselt."
+   },
+   {
+    "how": [
+     "Tencereyi ocaktan al, kapağını kapat ve sayacı 10 dakikaya kur.",
+     "Süre bitince kaşıkla tabaklara al ve sıcak servis et."
+    ],
+    "cue": "Sos biraz koyulaşmış, nohutlar tane tane ve yumuşak."
+   }
+  ]
+ },
  "78eb3602-118a-410f-974c-a35b79fd8613": {
   "hash": "38ae1e4f4e79d283",
   "equipment": [

@@ -458,6 +458,76 @@
    }
   ]
  },
+ "6f5b11c9-37b6-4d24-91e6-7de2da85ab60": {
+  "hash": "34451a4a2694f97e",
+  "equipment": [
+   "Geniş tencere, kapaklı",
+   "Süzgeç",
+   "Kesme tahtası",
+   "Keskin bıçak",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Limonu dilim dilim kes ve kenara al."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Mercimeği süzgece koy, musluğun altında elinle karıştırarak yıka; su berrak akana kadar devam et.",
+     "Bulguru ayrı bir süzgece al ve aynı şekilde bol suda yıka.",
+     "İkisini de iyice süz ve kenara bırak."
+    ]
+   },
+   {
+    "how": [
+     "Soğanın kabuğunu soy ve kesme tahtasında ince doğra."
+    ]
+   },
+   {
+    "how": [
+     "Geniş tencereyi orta ateşe koy, {{3}} zeytinyağını ekle ve ısınmasını bekle.",
+     "Soğanı ekle, sayacı 5 dakikaya kur ve ara sıra karıştır."
+    ],
+    "cue": "Soğan yumuşamış, parlak ve yarı şeffaf; kahverengi değil."
+   },
+   {
+    "how": [
+     "Ateşi biraz kıs, domates salçasını ve biber salçasını ekle.",
+     "Tahta kaşıkla karıştır; sayacı 1 dakikaya kur ve salça yanmasın diye sürekli çevir."
+    ],
+    "cue": "Salça koyulaşmış, yağla parlıyor ve kokusu kavrulmuş.",
+    "rescue": "Salça yapışıp kararmaya başlarsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Mercimekleri tencereye boşalt; {{8}} suyu ve tuzu ekle.",
+     "Tahta kaşıkla karıştır ve kaynayana kadar ocakta bekle; ara sıra karıştır."
+    ]
+   },
+   {
+    "how": [
+     "Ateşi kıs, kapağını yarı açık bırak ve sayacı 15 dakikaya kur.",
+     "Ara sıra karıştır; mercimekler yumuşayıp dağılmaya başlasın."
+    ],
+    "cue": "Mercimekler yumuşamış, bir tanesini parmakla ezince dağılıyor.",
+    "rescue": "Su çok azaldıysa ve mercimek hâlâ sertse bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Bulguru tencereye yay ve tahta kaşıkla karıştırarak tüm tanelere su değmesini sağla.",
+     "Ocağı kapat, kapağını kapat ve sayacı 10 dakikaya kur."
+    ],
+    "cue": "Bulgur su çekmiş, tencerede su kalmamış; bulgur tane tane ve yumuşak.",
+    "rescue": "Bulgur hâlâ sertse kapağı kapalı tutup biraz daha bekle."
+   },
+   {
+    "how": [
+     "{{6}} pul biberi ve {{7}} kuru naneyi üstüne serp.",
+     "Limon dilimlerini yanına koy, sıkarak servis et."
+    ]
+   }
+  ]
+ },
  "83e33cbd-8d07-47db-a39e-6cfd40c4b817": {
   "hash": "05f75765e91d5941",
   "equipment": [
@@ -978,6 +1048,77 @@
     "how": [
      "Güveçleri fırın eldiveniyle çıkar, üstüne maydanozu serp."
     ]
+   }
+  ]
+ },
+ "ef125b35-376c-460d-8cc4-71a7b8d87514": {
+  "hash": "b2937be0f008c72c",
+  "equipment": [
+   "Büyük tencere, kapaklı",
+   "Tava",
+   "Süzgeç",
+   "Kesme tahtası",
+   "Keskin bıçak",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Maydanozu yıka, ince kıy.",
+   "Soğanın kabuğunu soy, ince doğra.",
+   "Sarımsağın kabuğunu soy, bıçağın yan tarafıyla ez.",
+   "Domatesi küp küp doğra."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Akşam ıslattığın börülceyi süzgece dök ve süzülmesini bekle.",
+     "Musluk altında soğuk suyla bir kez yıka."
+    ]
+   },
+   {
+    "how": [
+     "Börülceleri büyük tencereye koy, {{8}} suyla birlikte ocağa al; orta-yüksek ateşte kaynamasını bekle.",
+     "Kaynayınca ateşi kıs, kapağını yarı açık bırak ve sayacı 40 dakikaya kur."
+    ],
+    "cue": "Börülceler yumuşamış; bir tanesini parmakla bastırınca ezilir.",
+    "rescue": "Su çok azalırsa ve börülce üstü açıkta kalırsa biraz sıcak su ekle."
+   },
+   {
+    "how": [
+     "Tavayı orta ateşe koy, {{2}} zeytinyağını ekle ve ısınmasını bekle.",
+     "Soğanı ekle, sayacı 5 dakikaya kur ve ara sıra karıştır."
+    ],
+    "cue": "Soğan yumuşamış ve parlak, kenarları hafif şeffaf."
+   },
+   {
+    "how": [
+     "Ezdiğin sarımsağı soğanın üstüne ekle, tahta kaşıkla karıştır ve sayacı 1 dakikaya kur.",
+     "Sürekli karıştır; sarımsak kararmasın."
+    ],
+    "cue": "Sarımsağın kokusu yayılmış, rengi açık; kahverengi olmamış.",
+    "rescue": "Sarımsak kararırsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Ateşi biraz kıs, {{4}} domates salçasını ekle ve yağda bir kez çevir.",
+     "Küp doğradığın domatesi ekle, sayacı 5 dakikaya kur ve ara sıra karıştır."
+    ],
+    "cue": "Domatesler dağılmış, sos koyu kırmızı ve yağ kenarlarda parlıyor.",
+    "rescue": "Sos yapışıp kararmaya başlarsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Sosu tavadan börülcelerin olduğu tencereye dök, {{6}} pul biberi ve tuzu serp ve iyice karıştır.",
+     "Kapağını kapat, ateşi kısık tut ve sayacı 15 dakikaya kur."
+    ],
+    "cue": "Sos börülcelere iyice karışmış ve kaşıkla yavaşça kalınlaşıyor.",
+    "rescue": "Sos çok sulu kalırsa kapağı aç ve ateşi biraz yükselt."
+   },
+   {
+    "how": [
+     "Tencereyi ocaktan al, kapağını kapat ve sayacı 10 dakikaya kur.",
+     "Süre bitince maydanozu üstüne serp ve sıcak ya da ılık servis et."
+    ],
+    "cue": "Börülceler sosu çekmiş; kaşıkla alınca sos aşağı dökülmüyor, parlak duruyor."
    }
   ]
  },
