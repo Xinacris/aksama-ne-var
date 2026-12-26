@@ -42,7 +42,9 @@
       "status": "in progress",
       "branch": "guidance-content",
       "mergeSha": null,
-      "how": "packages/core/scripts/guidance-batch.ts status; batches in packages/core/data/guidance/agent/batches.json"
+      "how": "packages/core/scripts/guidance-batch.ts status; batches in packages/core/data/guidance/agent/batches.json",
+      "progress": "B001-B028 and R001-R004 settled; next batch to start after the running ones (B029-B033): B034",
+      "resume": "guidance-batch.ts status; a staging file without a review needs a reviewer; then settle; rewrite when 10 failed once, rewrite all at the end"
     }
   },
   "blocked": [],
