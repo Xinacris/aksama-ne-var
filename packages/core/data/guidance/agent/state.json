@@ -79,7 +79,8 @@
   "B072",
   "B071",
   "B073",
-  "B076"
+  "B076",
+  "B074"
  ],
  "failed": {
   "dana-rosto": [
@@ -453,7 +454,9 @@
   "ezme-salatasi": "TR step 1: \"sular altına süzülsün\": wrong phrase, it reads as 'let it drain under the water'. Right: \"Küpleri süzgece koy ve sayacı başlat; suyu süzülsün.\"",
   "yogurtlu-havuc": "TR step 5: \"Yağ kokmuş\": 'kokmuş' means rotten or gone bad, so a beginner would think the oil is spoiled. Right: \"Yağ kimyon kokuyor, kimyonun rengi biraz koyulaşmış.\"",
   "ispanakli-borek": "TR step 4: \"Üstüne harcın yarısını yay, sonraki yufkayla kapat ve yine yağla.\": only half the filling is ever placed, and the second half and the third yufka are never mentioned, so a beginner cannot finish the layers. It should say where the rest of the filling goes (spread the other half over the second sheet, then cover with the third sheet and brush it).",
-  "ic-pilav": "EN step 1: \"Toast the pine nuts in butter until golden.\" (and READY WHEN \"lightly golden\"): the original STEP says \"pembeleşene kadar\" (until they turn pinkish), and the Turkish READY WHEN says \"hafif pembeleşir\". The English contradicts the original colour; it should say the nuts turn lightly pinkish, as the original does."
+  "ic-pilav": "EN step 1: \"Toast the pine nuts in butter until golden.\" (and READY WHEN \"lightly golden\"): the original STEP says \"pembeleşene kadar\" (until they turn pinkish), and the Turkish READY WHEN says \"hafif pembeleşir\". The English contradicts the original colour; it should say the nuts turn lightly pinkish, as the original does.",
+  "sevketibostan-salatasi": "TR step 2: \"limonlu kaynar suda\": the lines say only \"Tencerede suyu kaynat\" and never put the lemon (slices or juice) into the pan, so a beginner boils plain water. Say to add the lemon slices and a spoonful of juice to the pan (EN step 2 has the same gap).",
+  "kuskonmaz-salatasi": "TR step 2: \"tuzlu su kaynat\": the lines (61-62) never add the salt to the boiling water, though the step asks for salted water. Say to add a pinch of salt to the pan (EN step 2 has the same gap)."
  },
  "repaired": {
   "palamut-izgara": "en.prep.1: an amount written out (\"Squeeze one lemon and keep the juice; slice the other for se…\"); use {{n}}",

@@ -178,6 +178,193 @@
    }
   ]
  },
+ "4c159d12-fc1a-40e5-9e9f-f9989360b72f": {
+  "hash": "232456850c5c3d31",
+  "equipment": [
+   "Kesme tahtası",
+   "Sivri bıçak",
+   "Süzgeç",
+   "Büyük kase (salatalık için)",
+   "Orta boy kase (yoğurt için)",
+   "Tahta kaşık",
+   "Servis tabağı"
+  ],
+  "prep": [
+   "Salatalıkların kabuğunu soy.",
+   "Sarımsağı soy, bıçağın yassı yüzüyle ez."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Salatalıkları boyuna ikiye kes, sonra ince dilimleyerek yarım ay şekli ver.",
+     "Dilimleri geniş kaseye koy, üstüne tuz serp ve sayacı başlat.",
+     "Süre dolunca avuç avuç sıkıp suyunu bir kenara dök."
+    ],
+    "cue": "Dilimler yumuşamış, sıkınca su bırakıyor."
+   },
+   {
+    "how": [
+     "{{1}} yoğurdu kaseye al, kaşıkla çevirerek yumuşat; topakları ezilsin.",
+     "Sarımsağı ekleyip karıştır; tadına bakıp tuzu ayarla."
+    ],
+    "cue": "Yoğurt kremsi, sarımsak kokusu yayılmış."
+   },
+   {
+    "how": [
+     "Nane ve dereotunun sert saplarını at; yaprakları üst üste yığıp ince kıy."
+    ]
+   },
+   {
+    "how": [
+     "Salatalıkları yoğurdun üstüne dök.",
+     "Ayırdığın yeşillerin yarısını ekle; kaşıkla yavaşça çevir ki yoğurt dağılmasın."
+    ],
+    "cue": "Salatalıklar yoğurtla kaplı, yeşiller her yerde görünüyor."
+   },
+   {
+    "how": [
+     "Yoğurdu tabağa al, kaşığın arkasıyla ortasını hafifçe çukurlaştır.",
+     "{{5}} zeytinyağını ince bir akışla gezdir.",
+     "{{6}} kuru naneyi parmaklarının arasında ufalayıp serp; karabiberi de üstüne ekle.",
+     "Kalan yeşilleri en üste dağıt."
+    ],
+    "cue": "Üstü yeşil yapraklarla dolu, yağ yüzeyde parlıyor."
+   }
+  ]
+ },
+ "4febdf16-a08c-4025-a9b4-33da5b6960da": {
+  "hash": "da0ed326c2c69bba",
+  "equipment": [
+   "Büyük tencere",
+   "Süzgeç",
+   "Sivri bıçak",
+   "Kesme tahtası",
+   "Küçük kase (soğan için)",
+   "Küçük kase (sos için)",
+   "Çatal ya da çırpıcı",
+   "Büyük kase (salata için)",
+   "Kaşık"
+  ],
+  "prep": [
+   "Patatesleri iyice yıka; kabuklarını soyma.",
+   "Kırmızı soğanı soy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Patatesleri soğuk suyla tencereye koy; su üstlerinden bir parmak yukarıda olsun.",
+     "Tuzu suya ekle, ateşi yüksek yapıp kaynatmaya başla.",
+     "Kaynamaya başlayınca ateşi orta yap, kapağı yarım aç ve sayacı başlat."
+    ],
+    "cue": "Patatesin ortasına bıçak kolayca giriyor.",
+    "rescue": "Su taşacak gibi köpürürse kapağı tamamen aç ve ateşi biraz kıs."
+   },
+   {
+    "how": [
+     "Patatesleri süzgeçten geçir, biraz soğumasını bekle; elin yanmayacak kadar ılık olsun.",
+     "Kabuklarını soy; patatesleri boyuna ikiye bölüp ince dilimle ki yarım ay olsun."
+    ],
+    "cue": "Dilimler düzgün, dağılmamış, kenarları yumuşak.",
+    "rescue": "Patates çok sıcakken soyarsan dilimler dağılır; biraz daha bekle."
+   },
+   {
+    "how": [
+     "Soğanı ikiye kes; her yarımı tahtaya düz koyup ince ince doğra.",
+     "Doğranmış soğanı küçük kaseye al, üstünü kaplayacak kadar soğuk su ekle ve sayacı başlat.",
+     "Süre dolunca süzgece dök, elinle hafifçe bastırıp suyunu at."
+    ],
+    "cue": "Soğan dilimleri parlak, acılığı azalmış."
+   },
+   {
+    "how": [
+     "Maydanozun sap kısmını at; yapraklarını ince kıy.",
+     "Dereotunu ince kıy; kalın sapları at, sadece yaprakları kullan."
+    ]
+   },
+   {
+    "how": [
+     "Kaseye {{4}} nar ekşisini koy, üstüne {{5}} zeytinyağını ekle.",
+     "Karabiberi ve az tuzu ekleyip çatalla çırp; sos yağ ve nar ekşisi birlikte duracak."
+    ],
+    "cue": "Sos pürüzsüz, yağ ve nar ekşisi birlikte duruyor."
+   },
+   {
+    "how": [
+     "Sosu patates, soğan ve yeşilliklerin üstüne dök; alttan üste nazikçe karıştır.",
+     "{{6}} pul biberi serpip hemen servis et."
+    ],
+    "cue": "Patatesler sosu emmiş, üstünde kırmızı pul biber noktaları var."
+   }
+  ]
+ },
+ "50e1678f-76d8-4b07-9a36-b0a5f2323ea6": {
+  "hash": "0872f8218508410d",
+  "equipment": [
+   "Büyük kase (limonlu soğuk su için)",
+   "Geniş kapaklı tencere",
+   "Sivri bıçak",
+   "Kesme tahtası",
+   "Kaşık (tüyleri çıkarmak için)",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Enginarları soy: sert dış yapraklarını koparıp sapını kes.",
+   "Soğanı soy, ince doğra.",
+   "Sarımsağı soy, ince doğra.",
+   "Havucu soy, ince dilimle.",
+   "Dereotu ve maydanozu ince kıy.",
+   "Limonu ikiye kes; yarısının suyunu sık, öbür yarısını bir kenara ayır."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Enginarların tepesindeki sivri uçları bıçakla kesip at.",
+     "Kesik yerler hızla kararır; her enginarı kestikten hemen sonra suya at."
+    ],
+    "rescue": "Kesik yüzler kararmaya başladıysa o parçayı hemen suya geri bırak."
+   },
+   {
+    "how": [
+     "Kaşığın ucuyla ortadaki tüyleri kazıyarak çıkar; enginarın etini ezmeden temizle.",
+     "Her dibi tahtaya düz yatırıp dört eşit parçaya böl."
+    ],
+    "cue": "İçi temiz, tüy kalmamış; dipler dört parça.",
+    "rescue": "Tüyler kolay çıkmıyorsa kaşığı biraz daha derine sok."
+   },
+   {
+    "how": [
+     "Tencereyi orta ateşe koy, {{2}} zeytinyağını ekle ve ısınmasını bekle.",
+     "Soğanı ve sarımsağı at; sayacı başlat, tahta kaşıkla sık sık karıştır.",
+     "Havucu ekleyip bir kez karıştır ki yağa bulansın."
+    ],
+    "cue": "Soğan camsı ve yumuşak, sararmış ama kahverengi değil.",
+    "rescue": "Soğan kararıyorsa ateşi kıs ve bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Enginar parçalarını tencereye koy; üstüne kalan limonun suyunu, {{6}} şekeri ve tuzu serp.",
+     "{{7}} suyu dök, ardından kapağını kapat.",
+     "Ateşi kıs, sayacı başlat ve kapağı açmadan bekle."
+    ],
+    "cue": "Çatal enginarların dibine kolayca giriyor; sıvı azalmış.",
+    "rescue": "Sıvı çok azaldıysa ateşi biraz daha kıs ve bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Ocağı kapat ve tencereyi kapağı kapalı hâlde soğumaya bırak.",
+     "Tamamen soğuyunca enginarları sıvısıyla birlikte kapaklı bir kaba aktar; sayacı başlat."
+    ],
+    "cue": "Tencere dokununca serin; enginarlar sıvının içinde duruyor."
+   },
+   {
+    "how": [
+     "Enginarları sıvısıyla birlikte servis kasesine al.",
+     "Dereotu ve maydanozu en son serp; önceden koyarsan renkleri solar."
+    ],
+    "cue": "Tabakta dereotu ve maydanoz taze yeşil duruyor."
+   }
+  ]
+ },
  "56186ca5-41da-4174-b418-d3535d726797": {
   "hash": "8b41a7fc9e5a51f0",
   "equipment": [

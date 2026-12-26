@@ -801,6 +801,70 @@
    }
   ]
  },
+ "d47ae17d-856a-4ebb-872e-78fcc1b3cda1": {
+  "hash": "1a72c616d4dfe55a",
+  "equipment": [
+   "Fırın tepsisi",
+   "Fırın eldiveni",
+   "Kapaklı kase (ya da üstünü örtecek tabak)",
+   "Kuru tava",
+   "Mutfak robotu ya da blender",
+   "Kaşık",
+   "Küçük servis kasesi"
+  ],
+  "prep": [
+   "Biberleri yıka ve kurula.",
+   "Sarımsağı soy.",
+   "Cevizleri elinle kabaca kır."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Biberleri tepsiye tek kat olacak şekilde, birbirine değmeden diz.",
+     "Tepsiyi fırının orta rafına koy, sayacı başlat ve fırın kapağını sık sık açma."
+    ],
+    "cue": "Biberlerin kabukları siyah lekeli ve kabarmış, etleri yumuşamış.",
+    "rescue": "Kabuk yanıp kararıyorsa tepsiyi bir raf aşağı al."
+   },
+   {
+    "how": [
+     "Sıcak biberleri hemen kapaklı kaseye koy, kapağı kapatıp sayacı başlat.",
+     "Süre dolunca biberleri teker teker al; kabuğu parmaklarınla çekerek soy, sapını ve çekirdeklerini at."
+    ],
+    "cue": "Kabuklar kolayca çıkıyor, et yumuşak ve ezilebilir.",
+    "rescue": "Kabuk yapışıyorsa biber hâlâ çok sıcaktır; biraz daha beklet."
+   },
+   {
+    "how": [
+     "Cevizleri kuru tavaya dök; yağ koyma, orta ateşe koy ve sayacı başlat.",
+     "Tavayı arada sallayıp karıştır ki bir tarafı yanmasın."
+    ],
+    "cue": "Cevizler hafif kızarmış, fındık gibi kokuyor.",
+    "rescue": "Kokusu yanık gibi gelirse cevizleri hemen tavadan al."
+   },
+   {
+    "how": [
+     "Önce biberleri, sarımsağı ve cevizi blendere koy.",
+     "{{2}} galeta ununu ve tuzu ekle; kısa kısa çek, pürüzsüz püre olmasın."
+    ],
+    "cue": "Ezme pürüzlü, içinde ceviz parçaları görünüyor."
+   },
+   {
+    "how": [
+     "{{4}} zeytinyağını yavaşça ekle; kısa kısa çekerek karıştır.",
+     "{{5}} nar ekşisini ve {{6}} pul biberi ekle; tadına bak, tuz eksikse azar azar ekle."
+    ],
+    "cue": "Ezme parlak, yağla nar ekşisi tadında dengeli.",
+    "rescue": "Ezme çok sertse bir kaşık su ekleyip kısa çek."
+   },
+   {
+    "how": [
+     "Ezmeyi küçük servis kasesine al; kaşığın arkasıyla ortasını hafifçe çukurlaştır.",
+     "Üstüne biraz zeytinyağı gezdir ve pul biber serp."
+    ]
+   }
+  ]
+ },
  "f8c20439-63ba-4b31-b6b0-ad003b4a24e0": {
   "hash": "eff411f56f25b349",
   "equipment": [
