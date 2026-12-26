@@ -231,6 +231,73 @@
    }
   ]
  },
+ "57c27dca-734b-4da7-8866-95a8ede6e66b": {
+  "hash": "f0398cdeb6b8a922",
+  "equipment": [
+   "Geniş tencere (yaklaşık 28 cm) ve kapağı",
+   "Kesme tahtası ve keskin bıçak",
+   "Temiz nemli bez",
+   "Süzgeç",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Soğanı ve sarımsakları soy.",
+   "Limonu ikiye kes, suyunu sık ve bir kenara koy.",
+   "Maydanozu yıka, sapını at ve ince kıy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Her mantarı kapağından tutup nemli bezle sapına doğru sil; çok kirliyse süzgeçte kısaca yıkayıp hemen süz.",
+     "Sapların toprağa bulanmış ucunu bıçakla kes ve kesilen parçaları tahtanın kenarına bırak."
+    ],
+    "cue": "Mantarlar temiz, yüzeyi kuru ve parlak."
+   },
+   {
+    "how": [
+     "Soğanı ince ince, küçük ve eşit parçalar halinde doğra; hızlı yumuşasın.",
+     "Sarımsakları ince, eşit dilimler halinde kes; yağda yanmasın."
+    ]
+   },
+   {
+    "how": [
+     "Tencereyi orta ateşe koy, {{3}} zeytinyağını ekle ve ısınmasını bekle.",
+     "Soğanı ekle; sayacı başlat ve tahta kaşıkla arada karıştırarak kavur."
+    ],
+    "cue": "Soğan yumuşar ve camsı olur, kahverengi olmaz."
+   },
+   {
+    "how": [
+     "Sarımsakları ve {{4}} salçayı tencereye ekle, kaşıkla karıştır.",
+     "Sayacı başlat ve sarımsağın kokusu tencereye yayılana kadar kavur."
+    ],
+    "cue": "Salça yağla karışıp koyulaşır, sarımsak kokusu yükselir.",
+    "rescue": "Sarımsak kararmaya başladıysa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Mantarları tencereye ekle ve salçalı karışımla karıştır.",
+     "{{5}} suyu ve tuzu ekle, karıştır.",
+     "Kapağı kapat, ocağı kısık ateşe al ve sayacı başlat."
+    ],
+    "cue": "Mantarlar küçülür; kapağın altında buhar birikir ve sıvı yavaşça kaynar.",
+    "rescue": "Mantarlar dibe yapışıyorsa biraz su ekle ve dibini kaşıkla kazı."
+   },
+   {
+    "how": [
+     "Kapağı aç, ateşi kısık bırak.",
+     "Sayacı başlat ve sıvısı çekilene kadar ara sıra karıştırarak pişir."
+    ],
+    "cue": "Tencerenin dibinde koyu bir sos kalır, mantarlar parlar."
+   },
+   {
+    "how": [
+     "Ocağı kapat ve tencereyi sıcak olmayan bir yere al.",
+     "Limon suyunu ve maydanozu tahta kaşıkla dibinden kazıyarak karıştır; kapağı açık bırak."
+    ]
+   }
+  ]
+ },
  "65625252-6618-48e7-880e-c31d6c1c0328": {
   "hash": "002e9e7571ad7419",
   "equipment": [
@@ -349,6 +416,68 @@
      "Sayaç bitince dolmaları ılık servis et; yoğurdu yanında sun."
     ],
     "cue": "Domatesler yumuşadı, sos koyulaşmış ve dolmalar ılık."
+   }
+  ]
+ },
+ "89620873-0345-4a9e-95c8-e0bff0a00f07": {
+  "hash": "6bae8d66d7c8d142",
+  "equipment": [
+   "Geniş tencere (yaklaşık 28 cm) ve kapağı",
+   "Soyacak",
+   "Kesme tahtası ve keskin bıçak",
+   "Büyük kase (limonlu su için)",
+   "Süzgeç",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Yer elmalarını soy.",
+   "Soğanı ve sarımsakları soy.",
+   "Limonu ikiye kes, suyunu sık; suyun yarısını yer elmaları için ayır, kalanını sona sakla.",
+   "Dereotunu yıka, sapını at ve ince kıy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Kaseye biraz su koy ve ayırdığın limon suyunu içine ekle.",
+     "Soyulmuş yer elmalarını 1 cm kalınlığında dilimler halinde kes.",
+     "Her dilimi kesince hemen limonlu suya at ki kararmasın."
+    ],
+    "cue": "Dilimler limonlu suda beyaz ve parlak kalır."
+   },
+   {
+    "how": [
+     "Soğanı ince ince, küçük ve eşit parçalar halinde doğra; hızlı yumuşasın.",
+     "Sarımsakları ince, eşit dilimler halinde kes; yağda yanmasın."
+    ]
+   },
+   {
+    "how": [
+     "Tencereyi orta ateşe koy, {{3}} zeytinyağını ekle ve ısınsın.",
+     "Soğanı ve sarımsağı ekle; sayacı başlat ve tahta kaşıkla karıştırarak kavur."
+    ],
+    "cue": "Soğan yumuşar ve camsı görünür; sarımsak açık renk kalır."
+   },
+   {
+    "how": [
+     "{{4}} salçayı ekle ve kaşıkla yağa karıştır.",
+     "Sayacı başlat ve salça koyu kırmızıya dönene kadar kavur."
+    ],
+    "cue": "Salça yağla karışır, rengi koyulaşır ve kokusu tatlı kokmaya başlar."
+   },
+   {
+    "how": [
+     "Limonlu sudan çıkardığın yer elmalarını süzgeçte süz ve tencereye ekle, tahta kaşıkla karıştır.",
+     "{{6}} şekeri, tuzu ve {{5}} suyu ekle.",
+     "Kapağı kapat, ocağı kısık ateşe al ve sayacı başlat."
+    ],
+    "cue": "Kapağın altında buhar birikir; yer elması parçalarına çatal kolayca girer.",
+    "rescue": "Sıvı çok hızlı çekilirse bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Ocağı kapat ve tencereyi ocaktan al.",
+     "Dereotunu ve kalan limon suyunu ekleyip karıştır; kapağı açık bırakarak oda sıcaklığına soğumasını bekle."
+    ]
    }
   ]
  },

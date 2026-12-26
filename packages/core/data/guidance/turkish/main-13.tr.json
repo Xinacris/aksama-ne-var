@@ -411,6 +411,74 @@
    }
   ]
  },
+ "7ebe0478-9eb9-4805-be27-555484d2ea66": {
+  "hash": "d10a7ca27182d7ae",
+  "equipment": [
+   "Geniş tencere (yaklaşık 28 cm) ve kapağı",
+   "Süzgeç",
+   "Soyacak",
+   "Kesme tahtası ve keskin bıçak",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Soğanı ve havucu soy.",
+   "Domatesi yıka.",
+   "Dereotunu yıka, sapını at ve ince kıy.",
+   "Zeytinyağını, şekeri ve tuzu tezgâha çıkar."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Taze bezelyeleri kabuklarından çıkar ve kabukları çöpe at.",
+     "Taze bezelyeleri süzgece koyup musluk suyunda yıka ve süz.",
+     "Dondurulmuşsa çözdürmeden, donmuş halde doğrudan kullan."
+    ],
+    "cue": "Bezelyeler dolgun ve parlak yeşil; kabuğu kalmamış."
+   },
+   {
+    "how": [
+     "Soğanı ince doğra.",
+     "Havucu ve domatesi yaklaşık 0,5 cm'lik küpler halinde kes."
+    ]
+   },
+   {
+    "how": [
+     "Tencereyi orta ateşe koy, {{4}} zeytinyağını ekle ve ısınmasını bekle.",
+     "Soğanı ve havucu ekle; tahta kaşıkla karıştırarak sayacı başlat ve 5 dakika kavur."
+    ],
+    "cue": "Soğan şeffaflaşır, havuç küpleri kenarlarından yumuşamaya başlar."
+   },
+   {
+    "how": [
+     "Domates küplerini tencereye ekle ve karıştır.",
+     "Sayacı başlat; domatesler dağılıp suyunu bırakana kadar kavur."
+    ],
+    "cue": "Domatesler dağılır, suyu çıkar ve sos kıvamına yaklaşır."
+   },
+   {
+    "how": [
+     "Bezelyeleri tencereye ekleyip soğan ve domatesle karıştır.",
+     "{{6}} şekeri, tuzu ve {{5}} suyu ekle.",
+     "Kapağı kapat, ocağı kısık ateşe al ve sayacı başlat."
+    ],
+    "cue": "Kapağın altında buhar birikir ve bezelyeler yeşil, yumuşamaya başlar.",
+    "rescue": "Sıvı çok azalırsa bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "Kapağı aç ve bezelyeleri tadına bak; yumuşak ve kolay ezilmeli.",
+     "Ocağı kapat ve tencereyi ocaktan al."
+    ],
+    "cue": "Sos kaşıktan yavaş akar ve kalınlaşmış görünür."
+   },
+   {
+    "how": [
+     "Dereotunu üstüne serp ve tencerede bir kez karıştır.",
+     "Bezelyeleri kaseye al ve ılık ya da oda sıcaklığında servis et."
+    ]
+   }
+  ]
+ },
  "835e21eb-202f-422f-aa82-acf9b8a39433": {
   "hash": "2ff3f56d22d35989",
   "equipment": [
@@ -664,6 +732,76 @@
      "Şişleri pilavın ya da bulgurun üstüne koy.",
      "Sıcak sıcak servis et."
     ]
+   }
+  ]
+ },
+ "a5350ba6-5955-4eab-b2e5-00f99c466c8d": {
+  "hash": "abc1e4c7300603b3",
+  "equipment": [
+   "Kapaklı geniş tencere (yaklaşık 26 cm)",
+   "Soyacak",
+   "Kesme tahtası ve keskin bıçak",
+   "Tahta kaşık"
+  ],
+  "prep": [
+   "Soğanı soy.",
+   "Limonu ikiye kes, suyunu sık ve bir kenara koy.",
+   "Maydanozu yıka, sapını at ve yaprakları ince kıy.",
+   "Salça, şeker, tuz ve zeytinyağını tezgâha çıkar."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Havuçların kabuğunu soyacakla soy.",
+     "Kesme tahtasında kalın ucundan başlayarak yaklaşık 0,5 cm kalınlığında kes."
+    ],
+    "cue": "Dilimler aynı kalınlıkta olsun ki hepsi birlikte pişsin."
+   },
+   {
+    "how": [
+     "Soğanı ikiye kes ve kök ucunu at.",
+     "Yarımları düz yüzü aşağı gelecek şekilde yatır, ucundan başlayarak ince dilimle."
+    ],
+    "cue": "Dilimler ince, yarım ay gibi kıvrık."
+   },
+   {
+    "how": [
+     "Tencereyi ocağa koy, {{2}} zeytinyağını ekle ve yağın ısınmasını bekle.",
+     "Soğanı ekle; tahta kaşıkla karıştırarak sayacı başlat ve 5 dakika kavur."
+    ],
+    "cue": "Soğan yumuşar, kenarları camsı parlar; kahverengi olmaz.",
+    "rescue": "Soğan hızla kararıyorsa ateşi kıs ve bir kaşık su ekle."
+   },
+   {
+    "how": [
+     "{{3}} salçayı tencereye ekle.",
+     "Salçayı yağ ve soğanla iyice karıştır; sayacı başlat ve 1 dakika kavur."
+    ],
+    "cue": "Salça koyu kırmızıya döner ve yağın üstünde parlar."
+   },
+   {
+    "how": [
+     "Havuç dilimlerini ekle ve tahta kaşıkla yağa, soğana, salçaya bulanana kadar karıştır.",
+     "{{5}} şekeri, tuzu ve {{4}} suyu ekle.",
+     "Kapağı kapat, ocağı kısık ateşe al ve sayacı başlat."
+    ],
+    "cue": "Kapağın altında buhar birikir, sıvı hafifçe kaynar; dilimler yumuşamaya başlar.",
+    "rescue": "Sıvı çok çabuk azalıyorsa bir kaşık su daha ekle."
+   },
+   {
+    "how": [
+     "Kapağı aç ve ateşi kısık bırak.",
+     "Sayacı başlat; arada karıştırarak pişir."
+    ],
+    "cue": "Sos kaşığın arkasında kalın bir tabaka yapar.",
+    "rescue": "Sos hâlâ çok sulu ise ateşi biraz yükselt ve dikkatle karıştır."
+   },
+   {
+    "how": [
+     "Tencereyi ocaktan al.",
+     "Limon suyunu ve maydanozu ekleyip karıştır; kapağı açık bırakarak oda sıcaklığına soğumasını bekle."
+    ],
+    "cue": "Sos koyu ve parlak; havuçlar yumuşak ve dolgun."
    }
   ]
  },

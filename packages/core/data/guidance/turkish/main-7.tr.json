@@ -180,6 +180,77 @@
    }
   ]
  },
+ "6fafa1c9-972c-42b9-9c59-ca128d492123": {
+  "hash": "cb5df85d211492f1",
+  "equipment": [
+   "Fırın tepsisi (yaklaşık 25x35 cm, kenarlı)",
+   "Alüminyum folyo",
+   "Büyük karıştırma kabı",
+   "Küçük kase",
+   "Rende",
+   "Kesme tahtası ve bıçak",
+   "Fırın eldiveni"
+  ],
+  "prep": [
+   "Soğanı soy ve rendenin ince tarafında rendele.",
+   "Sarımsakları soy ve bıçağın yassı yüzüyle ez.",
+   "Bayat ekmeğin kabuğunu ayır.",
+   "Patatesleri soy ve yaklaşık 1 cm kalınlığında dilimle.",
+   "Domatesleri ikiye kes ve rendenin iri tarafında rendele.",
+   "Biberleri yıka, sapını kes ve uzunlamasına ikiye kes."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Ekmeği küçük kaseye koy, üstüne {{4}} sütü dök ve ekmek sütü çeksin diye sayacı başlat.",
+     "Süre bitince ekmeği avuçlarınla iyice sık; fazla süt süzülsün, ekmek elinde toplanan yumuşak bir hamur olsun."
+    ],
+    "cue": "Ekmek yumuşamış ve sütü çekmiş; sıkınca toplu bir hamur olur.",
+    "rescue": "Ekmek hâlâ sert ve kuruysa biraz daha bekletmek yeterli."
+   },
+   {
+    "how": [
+     "Kıymayı büyük kaba koy; soğanı, sarımsağı, sıktığın ekmeği, yumurtayı, {{6}} köfte baharatını, tuzun yarısını ve karabiberi üstüne ekle.",
+     "Elinle iyice yoğur; soğan, sarımsak ve karabiber her yere eşit dağılsın.",
+     "Ellerini suyla ıslat, harçtan parçaları avuçlarında sıkıca yuvarla."
+    ]
+   },
+   {
+    "how": [
+     "Fırını şimdi 200°C'ye aç; tepsi girene kadar ısınsın.",
+     "Patates dilimlerini bir kaba koy, kalan tuzu ve yağın üçte ikisini serp; elinle bulaştır.",
+     "Kalan yağı tepsinin dibine sür; dilimleri tek kat yay, üst üste binmesin."
+    ]
+   },
+   {
+    "how": [
+     "Rendelenmiş domatesi {{11}} salçayla küçük kasede karıştır.",
+     "Sosu tepsiye dök ve patateslerin arasına gezdirerek yay.",
+     "Köfteleri ve biber yarımlarını patateslerin arasındaki boşluklara diz; üst üste binmesin."
+    ]
+   },
+   {
+    "how": [
+     "Tepsiyi ısınmış fırının orta rafına koy.",
+     "Üstünü folyoyla kapat, kenarlarını tepsinin etrafına kıvır ve sayacı başlat."
+    ]
+   },
+   {
+    "how": [
+     "Sayacı bitince fırın eldiveniyle tepsiyi çıkar, folyoyu dikkatle aç; buhar yüzüne gelmesin.",
+     "Tepsiyi tekrar fırının ortasına koy ve sayacı başlat; patatesler kızarana kadar pişir."
+    ],
+    "cue": "Patateslerin kenarları altın sarısı, sos kabarcıklı ve koyulaşmış.",
+    "rescue": "Üst kısım çok çabuk koyulaşırsa folyoyu gevşekçe geri kapat."
+   },
+   {
+    "how": [
+     "Tepsiyi fırın eldiveniyle sofraya al; köfteleri, patatesleri ve sosu tabaklara paylaştır.",
+     "Yanına ayran ya da cacık koy."
+    ]
+   }
+  ]
+ },
  "95f05bf8-9539-41c1-9864-199f626175fd": {
   "hash": "3f897c5eb7267882",
   "equipment": [
@@ -349,6 +420,67 @@
      "Maydanozu elinle üstüne serp.",
      "Limon dilimleriyle birlikte servis et."
     ]
+   }
+  ]
+ },
+ "db3f999b-135f-4ca6-8ddc-0494ef6d0533": {
+  "hash": "e6aae5204d5bdcf4",
+  "equipment": [
+   "Fırın tepsisi (yaklaşık 25x35 cm)",
+   "Büyük karıştırma kabı",
+   "Rende",
+   "Kesme tahtası ve keskin bıçak",
+   "Kağıt havlu",
+   "Fırın eldiveni"
+  ],
+  "prep": [
+   "Soğanı soy ve rendele.",
+   "Sarımsakları soy ve ez.",
+   "Maydanozu yıka, sapını at ve ince kıy.",
+   "Domatesleri yıka ve halka halka dilimle.",
+   "Biberleri yıka, sapını kes ve halka halka dilimle.",
+   "Patatesleri soy ve ince dilimle."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Kıymayı büyük kaba koy; üstüne {{3}} galeta unu, soğanı, sarımsağı ve maydanozu ekle.",
+     "Yumurtaların yarısını, {{10}} tuzu ve karabiberi de ekle; elinle sıkıp katlayarak yoğur, harç her yerde aynı renk olsun."
+    ],
+    "cue": "Harç ellerine yapışan tek bir kütle, dağılmıyor."
+   },
+   {
+    "how": [
+     "Tepsinin dibine ve kenarlarına zeytinyağının yarısını kağıt havluyla sür.",
+     "Harcı tepsiye dök ve elinle düzgünce bastırarak tek kat yay."
+    ]
+   },
+   {
+    "how": [
+     "Patates dilimlerini harcın üstüne üst üste binmeyecek şekilde diz; aralarına domates ve biber halkalarını yerleştir.",
+     "{{9}} toz kırmızı biberi üstüne serp; kalan zeytinyağını dilimlerin üzerine gezdir.",
+     "Fırını şimdi 180°C'ye aç; tepsi girene kadar ısınsın."
+    ]
+   },
+   {
+    "how": [
+     "Ortadaki birkaç dilimi kenara çek; açılan yerde harca, yumurta sığacak kadar iki küçük çukur bastır.",
+     "Kalan yumurtaları tek tek kırıp çukurların içine dikkatlice koy."
+    ]
+   },
+   {
+    "how": [
+     "Tepsiyi ısınmış fırının orta rafına koy.",
+     "Sayacı başlat; fırının kapağını sık sık açma, ısı kaçar."
+    ]
+   },
+   {
+    "how": [
+     "Tepsiyi fırın eldiveniyle çıkar ve tezgâhta güvenli bir yere koy.",
+     "Sayacı başlat; harç dinlenirken kesit düzgün oturur.",
+     "Süre bitince keskin bıçakla dilimle ve sıcak servis yap."
+    ],
+    "cue": "Kesit yüzeyi katı, yumurta beyazları tamamen katılaşmış; dilimler tabakta düzgün durur."
    }
   ]
  }
