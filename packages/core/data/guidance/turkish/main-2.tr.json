@@ -1,4 +1,71 @@
 {
+ "0295dfc9-dc21-4063-a903-b88333f233d5": {
+  "hash": "843821264e691f82",
+  "equipment": [
+   "Derin fırın tepsisi",
+   "Kağıt havlu",
+   "Küçük kase ve kaşık",
+   "Kesme tahtası ve bıçak",
+   "Sarımsak presi",
+   "Fırın eldiveni",
+   "Folyo"
+  ],
+  "prep": [
+   "Sarımsakları soy, ez.",
+   "Soğanı soy, dörde böl.",
+   "Patatesleri soy, dörde böl.",
+   "Limonu ikiye kes."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Kağıt havluyu tavuğun içine sokup iç boşluğunu kurula.",
+     "Dışını da kağıt havluyla iyice sil."
+    ],
+    "cue": "Tavuğun derisi kuru ve mat; havlu artık nemlenmiyor."
+   },
+   {
+    "how": [
+     "{{1}} tereyağını küçük bir kaseye al, kaşığın arkasıyla ez.",
+     "Ezilmiş sarımsağı, {{3}} kekiği ve {{2}} tatlı kırmızı biberi ekle.",
+     "Tuzu ve karabiberi de koy; hepsini kaşıkla iyice yoğur."
+    ],
+    "cue": "Karışım pürüzsüz bir macun, renk her yerde eşit."
+   },
+   {
+    "how": [
+     "Parmağını derinin altına sok, göğsün üstündeki deriyi yavaşça kaldır.",
+     "Macunun yarısını bu boşluğa parmağınla yay, derinin üstünü hafifçe bastır.",
+     "Macunun kalanını tavuğun dışına, bacaklara ve sırta kadar sür."
+    ],
+    "cue": "Tavuğun dışı macunla kaplı ve parlak.",
+    "rescue": "Deri yırtılırsa yırtığın üstüne macunu yay; yine de olur."
+   },
+   {
+    "how": [
+     "Fırını şimdi 200 dereceye aç; tepsi girene kadar ısınsın.",
+     "Limon yarısı tavuğun içinde kalsın, dışarı düşmesin.",
+     "Tavuğun göğsü yukarı baksın, bacakları sebzelere değsin."
+    ]
+   },
+   {
+    "how": [
+     "Tepsiyi fırının orta rafına koy ve sayacı başlat.",
+     "Fırını kısa süre aç, tepsinin dibindeki suyu kaşıkla alıp derinin üstüne gezdir.",
+     "Sayaç bitince budun en kalın yerini bıçakla hafifçe aç ve bak; pembelik varsa tepsiyi fırında biraz daha tut."
+    ],
+    "rescue": "Üst çok hızlı kararıyorsa tavuğun üstünü folyoyla gevşekçe ört."
+   },
+   {
+    "how": [
+     "Tepsiyi fırın eldiveniyle çıkar, tavuğu tahtaya nazikçe al.",
+     "Sayacı başlat; tavuk bu sürede dinlenirken bıçağı değdirme.",
+     "Sayaç bitince önce butları, sonra göğsü ayır; parçaları patateslerle tabağa koy."
+    ],
+    "cue": "Tavuk dinlenmiş; kesince suyu tahtaya akmıyor."
+   }
+  ]
+ },
  "1604b00e-e8bf-417a-a400-6cb27ce207db": {
   "hash": "b2f8ae220afd34de",
   "equipment": [
