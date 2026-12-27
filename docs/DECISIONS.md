@@ -599,3 +599,13 @@ Only these recipes differ from the start commit `74bd281`; 64 label entries got 
 - **Servings of `kunefe` (8), `pacanga-boregi` (8), `findikli-kurabiye` (12)**: the table is in `docs/NUTRITION.md`. The labels follow: the künefe pan holds all 8 and is not made for fewer than 4, a pan of paçanga still holds 6 rolls.
 - **`karniyarik` in English:** "tomato paste" in step 6 is the pepper paste of the ingredient list.
 - **The 7 recipes without guidance were repaired by hand** from their last version, passed the unchanged validator, and were read by fresh Haiku reviewers; the objections of the first reading were right and were fixed.
+
+## Round 3.10 — a painted picture for every recipe (2026-12-27)
+
+- **One line per recipe, not one script per recipe.** `tools/recipe-images/plan/*.txt` is compiled to JSON specs; a check refuses a piece, grain or sauce the recipe's ingredients don't back up. Pieces made of several things (burger, wrap, taco) were compared with the ingredients by hand, because the check only sees their name.
+- **The renderer's noise filter runs on the graphics card.** On the processor it took 37 processor-seconds a picture and starved the painters; the result differs by at most one grey level of 255. The same is true between two runs on the card: arrangement and colours are the same, single pixels may differ by one level.
+- **Plain `<img>` on the web, React Native's own `Image` with `cache: "force-cache"` on the phone.** No new package. The Next.js optimizer would keep second copies on the server's disk.
+- **The picture lies over the old striped box.** So missing, slow, offline and "no base address" need no code of their own: the box is simply what was there before. On the phone's recipe page and tonight's card, where there was no box, the place is held while loading and closes when the picture can't be had.
+- **Only catalog recipes.** A recipe a household changed may no longer look like the picture, so it keeps today's look.
+- **A new public bucket, `catalog-images`, in the app's own Supabase** is the home. The existing `recipe-images` bucket is private and belongs to households' own photos. Pictures go into a versioned folder (`v1/`), because phones and browsers keep them for a year.
+- **Weak pictures are listed** in `tools/recipe-images/weak.txt` and come first on the preview page.

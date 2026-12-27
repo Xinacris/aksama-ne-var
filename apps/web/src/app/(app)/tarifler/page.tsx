@@ -7,6 +7,7 @@ import { IconCalendar, IconHeart, IconHeartOutline, IconLink, IconPlus, IconSear
 import { DayPicker } from "@/components/week/Dialogs";
 import { QuickAddSheet, useQuickAdd } from "@/components/QuickAdd";
 import { Button, ButtonLink } from "@/components/ui/Button";
+import { RecipePicture } from "@/components/ui/RecipePicture";
 import { DishChip } from "@/components/ui/Chip";
 import { TextField } from "@/components/ui/Field";
 import { EmptyState } from "@/components/ui/Misc";
@@ -142,7 +143,7 @@ export default function TariflerPage() {
         <ul className={s.grid}>
           {list.slice(0, shown).map((r) => (
             <li key={r.id} className={s.card}>
-              <div className={`ph ${s.thumb}`} aria-hidden="true" />
+              <RecipePicture recipe={r} size={400} thumb className={`ph ${s.thumb}`} aria-hidden />
               <div className={s.texts}>
                 <Link href={`/tarif/${r.id}`} className={s.link}>
                   {r.name}

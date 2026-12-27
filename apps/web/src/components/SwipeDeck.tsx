@@ -119,7 +119,7 @@ export function SwipeDeck({
             setDrag({ x: 0, y: 0, active: false });
           }}
         >
-          <PhotoPlaceholder dish={card.recipe.name} height={300} style={{ padding: 14, flex: "none" }} />
+          <PhotoPlaceholder dish={card.recipe.name} recipe={card.recipe} height={300} style={{ padding: 14, flex: "none" }} />
           <div className={s.body}>
             <h2 className={s.name}>{card.recipe.name}</h2>
             <div className={s.facts}>

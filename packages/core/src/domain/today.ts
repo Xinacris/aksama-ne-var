@@ -56,6 +56,8 @@ export interface TodayModel {
   tonight: {
     title: string;
     photoDish: string;
+    /** The recipe `photoDish` names, for its picture. */
+    photoRecipe: Recipe | null;
     rows: MenuRow[];
     mainId: string | null;
     approval: ApprovalState;
@@ -125,6 +127,7 @@ export function buildToday(state: AppState): TodayModel {
               const r = byId.get(main.recipeId);
               return r ? recipeLabel(r) : tr("today.dinner");
             })(),
+            photoRecipe: byId.get((menu.ana ?? items[0]).recipeId) ?? null,
             rows: SLOTS.filter((sl) => menu[sl]).map((sl: Slot) => {
               const r = byId.get(menu[sl]!.recipeId);
               return {

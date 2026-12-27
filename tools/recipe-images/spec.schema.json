@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Recipe image spec",
+  "type": "object",
+  "required": ["slug", "template", "vessel", "ops"],
+  "additionalProperties": false,
+  "properties": {
+    "slug": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "template": { "type": "string", "pattern": "^[a-z]+(-[a-z]+)?$" },
+    "vessel": { "enum": ["bowl", "plate", "platter", "deep", "guvec", "pan", "sahan", "tray", "dish", "board", "cup", "glass"] },
+    "glaze": { "enum": ["teal", "cream", "sage", "blue", "sand", "terra", "white", "plum", "indigo", "clay"] },
+    "salt": { "type": "string" },
+    "cam": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": { "tgt": { "type": "array", "items": { "type": "number" }, "minItems": 3, "maxItems": 3 }, "dist": { "type": "number", "minimum": 6, "maximum": 16 } }
+    },
+    "ops": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 90,
+      "items": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 5,
+        "prefixItems": [
+          { "enum": ["liquid", "pool", "mound", "grain", "heap", "float", "place", "side", "scatter", "sprig", "dill", "swirl", "drizzle", "drops", "drape", "noodles", "crust", "flat", "shreds", "smallbowl", "quenelle", "wall"] }
+        ]
+      }
+    }
+  }
+}
