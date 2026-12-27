@@ -94,6 +94,7 @@ export default function BugunPage() {
             <div className={s.card}>
               <TonightCard
                 photoDish={model.tonight.photoDish}
+                photoRecipe={model.tonight.photoRecipe}
                 title={model.tonight.title}
                 rows={model.tonight.rows}
                 approval={model.tonight.cooked ? { tone: "ok", label: t("bugun.cookedPill") } : approvalPill(model.tonight.approval)}

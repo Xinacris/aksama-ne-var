@@ -1,9 +1,10 @@
 "use client";
 
 import { useTranslation } from "react-i18next";
-import type { ReactNode } from "react";
+import type { ComponentProps, ReactNode } from "react";
 import { IconClose, IconEmptyPlate, IconOffline, IconSync } from "../icons";
 import { Avatar, type AvatarPerson } from "./Avatar";
+import { RecipePicture } from "./RecipePicture";
 import s from "./Misc.module.css";
 
 export type SyncState = "live" | "syncing" | "offline";
@@ -98,7 +99,7 @@ export function EmptyState({
   );
 }
 
-/** Diagonal-stripe photo placeholder with "Fotoğraf · <dish>" pill. No real photos are fetched. */
+/** Diagonal-stripe photo placeholder with "Fotoğraf · <dish>" pill; a catalog recipe's painted picture covers it once loaded. */
 export function PhotoPlaceholder({
   dish,
   height,
@@ -106,6 +107,8 @@ export function PhotoPlaceholder({
   className,
   style,
   pill = true,
+  recipe,
+  size = 400,
 }: {
   dish?: string;
   height?: number | string;
@@ -113,17 +116,22 @@ export function PhotoPlaceholder({
   className?: string;
   style?: React.CSSProperties;
   pill?: boolean;
+  /** Whose picture to show, if it has one. */
+  recipe?: ComponentProps<typeof RecipePicture>["recipe"];
+  size?: ComponentProps<typeof RecipePicture>["size"];
 }) {
   const { t } = useTranslation();
   return (
-    <div
+    <RecipePicture
+      recipe={recipe}
+      size={size}
       className={["ph", s.photo, className].filter(Boolean).join(" ")}
       style={{ height, borderRadius: radius, ...style }}
       role={dish ? "img" : undefined}
       aria-label={dish ? t("photo.placeholder", { dish }) : undefined}
     >
       {pill && dish && <span className={s.photoPill}>{t("photo.pill", { dish })}</span>}
-    </div>
+    </RecipePicture>
   );
 }
 

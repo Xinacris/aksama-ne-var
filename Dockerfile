@@ -15,6 +15,7 @@ ENV NEXT_TELEMETRY_DISABLED=1 NEXT_OUTPUT=standalone
 COPY . .
 ARG NEXT_PUBLIC_AUTH_PROVIDERS_UI
 ARG NEXT_PUBLIC_SUPPORT_EMAIL
+ARG NEXT_PUBLIC_RECIPE_IMAGE_BASE
 RUN npm run build -w @anv/web && rm -rf apps/web/.next/cache
 
 FROM node:24-alpine AS run

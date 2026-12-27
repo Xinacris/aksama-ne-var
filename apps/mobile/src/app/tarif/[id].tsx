@@ -23,6 +23,7 @@ import { KeepForTomorrow, ServingsStepper, StepNotes } from "@/components/Portio
 import { TranslateAction } from "@/components/TranslateAction";
 import { usePeople } from "@/hooks/usePeople";
 import { recipesMap, selectList, useApp } from "@/store";
+import { RecipeBanner } from "@/components/RecipePicture";
 import { useTheme } from "@/theme";
 import { Button, Card, Divider, EmptyState, Icon, IconButton, Row, Screen, Sheet, Text } from "@/ui";
 import { Eyebrow, Pill } from "@/ui/more";
@@ -157,6 +158,8 @@ export default function RecipePage() {
           })}
         </View>
       )}
+
+      <RecipeBanner recipe={recipe} size={800} />
 
       {credit ? (
         <Card tone="soft" style={{ borderWidth: 0, gap: 6 }}>

@@ -8,6 +8,7 @@ import type { Recipe } from "@anv/core/data/models";
 import { radius } from "@anv/core/design/tokens";
 import { useTheme } from "@/theme";
 import { Icon, Row, Text } from "@/ui";
+import { RecipePicture } from "./RecipePicture";
 
 const THRESHOLD = 110;
 
@@ -76,9 +77,9 @@ export function SwipeCard({ card, onDecide, disabled }: { card: DeckCardView; on
         style={[{ backgroundColor: colors.surface, borderRadius: radius.card, borderWidth: 1, borderColor: colors.line, overflow: "hidden" }, cardStyle]}
       >
         {pictureHeight > 0 && (
-          <View style={{ height: pictureHeight, backgroundColor: colors.sandSoft, alignItems: "center", justifyContent: "center" }}>
+          <RecipePicture recipe={card.recipe} size={400} style={{ height: pictureHeight, backgroundColor: colors.sandSoft, alignItems: "center", justifyContent: "center" }}>
             <Icon name="cutlery" size={pictureHeight > 120 ? 44 : 28} color={colors.sand} />
-          </View>
+          </RecipePicture>
         )}
         <View style={{ padding: 18, gap: 8 }}>
           <Text variant="h2">{card.recipe.name}</Text>

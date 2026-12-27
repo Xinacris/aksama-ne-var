@@ -368,6 +368,7 @@ def light_and_shoot(out, tgt=(0, -.1, .45), dist=11., lens=62, res=1000, spp=64)
     c.use_adaptive_sampling = False
     c.use_denoising = True
     c.denoiser = 'OPENIMAGEDENOISE'
+    c.denoising_use_gpu = True
     c.max_bounces = 6
     S.render.resolution_x = S.render.resolution_y = res
     S.view_settings.view_transform = 'Standard'

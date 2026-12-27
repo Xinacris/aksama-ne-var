@@ -13,6 +13,7 @@ import { intlTag } from "@anv/core/i18n";
 import { touchTarget } from "@anv/core/design/tokens";
 import { EveningPortions } from "@/components/Portions";
 import { LeftoverChoices } from "@/components/LeftoverChoices";
+import { RecipeBanner } from "@/components/RecipePicture";
 import { usePeople } from "@/hooks/usePeople";
 import { useApp } from "@/store";
 import { useTheme } from "@/theme";
@@ -98,6 +99,7 @@ export default function Today() {
             <Eyebrow>{t("menu.tonight")}</Eyebrow>
             {pill && <Pill tone={pill.tone === "ok" ? "olive" : "sand"} label={pill.label} icon={pill.tone === "ok" ? "check" : undefined} />}
           </Row>
+          <RecipeBanner recipe={model.tonight.photoRecipe} size={400} />
           <Text variant="h2">{model.tonight.title}</Text>
           <View>
             {model.tonight.rows.map((r) => (

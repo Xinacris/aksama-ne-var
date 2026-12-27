@@ -193,7 +193,7 @@ function TarifInner() {
         </nav>
       )}
 
-      <PhotoPlaceholder dish={recipe.name} height={190} radius={24} className={s.photo} />
+      <PhotoPlaceholder dish={recipe.name} recipe={recipe} size={800} height={190} radius={24} className={s.photo} />
 
       {(recipe.sourceUrl || recipe.source) && (
         <div className={s.source}>

@@ -1,7 +1,7 @@
 import { t } from "@anv/core/i18n";
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { SLOT_LABEL } from "@anv/core/data/models";
+import { SLOT_LABEL, type Recipe } from "@anv/core/data/models";
 import { IconArrowRight, IconCheck } from "./icons";
 import { PhotoPlaceholder } from "./ui/Misc";
 import s from "./MenuCard.module.css";
@@ -76,6 +76,7 @@ export function MenuCard({
 /** Tonight's card from Main.dc.html: photo, per-dish times, approval and a link to the menu detail. */
 export function TonightCard({
   photoDish,
+  photoRecipe,
   title,
   rows,
   approval,
@@ -85,6 +86,8 @@ export function TonightCard({
   cook,
 }: {
   photoDish: string;
+  /** The dish the picture shows, when it is a catalog recipe. */
+  photoRecipe?: Recipe | null;
   title: string;
   rows: MenuRow[];
   approval: Approval;
@@ -97,7 +100,7 @@ export function TonightCard({
 }) {
   return (
     <article className={`${s.card} ${s.tonight}`}>
-      <PhotoPlaceholder dish={photoDish} height={136} />
+      <PhotoPlaceholder dish={photoDish} recipe={photoRecipe} height={136} />
       <div className={s.body}>
         <div className={s.head}>
           <span className={s.eyebrow}>{t("menu.tonight")}</span>

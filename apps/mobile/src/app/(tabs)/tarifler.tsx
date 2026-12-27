@@ -16,6 +16,7 @@ import { searchKey } from "@anv/core/lib/text";
 import { space, touchTarget } from "@anv/core/design/tokens";
 import { DayPicker } from "@/components/DayPicker";
 import { QuickAddSheet, useQuickAdd } from "@/components/QuickAdd";
+import { RecipePicture } from "@/components/RecipePicture";
 import { browsableRecipes, useApp } from "@/store";
 import { useTheme } from "@/theme";
 import { Button, Chip, EmptyState, Field, Icon, IconButton, Row, Sheet, Text } from "@/ui";
@@ -193,9 +194,9 @@ function RecipeRow({
         onAccessibilityAction={(e) => e.nativeEvent.actionName === "addToDay" && onAddToDay()}
         style={{ flex: 1, flexDirection: "row", alignItems: "center", gap: 12, minHeight: touchTarget }}
       >
-        <View style={{ width: 52, height: 52, borderRadius: 14, backgroundColor: colors.sandSoft, alignItems: "center", justifyContent: "center" }}>
+        <RecipePicture recipe={r} size={400} thumb style={{ width: 52, height: 52, borderRadius: 14, backgroundColor: colors.sandSoft, alignItems: "center", justifyContent: "center" }}>
           <Icon name="cutlery" size={22} color={colors.sand} />
-        </View>
+        </RecipePicture>
         <View style={{ flex: 1, gap: 2 }}>
           <Text weight="bold">{r.name}</Text>
           <Text variant="meta" numberOfLines={2}>

@@ -1,0 +1,55 @@
+/* The picture lies over the box; the box itself (its size, stripes and label) stays as it was. */
+.frame {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: inherit;
+  display: flex;
+  justify-content: center;
+  /* The painted table of the pictures, for boxes wider than the picture can fill. */
+  background: linear-gradient(100deg, #f3e2b9, #e2cba0);
+  opacity: 0;
+  container-type: size;
+  pointer-events: none;
+}
+.shown {
+  opacity: 1;
+  animation: appear 0.25s ease-out;
+}
+@keyframes appear {
+  from {
+    opacity: 0;
+  }
+}
+.img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: 50% 42%;
+}
+/* A wide, low box would cut the dish: keep the whole dish and let the table run out to the sides. */
+@container (min-aspect-ratio: 18 / 10) {
+  .img {
+    width: 180cqh;
+    flex: none;
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 16%, #000 84%, transparent);
+    mask-image: linear-gradient(90deg, transparent, #000 16%, #000 84%, transparent);
+  }
+}
+.thumb .img {
+  transform: scale(1.22);
+}
+/* A little dimmer at night, like a lamp turned down. */
+:global(:root[data-theme="dark"]) .frame {
+  filter: brightness(0.86);
+}
+@media (prefers-color-scheme: dark) {
+  :global(:root:not([data-theme])) .frame {
+    filter: brightness(0.86);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .shown {
+    animation: none;
+  }
+}
