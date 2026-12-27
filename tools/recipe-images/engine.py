@@ -133,15 +133,15 @@ class Dish:
             z = z + gr * np.sin(r * 13 - a) * np.minimum(1, r * 3) * (r < .9)
         s.hm.H = np.where(r < 1, np.maximum(s.hm.H, z), s.hm.H)
 
-    GR = dict(rice=('efd9a6', 'dbbd7c', (.1, .034, .032), 'ffe8c0', 'dairy'), rice_y=('eec04a', 'cf9620', (.11, .028, .026), 'f3cc5e', 'dairy'),
-              rice_r=('e0823f', 'b8562a', (.098, .03, .028), 'e89350', 'dairy'), rice_b=('c98f52', '99622e', (.098, .03, .028), 'd6a266', 'dairy'),
-              basmati=('f0e2c0', 'dcc795', (.15, .027, .026), 'f8edd2', 'dairy'), basmati_y=('eebf4c', 'c98f20', (.15, .025, .024), 'f6d67a', 'dairy'),
+    GR = dict(rice=('efd9a6', 'dbbd7c', (.1, .034, .032), 'ffe4bc', 'dairy'), rice_y=('eeb23e', 'cf8620', (.11, .028, .026), 'f8c050', 'dairy'),
+              rice_r=('e0823f', 'b8562a', (.098, .03, .028), 'e89350', 'dairy'), rice_b=('d9a86c', 'ab7a42', (.098, .03, .028), 'e6bd84', 'dairy'),
+              basmati=('f0dcb4', 'dcc08a', (.15, .027, .026), 'ffeacb', 'dairy'), basmati_y=('eeb440', 'c98620', (.15, .025, .024), 'fbcb68', 'dairy'),
               bulgur=('c28440', '8a5522', (.058, .048, .042), 'cd9450', 'wet'), bulgur_r=('b85f2a', '7f3812', (.058, .048, .042), 'c8763c', 'wet'),
               bulgur_g=('93793a', '5f4d20', (.06, .05, .042), 'a1884a', 'wet'), couscous=('e6c47c', 'b98f45', (.05, .048, .046), 'edd092', 'dairy'),
               wheat=('d3ab6a', '9c7436', (.1, .06, .055), 'dcb87c', 'wet'), orzo=('e8c684', 'b88d44', (.17, .04, .038), 'edd094', 'dairy'),
               rice_g=('a9b060', '74802e', (.098, .03, .028), 'c3c67e', 'dairy'), risotto=('f1e0b2', 'dcc284', (.1, .05, .045), 'f5e8c4', 'wet'),
               risotto_y=('ecb93a', 'c98e18', (.1, .05, .045), 'f0c850', 'wet'), risotto_g=('c9cc80', '97a048', (.1, .05, .045), 'dfdca0', 'wet'),
-              risotto_r=('e08a4c', 'b85a28', (.1, .05, .045), 'e89c60', 'wet'), risotto_b=('c9a270', '99713e', (.1, .05, .045), 'd6b484', 'wet'), quinoa=('d9b988', 'a8844c', (.045, .045, .035), 'e3c898', 'wet'))
+              risotto_r=('e08a4c', 'b85a28', (.1, .05, .045), 'e89c60', 'wet'), risotto_b=('c9a270', '99713e', (.1, .05, .045), 'd6b484', 'wet'), irmik=('d29a52', 'a06a2c', (.045, .042, .036), 'dcaa62', 'wet'), irmik_d=('8a5428', '5c3414', (.045, .042, .036), '9c6434', 'wet'), quinoa=('d9b988', 'a8844c', (.045, .045, .035), 'e3c898', 'wet'))
 
     def op_grain(s, kind, o={}):
         """Pilav: thousands of separate grains lying on a mound."""
@@ -165,6 +165,12 @@ class Dish:
         """Pile pieces up to a dome of height h. Every next piece goes where the pile is lowest."""
         cx, cy, rx, ry = s.region(o)
         h, base = o.get('h', .35), o.get('base', float(np.median(s.hm.at([cx], [cy]))))
+        kinds = {q: v for q, v in kinds.items() if v > 0}
+        if not kinds:
+            return
+        around = o.get('around')
+        if around:                      # lies next to the main piece, never on it
+            base = float(np.quantile(s.hm.H[s.inside(s.hm.X, s.hm.Y, rx, ry, cx, cy) < .9], .12))
         k, pw = o.get('s', 1.), o.get('pw', 2.2)
         names = [q for q in kinds]
         area = [math.sqrt(P[q].size[0] * P[q].size[1]) for q in names]
@@ -180,6 +186,13 @@ class Dish:
                 R.shuffle(deck)
             q = deck.pop()
             m = 1 - min(.6, max(P[q].size[:2]) * k / min(rx, ry) * .8)
+            qx, qy, qz = (z * k for z in P[q].size)
+            if around:
+                for x, y in s.draw(cx, cy, rx, ry, 5, m):
+                    if s.hm.rest(x, y, qx, qy, 0., 0.)[0] < base + .1:
+                        s.drop(q, x, y, None, k * R.uniform(.86, 1.14), o.get('sink', .1))
+                        break
+                continue
             best = None
             for x, y in s.draw(cx, cy, rx, ry, 9, m):
                 e = float(s.hm.at(x, y)) - float(s.surface(x, y, rx, ry, h, cx, cy, base, pw))
@@ -187,7 +200,10 @@ class Dish:
                     best = (e, x, y)
             if best[0] > -.01 and 'n' not in o:
                 continue
-            s.drop(q, best[1], best[2], None, k * R.uniform(.86, 1.14), o.get('sink'))
+            _, x, y = best
+            if 'n' not in o and s.hm.rest(x, y, qx * .85, qy * .85, 0., 0.)[0] > float(s.surface(x, y, rx, ry, h, cx, cy, base, pw)) + .7 * qz:
+                continue                # it would stand on a neighbour and make a tower
+            s.drop(q, x, y, None, k * R.uniform(.86, 1.14), o.get('sink'))
 
     def op_float(s, kinds, o={}):
         """Pieces showing above the surface of a soup or stew, spaced out, most of each under it."""
@@ -198,7 +214,7 @@ class Dish:
             for _ in range(int(n)):
                 best = None
                 rr = max(P[q].size[:2]) * k
-                for x, y in s.draw(cx, cy, rx, ry, 14, 1 - min(.5, rr / min(rx, ry))):
+                for x, y in s.draw(cx, cy, rx, ry, 6, 1 - min(.5, rr / min(rx, ry))):
                     d = min([math.hypot(x - a, y - b) - r for a, b, r in done] or [9]) - rr
                     if best is None or d > best[0]:
                         best = (d, x, y)
@@ -219,6 +235,8 @@ class Dish:
         """Things lying on the table next to the dish."""
         for q in at:
             x, y, a, k = (list(q) + [0, 1.][len(q) - 2:])[:4]
+            if abs(x) > 2.2:            # keep it inside the picture
+                x, y = math.copysign(2.15, x), min(y, -2.15)
             put(get(name), (x, y, P[name].size[2] * k + .005), (0, 0, math.radians(a)), k)
 
     def op_scatter(s, name, n, o={}):
@@ -304,19 +322,20 @@ class Dish:
     def op_drape(s, c, o={}):
         """Yoghurt, melted cheese or thick sauce poured over the top."""
         cx, cy, rx, ry = s.region(dict({'k': .6}, **o))
-        H = s.hm.smooth(o.get('soft', 14))
+        H = s.hm.smooth(o.get('soft', 34 if o.get('m', 'dairy') == 'dairy' else 14))
         lie = np.hypot((s.hm.X - cx) / rx, (s.hm.Y - cy) / ry) < 1.1
         H = np.where(lie, np.minimum(H, np.quantile(H[lie], .93)), H)
+        low = s.hm.smooth(5)            # beyond the pile the cream lies down instead of hanging in the air
         off, c0, t = R.random() * 30, hx(c), o.get('h', .07)
         c1 = hx(o['c2']) if 'c2' in o else c0 * .9
-        lob = o.get('lob', .3)
+        lob = o.get('lob', .18)
 
         def fn(u, w):
             a = u * TAU
             r = w * (1 + lob * nz(np.cos(a) * 2.2 + off, np.sin(a) * 2.2, 1, 1.2))
             x, y = cx + rx * r * np.cos(a), cy + ry * r * np.sin(a)
             i, j = s.hm.ij(x, y)
-            z = H[i, j] + t * np.maximum(0, 1 - w ** 5) ** .6 - .06 * (w > .97) + .02 * nz(x + off, y, 0, 4)
+            z = np.minimum(H[i, j], low[i, j] + .1) + t * np.maximum(0, 1 - w ** 5) ** .6 - .06 * (w > .97) + .02 * nz(x + off, y, 0, 4)
             return (x, y, z), mix(c0, c1, nz(x + off, y, 3, 2.6) * .8 + .2)
         put(grid(fn, 150, 60, o.get('m', 'dairy'), cu=True))
         q = np.hypot((s.hm.X - cx) / rx, (s.hm.Y - cy) / ry) < .92

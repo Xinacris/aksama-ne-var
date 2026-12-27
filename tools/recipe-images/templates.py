@@ -133,11 +133,11 @@ def glaze_for(r, p, names):
     return p.get('g') or r.rng.choice(names)
 
 
-def side_lemon(r, kind='lemonwedge'):
+def side_lemon(r, kind='lemonwedge', right=False):
     q = r.rng.random()
-    if q < .5:
-        return [['side', kind, [[2.0, -2.1, 15, 1], [2.75, -1.35, -30, .95]]]]
-    return [['side', kind, [[-2.3, -2.0, -20, 1]]]]
+    if q < .5 or right:
+        return [['side', kind, [[1.3, -2.35, 15, .95], [2.15, -1.8, -30, .9]]]]
+    return [['side', kind, [[-2.05, -2.05, -20, .95]]]]
 
 
 def finish(r, p, ops, vessel, glaze=None):
@@ -179,7 +179,7 @@ def soup(r, p):
     if m:
         tot, want = sum(m.values()), float(p.get('n', 46))
         big = sum(w * P[q].size[0] * P[q].size[1] for q, w in m.items()) / tot
-        want = want * min(2.4, max(.45, .026 / big))
+        want = want * min(1.8, max(.45, .024 / big))
         ops.append(['float', {q: max(2, round(w / tot * want)) for q, w in sorted(m.items(), key=lambda z: -P[z[0]].size[0])}, {'sink': float(p.get('sink', .34))}])
     if 'sw' in p and p['sw'] != '0':
         ops.append(['swirl', p['sw'], {'r': .95 + r.rng.random() * .3, 'turns': 1.6 + r.rng.random(), 'm': 'dairy' if p['sw'] > 'ee' else 'gloss'}])
@@ -302,7 +302,7 @@ def pasta(r, p):
             ops.append(['pool' if v in ('plate', 'deep') else 'liquid', p['c'], {'k': .86} if v in ('plate', 'deep') else {'m': 'gloss'}])
         ops.append(['heap', {kind: 10, **mix_for(r, p.get('mm'))}, {'h': float(p.get('h', .55)), 'k': .86, 's': float(p.get('s', 1.1)), 'dens': 3., **({'base': .25} if v == 'deep' else {})}])
     if 'c' in p and p.get('drape', '1') == '1':
-        ops.append(['drape', p['c'], {'k': float(p.get('dk', .5)), 'm': p.get('dm', 'gloss'), 'h': .05, 'lob': .45, 'c2': p.get('c2', p['c'])}])
+        ops.append(['drape', p['c'], {'k': float(p.get('dk', .5)), 'm': p.get('dm', 'gloss'), 'h': .05, 'lob': .35, 'c2': p.get('c2', p['c'])}])
     if 'sw' in p:
         ops.append(['drizzle', p['sw'], {'n': 4, 'k': .6}])
     for n, w in mixof(p.get('m')).items():
@@ -362,6 +362,20 @@ def fitted(name, at, room, cx, cy, lo=.6, hi=2.3):
     return [[round(cx + (q[0] - x0) * f, 3), round(cy + (q[1] - y0) * f, 3), q[2] if len(q) > 2 else 0, round((q[3] if len(q) > 3 else 1.) * f, 3)] for q in at]
 
 
+def best(name, n, room, cx, cy, p, k=1., gap=1.06):
+    """Tries directions and rows and keeps the arrangement in which the pieces come out largest."""
+    rx, ry, _ = P[name].size
+    angs = [float(p['ang'])] if 'ang' in p else [12, 35, 62, 80] if rx / ry > 1.35 else [0]
+    rows = [int(p['rows'])] if 'rows' in p else [q for q in (1, 2, 3) if q <= n]
+    got = None
+    for q in rows:
+        for a in angs:
+            at = fitted(name, lay(name, n, k, 0, 0, a, float(p.get('gap', gap)), q), room, cx, cy)
+            if got is None or at[0][3] > got[0][3] * 1.04:
+                got = at
+    return got
+
+
 SIDES = {'pilav': ['grain', 'rice_b', .42], 'fries': ['heap', {'fry': 1}, .42], 'rice': ['grain', 'rice', .42], 'bulgur': ['grain', 'bulgur', .42], 'potato': ['heap', {'potato_roast': 1}, .35],
          'potatob': ['heap', {'potato_big': 1}, .3], 'mash': ['mound', 'f3dfa0', .32], 'onion': ['heap', {'redonion': 5, 'parsleybit': 3}, .2], 'wonion': ['heap', {'onion': 5, 'parsleybit': 3}, .2],
          'salad': ['heap', {'lettuce': 2, 'tomwedge': 1}, .28], 'green': ['heap', {'arugula': 1}, .25], 'lettuce': ['heap', {'lettuce': 1}, .2], 'tomato': ['heap', {'tomwedge': 1}, .2],
@@ -393,6 +407,9 @@ def plate(r, p):
         k = SIDES[q]
         ops.append([k[0], k[1], {'cx': x, 'cy': y * (.8 if v == 'platter' else 1), 'rx': size[0], 'ry': size[1], 'h': k[2]}])
     room = ROOM[v] if not sides else (1.45 if v == 'platter' else 1.25, 1.25 if v == 'platter' else 1.35)
+    if 'm' in p and v in ('dish', 'deep', 'guvec', 'platter', 'pan'):
+        room = (room[0] * .86, room[1] * .8)
+    room = tuple(q * float(p.get('fit', 1)) for q in room)
     main = p.get('i', '').split('+')
     for j, q in enumerate(filter(None, main)):
         n, _, w = q.partition(':')
@@ -401,8 +418,11 @@ def plate(r, p):
             dy = (j - (len(main) - 1) / 2) * -1.1
         else:
             dy = 0
-        at = lay(n, int(w or 1), k, cx, cy + dy, float(p['ang']) if 'ang' in p else None, float(p.get('gap', 1.06)), int(p['rows']) if 'rows' in p else None)
-        ops.append(['place', n, at if len(main) > 1 else fitted(n, at, room, cx, cy)])
+        if len(main) > 1:
+            at = lay(n, int(w or 1), k, cx, cy + dy, float(p['ang']) if 'ang' in p else None, float(p.get('gap', 1.06)), int(p['rows']) if 'rows' in p else None)
+        else:
+            at = best(n, int(w or 1), room, cx, cy, p)
+        ops.append(['place', n, at])
     if 'at' in p:
         n, _, at = p['at'].partition('@')
         at = [[float(z) for z in a.split('/')] for a in at.split('+')]
@@ -410,13 +430,16 @@ def plate(r, p):
             ops.append(['place', n, at])
         else:
             x0, y0 = (sum(q[i] for q in at) / len(at) for i in (0, 1))
-            ops.append(['place', n, fitted(n, at, room, x0 * .7 if not sides else cx, y0 * .8 if not sides else cy, .8, 1.9)])
+            ops.append(['place', n, fitted(n, at, (room[0] * .88, room[1] * .88) if len(at) == 1 else room, x0 * .7 if not sides else cx, y0 * .8 if not sides else cy, .55, 2.6)])
     if 'over' in p:
         ops.append(['drape', p['over'], {'cx': cx, 'cy': cy, 'rx': float(p.get('orx', .9)), 'ry': float(p.get('ory', .6)), 'm': 'dairy' if p['over'] > 'ee' else 'gloss', 'h': .05, 'lob': .5}])
     if 'sw' in p:
         ops.append(['drizzle', p['sw'], {'n': 3, 'cx': cx, 'cy': cy, 'rx': 1.1, 'ry': .75, 'm': 'dairy' if p['sw'] > 'ee' else 'gloss'}])
     if 'm' in p:                        # pieces strewn around and over the main one
-        ops.append(['heap', mix_for(r, p['m']), {'k': .82, 'h': float(p.get('mh', .1)), 'dens': 1.6}])
+        if p.get('i') or 'at' in p:
+            ops.append(['heap', mix_for(r, p['m']), {'k': .9, 'h': .05, 'around': 1, 'dens': float(p.get('md', 1.1))}])
+        else:
+            ops.append(['heap', mix_for(r, p['m']), {'k': .84, 'h': float(p.get('mh', .1)), 'dens': 1.8}])
     if p.get('herb') != '0':
         ops += herbs(r, 22, {'k': .7}) + spices(r, 16, {'k': .7})
     extra(p, ops)
@@ -426,7 +449,7 @@ def plate(r, p):
         ops += sprig(r, (1.9 if v == 'platter' else 1.6, .1) if not sides else (-1.75, .55), .9)
     if 'dip' in p:
         c, _, t = p['dip'].partition('/')
-        ops.append(['smallbowl', -2.75, -2.05, c, {'table': 1, 'k': .42, 'glaze': 'sage', 'm': 'dairy' if c > 'ee' else 'gloss', **({'top': {t: 14}} if t else {})}])
+        ops.append(['smallbowl', -2.05, -2.45, c, {'table': 1, 'k': .3, 'glaze': 'sage', 'm': 'dairy' if c > 'ee' else 'gloss', **({'top': {t: 14}} if t else {})}])
     return finish(r, p, ops, v, glaze_for(r, p, PLATES) if v in ('plate', 'platter', 'deep', 'bowl', 'dish') else None)
 
 
@@ -442,7 +465,7 @@ def stack(r, p):
     n = int(p.get('n', 0)) or None
     if p.get('neat', '0') == '1':
         q = list(kinds)[0]
-        at = fitted(q, lay(q, n or 9, float(p.get('s', 1.)), 0, .05, float(p['ang']) if 'ang' in p else None, float(p.get('gap', 1.02)), int(p['rows']) if 'rows' in p else None), ROOM[v], 0, .05)
+        at = best(q, n or 9, ROOM[v], 0, .05, p, 1., 1.02)
         ops.append(['place', q, at])
         if 'up' in p:
             ops.append(['place', q, lay(q, int(p['up']), at[0][3], .05, .1, float(p['ang']) if 'ang' in p else None, 1.02)])
@@ -456,10 +479,10 @@ def stack(r, p):
         ops += herbs(r, 12)
     extra(p, ops)
     if p.get('lemon') == '1':
-        ops += side_lemon(r)
+        ops += side_lemon(r, right='dip' in p)
     if 'dip' in p:
         c, _, t = p['dip'].partition('/')
-        ops.append(['smallbowl', -2.75, -2.05, c, {'table': 1, 'k': .42, 'glaze': 'sage', 'm': 'dairy' if c > 'ee' else 'gloss', **({'top': {t: 14}} if t else {})}])
+        ops.append(['smallbowl', -2.05, -2.45, c, {'table': 1, 'k': .3, 'glaze': 'sage', 'm': 'dairy' if c > 'ee' else 'gloss', **({'top': {t: 14}} if t else {})}])
     return finish(r, p, ops, v, glaze_for(r, p, PLATES) if v in ('plate', 'platter', 'deep', 'bowl') else None)
 
 

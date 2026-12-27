@@ -406,7 +406,7 @@ def _mush():
 
     def top(b, x, y):
         g = (abs(x) > .08) & (abs(x) < .2) & (y < .05) & (y > -.04)
-        return np.where(g[:, None], hx('6d4428'), np.where((b > .9)[:, None], hx('a87444'), hx('ecd8b4')))
+        return np.where(g[:, None], hx('6d4428'), np.where((b > .9)[:, None], hx('8f5c32'), hx('dfc096')))
     return core.shift(slab(outline(pts, 60, 1), .05, top, lambda q, s: hx('b98454'), 'wet', bev=.3, ns=2, nb=12), -.025)
 
 
@@ -585,7 +585,7 @@ dust('pepper', ['2c2320', '4a3b30'], (.017, .015, .01), 'karabiber|beyaz biber')
 dust('drymint', ['4e5f2c', '6a7a3a', '3d4d22'], (.03, .02, .008), 'nane')
 dust('oregano', ['5d6a35', '7a8248'], (.028, .02, .008), 'kekik|biberiye|köri|maydanoz')
 dust('sumac', ['6e1428', '8a1f35'], (.022, .02, .01), 'sumak')
-dust('cinnamon', ['7a4520', '935a2c'], (.02, .018, .008), 'tarçın|muskat|yenibahar|kakao')
+dust('cinnamon', ['8f5626', 'a66a34'], (.013, .012, .006), 'tarçın|muskat|yenibahar|kakao')
 dust('cocoa', ['3c1f12', '55301c'], (.02, .018, .008), 'kakao|çikolata')
 dust('cumin', ['8a6430', '6f4c22'], (.032, .012, .01), 'kimyon|kişniş|çörek|garam')
 dust('sesame', ['f0dfb4', 'e6cd94'], (.04, .024, .014), 'susam', 'dairy')

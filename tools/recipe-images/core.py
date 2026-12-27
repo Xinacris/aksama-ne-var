@@ -64,7 +64,7 @@ def _mat(name, rough=.5, coat=0., sss=0., metal=0., trans=0., bump=0., bs=14):
     t.links.new(o.outputs['Color'], x.inputs[1])
     t.links.new(x.outputs[0], b.inputs['Base Color'])
     for k, v in (('Roughness', rough), ('Coat Weight', coat), ('Subsurface Weight', sss),
-                 ('Subsurface Scale', .08), ('Metallic', metal), ('Transmission Weight', trans)):
+                 ('Subsurface Scale', .08), ('Metallic', metal), ('Transmission Weight', trans), ('Coat Roughness', .2 if name in ('wet', 'gloss', 'syrup') else .03)):
         b.inputs[k].default_value = v
     if bump:
         q = n.new('ShaderNodeTexNoise')
@@ -92,8 +92,8 @@ def start(seed):
         c.clear()
     _mat('cer', .3, .3)
     _mat('matte', .9)
-    _mat('wet', .25, .5, .15)
-    _mat('gloss', .22, .8)
+    _mat('wet', .34, .4, .15)
+    _mat('gloss', .32, .6)
     _mat('meat', .5, .25, bump=.35)
     _mat('leaf', .5, .1)
     _mat('soup', .35, .25, .2)
@@ -198,6 +198,7 @@ def ax(L, r, col, m, flat=1., bend=0., amp=.04, nu=40, nv=28, seed=None):
     def fn(u, w):
         a = w * TAU
         k = r(u) * (1 + amp * nz(u * 5 + off, np.cos(a), np.sin(a), 1.4))
+        k = np.where((u < 1e-6) | (u > 1 - 1e-6), 0, k)          # close both ends
         return ((u - .5) * L, k * np.sin(a) + bend * (1 - (2 * u - 1) ** 2), k * np.cos(a) * flat), (col(u, a) if callable(col) else col)
     return grid(fn, nu, nv, m, cv=True)
 

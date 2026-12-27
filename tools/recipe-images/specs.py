@@ -77,7 +77,7 @@ def pieces_of(ops):
             yield from o[4].get('top', {})
 
 
-GRAIN = dict(rice='pirin', basmati='pirin', bulgur='bulgur|firik', couscous='kuskus', wheat='buğday|arpa', orzo='şehriye', risotto='pirin', quinoa='kinoa')
+GRAIN = dict(irmik='irmik', rice='pirin', basmati='pirin', bulgur='bulgur|firik', couscous='kuskus', wheat='buğday|arpa', orzo='şehriye', risotto='pirin', quinoa='kinoa')
 
 
 def problems(s, raw, p):

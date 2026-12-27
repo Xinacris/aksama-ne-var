@@ -1,5 +1,5 @@
 kuru-fasulye stew c=c9501c m=bean:12,beef:2 v=guvec
-izmir-kofte plate v=dish i=kofte:5 c=c8431a sd=potatob m=gpep:2 cx=-.55 gap=1.15 g=white
+izmir-kofte plate v=dish i=kofte:6 c=c8431a m=potato_wedge:5,gpep:1 md=1.6 g=white
 karniyarik plate v=platter at=boat_eggplant@.12/.62/6+-.08/-.62/4 c=c9431b g=cream sprig=1
 imam-bayildi plate v=platter at=boat_imam@.1/.62/4+-.1/-.62/8 c=d98a3a g=white
 etli-nohut stew c=cf5e20 m=chickpea:11,beef:3 v=deep g=teal
@@ -10,10 +10,10 @@ manti pasta k=manti c=fdf8ec dm=dairy coat=0 dk=.72 sw=c4300f v=deep g=blue
 firin-makarna plate v=plate at=sq_pastitsio@-.62/.25/8/1.15+.75/-.35/-10/1.15 herb=0 g=teal
 turlu stew c=c9581f m=auto v=guvec
 hunkar-begendi plate bed=eggplant v=plate m=lamb:1 mh=.3 over=0 g=cream t2=begendi
-firinda-patatesli-tavuk plate v=dish i=drumstick:3 m=potato_roast:1 c=b8581c mh=.2 g=white
+firinda-patatesli-tavuk plate v=dish i=drumstick:3 m=potato_wedge:1 c=b8581c mh=.2 g=white md=2
 kadinbudu-kofte stack i=kofte_egg:1 neat=1 n=6 v=platter g=sage
 sulu-kofte stew c=d9702c m=smallball:7,potato:3,carrotd:3 v=bowl g=cream
-etli-biber-dolmasi plate v=dish i=pepper_st:5 c=cf5a24 dip=fdf8ec rows=2 g=white s=1.15
+etli-biber-dolmasi plate v=dish i=pepper_st:5 c=cf5a24 dip=fdf8ec g=white s=1.15
 etli-lahana-sarmasi stack i=sarma_pale:1 v=platter c=c9501c n=14 g=cream lemon=1
 kiymali-ispanak stew c=8a7a34 m=wilted:9,mince:7 v=deep sw=fdf8ec g=white
 zeytinyagli-pirasa stew c=d9c878 m=leek:9,carrot:3 v=platter g=teal lemon=1
@@ -47,38 +47,38 @@ mihlama eggs c=f0be3c c2=dc9a24 v=sahan t2=mihlama
 kiymali-yumurta eggs c=c8602a m=mince_r:12,tomd:2 e=2 v=sahan h=.1
 ispanakli-yumurta eggs c=7f9038 m=wilted:12,oniongold:2 e=2 v=pan h=.08
 peynirli-omlet plate v=plate at=omelet@0/.1/4/1.2 m= put=feta@.4/.75+-.3/.7+.05/.85+-.7/.6 g=blue
-adana-kebap plate i=kebap:2 bed=lavas sd= v=platter put=redpepper_r@-1.3/-.95/5+.0/-1.05/0 t2=kebap m2=redonion g=white ang=5 cy=.3 onions=1
-urfa-kebap plate i=kebap:2 bed=lavas v=platter t2=kebap g=sand ang=5 cy=.25 onions=1 put=tomhalf@-1.4/-.95/0/1.3+-.8/-1.05/0/1.3+1.5/.75/0/1.3
+adana-kebap plate i=kebap:2 bed=lavas sd= v=platter put=redpepper_r@-1.3/-.95/5+.0/-1.05/0 t2=kebap m2=redonion g=white cy=.3 onions=1
+urfa-kebap plate i=kebap:2 bed=lavas v=platter t2=kebap g=sand cy=.25 onions=1 put=tomhalf@-1.4/-.95/0/1.3+-.8/-1.05/0/1.3+1.5/.75/0/1.3
 iskender-kebap plate v=platter m=doner:1 bed=pide mh=.28 t2=iskender c=c43a14 g=cream sprig=0
 beyti-kebap plate t2=beyti v=platter g=teal
 ali-nazik-kebabi plate v=plate t2=alinazik g=indigo
 testi-kebabi stew c=b8481a m=lamb:7,carrotd:3,potato:3,rpepd:2,gpepd:2,tomd:2 v=guvec
 kuzu-tandir plate v=platter i=meatchunk:3 sd=potato c=a8622a s=1.25 g=white
-kuzu-incik plate v=deep i=shank:1 c=a03c18 m=carrot_big:2,shallot:0 s=1.3 g=cream ang=12
+kuzu-incik plate v=deep i=shank:1 c=a03c18 m=carrot_big:2,shallot:0 s=1.3 g=cream
 kuzu-kapama stew c=c9b25c m=lamb:6,wilted:5,greenonionp:4 v=guvec
 kuzu-guvec stew c=b04a1c m=lamb:6,potato:4,carrotd:3,rpepd:2 v=guvec
-kuzu-pirzola plate i=chop:4 v=platter g=sage s=1.2 rows=2 ang=20 lemon=1
-kuzu-kol-firin plate v=dish at=legroast@0/.25/8/1.0 m=potato_roast:1 mh=.1 c=b0521c g=white
+kuzu-pirzola plate i=chop:4 v=platter g=sage s=1.2 lemon=1
+kuzu-kol-firin plate v=dish at=legroast@0/.25/8/1.0 m=potato_wedge:1 mh=.1 c=b0521c g=white md=2
 kuzu-kaburga-dolmasi plate v=platter at=ribs@-.4/.15/6/1.35 sd=pilav g=cream
 cop-sis plate at=sis_small@0/.6/5/1.2+0/.12/3/1.2+0/-.36/5/1.2 v=platter put=tomhalf@-1.3/-1.0/0/1.3+-.7/-1.05/0/1.3 lemon=0 g=white onions=1
 kuzu-sis plate at=sis_lamb@0/.5/5/1.25+0/-.2/3/1.25 v=platter put=tomhalf@-1.0/-.95/0/1.4+.3/-1.0/0/1.4 onions=1 g=teal
 patlicanli-kebap plate at=sis_egg@0/.5/4/1.25+0/-.25/6/1.25 v=platter put=greenpepper@-.9/-1.0/5 dip=fdf8ec g=cream
-simit-kebabi plate i=kebap:2 bed=pide v=platter ang=5 cy=.2 put=tomhalf@-1.3/-.95/0/1.3+1.4/-.95/0/1.3 g=sage
-fistikli-kebap plate i=kebap_nut:2 v=platter ang=5 cy=.25 top=pistcrumb:80 put=tomhalf@-1.2/-.95/0/1.3+-.55/-1.05/0/1.3 dip=fdf8ec g=indigo
+simit-kebabi plate i=kebap:2 bed=pide v=platter cy=.2 put=tomhalf@-1.3/-.95/0/1.3+1.4/-.95/0/1.3 g=sage
+fistikli-kebap plate i=kebap_nut:2 v=platter cy=.25 top=pistcrumb:80 put=tomhalf@-1.2/-.95/0/1.3+-.55/-1.05/0/1.3 dip=fdf8ec g=indigo
 sogan-kebabi plate at=sis_onion@0/.5/5/1.25+0/-.25/4/1.25 v=platter bed=pide g=white
 kagit-kebabi plate v=board t2=paper m=lamb:6,potato:4,gpep:2,tomd:2
 comlek-kebabi stew c=b5521f m=lamb:6,potato:4,carrotd:3,gpepd:2,tomd:2 v=guvec h=.3
-tavuk-kanat plate v=platter m=wing:1 mh=.45 lemon=1 g=white
-tavuk-pirzola plate i=breast:3 v=platter put=tomhalf@1.7/.3/0/1.4+1.75/-.3/0/1.4 g=teal ang=66
+tavuk-kanat plate v=platter i=wing:8 lemon=1 g=white
+tavuk-pirzola plate i=thigh:3 v=platter put=tomhalf@1.7/.3/0/1.4+1.75/-.3/0/1.4 g=teal
 tavuk-cop-sis plate at=sis_chsmall@0/.6/5/1.2+0/.1/3/1.2+0/-.4/5/1.2 v=platter put=redpepper_r@-1.0/-1.0/5 g=cream
-tavuk-durum plate i=wrap_chick:2 v=board s=1.45 ang=12 rows=1 m= put=lettuce@1.9/.95/20/.8
+tavuk-durum plate i=wrap_chick:2 v=board s=1.45 m= put=lettuce@1.9/.95/20/.8
 tavuk-doner plate bed=pide m=donerchick:1 mh=.42 v=platter put=tomhalf@-1.7/-.4/0/1.4+-1.5/-.75/0/1.4 g=sage
 et-doner plate bed=pide m=doner:1 mh=.42 v=platter put=tomhalf@1.7/-.4/0/1.4+1.5/-.75/0/1.4 g=white
-tavuk-tantuni plate i=wrap_chick:3 v=board s=1.25 ang=35 onions=1
-et-tantuni plate i=wrap_meat:3 v=board s=1.25 ang=35 onions=1
+tavuk-tantuni plate i=wrap_chick:3 v=board s=1.25 onions=1
+et-tantuni plate i=wrap_meat:3 v=board s=1.25 onions=1
 hunkar-tavuk plate v=plate t2=begendi m=chick:1 g=sage
 firinda-tavuk-but plate i=thigh:3 v=platter s=1.15 lemon=1 c=c98236 g=white
-firinda-butun-tavuk plate v=platter at=chicken@-.1/.25/12/1.08 m=potato_roast:1 mh=.04 g=cream
+firinda-butun-tavuk plate v=platter at=chicken@-.1/.25/12/1.08 m=potato_wedge:1 mh=.04 g=cream md=1.4
 tavuk-guvec stew c=c04e1e m=chick:6,eggplant:4,gpepd:3,tomd:2 v=guvec
 tavuklu-bezelye stew c=d5702c m=pea:14,chick:4,carrotd:3 v=deep g=white
 tavuklu-nohut stew c=d2662a m=chickpea:10,chick:5 v=bowl g=blue
@@ -94,13 +94,13 @@ susamli-tavuk stew c=7a3410 m=chickglz:10 top=sesame:200,greenonion:20 v=plate g
 balli-hardalli-tavuk plate v=dish i=thigh:3 c=d99a30 s=1.15 g=blue
 hindi-rosto plate v=platter i=roast_turkey:1 sd=carrot s=1.5 g=white put=
 hindi-sote stew c=c8602a m=chick:8,gpep:3,tomd:3,onionbrown:2 v=pan
-hindi-kapama plate v=platter bed=rice i=thigh_pale:2 s=1.2 g=cream ang=15
-ordek-kapama plate v=platter bed=bulgur i=thigh_dark:2 s=1.2 g=sage ang=15
+hindi-kapama plate v=platter bed=rice i=thigh_pale:2 s=1.2 g=cream
+ordek-kapama plate v=platter bed=bulgur i=thigh_dark:2 s=1.2 g=sage
 bildircin-kizartmasi plate v=platter i=chicken_s:2 sd=green s=1.0 g=white lemon=1
 dana-rosto plate v=platter i=roast_beef:1 sd=carrot,green s=1.5 g=cream
 dana-haslama stew c=e2c680 m=beef:6,potato:4,carrot_big:4,leek:3 v=deep g=teal
 dana-yahni stew c=a03c18 m=beef:8,onionbrown:4,tomd:1 v=guvec
-dana-incik plate v=deep i=shank:1 c=a84a1e m=carrotd:4,celerybit:2 s=1.35 g=indigo ang=-10
+dana-incik plate v=deep i=shank:1 c=a84a1e m=carrotd:4,celerybit:2 s=1.35 g=indigo
 dana-dil plate v=platter i=tongueslices:1 s=1.5 sd=carrot g=sage c=c9713a
 dana-ciger-tava plate v=platter m=livers:1 mh=.4 sd= onions=1 g=white lemon=1
 kuzu-ciger-tava heap m=livers:9,redonion:0 v=pan lemon=1
@@ -124,21 +124,21 @@ etli-karnabahar stew c=d0622a m=floret:7,beef:4,tomd:1 v=deep g=indigo
 etli-ayva stew c=c06a28 m=quince:7,lamb:5 v=guvec
 etli-erik stew c=b85a24 m=plum:6,lamb:6 v=deep g=white
 etli-kayisi-yahni stew c=b85c20 m=apricot:7,lamb:6 v=deep g=teal
-etli-kabak-dolmasi plate v=deep i=zucchini_mst:5 c=d2642a s=1.2 rows=2 dip=fdf8ec g=white
-etli-patlican-dolmasi plate v=dish i=eggplant_mst:5 c=c8501f s=1.15 rows=2 dip=fdf8ec g=cream
-etli-domates-dolmasi plate v=dish i=tomato_mst:5 c=d2602a s=1.05 rows=2 dip=fdf8ec g=teal
+etli-kabak-dolmasi plate v=deep i=zucchini_mst:5 c=d2642a s=1.2 dip=fdf8ec g=white
+etli-patlican-dolmasi plate v=dish i=eggplant_mst:5 c=c8501f s=1.15 dip=fdf8ec g=cream
+etli-domates-dolmasi plate v=dish i=tomato_mst:5 c=d2602a s=1.05 dip=fdf8ec g=teal
 etli-yaprak-sarma stack i=sarma:1 v=platter n=22 dip=fdf8ec g=white
 etli-pazi-sarmasi stack i=sarma_kale:1 v=plate n=16 c=cf5a24 g=cream lemon=1
 kuru-dolma plate v=plate i=pepper_dry:4+eggplant_st:3 s=1.05 c=c04a1c g=sand
 mumbar-dolmasi stack i=mumbar:1 n=9 v=platter g=white
-sogan-dolmasi plate v=dish i=onion_st:6 c=c9561f s=1.1 rows=2 dip=fdf8ec g=sage
+sogan-dolmasi plate v=dish i=onion_st:6 c=c9561f s=1.1 dip=fdf8ec g=sage
 ayva-dolmasi plate v=platter i=quince_st:3 s=1.2 c=c4702a g=white
 kabak-cicegi-dolmasi stack i=blossom:1 n=8 v=platter g=blue lemon=1
 kereviz-dolmasi plate v=deep i=celeriac_rst:3 s=1.1 c=d9813a g=teal
-havuc-dolmasi plate v=platter i=carrot_st:6 s=1.15 rows=2 c=c9561f dip=fdf8ec g=white
+havuc-dolmasi plate v=platter i=carrot_st:6 s=1.15 c=c9561f dip=fdf8ec g=white
 lahana-dolmasi stack i=sarma_pale:1 n=12 v=plate g=blue lemon=1
-zeytinyagli-patlican-dolmasi plate v=platter i=eggplant_st:5 s=1.12 rows=2 g=white
-zeytinyagli-domates-dolmasi plate v=platter i=tomato_st:5 s=1.02 rows=2 g=cream
+zeytinyagli-patlican-dolmasi plate v=platter i=eggplant_st:5 s=1.12 g=white
+zeytinyagli-domates-dolmasi plate v=platter i=tomato_st:5 s=1.02 g=cream
 zeytinyagli-barbunya stew c=cc7a3c m=bean_brown:12,carrotd:3,tomd:1 v=deep g=white lemon=1
 zeytinyagli-bakla stew c=c8c070 m=fava:12,tomd:2 v=platter g=cream lemon=1
 zeytinyagli-kereviz stew c=e2b45c m=celeriac:9,carrot:5 v=platter g=sage lemon=1
@@ -155,5 +155,5 @@ zeytinyagli-bezelye stew c=d6a04a m=pea:16,carrotd:4 v=platter g=white
 zeytinyagli-brokoli stew c=c4b058 m=broccoli:8,tomd:2 v=deep g=cream lemon=1
 zeytinyagli-pazi stew c=94963e m=wilted:12,rice_s:5 v=deep g=teal lemon=1
 zeytinyagli-yer-elmasi stew c=dc9a4c m=jerusalem:10 v=platter g=indigo
-zeytinyagli-kuskonmaz plate v=platter i=asparagus:12 s=1.7 ang=6 rows=1 gap=.8 m=tomd:1 mh=.02 lemon=1 g=white
+zeytinyagli-kuskonmaz plate v=platter i=asparagus:11 rows=1 ang=74 gap=1.0 top=tomd:12 lemon=1 g=white
 zeytinyagli-mantar stew c=c08a4c m=mushroom:12 v=deep g=blue lemon=1
