@@ -153,6 +153,92 @@
    }
   ]
  },
+ "59310039-04f9-4a5b-8a96-4d11e1758760": {
+  "hash": "2d1af8a6772fc13a",
+  "equipment": [
+   "Fırın tepsisi (kızartma tepsisi)",
+   "Geniş tava (yaklaşık 28 cm)",
+   "Muffin kalıbı",
+   "Küçük tencere (sos için)",
+   "Çırpma teli",
+   "Kase",
+   "Süzgeç",
+   "Folyo",
+   "Fırın eldiveni"
+  ],
+  "prep": [
+   "Patatesleri soy, 4 parçaya kes; hepsi aynı büyüklükte olsun.",
+   "Soğanı soy, ince dilimle.",
+   "Bonfileyi kağıt havluyla kurula; kuru et daha iyi kızarır.",
+   "Et suyunu ısıt, sıcak tut; sosta lazım olacak."
+  ],
+  "steps": [
+   {
+    "how": [
+     "{{4}} sütü, {{3}} unu, yumurtaları ve bir tutam tuzu kaseye koy.",
+     "Çırpma teliyle pürüzsüz olana kadar çırp; topak kalmasın.",
+     "Hamuru buzdolabına koy ve sayacı 30 dakikaya kur."
+    ],
+    "cue": "Hamur pürüzsüz, kaşıktan akıcı ve topaksız.",
+    "rescue": "Topak varsa çırpmaya devam et; topaklı hamur kabarmaz."
+   },
+   {
+    "how": [
+     "Patatesleri tuzlu kaynar suda haşla; sayacı 5 dakikaya kur.",
+     "Süzgeçte iyice süz, sıvı yağla kaplayıp fırın tepsisine diz."
+    ],
+    "cue": "Patateslerin kenarları hafif pürüzlü ve bıçak ortasına kolay giriyor.",
+    "rescue": "Patatesler dağılıyorsa süreyi fazla tutmuşsun; bir dahaki sefere sayacı takip et."
+   },
+   {
+    "how": [
+     "Fırını şimdi 220 dereceye ayarla; ısınsın.",
+     "Bonfileyi tuz ve karabiberle tatlandır.",
+     "Geniş tavada sıvı yağı kızdır; eti koy ve her tarafını mühürle."
+    ]
+   },
+   {
+    "how": [
+     "Eti patateslerin arasına, tepsiye koy; tepsiyi fırının orta rafına yerleştir.",
+     "Sayacı 20 dakikaya kur ve patatesleri bir kez çevir."
+    ],
+    "cue": "Patateslerin kenarları altın rengi, etin dışı kızarmış."
+   },
+   {
+    "how": [
+     "Fırını 180 dereceye düşür; tepsiyi yerinde bırak.",
+     "Sayacı başlat; fırını sık açma, ısı kaçar."
+    ],
+    "rescue": "Üstü çok hızlı kararıyorsa eti folyoyla gevşekçe ört."
+   },
+   {
+    "how": [
+     "Fırın eldiveni tak, eti tepsiden al ve kesme tahtasına koy.",
+     "Folyoyu gevşekçe sar; sayacı 20 dakikaya kur.",
+     "Tepsideki suları tepside bırak; sosta lazım olacak."
+    ],
+    "cue": "Et dinlendi; kesince suyu fazla akmıyor."
+   },
+   {
+    "how": [
+     "Fırını 220 dereceye çıkar; ısınmasını bekle.",
+     "Muffin kalıplarının her gözüne sıvı yağ koy; tepsiyi fırına koyup yağ kızana kadar bekle.",
+     "Hamuru gözlere yavaşça dök; sayacı 20 dakikaya kur."
+    ],
+    "cue": "Yorkshire'lar kabarmış, kenarları altın rengi.",
+    "rescue": "Kabarmıyorsa yağ yeterince kızmamıştı; bir dahaki sefere yağı önce iyice ısıt."
+   },
+   {
+    "how": [
+     "Tepside kalan suları ve dilimlediğin soğanı küçük tencereye al; orta ateşe koy.",
+     "Sayacı başlat ve ara ara karıştırarak kavur.",
+     "{{7}} tereyağını ekle, eriyince {{8}} sıcak et suyunu dök ve sosu kaynat.",
+     "Dinlenen eti dilimle; patates, Yorkshire ve sosla birlikte sıcak servis et."
+    ],
+    "cue": "Soğan yumuşamış, sos fokurduyor."
+   }
+  ]
+ },
  "5ba0d2ee-b300-43ff-af48-08d5c01b5f6d": {
   "hash": "a470bd49f5443d65",
   "equipment": [
@@ -403,6 +489,95 @@
      "Çıkarırken fırın eldiveni kullan; kap çok sıcak."
     ],
     "rescue": "Üstü çabuk kararıyorsa kabı gevşekçe folyoyla ört."
+   }
+  ]
+ },
+ "8d3fcb15-e827-4a2e-af49-106df6d63c60": {
+  "hash": "bddc1ddbde426e67",
+  "equipment": [
+   "Büyük tencere (patatesler için)",
+   "Geniş tencere (sos için)",
+   "Fırın kabı (yaklaşık 20x25 cm)",
+   "Süzgeç",
+   "Patates ezici",
+   "Rende",
+   "Tahta kaşık",
+   "Kesme tahtası ve bıçak",
+   "Fırın eldiveni",
+   "Kase (püre için)"
+  ],
+  "prep": [
+   "Patatesleri soy, parçalara kes.",
+   "Pırasayı halka halka doğra, bir kaseye al; suda çalkalayıp aradaki kumu temizle.",
+   "Soğanı soy, ince doğra.",
+   "Maydanozu yıka, ince kıy; yarısını sosa, kalanını servise ayır.",
+   "Cheddarı rendele.",
+   "Morinayı ve somonu 3-4 cm'lik küpler halinde doğra; karidesleri kağıt havluyla kurula."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Patatesleri büyük tencereye koy; üstünü kaplayacak kadar soğuk su ve tuz ekle.",
+     "Kaynayınca ateşi orta yap ve sayacı 20 dakikaya kur.",
+     "Süzgeçte süz, tencereye geri koy; {{4|40|g|40 gram}} tereyağını, {{5|100|ml|100 ml}} sütü ve biraz tuzu ekleyip pürüzsüz ez.",
+     "Püreyi bir kaseye al, kenarda beklesin."
+    ],
+    "cue": "Çatal patatesin ortasına kolayca giriyor.",
+    "rescue": "Patatesler dağılıyorsa ateş fazla yüksekti; bir dahaki sefere kısık tut."
+   },
+   {
+    "how": [
+     "Geniş tencerede kalan tereyağını kısık ateşte erit.",
+     "Soğanı ve pırasayı ekle; yumuşayana kadar karıştırarak kavur."
+    ],
+    "cue": "Soğan ve pırasa yumuşak, rengi değişmemiş."
+   },
+   {
+    "how": [
+     "{{6}} unu serp; sayacı 1 dakikaya kur ve tahta kaşıkla karıştır.",
+     "Kalan sütü azar azar ekle, her seferinde çırp; topak kalmasın."
+    ],
+    "cue": "Sos pürüzsüz ve kıvamlı, topak yok.",
+    "rescue": "Topak oluşursa çırpmaya devam et; ateş kısık olsun."
+   },
+   {
+    "how": [
+     "Sosu kısık ateşte sayacı 5 dakikaya kurarak pişir; ara sıra karıştır.",
+     "Maydanozun yarısını ekle ve karıştır."
+    ],
+    "cue": "Sos koyulaşmış, kaşıkta kalıyor; tencerenin dibi yanmamış.",
+    "rescue": "Sos çok koyulaşıp topaklandıysa bir kaşık su ekle ve çırp."
+   },
+   {
+    "how": [
+     "Morina ve somon küplerini sosa yavaşça ekle.",
+     "Karidesleri ekle; kısık ateşte sayacı 3 dakikaya kurarak pişir.",
+     "Kaynatma, yoksa balık dağılır."
+    ],
+    "cue": "Balık beyazlaşmış ve çatalla ayrılıyor; karidesler pembeleşmiş.",
+    "rescue": "Balık sosun dibine yapışıyorsa karıştırmak yerine tencereyi nazikçe salla."
+   },
+   {
+    "how": [
+     "Fırını şimdi 200 dereceye ayarla; ısınsın.",
+     "Balıklı sosu fırın kabına dök, düzgünce yay.",
+     "Kasedeki püreyi üstüne kaşıkla yay, kenarlarına kadar kapat; sonra rendelediğin cheddarı serp."
+    ]
+   },
+   {
+    "how": [
+     "Kabı ısınmış fırının orta rafına koy; sayacı başlat.",
+     "Fırını sık açma; ısı kaçar."
+    ],
+    "rescue": "Üstü çabuk kararıyorsa kabı gevşekçe folyoyla ört."
+   },
+   {
+    "how": [
+     "Kabı fırın eldiveniyle çıkar; çok sıcak.",
+     "Sayacı 5 dakikaya kur ve kabı dinlendir.",
+     "Kalan maydanozu üstüne serp ve servis et."
+    ],
+    "cue": "Peynir erimiş ve üstü altın renk; sos yerleşmiş."
    }
   ]
  },

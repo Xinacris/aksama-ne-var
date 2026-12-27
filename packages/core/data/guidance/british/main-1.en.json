@@ -153,6 +153,92 @@
    }
   ]
  },
+ "59310039-04f9-4a5b-8a96-4d11e1758760": {
+  "hash": "2d1af8a6772fc13a",
+  "equipment": [
+   "A roasting tin",
+   "A wide frying pan (about 28 cm)",
+   "A muffin tin",
+   "A small saucepan (for the gravy)",
+   "A whisk",
+   "A bowl",
+   "A sieve",
+   "Foil",
+   "Oven gloves"
+  ],
+  "prep": [
+   "Peel the potatoes and cut them into 4 pieces, all about the same size.",
+   "Peel the onion and slice it thinly.",
+   "Pat the beef fillet dry with kitchen paper; dry meat browns better.",
+   "Heat the beef stock and keep it hot; you'll need it for the gravy."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Put {{4}} of milk, {{3}} of flour, the eggs and a pinch of salt in a bowl.",
+     "Whisk with the whisk until smooth, with no lumps.",
+     "Put the batter in the fridge and start the timer for 30 minutes."
+    ],
+    "cue": "The batter is smooth, runs off the whisk and has no lumps.",
+    "rescue": "If it has lumps, whisk again; lumpy batter won't rise."
+   },
+   {
+    "how": [
+     "Boil the potatoes in salted water and start the timer for 5 minutes.",
+     "Drain them well in the sieve, then toss with oil and spread them in the roasting tin."
+    ],
+    "cue": "The edges look slightly rough and a knife goes into the middle easily.",
+    "rescue": "If they fall apart, they were boiled too long; next time watch the timer."
+   },
+   {
+    "how": [
+     "Set the oven to 220 degrees now so it heats up.",
+     "Season the fillet with salt and black pepper.",
+     "Heat a little oil in the wide pan and sear the beef on all sides."
+    ]
+   },
+   {
+    "how": [
+     "Put the beef in the tin among the potatoes and set the tin on the middle shelf.",
+     "Start the timer for 20 minutes and turn the potatoes once."
+    ],
+    "cue": "The potatoes are golden at the edges and the outside of the beef is browned."
+   },
+   {
+    "how": [
+     "Turn the oven down to 180 degrees and leave the tin where it is.",
+     "Start the timer and don't open the door too often; the heat escapes."
+    ],
+    "rescue": "If the outside darkens too fast, cover the beef loosely with foil."
+   },
+   {
+    "how": [
+     "Wear oven gloves, move the beef from the tin to a board.",
+     "Wrap it loosely in foil and start the timer for 20 minutes.",
+     "Leave the juices in the tin; you'll need them for the gravy."
+    ],
+    "cue": "The beef has rested and doesn't run much juice when you cut it."
+   },
+   {
+    "how": [
+     "Turn the oven up to 220 degrees and let it heat.",
+     "Put a little oil in each muffin hole and heat the tin in the oven until the oil is hot.",
+     "Pour the batter into the holes and start the timer for 20 minutes."
+    ],
+    "cue": "The Yorkshires have risen and the edges are golden.",
+    "rescue": "If they don't rise, the oil wasn't hot enough; heat it properly next time."
+   },
+   {
+    "how": [
+     "Pour the juices left in the roasting tin into the small saucepan, add the sliced onion and set it over medium heat.",
+     "Start the timer and fry, stirring now and then.",
+     "Add {{7}} of butter, and once it has melted pour in {{8}} of hot beef stock and bring the gravy to the boil.",
+     "Slice the rested beef and serve it hot with the potatoes, the Yorkshires and the gravy."
+    ],
+    "cue": "The onion is soft and the gravy is bubbling."
+   }
+  ]
+ },
  "5ba0d2ee-b300-43ff-af48-08d5c01b5f6d": {
   "hash": "a470bd49f5443d65",
   "equipment": [
@@ -403,6 +489,95 @@
      "Use oven gloves to take it out; the dish is very hot."
     ],
     "rescue": "If the top darkens too quickly, cover the dish loosely with foil."
+   }
+  ]
+ },
+ "8d3fcb15-e827-4a2e-af49-106df6d63c60": {
+  "hash": "bddc1ddbde426e67",
+  "equipment": [
+   "A large pan (for the potatoes)",
+   "A wide pan (for the sauce)",
+   "An ovenproof dish (about 20x25 cm)",
+   "A sieve",
+   "A potato masher",
+   "A grater",
+   "A wooden spoon",
+   "A chopping board and knife",
+   "Oven gloves",
+   "A bowl (for the mash)"
+  ],
+  "prep": [
+   "Peel the potatoes and cut them into chunks.",
+   "Slice the leek into rings, put them in a bowl and rinse off the grit between the layers.",
+   "Peel the onion and chop it finely.",
+   "Chop the parsley finely and keep half for the sauce, half for serving.",
+   "Grate the cheddar.",
+   "Cut the cod and salmon into 3 to 4 cm chunks, and dry the prawns with kitchen paper."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Put the potatoes in the large pan, cover with cold water and add salt.",
+     "Once it boils, turn the heat to medium and start the timer for 20 minutes.",
+     "Drain well, return to the pan, add {{4|40|g|40 g}} of the butter, {{5|100|ml|100 ml}} of the milk and a little salt, and mash until smooth.",
+     "Move the mash into a bowl and set it aside."
+    ],
+    "cue": "A fork goes easily into the middle of a potato.",
+    "rescue": "If they fall apart, the heat was too high; keep it lower next time."
+   },
+   {
+    "how": [
+     "Melt the rest of the butter in the wide pan over gentle heat.",
+     "Add the onion and leek and stir until soft, without letting them brown."
+    ],
+    "cue": "The onion and leek are soft and pale."
+   },
+   {
+    "how": [
+     "Sprinkle {{6}} of plain flour over the pan, set the timer for 1 minute and stir.",
+     "Add the rest of the milk little by little, whisking after each addition, until smooth."
+    ],
+    "cue": "The sauce is smooth with no lumps.",
+    "rescue": "If lumps form, keep whisking on low heat."
+   },
+   {
+    "how": [
+     "Simmer the sauce gently for 5 minutes on the timer, stirring now and then.",
+     "Stir in half of the parsley."
+    ],
+    "cue": "The sauce is thick and sticks to the spoon.",
+    "rescue": "If it has thickened too much or gone lumpy, add a spoonful of water and whisk."
+   },
+   {
+    "how": [
+     "Add the cod and salmon chunks to the sauce gently.",
+     "Add the prawns and cook gently on the timer for 3 minutes.",
+     "Don't let it boil, or the fish will break up."
+    ],
+    "cue": "The fish is white and flakes easily; the prawns are pink.",
+    "rescue": "If the fish sticks to the bottom, shake the pan gently instead of stirring."
+   },
+   {
+    "how": [
+     "Set the oven to 200°C now so it heats up.",
+     "Pour the fish mixture into the ovenproof dish and spread it evenly.",
+     "Spoon the mash from the bowl over the top to the edges, then scatter the grated cheddar over it."
+    ]
+   },
+   {
+    "how": [
+     "Put the dish on the middle shelf of the hot oven and start the timer.",
+     "Don't keep opening the door, or the heat escapes."
+    ],
+    "rescue": "If the top browns too quickly, cover the dish loosely with foil."
+   },
+   {
+    "how": [
+     "Take the dish out with oven gloves; it is very hot.",
+     "Set the timer for 5 minutes and let the dish rest.",
+     "Scatter the rest of the parsley over the top and serve."
+    ],
+    "cue": "The cheddar has melted and the top is golden, with the sauce settled."
    }
   ]
  },

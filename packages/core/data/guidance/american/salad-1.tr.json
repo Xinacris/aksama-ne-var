@@ -180,5 +180,77 @@
     ]
    }
   ]
+ },
+ "f3c93923-bbee-45b4-91a3-022d7eaa2fe3": {
+  "hash": "68c0eac90fbb0475",
+  "equipment": [
+   "Geniş fırın tepsisi",
+   "Büyük karıştırma kasesi",
+   "Küçük kase (sos için)",
+   "Havan ya da kase ve bıçak",
+   "Çırpıcı",
+   "Rende",
+   "Maşa",
+   "Kağıt havlu"
+  ],
+  "prep": [
+   "Sarımsakları soy, bıçağın yassı yüzüyle ez; yarısını kruton için ayır, yarısı sos için kalsın.",
+   "Ekmeğin kabuklarını kes, kalan kısmı yaklaşık 1 cm'lik küpler halinde doğra.",
+   "Marulu yıka, iyice kurula ve elinle büyük parçalara ayır.",
+   "Ançüezleri yağından süz, bıçağın yassı yüzüyle ez.",
+   "Yumurtanın sarısını akından ayır.",
+   "Parmesanın hepsini ince rendele; yarısını sosa, yarısını servise ayır.",
+   "Limonu sıkıp suyunu küçük bir kaseye al.",
+   "Karabiberi taze öğüt."
+  ],
+  "steps": [
+   {
+    "how": [
+     "Fırını şimdi 180 dereceye ayarla; tepsi girene kadar ısınsın.",
+     "Ekmek küplerini bir kaseye al; {{2|3|yemek kaşığı|3 yemek kaşığı}} zeytinyağını, ezdiğin sarımsağın yarısını ve bir tutam tuzu ekle, elinle karıştır.",
+     "Küpleri tek kat halinde tepsiye yay; üst üste yığılmasın."
+    ],
+    "cue": "Her küp yağlanmış; küpler tepside tek kat duruyor."
+   },
+   {
+    "how": [
+     "Tepsiyi fırının orta rafına koy ve sayacı 10 dakikaya kur.",
+     "Bir kez fırını aç, küpleri karıştırıp tepsiyi geri koy ki eşit kızarsın."
+    ],
+    "cue": "Küplerin dışı altın sarısı, dokununca çıtır ama sert değil.",
+    "rescue": "Kenarları koyulaşıyorsa tepsiyi hemen çıkar; kararmış kruton acılaşır."
+   },
+   {
+    "how": [
+     "Kalan sarımsağı bir tutam tuzla küçük kaseye koy; kaşığın arkasıyla macun gibi olana kadar ez.",
+     "Ançüezleri ekle ve macuna karıştır; topak kalmasın.",
+     "Yumurta sarısını, {{7}} Dijon hardalını, {{8}} Worcestershire sosunu ve limon suyunu ekle.",
+     "Kaseyi ıslak bir bezin üstüne koy ki kaymasın; çırpıcıyı dibe kadar sokup iyice çırp."
+    ],
+    "cue": "Macun pürüzsüz, sarı ve topaksız; ançüezler tamamen karışmış."
+   },
+   {
+    "how": [
+     "Kalan zeytinyağını ince ince, yavaş yavaş dök; durmadan çırp.",
+     "Yağı birden dökersen sos ayrılır; hızını düşür ve çırpmaya devam et.",
+     "Rendelediğin parmesanı karıştır, tadına bakıp tuz ve karabiberle ayarla."
+    ],
+    "rescue": "Sos ayrılıp yağlanırsa bir kaşık soğuk su ekleyip hızla çırp; sos toparlanır."
+   },
+   {
+    "how": [
+     "Marulu büyük kaseye al, sosun yarısını kenarından dök.",
+     "Maşayla alttan üste doğru çevir; yapraklar ezilmesin.",
+     "Her yaprak sıvanınca dur."
+    ],
+    "cue": "Yapraklar parlak ve sosla kaplı, kasenin dibinde sıvı birikmemiş."
+   },
+   {
+    "how": [
+     "Krutonları ve servis için ayırdığın parmesanı en son ekle; bir kez hafifçe karıştırıp hemen servis et.",
+     "Kalan sosu küçük bir kaseye koy ve masaya ayrı koy."
+    ]
+   }
+  ]
  }
 }
