@@ -39,13 +39,13 @@ To change one dish, edit its line. To change a piece for every dish, edit the pi
 
 The same spec gives the same arrangement. The graphics card itself may differ by one grey level out of 255 between two runs.
 
-## Hosting (not done, waits for the owner)
+## Hosting (live since 27 December 2026)
 
-Recommended: a new public bucket **`catalog-images`** in the app's own Supabase Storage. Checked read-only on 27 December 2026: Storage and its disk store (MinIO) run and answer through `aksama-ne-var-db.mustafalieren.tr`; the server has 23 GB free of 48. It holds one copy, needs no new service, and a new web deploy doesn't touch it. The existing bucket `recipe-images` stays for households' own photos: it is private and its access rules belong to that.
+The pictures are in the public bucket **`catalog-images`**, folder `v1/`, of the app's own Supabase Storage. Checked read-only on 27 December 2026: Storage and its disk store (MinIO) run and answer through `aksama-ne-var-db.mustafalieren.tr`; the server has 23 GB free of 48. It holds one copy, needs no new service, and a new web deploy doesn't touch it. The existing bucket `recipe-images` stays for households' own photos: it is private and its access rules belong to that.
 
 Against the alternatives: a persistent volume on the web container needs a change in Coolify and its own upload path; inside the Docker image every deploy would store all pictures again.
 
-After the owner's yes:
+How it was done, and how to do it again for a new set (`--folder v2`):
 
 1. `SUPABASE_URL=… SUPABASE_SERVICE_KEY=… $PY upload.py ~/aksama-gorsel/out --confirm` (creates the bucket, never overwrites or deletes, can be run again).
 2. Base address `https://aksama-ne-var-db.mustafalieren.tr/storage/v1/object/public/catalog-images/v1`: in Coolify as the build variable `NEXT_PUBLIC_RECIPE_IMAGE_BASE`, on the phone in `apps/mobile/eas.json` as `EXPO_PUBLIC_RECIPE_IMAGE_BASE`.

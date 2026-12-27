@@ -13,7 +13,8 @@
         "image": "sdk-57"
       },
       "env": {
-        "EXPO_PUBLIC_API_URL": "https://aksama-ne-var.mustafalieren.tr"
+        "EXPO_PUBLIC_API_URL": "https://aksama-ne-var.mustafalieren.tr",
+        "EXPO_PUBLIC_RECIPE_IMAGE_BASE": "https://aksama-ne-var-db.mustafalieren.tr/storage/v1/object/public/catalog-images/v1"
       }
     },
     "simulator": {

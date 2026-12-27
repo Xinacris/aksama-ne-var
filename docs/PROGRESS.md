@@ -269,7 +269,7 @@ Web'de rehber baştan inmiyor, yalnızca açılan tarifin bulunduğu küçük do
 6. Telefonda bir tarifi Türkçe aç, altı çizili bir kelimeye dokun.
 7. Önceki turdan kalan işler (panel hesabı, mağaza hesapları, videodan tarif anahtarları) duruyor: yukarıda "Round 3.8 — the owner's list".
 
-## Round 3.10 — a painted picture for every recipe (branch `recipe-images`, 27 December 2026, NOT merged)
+## Round 3.10 — a painted picture for every recipe (27 December 2026)
 
 - **All 1,000 catalog recipes have a picture**, drawn by code in Blender and painted over by a brush filter: 60 templates, no image AI, no paid service. 800 px 49.2 MB + 400 px 15.6 MB = 64.9 MB (65 KB a pair). Nothing is in git; everything is in `~/aksama-gorsel/` on the owner's computer.
 - Every contact sheet was looked at; 88 pictures were corrected and drawn again. **20 are still weak** and listed with the reason in `tools/recipe-images/weak.txt`; they come first on the preview page `~/aksama-gorsel/onizleme/index.html`.
@@ -277,7 +277,9 @@ Web'de rehber baştan inmiyor, yalnızca açılan tarifin bulunduğu küçük do
 - **Checks:** lint, typecheck, unit (core 618, web 319, mobile 120), build, Playwright 125 passed / 19 skipped, expo-doctor 21/21, both exports. Looked at: web at 390 px (light, dark) and 1440 px; Android emulator with pictures, from its disk cache, and with the picture server off. **Not tested:** iPhone, a real phone, a slow connection by eye, the real server.
 - How it works, how to change a picture, and hosting: `docs/RECIPE-IMAGES.md`. Choices: `docs/DECISIONS.md` › Round 3.10.
 
-**What the owner still has to do:** look at the preview page and say which pictures to redo, or yes. After the yes: create the public bucket `catalog-images`, run the upload script (so far only a dry run), set the two base addresses, merge, and build a new phone version.
+**Live:** the owner looked and said yes on 27 December. 2,000 files are in the public bucket `catalog-images/v1` of the app's Supabase; the web reads them through the Coolify build variable `NEXT_PUBLIC_RECIPE_IMAGE_BASE`. To take them away: empty the variable and deploy.
+
+**Still open:** the phone shows them only after a new build (`eas.json` has the address); the 20 weak pictures; the masters exist only on the owner's computer.
 
 ## In progress
 
