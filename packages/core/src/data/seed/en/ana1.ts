@@ -39,7 +39,7 @@ export const ana1En: Record<string, EnRecipe> = {
       "Chop the garlic, two tomatoes and two peppers, add them to the mince and season with salt and pepper.",
       "Lay the aubergines in a baking dish, open them down the middle with a spoon and fill them.",
       "Top with tomato slices and long green peppers.",
-      "Loosen the tomato paste in a cup of hot water and pour it into the dish.",
+      "Loosen the pepper paste in a cup of hot water and pour it into the dish.",
       "Bake at 180°C for 30 minutes.",
     ],
   },
