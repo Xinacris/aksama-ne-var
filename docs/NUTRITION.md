@@ -69,7 +69,16 @@ Never more than the recipe lists. Which recipe fries what is in `FRYING`; recipe
 - **999 of 1,000** recipes have values. Without: `kelle-paca-corbasi` (no FDC row for lamb head and trotters).
 - No recipe is more than 15% away from 4 × protein + 4 × carbohydrate + 9 × fat + 7 × alcohol. Single rows that are: cocoa, baking powder and vinegars (fibre, minerals and acids counted as carbohydrate); the unit test lists them.
 - Under 50 kcal: `tursu` (vegetables in brine), `biber-kizartmasi` (peppers only).
-- Over 1,000 kcal, read one by one and left as they are, because the recipe really is that rich: `findikli-kurabiye` (the whole batch for 4), `eggs-benedict` and `steak-frites` (butter sauces, for 2), `cornish-pasty` (250 g butter, one big pasty each), `kunefe` (400 g sugar for 4), `perde-pilavi`, `kuzu-kaburga-dolmasi` (fatty ribs, fat not subtracted), `pacanga-boregi` (6 large yufka for 4). **Servings that look small for the amounts** are for the owner to decide: `findikli-kurabiye`, `kunefe`, `pacanga-boregi`, `katmer`, `baklava`, `puf-boregi`.
+- Over 1,000 kcal, read one by one and left as they are, because the recipe really is that rich: `eggs-benedict` and `steak-frites` (butter sauces, for 2), `cornish-pasty` (250 g butter, one big pasty each), `perde-pilavi`, `kuzu-kaburga-dolmasi` (fatty ribs, fat not subtracted).
+- Servings corrected from the weight of all ingredients (27 December; amounts unchanged):
+
+| Recipe | Ingredients | Before | Now | A serving now |
+|---|---|---|---|---|
+| `kunefe` | 1,560 g with the syrup | 4: 390 g, 1,205 kcal | 8 | 195 g, 602 kcal (a shop portion is about 150-200 g) |
+| `pacanga-boregi` | 1,530 g with the oil taken up | 4: 382 g, 1,306 kcal | 8 | 190 g, 653 kcal (a börek portion is about 150-200 g; 12 rolls, sliced) |
+| `findikli-kurabiye` | 863 g | 4: 216 g, 1,036 kcal | 12 | 72 g, 345 kcal (about 3 walnut-sized cookies) |
+
+- Looked at the same way, listed only, for the owner to decide: `perde-pilavi` (541 g, 1,226 kcal; 6 would give 360 g, 817 kcal) and `puf-boregi` (229 g, 1,000 kcal; 6 would give 153 g, 667 kcal) look small for the amounts, `katmer` (229 g, 959 kcal) and `baklava` (232 g, 862 kcal) too. `kuzu-kaburga-dolmasi` (508 g, about half of it water and rice), `steak-frites` (655 g), `cornish-pasty` (458 g) and `eggs-benedict` (396 g) are big plates, but the count fits how they are served.
 
 ### Fifteen well-known dishes against published values
 

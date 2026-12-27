@@ -217,11 +217,9 @@ Videodan tarifi açmak için, bu sırayla. Ayrıntılar `monetization/native` da
 
 **Bilgin olsun:** (25 Aralık notu; 26 Aralık'ta %51.) Sunucu diski %74 dolu. En çok yer kaplayan, bu uygulama değil whattowatch'ın TMDB önbelleği (5,7 GB, günde yaklaşık 3 GB büyüyor). Bu uygulamanın derleme artıkları azaltıldı. %80'i geçerse yeni sürüm göndermeden önce yer açmak gerekir. 23 ve 24 Aralık veritabanı yedekleri boş, 25 Aralık yedeği sağlam.
 
-## In progress
+## Round 3.9 — the morning note of 26 December
 
-Nothing. Round 3.9 is merged; `monetization/native` stays unmerged on purpose.
-
-## Sabah notu
+Kept for its figures. Its owner's list is replaced by the one at the end.
 
 Tur bitti: üç bölüm de `main`'de. Tariflerde artık porsiyon başına besin değeri var. 993 tarifte, ilk kez yemek yapan birinin izleyebileceği adım adım açıklamalar da var.
 
@@ -270,3 +268,22 @@ Web'de rehber baştan inmiyor, yalnızca açılan tarifin bulunduğu küçük do
 5. İstersen rehbersiz 7 tarifi onarmamı söyle.
 6. Telefonda bir tarifi Türkçe aç, altı çizili bir kelimeye dokun.
 7. Önceki turdan kalan işler (panel hesabı, mağaza hesapları, videodan tarif anahtarları) duruyor: yukarıda "Round 3.8 — the owner's list".
+
+## In progress
+
+Nothing. Round 3.9 and the follow-ups of 27 December are merged; `monetization/native` stays unmerged on purpose.
+
+## Sabah notu
+
+27 Aralık: güvenlik güncellemesi ve tarif düzeltmeleri bitti.
+
+- **Next.js 16.4.0 → 16.5.3, sharp 0.35.5 → 0.35.6.** Uygulama iki kritik açıktan etkilenmiyordu: `use cache` hiç kullanılmıyor, konteyner de Alpine (açık glibc ister). Sunucuda şüpheli süreç, cron ya da konteyner bulunmadı.
+- **Rehber artık 1.000 tarifin hepsinde var.** Kalan 7 tarif onarıldı, aynı doğrulayıcıdan ve yeni bir denetimden geçti.
+- **Çiğ yumurta:** `kabakli-borek`, `pirasali-borek`, `kol-boregi`, `peynirli-borek` tuzu yumurtadan önce ayarlıyor. `sezar-salata` pastörize yumurta istiyor.
+- **Kişi sayısı:** künefe 4 → 8, paçanga böreği 4 → 8, fındıklı kurabiye 4 → 12. Hesap `docs/NUTRITION.md` içinde.
+
+**Senin yapman gerekenler**
+1. Kişi sayısı az görünen dört tarif için karar ver: `perde-pilavi`, `puf-boregi`, `katmer`, `baklava`.
+2. Şu 5 tarifi pişir ya da yemek bilmeyen birine ver: menemen, mercimek çorbası, tavuk sote (kolay), İzmir köfte (orta), etli yaprak sarma (zor).
+3. Telefonda bir tarifi Türkçe aç, altı çizili bir kelimeye dokun.
+4. Önceki turdan kalan işler: yukarıda "Round 3.8 — the owner's list".

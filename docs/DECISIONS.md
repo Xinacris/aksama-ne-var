@@ -588,3 +588,14 @@ Only these recipes differ from the start commit `74bd281`; 64 label entries got 
 - **Spelling and grammar:** `sutlu-nuriye`, `cipura-izgara`, `bildircin-kizartmasi`, `tuzlu-krep`, `perkedel-ve-tavuk`, `sezar-salata`, `cobb-salata`, `eggs-benedict`, `hasanpasa-koftesi`, `kiremitte-tavuk`, `islama-kofte`, `mantar-dolmasi`, `kereviz-salatasi`, `kozlenmis-biber-salatasi`, `kemik-suyu-corbasi`, `misir-unlu-corba`, `sutlu-pirinc-corbasi`, `nohut-salatasi`, `roka-salatasi`, `sogus-salata`, `biftek`, `dana-kavurma`.
 - **Left for the owner:** `kabakli-borek` step 4 and `pirasali-borek` step 3 say to season after the raw egg went in (food safety wording; the guidance seasons before the egg).
 - **Left as they are:** "siz" forms in some recipes, and ingredients listed as already peeled or chopped.
+
+## After round 3.9 — Next.js security update and recipe repairs (2026-12-27)
+
+- **Next.js 16.4.0 → 16.5.3, `eslint-config-next` with it, sharp 0.35.5 → 0.35.6.** React, React Native and Expo unchanged. Not `npm audit fix --force`.
+- **Exposure to the two critical issues: none found.** `use cache` / Cache Components isn't used anywhere in the code, and the running image is Alpine (musl), while the SVG issue needs glibc; `next/image` isn't used either. Read-only look at the server: no unknown process, cron entry, container, service or login.
+- **Playwright runs as four shards side by side on one build** (same 144 tests). The phone exports run with 2 workers, because with a cold cache they made one unit test miss its 5 seconds.
+- **Raw egg and salt.** All recipes and guidance were searched for tasting a mixture with raw egg, raw meat or raw flour. `kabakli-borek`, `pirasali-borek`: taste and salt first, then the egg. `kol-boregi`, `peynirli-borek`: "salt to taste" also stood after the egg, now before it. `sezar-salata`: the yolk is never cooked, so it got the same sentences as `tiramisu` (pasteurised egg, who should not eat it); tasting that dressing stays. No recipe tastes raw meat or raw flour.
+- **Left as they are:** soups that are salted after the egg-and-lemon mix went into the hot pot (`semizotu-corbasi`, `kuzu-incik-corbasi`, `tavuklu-pirinc-corbasi`): the step doesn't say to taste.
+- **Servings of `kunefe` (8), `pacanga-boregi` (8), `findikli-kurabiye` (12)**: the table is in `docs/NUTRITION.md`. The labels follow: the künefe pan holds all 8 and is not made for fewer than 4, a pan of paçanga still holds 6 rolls.
+- **`karniyarik` in English:** "tomato paste" in step 6 is the pepper paste of the ingredient list.
+- **The 7 recipes without guidance were repaired by hand** from their last version, passed the unchanged validator, and were read by fresh Haiku reviewers; the objections of the first reading were right and were fixed.
