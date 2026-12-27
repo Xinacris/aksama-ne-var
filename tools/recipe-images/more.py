@@ -137,6 +137,7 @@ alias('mushroom_ch', up('b98a5a', .36, .3, 'cheese', m='wet', d='8c5f38', flare=
 
 def _artveg():
     out = I.upright('a9ab62', .55, .28, 'none', None, 0, 'wet', d='c9c98a', flare=.15)[:1]
+    out.append(shift(blob((.46, .46, .12), hx('b9bb78'), 'wet', .05), .06))
     for k, n in (('carrotd', 7), ('pea', 13), ('potato_s', 5)):
         for _ in range(n):
             a, r = R.random() * TAU, .38 * math.sqrt(R.random())
@@ -205,18 +206,19 @@ alias('sis_satlb', lambda: S(['beef_s'], 2.1), (1.15, .16, .12), 'kuzu', .1)
 CR, CD = 'dfa648', 'a8641f'
 alias('pillow_s', lambda: [I.pillow()] + [shift(turn(blob((.04, .024, .014), hx('f3e2b8'), 'dairy', 0, 2, 7, 5), (0, 0, R.random() * 6)), .13, R.uniform(-.4, .4), R.uniform(-.35, .35)) for _ in range(22)], (.55, .5, .22), 'milföy|un|yufka', .1)
 alias('puff', lambda: I.pillow(.5, .42, .22, 'e2aa48', 'a8661f'), (.5, .42, .2), 'milföy|un', .1)
-alias('halfgoz', lambda: _halfgoz(), (1.3, .75, .1), 'un|yufka', .1)
+alias('halfgoz', lambda: _halfgoz(), (1.3, .75, .1), 'ıspanak', .1)
+alias('halfgoz_m', lambda: _halfgoz('9a5a30', '7a4224'), (1.3, .75, .1), 'kıyma', .1)
 
 
-def _halfgoz():
+def _halfgoz(tint='6f8a45', edge='8a9a50'):
     a = np.linspace(0, math.pi, 24)
     B = outline([(1.3 * math.cos(q), 1.3 * math.sin(q) - .55) for q in a], 130, 2)
 
     def top(b, x, y):
         q = browned('ecca8a', 'c48c48', x * 2, y * 2, 0, 1.6, .1)
-        q = mix(q, hx('6f8a45'), np.clip((nz(x * 3, y * 3, 4) - .3) * 2, 0, .35))
+        q = mix(q, hx(tint), np.clip((nz(x * 3, y * 3, 4) - .3) * 2, 0, .35))
         return mix(q, hx('7a4218'), np.clip((nz(x * 7, y * 7, 7, 1, 3) - .4) * 3, 0, .6))
-    return shift(slab(B, .15, top, lambda q, s: mix(hx('f0d9a4'), hx('8a9a50'), (np.abs(q - .5) < .2) * 1.), 'crust', .03, .2, .04), -.09)
+    return shift(slab(B, .15, top, lambda q, s: mix(hx('f0d9a4'), hx(edge), (np.abs(q - .5) < .2) * 1.), 'crust', .03, .2, .04), -.09)
 
 
 alias('pitawedge_f', lambda: shift(slab(outline([(-.55, 0)] + [(.5 * math.cos(q) + .02, .62 * math.sin(q)) for q in np.linspace(-.8, .8, 9)], 80, 2), .16, lambda b, x, y: browned('ecca88', 'b87a38', x * 4, y * 4, 0, 2, .15), lambda q, s: np.where((np.abs(q - .5) < .22)[:, None], hx('fbf3de'), hx('d9a55a')), 'crust', .02, .2), -.08), (.5, .42, .08), 'un|yufka', .3)

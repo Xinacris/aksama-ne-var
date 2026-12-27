@@ -305,7 +305,7 @@ def pasta(r, p):
     ops = []
     if kind in ('spag', 'tag', 'noodle'):
         o = {'spag': {'w': .042}, 'tag': {'w': .095, 'flat': .22, 'n': 90}, 'noodle': {'w': .038, 'n': 130}}[kind]
-        ops.append(['noodles', pc, {'k': .84 if v == 'plate' else .92, **o}])
+        ops.append(['noodles', pc, {'k': {'plate': .84, 'bowl': .74}.get(v, .92), **o}])
     else:
         if 'c' in p and p.get('coat', '1') == '1':
             ops.append(['pool' if v in ('plate', 'deep') else 'liquid', p['c'], {'k': .86} if v in ('plate', 'deep') else {'m': 'gloss'}])
@@ -385,7 +385,7 @@ def best(name, n, room, cx, cy, p, k=1., gap=1.06):
     return got
 
 
-SIDES = {'pilav': ['grain', 'rice_b', .42], 'fries': ['heap', {'fry': 1}, .42], 'rice': ['grain', 'rice', .42], 'bulgur': ['grain', 'bulgur', .42], 'potato': ['heap', {'potato_roast': 1}, .35],
+SIDES = {'pilav': ['grain', 'rice_b', .42], 'fries': ['heap', {'fry': 1}, .42], 'rice': ['grain', 'rice', .42], 'bulgur': ['grain', 'bulgur', .42], 'potato': ['heap', {'potato_roast': 1}, .2],
          'potatob': ['heap', {'potato_big': 1}, .3], 'mash': ['mound', 'f3dfa0', .32], 'onion': ['heap', {'redonion': 5, 'parsleybit': 3}, .2], 'wonion': ['heap', {'onion': 5, 'parsleybit': 3}, .2],
          'salad': ['heap', {'lettuce': 2, 'tomwedge': 1}, .28], 'green': ['heap', {'arugula': 1}, .25], 'lettuce': ['heap', {'lettuce': 1}, .2], 'tomato': ['heap', {'tomwedge': 1}, .2],
          'tom': ['heap', {'tomhalf': 1}, .14], 'carrot': ['heap', {'carrot_big': 1}, .22], 'pea': ['heap', {'pea': 1}, .2], 'yogurt': ['mound', 'fdf8ec', .2], 'slaw': ['heap', {'cabbage': 4, 'carrotstick': 1}, .3],
@@ -458,7 +458,7 @@ def plate(r, p):
         ops += sprig(r, (1.9 if v == 'platter' else 1.6, .1) if not sides else (-1.75, .55), .9)
     if 'dip' in p:
         c, _, t = p['dip'].partition('/')
-        ops.append(['smallbowl', -2.05, -2.45, c, {'table': 1, 'k': .3, 'glaze': 'sage', 'm': 'dairy' if c > 'ee' else 'gloss', **({'top': {t: 14}} if t else {})}])
+        ops.append(['smallbowl', *((-2.05, -2.45) if v == 'dish' else (-1.72, -2.52)), c, {'table': 1, 'k': .3, 'glaze': 'sage', 'm': 'dairy' if c > 'ee' else 'gloss', **({'top': {t: 14}} if t else {})}])
     return finish(r, p, ops, v, glaze_for(r, p, PLATES) if v in ('plate', 'platter', 'deep', 'bowl', 'dish') else None)
 
 
@@ -491,7 +491,7 @@ def stack(r, p):
         ops += side_lemon(r, right='dip' in p)
     if 'dip' in p:
         c, _, t = p['dip'].partition('/')
-        ops.append(['smallbowl', -2.05, -2.45, c, {'table': 1, 'k': .3, 'glaze': 'sage', 'm': 'dairy' if c > 'ee' else 'gloss', **({'top': {t: 14}} if t else {})}])
+        ops.append(['smallbowl', *((-2.05, -2.45) if v == 'dish' else (-1.72, -2.52)), c, {'table': 1, 'k': .3, 'glaze': 'sage', 'm': 'dairy' if c > 'ee' else 'gloss', **({'top': {t: 14}} if t else {})}])
     return finish(r, p, ops, v, glaze_for(r, p, PLATES) if v in ('plate', 'platter', 'deep', 'bowl') else None)
 
 

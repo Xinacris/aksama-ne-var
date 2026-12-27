@@ -1,19 +1,19 @@
 klasik-hamburger plate v=board at=burger@-.2/.05/0/1.35 herb=0 put=pickle@1.75/-.9+2.0/-.75+1.85/-.6
 tavuk-burger plate v=board at=burger_ch@0/.05/0/1.35 herb=0
-barbeku-soslu-tavuk-kanat plate i=wing_red:8 v=platter g=white top=sesame:110,greenonion:16
-buffalo-kanat plate i=wing_red:7 v=plate g=teal m2=0 dip=fdf8ec
+barbeku-soslu-tavuk-kanat plate i=wing_red:6 s=1.5 v=platter g=white top=sesame:110,greenonion:16
+buffalo-kanat plate i=wing_red:6 s=1.5 v=plate g=teal m2=0 dip=fdf8ec
 kizarmis-tavuk stack i=friedchicken:1 n=7 v=platter g=white h=.4
 mac-and-cheese pasta k=macaroni c=f3b83a dm=gloss drape=0 v=bowl g=blue m=gratedcheese:60 s=1.3
 chili-con-carne stew c=a83a18 m=bean_red:8,mince:10,tomd:3 v=bowl sw=fdf8ec g=cream
 sebzeli-chili stew c=b8421a m=bean_red:9,zuccd:4,rpepd:4,tomd:3 v=bowl g=teal
-sloppy-joe plate v=board at=burger_pull@0/.05/0/1.35 herb=0
+sloppy-joe plate v=plate at=burger_joe@0/.05/0/1.3 herb=0 g=white
 kofte-ekmek plate v=board at=subball@0/.05/6/1.3 herb=0 
 meatloaf plate i=meatloaf:1 s=1.7 v=platter g=white c=a8361c
 pot-roast plate i=roast_beef:1 m=potato:2,carrot_big:3 mh=.12 c=8f431c v=platter s=1.5 g=cream
 dana-kaburga-barbeku plate at=ribs@0/.1/6/1.7 v=board over=5a1f0c orx=1.1 ory=.6 herb=0
 pulled-beef-sandvic plate v=board at=burger_pull@-.2/.05/0/1.35 herb=0 put=pickle@1.75/-.9+2.0/-.75+1.85/-.6
 tavuk-pot-pie plate t2=potpie v=guvec
-tavuklu-quesadilla plate v=platter i=quesadilla:4 s=1.3 dip=fdf8ec g=teal gap=1.0 side=
+tavuklu-quesadilla plate v=platter i=quesadilla:4 s=1.9 dip=fdf8ec g=teal gap=1.0 side=
 tex-mex-tavuk-fajita stew c=a84a1c m=chickstrip:8,rpep:4,gpep:4,redonion:4 v=pan h=.34 side=limewedge@-2.6/-2.0/-15
 dana-taco plate v=board i=taco_beef:3 s=1.35 gap=1.1 herb=0
 balik-taco plate v=board i=taco_fish:3 s=1.35 gap=1.1 herb=0 put=limewedge@2.0/-.95/20/.7
@@ -39,23 +39,23 @@ fish-and-chips plate at=fillet_batter@-.5/.45/14/1.15+-.35/-.25/4/1.15 sd=fries,
 coban-turtasi bake c=f0d592 c2=b87026 ridge=1 mat=crust v=dish g=teal
 cottage-pie plate at=sq_shepherd@-.45/.1/8/1.55 sd=pea v=plate g=white
 dana-ve-mantarli-turta plate t2=potpie v=dish g=cream
-sunday-roast plate i=roast_beef:1 sd=potato at=popover@-1.55/-.75/0/1.0 s=1.45 c=7a3a18 v=platter g=white
+sunday-roast plate i=roast_beef:1 sd=potato at=popover@.3/-1.2/0/.95 s=1.15 c=7a3a18 v=platter g=white
 roast-chicken plate at=chicken@-.05/.25/-10/1.1 m=potato_wedge:1 mh=.03 v=dish g=white md=2
 bangers-and-mash plate t2=bangers v=plate g=blue
 toad-in-the-hole bake c=e6ac4a c2=9a5a1c v=dish m=sausage:7 sink=.25 mat=crust amp=.14 g=white
-beef-wellington plate v=platter i=wellington:3 rows=1 ang=0 g=cream herb=0
+beef-wellington plate v=platter i=wellington:3 rows=1 ang=0 s=1.7 g=cream herb=0
 lancashire-hotpot bake c=dca548 c2=a5661f v=guvec m=potato_g:30 sink=.2
 kedgeree pilaf gr=basmati_y mm=fishflake:1 put=egghalf@-.7/-.45/20/1.2+.75/-.35/160/1.2+.1/.8/80/1.2 v=deep g=indigo
 fish-pie bake c=f3dc9c c2=c07c2c ridge=1 mat=crust v=dish g=blue top=gratedcheese:40
 full-english plate t2=english v=platter g=white
-welsh-rarebit plate i=rarebit:3 s=1.35 v=plate g=teal
+welsh-rarebit plate i=rarebit:3 s=1.8 v=plate g=teal
 cornish-pasty plate i=pasty:2 s=1.35 v=board herb=0
 yorkshire-pudding stack i=popover:1 neat=1 n=5 s=1.25 v=platter g=blue herb=0
 mushy-peas dip c=93b048 c2=6f8c30 v=bowl bits=pea:30 g=white groove=0
-coq-au-vin stew c=6a1f1a m=thigh_xs:4,mushroom:4,baconbit:4,shallot:4 v=guvec
+coq-au-vin plate at=thigh_dark@-.95/.3/60/1.1+.05/.25/72/1.1+1.0/.2/84/1.1 c=6a1f1a m=mushroom:4,shallot:2,baconbit:3 mh=.06 md=.6 v=guvec
 boeuf-bourguignon stew c=642015 m=beef:7,carrot_big:3,mushroom:4,shallot:3 v=deep g=cream
 ratatouille plate t2=ratatouille v=dish g=white
-quiche-lorraine plate at=wedge_quiche@0/.1/-26/1.7 v=plate g=teal
+quiche-lorraine plate at=wedge_quiche@0/.1/-26/1.7 v=plate g=cream top=baconbit:14
 ispanakli-kis flat v=plate rx=1.95 top=f0d684 top2=6f8a35 c=dda650 d=a5681f h=.3 rim=.12 rw=.92 f=2.4 g=white cut=6 m=wilted:12
 croque-monsieur plate at=croque@-.0/.1/8/1.6 v=plate g=white herb=0
 tavuk-fricassee stew c=f4e4b8 m=chick:7,mushroom:5 v=deep g=teal
@@ -68,7 +68,7 @@ balik-en-papillote plate t2=papillote v=board
 kuzu-navarin stew c=9a4a1f m=lamb:6,carrot_big:3,turnip:3,potato:3,shallot:3 v=deep g=sage
 hachis-parmentier bake c=ecc678 c2=a8641f v=guvec mat=crust top=gratedcheese:40 ridge=1
 tavuk-chasseur stew c=9a4218 m=chick:7,mushroom:6,shallot:3,tomd:2 v=pan
-tuzlu-krep plate i=foldcrepe:3 s=1.1 v=platter put=mushroom@1.6/-.7+1.75/-.45+-1.6/-.7 g=teal gap=.8
+tuzlu-krep plate i=foldcrepe:3 s=1.6 v=platter put=mushroom@1.6/-.7+1.75/-.45+-1.6/-.7 g=teal gap=.8
 galette plate t2=galette v=plate g=blue
 cassoulet stew c=c47a3c m=bean:12,sucuk:3,chick:4,carrotd:1 v=guvec top=
 blanquette-de-veau stew c=f6ead0 m=vealchunk:7,carrot_big:4,mushroom:4 v=deep g=blue
@@ -172,10 +172,10 @@ tavuk-cacciatore stew c=b8431a m=chick:7,rpep:3,mushroom:4 v=guvec
 tavuk-piccata plate i=cutlet:3 s=1.2 c=e9c668 v=platter m=caper:1 md=.12 lemon=1 g=white
 tavuk-saltimbocca plate i=saltim:3 s=1.2 c=c98a48 v=platter sd= g=teal
 tavuk-parmigiana plate i=chparm:2 s=1.25 c=c43a18 v=platter g=white
-osso-buco plate i=ossobuco:2 s=1.4 c=b85522 m=carrotd:2,celerybit:2 mh=.05 v=deep g=teal md=.4
+osso-buco plate at=ossobuco@-.72/.1/0/1.75+.75/.05/30/1.75 c=b85522 m=carrotd:2,celerybit:2 mh=.05 v=deep g=teal md=.3
 dana-scaloppine plate i=cutlet:3 s=1.25 c=b87434 v=platter lemon=1 g=cream
 italyan-koftesi stew c=c23a18 m=meatball:9 v=deep g=white h=.2 top=gratedcheese:40 s=1.35
-balik-acqua-pazza plate at=fishsteam@0/.15/5/1.08 c=e8a868 m=cherryhalf:1 md=.45 v=deep g=white
+balik-acqua-pazza plate at=fishsteam@0/.15/5/1.7 c=e8a868 m=cherryhalf:1 md=.45 v=deep g=white
 firinda-levrek-italyan-usulu plate at=fishwhole@0/.2/5/1.08 m=cherryhalf:3,olive_b:2,caper:2 md=.45 v=dish g=teal lemon=1 c=e6c070
 midye-marinara pasta k=spag c=c43a18 m=mussel:11 v=deep g=white mid=.6 s=1
 frittata plate t2=roundomelet v=pan m=zuccd:26
@@ -191,7 +191,7 @@ roka-parmesan-salatasi heap m=arugula:11,cherryhalf:4,parmflake:4 v=platter g=in
 italyan-makarna-salatasi heap m=fusilli:9,cherryhalf:4,mozz:4,olive_b:3,redonion:2 v=bowl g=white
 fasulyeli-ton-baligi-salatasi heap m=bean:12,tuna:5,redonion:4 v=deep g=blue lemon=1
 antipasto-salatasi heap m=arugula:4,salami:5,mozz:4,rpep:4,olive_g:3,olive_b:3,caper:2 v=platter g=white
-bruschetta plate i=bruschetta:5 s=1.3 v=board herb=0
+bruschetta plate i=bruschetta:6 s=1.5 ang=12 v=board herb=0
 sarimsakli-ekmek plate i=garlicbread:6 s=1.3 v=board herb=1 sprig=0
 caponata stew c=a8431a m=eggplant:8,celery:3,olive_g:3,caper:3,pine:3,tomd:2 v=bowl g=blue
 firinda-kizarmis-sebze heap m=zucchini_f:4,eggplant:4,rpep:4,redonion:3,cherryhalf:3 v=dish h=.3 g=white
@@ -209,7 +209,7 @@ pollo-al-ajillo stew c=c9943c m=chick:9,garlic:4 v=pan top=pul:20
 pollo-a-la-cerveza plate i=drumstick:4 c=c07a34 m=carrot:1,onionbrown:2 mh=.06 v=deep g=cream s=1.0
 alb-ndigas stew c=c4421c m=meatball:10 v=guvec s=1.3 h=.2
 fideua plate t2=fideua v=pan
-arroz-con-pollo pilaf gr=rice_y mm=thigh_xs:1 m=pea:50,rpepd:24 v=platter g=white
+arroz-con-pollo pilaf gr=rice_y mm= put=thigh@-.75/.1/70/.8+.05/-.05/80/.8+.8/.1/95/.8 m=pea:50,rpepd:24 v=platter g=white
 dana-estofado stew c=8a3a18 m=beef:8,carrot_big:4 v=guvec
 kuzu-caldereta stew c=a83e18 m=lamb:7,potato:4,rpep:3 v=deep g=cream
 merluza-en-salsa-verde plate i=fillet:3 s=1.2 c=b9c47a m=pea:1 md=.22 v=deep g=white
@@ -219,7 +219,7 @@ huevos-rotos plate t2=huevos v=platter g=white
 patatas-a-la-riojana stew c=c4521f m=potato:8,sucuk:4 v=guvec
 pollo-al-chilindr-n stew c=bc3c18 m=chick:7,rpep:5,gpep:2,tomd:2 v=deep g=teal
 fabada stew c=d98a3c m=bean_l:12,sucuk:3 v=bowl g=cream
-escalivada-ile-tavuk plate i=thigh:2 v=platter m=eggplantfan:2,redpepper_r:2 mh=.05 g=white s=1.15
+escalivada-ile-tavuk plate i=thigh:2 v=platter m=eggplant_f:2,redpepper_r:3 mh=.05 g=white s=1.15
 garbanzos-con-espinacas stew c=a8843c m=chickpea:10,wilted:7 v=guvec
 ensalada-mixta heap m=lettuce:4,tomwedge:4,cucumber:4,tuna:3,olive_b:3,corn:5,redring:1 v=platter put=egghalf@.7/.5/30+-.7/.5/100+0/-.6/200 g=blue h=.4
 pipirrana heap m=tomd:9,cucd:6,gpepd:4,redoniond:3 v=deep g=teal s=1.2
@@ -229,7 +229,7 @@ gambas-al-ajillo stew c=d99a34 m=shrimp:12,garlicchip:3,chili_r:1 v=guvec s=1.3
 pimientos-de-padr-n heap m=greenpepper_p:1 v=plate h=.35 g=cream
 croquetas-de-pollo stack i=croquette:1 n=12 v=platter g=teal s=1.15 h=.35
 croquetas-de-bacalao stack i=croquette:1 neat=1 n=8 v=plate g=blue s=1.1
-pan-con-tomate plate i=pantomate:5 s=1.3 v=board herb=0
+pan-con-tomate plate i=pantomate:6 s=1.5 ang=12 v=board herb=0
 champinones-al-ajillo stew c=b8803a m=mushcap:9,garlicchip:3 v=guvec h=.2
 berenjenas-con-miel heap m=eggplant_f:1 v=plate h=.35 sw=b8691c g=blue
 espinacas-con-garbanzos stew c=6f7a30 m=wilted:10,chickpea:9 v=deep side=bread@2.6/-2.1/20/1 g=cream
@@ -237,4 +237,4 @@ boquerones-en-vinagre plate t2=boquerones v=platter g=white
 calamares-a-la-romana stack i=squidfried:1 n=24 v=platter lemon=1 dip=fbf3dc g=blue s=1.3 h=.35
 empanadillas-de-at-n stack i=empanadilla:1 neat=1 n=6 v=platter s=1.2 g=white herb=0
 pulpo-a-la-gallega plate t2=pulpo v=board
-escalivada plate m=eggplantfan:3,redpepper_r:3,tomwedge:1,redonion:2 mh=.08 v=platter g=cream
+escalivada heap m=eggplant_f:9,redpepper_r:4,redonion:3,tomwedge:2 h=.3 v=platter g=cream

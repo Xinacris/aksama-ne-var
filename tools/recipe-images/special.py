@@ -68,8 +68,8 @@ def anchovyfan(r, p):
 
 @dish
 def cilbir(r, p):
-    return [['mound', 'fdf8ec', {'k': .84, 'h': .26, 'groove': .04, 'pw': 3.4, 'c2': 'f2e6cc'}], ['place', 'poached', [[-.55, .2, 10, 1.3], [.6, -.15, 60, 1.3]]],
-            ['swirl', 'c4300f', {'r': 1.35, 'turns': 1.3, 'w': 1.2}], ['drops', 'c4300f', {'n': 40, 's': 1.5}], ['scatter', 'pul', 90, {'mid': .7}]], 'deep', p.get('g')
+    return [['mound', 'fdf8ec', {'k': .84, 'h': .26, 'groove': .04, 'pw': 3.4, 'c2': 'f2e6cc'}], ['place', 'poached', [[-.62, .02, 10, 1.25], [.12, .5, 100, 1.2], [.5, -.35, 60, 1.25]]],
+            ['drizzle', 'c4300f', {'n': 4, 'w': .045}], ['drops', 'c4300f', {'n': 40, 's': 1.5}], ['scatter', 'pul', 90, {'mid': .7}]], 'deep', p.get('g')
 
 
 @dish
@@ -77,9 +77,9 @@ def mihlama(r, p):
     v = p.get('v', 'sahan')
     ops = [['crust', p['c'], {'c2': 'c8821a', 'amp': .07, 'dome': .05, 'level': .3 if v == 'pan' else None, 'm': 'gloss'}]]
     ops[0][2] = {k: q for k, q in ops[0][2].items() if q is not None}
-    ops += [['drape', 'f6d878', {'k': .55, 'm': 'gloss', 'lob': .6, 'h': .06, 'c2': 'eebf4a'}], ['drops', 'e0921c', {'n': 60, 's': 1.7}]]
+    ops += [['drape', 'f6d878', {'k': .8, 'm': 'gloss', 'lob': .1, 'h': .03, 'c2': 'e8ac34'}], ['drops', 'e0921c', {'n': 60, 's': 1.7}]]
     if r.has('ekmek'):
-        ops.append(['side', 'bread', [[-2.55, -2.0, 25, 1.]]])
+        ops.append(['side', 'bread', [[-1.8, -2.4, 25, .9]]])
     return ops, v, None
 
 
@@ -154,21 +154,21 @@ def fishgreens(r, p):
 
 @dish
 def perde(r, p):
-    return [['place', 'perdedome', [[-.05, .05, 0, 1.]]], ['place', 'perdeslice', [[1.35, -.6, -24, 1.]]], ['scatter', 'ricebit', 40, {'cx': 1.1, 'cy': -.55, 'rx': .6, 'ry': .4}]], 'platter', p.get('g')
+    return [['place', 'perdedome', [[-.5, .1, 0, 1.15]]], ['place', 'perdeslice', [[1.55, -.35, -24, 1.1]]], ['scatter', 'ricebit', 40, {'cx': 1.45, 'cy': -.55, 'rx': .5, 'ry': .3}]], 'platter', p.get('g')
 
 
 @dish
 def tirit(r, p):
     v = p.get('v', 'deep')
     ry = 1.5 if v == 'deep' else 1.05
-    ops = [pile({'breadchunk': 1}, 0, 0, 1.6, ry, .22), pile({'chshred': 1}, 0, 0, 1.05, ry * .7, .34)]
+    ops = [pile({'breadchunk': 1}, 0, 0, 1.6 if v == 'deep' else 2., ry if v == 'deep' else 1.25, .22), pile({'chshred': 1}, 0, 0, 1.05 if v == 'deep' else 1.4, ry * .75, .34)]
     if r.has('yoğurt'):
         ops.append(['drape', 'fdf8ec', {'rx': .85, 'ry': ry * .5, 'lob': .7}])
     ops += [['drizzle', 'c4300f', {'n': 3, 'rx': 1.1, 'ry': ry * .65}]]
     if r.has('havuç'):
         ops.append(['scatter', 'carrotd', 16, {'k': .7}])
     if r.has('limon'):
-        ops.append(['place', 'lemonwedge', [[1.5, -.75, 20, .85]]])
+        ops.append(['place', 'lemonwedge', [[1.5, -.75, 20, .85]] if v == 'deep' else [[1.75, -1., 20, .85]]])
     return ops + small(r, 34, k=.7), v, p.get('g')
 
 

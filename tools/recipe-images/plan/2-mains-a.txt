@@ -22,10 +22,10 @@ barbunya-pilaki stew c=c8622e m=bean_brown:12,carrotd:3,potato_s:2 v=platter g=w
 yesil-mercimek-yemegi stew c=9a6428 m=lentil_g:20,bulgurbit:4 v=deep sw=fdf8ec g=sage
 patlican-musakka plate v=plate m=eggplant_r:8,mince:9,gpep:2,tomd:2 c=c8481c mh=.45 g=cream
 tas-kebabi stew c=a8421a m=beef:9 v=deep g=white
-et-sote stew c=9a4a1e m=beef:8,rpep:3,gpep:3,tomd:2 v=pan
+et-sote stew c=9a4a1e m=beef:6,rpep:4,gpep:5,tomd:3 v=sahan
 kiymali-patates-yemegi stew c=cf6426 m=potato:8,mince:8,gpep:1 v=bowl g=blue
 etli-bamya stew c=c9501f m=okra:10,beef:3,tomd:1 v=guvec
-zeytinyagli-enginar plate v=platter i=artichoke_veg:3 g=blue s=1.15 lemon=1
+zeytinyagli-enginar plate v=platter i=artichoke_veg:3 g=blue fit=1.25 lemon=1
 hamsi-tava plate v=tray m=anchovy_f:1 mh=.16 t2=anchovyfan sd= lemon=0 put=lemonwedge@0/-.1/20/.8 sprig=0
 firinda-levrek plate v=dish at=fishwhole@0/.2/4/1.08 m=tomato:3,onion:4 mh=.04 g=white lemon=1 c=e2c070
 izgara-kofte plate i=kofte:5 sd=tom,greenp v=platter put=greenpepper@1.4/.2/70 g=cream
@@ -46,18 +46,18 @@ patatesli-yumurta eggs m=potato_s:9,scramble:6,oniongold:3 v=pan c=f2cc62
 mihlama eggs c=f0be3c c2=dc9a24 v=sahan t2=mihlama
 kiymali-yumurta eggs c=c8602a m=mince_r:12,tomd:2 e=2 v=sahan h=.1
 ispanakli-yumurta eggs c=7f9038 m=wilted:12,oniongold:2 e=2 v=pan h=.08
-peynirli-omlet plate v=plate at=omelet@0/.1/4/1.2 m= put=feta@.4/.75+-.3/.7+.05/.85+-.7/.6 g=blue
+peynirli-omlet plate v=plate at=omelet@0/.0/4/1.42 m= put=feta@.4/.75+-.3/.7+.05/.85+-.7/.6 g=blue
 adana-kebap plate i=kebap:2 bed=lavas sd= v=platter put=redpepper_r@-1.3/-.95/5+.0/-1.05/0 t2=kebap m2=redonion g=white cy=.3 onions=1
 urfa-kebap plate i=kebap:2 bed=lavas v=platter t2=kebap g=sand cy=.25 onions=1 put=tomhalf@-1.4/-.95/0/1.3+-.8/-1.05/0/1.3+1.5/.75/0/1.3
 iskender-kebap plate v=platter m=doner:1 bed=pide mh=.28 t2=iskender c=c43a14 g=cream sprig=0
 beyti-kebap plate t2=beyti v=platter g=teal
 ali-nazik-kebabi plate v=plate t2=alinazik g=indigo
 testi-kebabi stew c=b8481a m=lamb:7,carrotd:3,potato:3,rpepd:2,gpepd:2,tomd:2 v=guvec
-kuzu-tandir plate v=platter i=meatchunk:3 sd=potato c=a8622a s=1.25 g=white
+kuzu-tandir plate v=platter m=meatshred:3,meatchunk:1 sd=potato c=a8622a mh=.3 g=white
 kuzu-incik plate v=deep i=shank:1 c=a03c18 m=carrot_big:2,shallot:0 s=1.3 g=cream
 kuzu-kapama stew c=c9b25c m=lamb:6,wilted:5,greenonionp:4 v=guvec
 kuzu-guvec stew c=b04a1c m=lamb:6,potato:4,carrotd:3,rpepd:2 v=guvec
-kuzu-pirzola plate i=chop:4 v=platter g=sage s=1.2 lemon=1
+kuzu-pirzola plate at=chop@-1.25/.1/62/1.35+-.05/.1/62/1.35+1.15/.1/62/1.35 v=platter g=sage lemon=1 sprig=0
 kuzu-kol-firin plate v=dish at=legroast@0/.25/8/1.0 m=potato_wedge:1 mh=.1 c=b0521c g=white md=2
 kuzu-kaburga-dolmasi plate v=platter at=ribs@-.4/.15/6/1.35 sd=pilav g=cream
 cop-sis plate at=sis_small@0/.6/5/1.2+0/.12/3/1.2+0/-.36/5/1.2 v=platter put=tomhalf@-1.3/-1.0/0/1.3+-.7/-1.05/0/1.3 lemon=0 g=white onions=1
@@ -68,7 +68,7 @@ fistikli-kebap plate i=kebap_nut:2 v=platter cy=.25 top=pistcrumb:80 put=tomhalf
 sogan-kebabi plate at=sis_onion@0/.5/5/1.25+0/-.25/4/1.25 v=platter bed=pide g=white
 kagit-kebabi plate v=board t2=paper m=lamb:6,potato:4,gpep:2,tomd:2
 comlek-kebabi stew c=b5521f m=lamb:6,potato:4,carrotd:3,gpepd:2,tomd:2 v=guvec h=.3
-tavuk-kanat plate v=platter i=wing:8 lemon=1 g=white
+tavuk-kanat plate v=platter i=wing:6 s=1.5 lemon=1 g=white
 tavuk-pirzola plate i=thigh:3 v=platter put=tomhalf@1.7/.3/0/1.4+1.75/-.3/0/1.4 g=teal
 tavuk-cop-sis plate at=sis_chsmall@0/.6/5/1.2+0/.1/3/1.2+0/-.4/5/1.2 v=platter put=redpepper_r@-1.0/-1.0/5 g=cream
 tavuk-durum plate i=wrap_chick:2 v=board s=1.45 m= put=lettuce@1.9/.95/20/.8
@@ -129,7 +129,7 @@ etli-patlican-dolmasi plate v=dish i=eggplant_mst:5 c=c8501f s=1.15 dip=fdf8ec g
 etli-domates-dolmasi plate v=dish i=tomato_mst:5 c=d2602a s=1.05 dip=fdf8ec g=teal
 etli-yaprak-sarma stack i=sarma:1 v=platter n=22 dip=fdf8ec g=white
 etli-pazi-sarmasi stack i=sarma_kale:1 v=plate n=16 c=cf5a24 g=cream lemon=1
-kuru-dolma plate v=plate i=pepper_dry:4+eggplant_st:3 s=1.05 c=c04a1c g=sand
+kuru-dolma plate v=plate at=pepper_dry@-.8/.55/0/1.3+.05/.6/0/1.3+.85/.5/0/1.3 put=eggplant_st@-.42/-.35/0/1.3+.45/-.38/0/1.3 c=c04a1c g=sand
 mumbar-dolmasi stack i=mumbar:1 n=9 v=platter g=white
 sogan-dolmasi plate v=dish i=onion_st:6 c=c9561f s=1.1 dip=fdf8ec g=sage
 ayva-dolmasi plate v=platter i=quince_st:3 s=1.2 c=c4702a g=white

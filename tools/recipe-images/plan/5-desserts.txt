@@ -30,11 +30,11 @@ katmer plate v=platter at=foldsquare@0/.05/6/1.65 top=pistcrumb:170,sugar:90 g=c
 un-helvasi stack i=helva:1 neat=1 n=6 v=plate g=blue s=1.1 top=pine:0
 hosmerim plate v=plate t2=mounddessert c=e6b458 top=pistcrumb:70 g=white
 peynir-helvasi bake v=dish c=f3d68c c2=b8691f mat=dairy top=pistcrumb:80 g=teal herb=0
-mozaik-pasta stack i=mozaik:1 neat=1 n=5 v=platter s=1.3 g=white
+mozaik-pasta stack i=mozaik:1 neat=1 n=5 v=platter s=1.75 g=white
 islak-kek stack i=wetcake:1 neat=1 n=4 v=plate s=1.35 c=2a120a g=cream
 portakalli-kek plate v=platter i=loafslice_o:4 s=1.35 g=teal put=orange@1.6/-.55/10/1.2+-1.65/-.6/40/1.2 herb=0
 havuclu-tarcinli-kek plate v=platter i=loafslice_c:4 s=1.35 g=white herb=0 top= put=walnut@1.7/-.5+1.85/-.3+-1.7/-.6
-elmali-kurabiye stack i=elmali:1 neat=1 n=8 v=platter s=1.25 top=sugar:260 g=blue
+elmali-kurabiye stack i=elmali:1 neat=1 n=8 v=platter s=1.7 top=sugar:260 g=blue
 un-kurabiyesi stack i=ck_white:1 neat=1 n=8 v=plate s=1.35 top=pistcrumb:20,sugar:120 g=teal
 cevizli-kurabiye stack i=ck_nut:1 n=11 v=plate g=white s=1.15 h=.35
 tahinli-kurabiye stack i=ck_tahini:1 n=11 v=platter g=sage s=1.2 h=.3 top=sesame:80
@@ -66,7 +66,7 @@ misir-unlu-helva stack i=helva_yellow:1 neat=1 n=6 v=platter g=white s=1.15 top=
 acibadem-kurabiyesi stack i=ck_acib:1 neat=1 n=7 v=plate s=1.4 g=blue
 cheesecake plate v=plate at=wedge_cheese@0/.1/-28/1.7 g=blue
 brownie stack i=brownie:1 n=0 neat=1 n=5 v=plate s=1.35 g=white top=walnut:7
-elmali-turta plate v=plate at=wedge_apple@0/.1/-25/1.7 g=teal
+elmali-turta plate v=plate at=wedge_apple@-.15/.1/-25/1.7 put=applewedge_c@1.35/-.55/30/.8+1.1/-.95/10/.8 g=white
 cikolatali-kurabiye stack i=ck_choc:1 n=11 v=plate g=blue s=1.3 h=.35
 balkabagi-turtasi plate v=plate at=wedge_pumpkin@0/.1/-25/1.7 put=scoop@.1/.55/0/.85 g=cream
 havuclu-kek plate v=plate at=wedge_carrot@0/.1/-28/1.7 top=walnut:6 g=sage
@@ -78,7 +78,7 @@ cikolatali-mousse pudding v=glass lay=4a2614 c=5a3018 q=fdf6e6 put=strawberry@.3
 tarte-tatin plate v=platter t2=tatin g=white
 clafoutis bake v=tray c=f0cc78 c2=c08030 mat=dairy m=cherry:26 sink=.45 top=sugar:260 herb=0
 madeleine stack i=madeleine:1 n=12 v=plate g=blue s=1.4 h=.35
-crepes-suzette plate v=platter i=foldcrepe:3 s=1.1 c=e6922c g=white put=orange@1.6/-.7/10/1.1+-1.6/-.7/40/1.1 top=zestorange:24 gap=.8
+crepes-suzette plate v=platter i=foldcrepe:3 s=1.6 c=e6922c g=white put=orange@1.6/-.7/10/1.1+-1.6/-.7/40/1.1 top=zestorange:24 gap=.8
 ile-flottante plate v=bowl i=meringue:1 s=1.5 c=f8e29a top=almondsl:16,caramelbit:20 g=teal
 tarte-au-citron plate v=plate at=wedge_lemon@0/.1/-25/1.7 top=sugar:60 g=blue
 gulab-jamun stack i=gulab:1 n=9 v=bowl c=c4742a g=white s=1.15 h=.3 k=.75
@@ -89,12 +89,12 @@ tiramisu plate v=plate at=tiramisu@0/.05/-14/1.75 g=white
 panna-cotta plate v=plate at=pannacotta@0/.1/0/1.35 c=c8202a put=strawberry@1.45/-.5/0/1.3+1.65/-.2/30/1.3+-1.5/-.4/60/1.3 g=blue fit=.72
 cannoli plate v=platter i=cannolo:4 s=1.15 top=pistcrumb:50,sugar:120 g=teal
 affogato pudding v=glass lay=3a1d0e:.8,5a3018:.3 c=4a2814 put=scoop@0/.0/0/1.9 top=hazelnut:0,cocoa:60 shiny=1 level=1
-zabaione pudding v=glass lay=f3cf62 c=f5d66e top=cocoa:90 put=strawberry@.4/-.4/0/1.3+-.4/-.3/50/1.3 side=ladyfinger@2.1/-1.9/20/1.3
+zabaione pudding v=glass lay=f3cf62 c=f5d66e top=cocoa:90 put=strawberry@.4/-.4/0/1.3+-.4/-.3/50/1.3
 ricotta-cheesecake plate v=plate at=wedge_ricotta@0/.1/-28/1.7 top=sugar:120 g=sage
 torta-della-nonna plate v=plate at=wedge_nonna@0/.1/-26/1.7 top=pine:26,sugar:120 g=blue
-biscotti stack i=biscotti:1 n=10 v=platter g=teal s=1.15 h=.35
+biscotti stack i=biscotti:1 neat=1 n=6 v=platter g=teal s=1.6 h=.35
 semifreddo plate v=platter i=semislice:3 s=1.35 g=white top=pistcrumb:70,choc:16
 crema-catalana bake v=deep c=d98a26 c2=6d2c08 amp=.02 mat=gloss g=terra herb=0
-churros stack i=churro:1 n=11 v=platter g=white s=1.05 h=.35 dip=3a1b0e top=sugar:120
+churros stack i=churro:1 neat=1 n=7 v=platter g=white s=1.5 h=.35 dip=3a1b0e top=sugar:120
 flan plate v=plate at=flanpud@0/.1/0/1.35 c=b8641c g=teal fit=.8
 arroz-con-leche pudding v=bowl c=fbf2dc m=rice_s:44 dust=cinnamon g=sand put=cinnamonstick@.5/.3/40/1.1+.6/.15/52/1

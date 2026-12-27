@@ -5,7 +5,7 @@ gavurdagi heap m=tomd:9,gpepd:3,redoniond:4,walnut:3 v=platter sw=4a1a14 g=cream
 haydari dip c=fdf9ee v=deep sw=b9a83a g=indigo
 tursu heap m=pickle_w:4,carrot:4,ypeppkl:3 v=bowl g=sage c=e6dfa0
 mevsim-salata heap m=lettuce:5,arugula:2,carrotstick:9 v=bowl g=blue
-kisir heap m=bulgurclump:16,tomd:3 v=platter h=.6 put=lettuce@-1.5/-.4/90/.9+1.5/-.3/-90/.9+0/1.15/0/.9 g=white
+kisir pilaf gr=bulgur_r m=tomd:22,greenonion:50,parsleybit:120 k=.8 h=.75 v=platter put=lettuce@-1.7/-.35/90/.95+1.7/-.3/-90/.95+0/1.15/0/.95 g=white
 patlican-salatasi dip c=d0b27a v=deep sw=b9a83a g=teal bits=
 rus-salatasi heap m=potato_s:6,carrotd:5,pea:7,pickled:3 v=deep drape=fbf3dc dk=.5 g=cream
 acili-ezme heap m=ezme:16 v=platter c=b8301a h=.3 g=white s=1
@@ -104,7 +104,7 @@ patates-koftesi stack i=potatopatty:1 n=9 v=platter g=sage h=.35
 pacanga-boregi stack i=pacanga:1 neat=1 n=5 v=platter s=1.1 g=white herb=0 gap=1.12
 kol-boregi plate v=tray at=coil@0/0/0/1.75 herb=0 top=sesame:120
 kiymali-borek plate v=platter i=sq_borek_meat:4 s=1.05 g=blue herb=0
-peynirli-borek stack i=bigroll:1 n=9 v=plate g=sand herb=0 h=.35
+peynirli-borek stack i=bigroll:1 neat=1 n=5 v=platter s=1.25 g=sand herb=0
 pirasali-borek stack i=coil_s:1 neat=1 n=5 s=1.3 v=platter g=teal herb=0
 kabakli-borek plate v=plate i=sq_borek_veg:3 s=1.15 g=white herb=0
 patlicanli-borek stack i=coil_s:1 neat=1 n=6 s=1.15 v=plate g=cream herb=0
@@ -123,15 +123,15 @@ icli-kofte stack i=icli:1 neat=1 n=6 v=platter lemon=1 g=cream s=1.1
 cig-kofte plate v=platter bed=lettuce i=kofte_raw:10 lemon=1 g=white
 patlican-kizartmasi heap m=eggplant_f:9,greenpepper_s:2 v=platter drape=fdf9ee dk=.35 h=.35 g=blue top=tomd:10
 kabak-kizartmasi heap m=zucchini_f:1 v=platter h=.3 dip=fdf9ee/dillbit g=white drape=fdf9ee dk=.3
-biber-kizartmasi heap m=greenpepper:1 v=platter h=.25 c=cc4a20 g=cream dens=2
+biber-kizartmasi heap m=greenpepper_s:3,greenpepper:2 v=platter h=.4 c=cc4a20 g=cream dens=5 fit=1.2
 karnabahar-kizartmasi heap m=floret_f:1 v=plate h=.4 lemon=1 g=teal s=1.2
 domates-soslu-patlican heap m=eggplant_f:1 v=platter h=.25 drape=c9401a dm=gloss dk=.6 g=white
 zeytinyagli-yaprak-sarma stack i=sarma:1 neat=1 n=14 up=10 v=platter lemon=1 g=cream
 zeytinyagli-biber-dolmasi plate v=platter i=pepper_st:5 s=1.1 g=blue lemon=0
 zeytinyagli-kabak-dolmasi plate v=platter i=zucchini_st:6 s=1.15 g=teal
 misir-ekmegi plate v=board i=sq_corn:5 s=1.15 herb=0
-bazlama plate v=board at=disc_bread@-.85/.2/0/1.45+.95/-.1/0/1.45 herb=0
-kete stack i=kete:1 neat=1 n=5 v=board s=1.2 herb=0 top=sesame:40
+bazlama plate v=board at=disc_bread@-1.0/.15/0/1.3+1.0/-.1/0/1.3 herb=0
+kete stack i=kete:1 neat=1 v=board n=6 s=1.55 herb=0 top=sesame:40
 pogaca stack i=bun:1 neat=1 n=6 v=platter s=1.3 g=white herb=0 seeds=nigella
 simit-pogaca stack i=simitbun:1 neat=1 n=6 v=board s=1.3 herb=0
 cevizli-bulgur-pilavi pilaf gr=bulgur m=walnut:26 v=deep g=sage

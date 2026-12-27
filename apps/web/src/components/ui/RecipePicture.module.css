@@ -28,9 +28,9 @@
   object-position: 50% 42%;
 }
 /* A wide, low box would cut the dish: keep the whole dish and let the table run out to the sides. */
-@container (min-aspect-ratio: 18 / 10) {
+@container (min-aspect-ratio: 19 / 10) {
   .img {
-    width: 180cqh;
+    width: 165cqh;
     flex: none;
     -webkit-mask-image: linear-gradient(90deg, transparent, #000 16%, #000 84%, transparent);
     mask-image: linear-gradient(90deg, transparent, #000 16%, #000 84%, transparent);

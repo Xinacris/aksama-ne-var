@@ -116,9 +116,9 @@ alias('drum_pale', lambda: drumstick('e3c08a', 'c89a5c'), (.72, .3, .27), 'tavuk
 @item('thigh', (.86, .46, .26), 'tavuk|hindi|ördek|bıldırcın|kaz', .1)
 def thigh(c='c98838', d='85481a', m='gloss'):
     """Whole leg: thigh, drumstick and the bone end."""
-    leg = drumstick(c, d, 1.15, .27)
-    out = [shift(blob((.5, .43, .26), lambda x, y, z: browned(c, d, x, y, z, 1.8, .2), m, .07, 1.2, 44, 26), 0, -.36, -.02)]
-    out += [shift(turn(q, (0, 0, .38)), -.02, .3, .1) for q in leg]
+    leg = drumstick(c, d, 1.25, .31)
+    out = [shift(turn(blob((.56, .4, .27), lambda x, y, z: browned(c, d, x, y, z, 1.8, .2), m, .06, 1.1, 44, 26), (0, 0, .5)), 0, -.3, -.04)]
+    out += [shift(turn(q, (0, 0, .42)), -.02, .22, .06) for q in leg]
     return out
 
 
@@ -128,17 +128,17 @@ alias('thigh_dark', lambda: thigh('8a4a22', '4a220e'), (.86, .46, .26), 'tavuk|�
 alias('meatchunk', lambda: blob((.55, .44, .24), lambda x, y, z: browned('9c5e34', '61331a', x, y, z, 2.2, .25), 'meat', .2, 1.8, 40, 24), (.55, .44, .22), 'dana|kuzu|et ', .3)
 
 
-@item('wing', (.55, .36, .18), 'kanat|tavuk', .4)
+@item('wing', (.55, .4, .2), 'kanat|tavuk', .4)
 def wing(c='c47428', d='7a3a12'):
-    """Flat and drumette, joined at the elbow."""
-    f = lambda: lambda t, a: browned(c, d, t * 3, np.cos(a), np.sin(a), 2, .2)
-    dr = ax(.78, lambda t: .2 * np.sin(np.pi * np.clip(t * .8 + .06, 0, 1)) ** .6 * np.where(t > .5, 1.25 - .5 * t, 1), f(), 'gloss', .95, 0, .05, 30, 20)
-    fl = ax(.72, lambda t: .17 * cap(6)(t), f(), 'gloss', .62, .03, .05, 26, 20)
-    tip = ax(.36, lambda t: .08 * cap(2)(t) * (1.2 - t), f(), 'gloss', .8, .04, .05, 16, 12)
-    return [shift(turn(dr, (0, 0, .95)), 0, -.2, -.1), shift(turn(fl, (0, 0, -.7)), 0, .22, -.08), shift(turn(tip, (0, 0, .3)), 0, .6, -.34)]
+    """Flat and drumette, joined at the elbow; the end of the drumette is bare bone."""
+    f = lambda t, a: browned(c, d, t * 3, np.cos(a), np.sin(a), 2, .45)
+    knob = lambda t, a: mix(f(t, a), hx('efe0c0'), t > .9)
+    dr = ax(.86, lambda t: .12 * cap(8)(t) * np.where(t > .86, .62 + 3.2 * np.maximum(0, t - .9), 1) + .14 * np.exp(-((t - .32) / .24) ** 2), knob, 'gloss', .9, 0, .07, 44, 24)
+    fl = ax(.74, lambda t: .165 * cap(5)(t) * (1.08 - .16 * np.sin(np.pi * t)), f, 'gloss', .6, .02, .09, 30, 22)
+    return [shift(turn(dr, (0, 0, .85)), .02, -.2, 0), shift(turn(fl, (0, 0, -.55)), -.02, -.52, -.04)]
 
 
-alias('wing_red', lambda: wing('bf3c12', '7a1c08'), (.55, .36, .18), 'kanat|tavuk', .4)
+alias('wing_red', lambda: wing('c4501a', '6e2008'), (.55, .4, .2), 'kanat|tavuk', .4)
 
 
 @item('breast', (.8, .42, .18), 'tavuk|hindi|ördek', .3)
@@ -175,14 +175,14 @@ def legroast(c='85441f', d='46200c'):
     return [ax(3.3, prof, lambda t, a: np.where((t > .93)[:, None], hx(BONE), browned(c, d, t * 5, np.cos(a) * 2, np.sin(a) * 2, 2, .3)), 'gloss', .78, .12, .08, 70, 40), shift(blob((.2, .17, .15), hx(BONE), 'dairy', .25), 0, 1.66)]
 
 
-@item('chop', (.75, .4, .13), 'pirzola|kuzu', .4)
+@item('chop', (.78, .48, .14), 'pirzola|kuzu', .4)
 def chop(c='7d4526', d='3f1d0e'):
     def top(b, x, y):
         q = browned(c, d, x * 3, y * 3, 0, 2, .3)
         q = mix(q, hx('24100a'), (np.sin((x + y) * 22) > .74) * .7)
         return np.where(((b > .88) & (x < .1))[:, None], hx('d0a874'), q)
-    eye = shift(slab(oval(.42, .37, 60, 2, .12), .22, top, lambda q, s: hx('8a5a38'), 'meat', .03, .35), -.11, -.28)
-    return [eye, tube([(.05, .1, 0), (.35, .17, .02), (.65, .15, .03), (.85, .1, .03)], .06, hx(BONE), 'dairy', .8)]
+    eye = shift(slab(oval(.52, .47, 60, 2, .12), .26, top, lambda q, s: hx('8a5a38'), 'meat', .03, .35), -.13, -.26)
+    return [eye, tube([(.05, .12, 0), (.35, .2, .02), (.6, .19, .03), (.78, .14, .03)], .085, hx(BONE), 'dairy', .8)]
 
 
 @item('ribs', (1.0, .62, .18), 'kaburga', .2)
@@ -455,8 +455,9 @@ def many(a, b, n, t):
 alias('sq_borek', lambda: square(many('eecd8a', 'c98f42', 2, .05) + [(.1, 'f6eed6')] + many('eecd8a', 'c98f42', 2, .05), ('dca043', '9c5a1c')), (.62, .62, .26), 'yufka|un', 0)
 alias('sq_su', lambda: square(many('f3dfae', 'dfb870', 2, .05) + [(.09, 'fbf4e0')] + many('f3dfae', 'dfb870', 2, .05), ('e3b256', 'b0702a'), amp=.05), (.62, .62, .25), 'yufka|un', 0)
 alias('sq_borek_meat', lambda: square(many('eecd8a', 'c98f42', 2, .05) + [(.11, '7a4224')] + many('eecd8a', 'c98f42', 2, .05), ('dca043', '9c5a1c')), (.62, .62, .26), 'kıyma', 0)
+alias('sq_borek_chick', lambda: square(many('eecd8a', 'c98f42', 2, .05) + [(.12, 'f3e2bd')] + many('eecd8a', 'c98f42', 2, .05), ('dca043', '9c5a1c')), (.62, .62, .26), 'tavuk', 0)
 alias('sq_borek_green', lambda: square(many('eecd8a', 'c98f42', 2, .05) + [(.12, '4a6f2a')] + many('eecd8a', 'c98f42', 2, .05), ('dca043', '9c5a1c')), (.62, .62, .26), 'ıspanak|pırasa|kabak|patlıcan', 0)
-alias('sq_borek_veg', lambda: square(many('eecd8a', 'c98f42', 2, .05) + [(.12, 'b9c07a')] + many('eecd8a', 'c98f42', 2, .05), ('dca043', '9c5a1c')), (.62, .62, .26), 'pırasa|kabak|tavuk|patates', 0)
+alias('sq_borek_veg', lambda: square(many('eecd8a', 'c98f42', 2, .05) + [(.12, 'b9c07a')] + many('eecd8a', 'c98f42', 2, .05), ('dca043', '9c5a1c')), (.62, .62, .26), 'pırasa|kabak', 0)
 alias('sq_lasagna', lambda: square([(.08, 'a8361c'), (.05, 'f0d48c'), (.1, '8a3a1c'), (.05, 'f0d48c'), (.07, 'f6ead0'), (.1, 'a03a1c'), (.05, 'f0d48c'), (.06, 'f8ecd0')], ('e6ab48', 'b8501c'), .75, .7, 'gloss', amp=.06), (.75, .7, .29), 'lazanya|makarna|yufka', 0)
 alias('sq_lasagna_veg', lambda: square([(.08, 'b8481c'), (.05, 'f0d48c'), (.1, '7d8f3a'), (.05, 'f0d48c'), (.07, 'f6ead0'), (.1, 'c8782c'), (.05, 'f0d48c'), (.06, 'f8ecd0')], ('e9b650', 'b8601c'), .75, .7, 'gloss', amp=.06), (.75, .7, .29), 'lazanya|makarna', 0)
 alias('sq_pastitsio', lambda: square([(.3, 'eccf88'), (.05, 'dcb068'), (.12, 'f5e6bc')], ('e6ab48', 'a85f1f'), .72, .66, 'crust', amp=.05), (.72, .66, .24), 'makarna', 0)
@@ -516,7 +517,7 @@ def burger(patties, extra=()):
     """Bottom bun, layers, lid. Layers are (piece colour, radius, height)."""
     out = [slab(oval(.98, .98, 90, wob=.02), .26, lambda b, x, y: hx('f0d9a4'), lambda q, s: browned('d79a4a', 'b8702a', s * 9, q), 'crust', bev=.5)]
     z = .26
-    for i in range(9):
+    for i in range(0 if 'shred' in extra else 9):
         a = i / 9 * TAU
         lf = P['lettuce'].make()
         turn(lf, (0, 0, a - math.pi / 2))
@@ -525,6 +526,11 @@ def burger(patties, extra=()):
     for c, r, h, m in patties:
         out.append(shift(slab(oval(r, r, 90, wob=.05), h, lambda b, x, y: browned(c[0], c[1], x * 3, y * 3), lambda q, s: browned(c[0], c[1], s * 14, q), m, .02, .3, .03), z))
         z += h
+    if 'shred' in extra:                # pulled or loose meat hanging out all round
+        for i in range(120):
+            a, k = R.random() * TAU, R.uniform(.82, 1.06)
+            q = P['meatshred'].make() if extra[0] == 'shred' else P['mince'].make()
+            out.append(shift(turn(q, (0, R.uniform(-.5, .5), a + R.uniform(-1, 1))), z - h * R.uniform(-.1, 1.0), k * math.cos(a), k * math.sin(a)))
     if 'cheese' in extra:
         out.append(shift(slab(outline([(-.95, -.95), (.95, -.95), (.95, .95), (-.95, .95)], 90, 2), .05, lambda b, x, y: hx('f0a828'), lambda q, s: hx('e89a1c'), 'gloss', zf=lambda b, x, y: -.22 * np.maximum(0, np.hypot(x, y) - .98)), z))
         z += .05
@@ -545,7 +551,8 @@ def burger(patties, extra=()):
 
 alias('burger', lambda: burger([(('6d3820', '3a1a0d'), 1.0, .26, 'meat')], ('cheese', 'tomato')), (1.05, 1.05, .6), 'hamburger|ekmek', 0)
 alias('burger_ch', lambda: burger([(('dba043', 'a3601f'), 1.02, .28, 'crust')], ('tomato',)), (1.05, 1.05, .6), 'hamburger|ekmek', 0)
-alias('burger_pull', lambda: burger([(('8a4222', '4f200e'), 1.02, .34, 'gloss')], ()), (1.05, 1.05, .6), 'hamburger|ekmek', 0)
+alias('burger_pull', lambda: burger([(('8a4222', '4f200e'), 1.02, .34, 'gloss')], ('shred',)), (1.05, 1.05, .6), 'dana döş', 0)
+alias('burger_joe', lambda: burger([(('9a3a1c', '5f200e'), 1.0, .3, 'gloss')], ('mince', 'shred')), (1.05, 1.05, .6), 'kıyma', 0)
 
 
 def wrap(fill, L=1.5, r=.34, c='edd19a', d='b8783a'):
@@ -606,7 +613,7 @@ def taco(fill):
 
 
 alias('taco_beef', lambda: taco([('mince', 40), ('wilted', 5), ('tomd', 7), ('cheeseshred', 14)]), (.75, .42, .38), 'tortilla', .1)
-alias('taco_fish', lambda: taco([('fish', 6), ('redcabbage', 14), ('tomd', 5)]), (.75, .42, .38), 'tortilla', .1)
+alias('taco_fish', lambda: taco([('fish', 6), ('cabbage', 14), ('redonion', 8)]), (.75, .42, .38), 'tortilla', .1)
 
 
 # ------------------------------------------------------------- sweets
@@ -707,10 +714,10 @@ def cake(layers, topc, a=.62, L=1.9, m='crust', sidec=None, amp=.02):
 
 
 alias('wedge_cheese', lambda: cake([(.13, 'a8713a'), (.5, 'f8e9c0')], ('f3d998', 'dcae5a'), m='dairy'), (.6, .95, .32), 'peynir|ricotta', 0)
-alias('wedge_apple', lambda: cake([(.09, 'd9a450'), (.34, 'dcae54'), (.09, 'd9a450')], ('d9a04a', 'a0601f')), (.6, .95, .27), 'elma', 0)
+alias('wedge_apple', lambda: cake([(.09, 'd9a450'), (.13, 'f0d58a'), (.05, 'b9742c'), (.13, 'ecc873'), (.05, 'b9742c'), (.07, 'd9a450')], ('cf8f3c', '8f5018')), (.6, .95, .27), 'elma', 0)
 alias('wedge_pumpkin', lambda: cake([(.09, 'd3a052'), (.36, 'c8701f')], ('b85f18', '8f420e'), m='dairy', sidec='d3a052'), (.6, .95, .23), 'kabağı', 0)
 alias('wedge_carrot', lambda: cake([(.24, 'a8662c'), (.08, 'fbf4e2'), (.24, 'a8662c'), (.08, 'fbf4e2')], ('fbf5e6', 'f1e2c0'), m='dairy', sidec='fbf4e2'), (.6, .95, .32), 'havuç', 0)
-alias('wedge_quiche', lambda: cake([(.09, 'd3a052'), (.4, 'f3d888')], ('e9b850', 'b06c22'), sidec='cf9a48'), (.6, .95, .25), 'yumurta', 0)
+alias('wedge_quiche', lambda: cake([(.09, 'd3a052'), (.14, 'f3d888'), (.06, '9c3f28'), (.16, 'f3d888')], ('edc566', 'a85f1c'), sidec='cf9a48'), (.6, .95, .25), 'yumurta', 0)
 alias('wedge_lemon', lambda: cake([(.09, 'd9a85a'), (.3, 'f6cf3c')], ('f6cc34', 'e9b41c'), m='gloss', sidec='d9a450'), (.6, .95, .2), 'limon', 0)
 alias('wedge_nonna', lambda: cake([(.09, 'd9a85a'), (.32, 'f8e6a8'), (.08, 'd9a85a')], ('dcae5c', 'b07a32')), (.6, .95, .25), 'krema|süt|ricotta', 0)
 alias('wedge_ricotta', lambda: cake([(.6, 'f8edcc')], ('dfae5a', 'a8682a'), m='dairy'), (.6, .95, .3), 'ricotta', 0)
@@ -752,11 +759,11 @@ def friedegg(k=1.):
 
 @item('poached', (.42, .38, .2), 'yumurta', .3)
 def poached():
-    return [blob((.42, .38, .2), hx('fdf9ee'), 'dairy', .16, 2, 34, 22, speck=.05), shift(blob((.17, .16, .09), hx('f6b63a'), 'gloss', .05, speck=.05), .13)]
+    return [blob((.42, .38, .2), hx('fdf9ee'), 'dairy', .16, 2, 34, 22, speck=.05), shift(blob((.21, .2, .12), hx('f4a828'), 'gloss', .05, speck=.05), .15)]
 
 
 alias('omelet', lambda: shift(slab(outline([(1.5 * math.cos(q), 1.35 * math.sin(q) - .5) for q in np.linspace(0, math.pi, 24)], 150, 3), .2, lambda b, x, y: browned('f3cb55', 'c98a2c', x * 2, y * 2, 0, 1.6, .05), lambda q, s: browned('f8dc80', 'd9a23c', s * 20, q), 'dairy', .16, .4, .04), -.18), (1.5, .65, .18), 'yumurta', 0)
-alias('bacon', lambda: grid(lambda u, w: (((u - .5) * 1.5, (w - .5) * .28 + .03 * np.sin(u * 9), .07 * np.sin(u * 19)), mix(hx('a03a22'), hx('eab690'), (np.sin(w * 15 + np.sin(u * 7)) > .35) * .9)), 50, 14, 'gloss'), (.75, .15, .07), 'füme|pastırma', .4)
+alias('bacon', lambda: grid(lambda u, w: (((u - .5) * 1.5, (w - .5) * .36 + .03 * np.sin(u * 9), .07 + .05 * np.sin(u * 15)), mix(hx('8a2c22'), hx('5e1a14'), np.clip(abs(w - .5) * 2.6 - .5, 0, 1))), 60, 14, 'gloss'), (.75, .18, .07), 'füme|pastırma', .4)
 alias('pastirma', lambda: grid(lambda u, w: (((u - .5) * .9, (w - .5) * .42, .05 * np.sin(u * 9 + w * 3)), np.where(((w < .1) | (w > .93))[:, None], hx('8a4a14'), browned('9a2c1c', '6d160e', u * 4, w * 2))), 26, 14, 'gloss'), (.45, .21, .05), 'pastırma', .6)
 alias('lakerda', lambda: shift(slab(oval(.45, .35, 60, wob=.08), .1, lambda b, x, y: np.where((b > .92)[:, None], hx('4a5a66'), browned('b8564a', 'dba08c', x * 4, y * 4)), lambda q, s: hx('6a747a'), 'gloss', bev=.3), -.05), (.45, .35, .05), 'lakerda|balık', .4)
 alias('cheeseslab', lambda: blob((.48, .4, .12), hx('fbf4e2'), 'dairy', .05, 2, 34, 20, .3), (.48, .4, .12), 'peynir|feta', .3)
@@ -765,7 +772,7 @@ alias('goat_toast', lambda: bread(.5, .42) and [bread(.5, .42), shift(blob((.33,
 alias('bigpotato', lambda: ax(3.0, lambda t: .95 * cap(2.5)(t), lambda t, a: np.where(((np.abs(np.sin(a) * cap(2.5)(t)) < .55) & (np.cos(a) > 0))[:, None], browned('f3d98c', 'e6bd58', t * 5, a), browned('9a6a35', '6b431c', t * 7, np.cos(a), np.sin(a), 2.5)), 'crust', .62, 0, .04, 70, 46), (1.5, .95, .58), 'patates', 0)
 alias('corncob', lambda: ax(1.9, lambda t: .28 * cap(5)(t) * (1 + .05 * np.sin(t * 95)), lambda t, a: mix(shade(np.broadcast_to(hx('f0bd2c'), (len(t), 3)), .72 + .4 * (np.sin(a * 14) * .5 + .5)), hx('7a4210'), (nz(t * 9, a * 2, 1) > .55) * .7), 'gloss', 1, 0, .01, 110, 60), (.95, .28, .27), 'mısır', .2)
 alias('greenpepper', lambda: [tube(np.c_[np.linspace(-.6, .6, 30), .1 * np.sin(np.linspace(0, 3, 30)), np.zeros(30)], lambda u: .1 * (1 - u ** 3 * .85) * np.minimum(1, .5 + u * 5), lambda u, a: mix(hx('5c8f2c'), hx('3a2a14'), (nz(u * 9, a) > .45) * .6), 'gloss'), tube([(-.72, -.02, .03), (-.66, -.01, .01), (-.58, 0, 0)], .035, hx('7f9a4a'), 'leaf')], (.62, .12, .1), 'biber', .6)
-alias('redpepper_r', lambda: [grid(lambda u, w: (((u - .5) * 1.1, (w - .5) * .42 * (1 - .3 * u), .06 * nz(u * 4, w * 3) + .04), mix(hx('b8201a'), hx('5a1410'), nz(u * 6, w * 5) * .8 + .1)), 26, 14, 'gloss')], (.55, .2, .07), 'biber', .7)
+alias('redpepper_r', lambda: [grid(lambda u, w: (((u - .5) * 1.1, (w - .5) * .5 * np.sin(np.pi * (.1 + .84 * u)) ** .55 + .07 * np.sin(u * 3), .13 * np.sin(np.pi * w) * np.sin(np.pi * (.06 + .88 * u)) ** .5 + .025 * nz(u * 4, w * 3)), mix(hx('c8281c'), hx('4a1a12'), np.clip(nz(u * 5, w * 4, 7) * 2.2 - .75, 0, .75))), 34, 20, 'gloss')], (.55, .2, .07), 'biber', .7)
 alias('greenpepper_r', lambda: [grid(lambda u, w: (((u - .5) * 1.0, (w - .5) * .36 * (1 - .3 * u), .06 * nz(u * 4, w * 3) + .04), mix(hx('6f8a35'), hx('3a3a18'), nz(u * 6, w * 5) * .8 + .1)), 26, 14, 'gloss')], (.5, .18, .07), 'biber', .7)
 alias('eggplantfan', lambda: [grid(lambda u, w: (((u - .5) * 1.3, (w - .5) * .5, .07 * nz(u * 4, w * 3) + .05), browned('b98a4a', '6b4420', u * 6, w * 3)), 26, 14, 'gloss')], (.65, .25, .07), 'patlıcan', .7)
 alias('lemonwedge', lambda: _wedge('f2c21c', 'fff3c4', 'f9d648', 'fdf0a8'), (.66, .3, .28), 'limon', 0)
