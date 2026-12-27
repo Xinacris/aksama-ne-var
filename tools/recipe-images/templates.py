@@ -136,12 +136,21 @@ def glaze_for(r, p, names):
 def side_lemon(r, kind='lemonwedge', right=False):
     q = r.rng.random()
     if q < .5 or right:
-        return [['side', kind, [[1.3, -2.35, 15, .95], [2.15, -1.8, -30, .9]]]]
+        return [['side', kind, [[1.62, -2.12, 14, 1.0]]]]
     return [['side', kind, [[-2.05, -2.05, -20, .95]]]]
 
 
 def finish(r, p, ops, vessel, glaze=None):
     s = dict(slug=r.slug, template=p['t'], vessel=vessel, ops=ops)
+    # Things on the table stay whole inside the picture and off the plate.
+    wide = 2.2 * {'bowl': 9.9, 'pan': 11.6, 'dish': 11.3, 'board': 10.6, 'glass': 9.6, 'cup': 7.4}.get(vessel, 10.2) / 9.9
+    for o in ops:
+        if o[0] == 'side':
+            over = max(0, max(abs(q[0]) + .46 * (q[3] if len(q) > 3 else 1.) * P[o[1]].size[0] / .5 for q in o[2]) - wide)
+            for q in o[2]:
+                q[0] = round(math.copysign(max(0, abs(q[0]) - over), q[0]), 3)
+                if vessel != 'bowl' and math.hypot(q[0], q[1]) < 2.72:
+                    q[1] = round(-math.sqrt(2.72 ** 2 - q[0] ** 2), 3)
     if glaze:
         s['glaze'] = glaze
     if 'cam' in p:
