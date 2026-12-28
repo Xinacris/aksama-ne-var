@@ -281,11 +281,11 @@ Web'de rehber baştan inmiyor, yalnızca açılan tarifin bulunduğu küçük do
 
 **Still open:** the phone shows them only after a new build (`eas.json` has the address); the 20 weak pictures; the masters exist only on the owner's computer.
 
-### Second look at the pictures (28 December 2026, branch `recipe-images-2`, not live yet)
+### Second look at the pictures (28 December 2026)
 
 The owner found the bean dishes odd. The cause was in the stew template: the pieces lay on a flat red disc instead of in the sauce. Now they lie at different depths, take on some of the sauce's colour and fill the dish; tomatoes, green beans, potatoes and fish have cooked versions (`redo.py`). The 20 weak pictures were modelled again. All redrawn pictures were looked at; two are still listed in `weak.txt`. Compare old and new: `~/aksama-gorsel/onizleme/karsilastir.html`; the first set is kept in `~/aksama-gorsel/out-v1/`.
 
-To publish: upload to a new folder (`upload.py … --folder v2 --confirm`), change `v1` to `v2` in the Coolify variable and in `eas.json`, deploy. `v1` stays for going back.
+**Live** since 28 December: the pictures are in `catalog-images/v2`, the Coolify variable and `eas.json` point there. `v1` stays on the server: to go back, set the variable to `…/v1` and deploy.
 
 ## In progress
 
