@@ -30,7 +30,7 @@ katmer plate v=platter at=foldsquare@0/.05/6/1.65 top=pistcrumb:170,sugar:90 g=c
 un-helvasi stack i=helva:1 neat=1 n=6 v=plate g=blue s=1.1 top=pine:0
 hosmerim plate v=plate t2=mounddessert c=e6b458 top=pistcrumb:70 g=white
 peynir-helvasi bake v=dish c=f3d68c c2=b8691f mat=dairy top=pistcrumb:80 g=teal herb=0
-mozaik-pasta stack i=mozaik:1 neat=1 n=5 v=platter s=1.75 g=white
+mozaik-pasta plate v=platter at=mosaic_sl@-.95/.32/12/1.2+.1/.05/2/1.2+1.0/-.35/-10/1.2 sprig=0 herb=0 g=white
 islak-kek stack i=wetcake:1 neat=1 n=4 v=plate s=1.35 c=2a120a g=cream
 portakalli-kek plate v=platter i=loafslice_o:4 s=1.35 g=teal put=orange@1.6/-.55/10/1.2+-1.65/-.6/40/1.2 herb=0
 havuclu-tarcinli-kek plate v=platter i=loafslice_c:4 s=1.35 g=white herb=0 top= put=walnut@1.7/-.5+1.85/-.3+-1.7/-.6
@@ -45,11 +45,11 @@ pelte pudding v=glass lay=7a1a30 c=8a1f38 shiny=1 top=walnut:5
 hosaf soup c=c47a30 m=apricot:5,prune:5,raisin:7,fig:3 n=34 g=white
 komposto soup c=eed7a0 m=apple:6,pear:6 n=26 put=cinnamonstick@.2/.1/30/1.2 g=blue
 laz-boregi plate v=platter i=laz:4 s=1.25 g=white herb=0 top=sugar:120
-hasuda stack i=scoop_dark:1 neat=1 n=3 v=plate g=cream s=1.3 top=walnut:8
+hasuda pudding v=bowl c=8a4a20 c2=6d3614 shiny=1 amp=.022 top=walnut:9,nutcrumb:26 g=white
 pekmezli-irmik-tatlisi pilaf v=plate gr=irmik_d k=.62 h=.9 m=walnut:20 herb=0 g=teal
 visneli-ekmek-tatlisi plate v=deep i=vbread:3 s=1.1 c=7a1022 m=cherry:1 mh=.1 put=kaymak@0/.2/20/1.5 g=white md=.35
 gul-tatlisi stack i=rosepastry:1 neat=1 n=7 v=platter c=dc9a34 g=white s=1.3
-kemalpasa-tatlisi stack i=kemalpasa:1 neat=1 n=8 v=deep c=c4701f g=teal s=1.25
+kemalpasa-tatlisi stack i=kemalpasa:1 n=11 v=deep c=b8701c g=white s=1.3
 sutlu-nuriye stack i=nuriye:1 neat=1 n=7 v=platter c=f8ecd0 g=blue top=pistcrumb:60 s=1.05 t2=lattice
 kadayif-dolmasi stack i=kadolma:1 neat=1 n=7 v=platter c=dc9428 g=white s=1.1
 firin-irmik-tatlisi stack i=revani:1 neat=1 n=5 v=plate c=e0a848 top=walnut:9 g=sage s=1.35
@@ -66,7 +66,7 @@ misir-unlu-helva stack i=helva_yellow:1 neat=1 n=6 v=platter g=white s=1.15 top=
 acibadem-kurabiyesi stack i=ck_acib:1 neat=1 n=7 v=plate s=1.4 g=blue
 cheesecake plate v=plate at=wedge_cheese@0/.1/-28/1.7 g=blue
 brownie stack i=brownie:1 n=0 neat=1 n=5 v=plate s=1.35 g=white top=walnut:7
-elmali-turta plate v=plate at=wedge_apple@-.15/.1/-25/1.7 put=applewedge_c@1.35/-.55/30/.8+1.1/-.95/10/.8 g=white
+elmali-turta plate v=plate at=applepie@0/.05/-24/1.5 sprig=0 herb=0 g=white
 cikolatali-kurabiye stack i=ck_choc:1 n=11 v=plate g=blue s=1.3 h=.35
 balkabagi-turtasi plate v=plate at=wedge_pumpkin@0/.1/-25/1.7 put=scoop@.1/.55/0/.85 g=cream
 havuclu-kek plate v=plate at=wedge_carrot@0/.1/-28/1.7 top=walnut:6 g=sage
@@ -79,7 +79,7 @@ tarte-tatin plate v=platter t2=tatin g=white
 clafoutis bake v=tray c=f0cc78 c2=c08030 mat=dairy m=cherry:26 sink=.45 top=sugar:260 herb=0
 madeleine stack i=madeleine:1 n=12 v=plate g=blue s=1.4 h=.35
 crepes-suzette plate v=platter i=foldcrepe:3 s=1.6 c=e6922c g=white put=orange@1.6/-.7/10/1.1+-1.6/-.7/40/1.1 top=zestorange:24 gap=.8
-ile-flottante plate v=bowl i=meringue:1 s=1.5 c=f8e29a top=almondsl:16,caramelbit:20 g=teal
+ile-flottante plate t2=islands g=teal
 tarte-au-citron plate v=plate at=wedge_lemon@0/.1/-25/1.7 top=sugar:60 g=blue
 gulab-jamun stack i=gulab:1 n=9 v=bowl c=c4742a g=white s=1.15 h=.3 k=.75
 kheer pudding v=bowl c=fbf0d6 m=rice_s:40,raisin:8 top=pistcrumb:50,almondsl:12 g=indigo
@@ -93,7 +93,7 @@ zabaione pudding v=glass lay=f3cf62 c=f5d66e top=cocoa:90 put=strawberry@.4/-.4/
 ricotta-cheesecake plate v=plate at=wedge_ricotta@0/.1/-28/1.7 top=sugar:120 g=sage
 torta-della-nonna plate v=plate at=wedge_nonna@0/.1/-26/1.7 top=pine:26,sugar:120 g=blue
 biscotti stack i=biscotti:1 neat=1 n=6 v=platter g=teal s=1.6 h=.35
-semifreddo plate v=platter i=semislice:3 s=1.35 g=white top=pistcrumb:70,choc:16
+semifreddo plate v=platter at=semi_sl@-.95/.12/14/1+.05/0/8/1+1.05/-.12/2/1 sprig=0 top=choc:12,pistcrumb:36 g=white
 crema-catalana bake v=deep c=d98a26 c2=6d2c08 amp=.02 mat=gloss g=terra herb=0
 churros stack i=churro:1 neat=1 n=7 v=platter g=white s=1.5 h=.35 dip=3a1b0e top=sugar:120
 flan plate v=plate at=flanpud@0/.1/0/1.35 c=b8641c g=teal fit=.8

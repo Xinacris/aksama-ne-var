@@ -6,10 +6,12 @@ import numpy as np
 import core
 import items  # noqa: F401  (adds the large pieces)
 import more  # noqa: F401
+import redo  # noqa: F401
 import vessels
 from core import R, TAU, aligned, grid, hx, mix, nz, put, shade, slab, tube
 from pieces import P, blob, get
 
+MEAT = ('beef', 'beef_s', 'lamb', 'chick_s', 'chick', 'chicken', 'smallball', 'meatball', 'mince', 'liver', 'beefstrip', 'chickstrip')      # brown already: takes on less of the sauce
 HERBS = {'parsley': 'parsley1', 'mint': 'mintleaf', 'basil': 'basil'}
 
 
@@ -68,7 +70,7 @@ class Dish:
         r = np.linspace(0, 2.4, 400)
         h = np.array([s.v.hm.at(q * s.v.sx, 0) for q in r])
         top = np.argmax(h > L) if (h > L).any() else np.argmax(r >= s.v.R)
-        rad = r[top] - .012
+        rad = r[top] + (.045 if o.get('seal') else -.012)      # seal: the edge dips into the wall, no gap shows
         c0 = hx(c)
         c1 = hx(o['c2']) if 'c2' in o else c0 * .82
         off, am = R.random() * 30, o.get('amp', .018)
@@ -80,10 +82,11 @@ class Dish:
             if o.get('speck'):
                 col = mix(col, hx(o['speck']), (nz(x * 9 + off, y * 9, 1) > .42) * .55)
             if o.get('oil'):
-                g = nz(x * 1.9 + off, y * 1.9, 9, 1, 3)
+                f = o.get('oilf', 1.9)
+                g = nz(x * f + off, y * f, 9, 1, 3)
                 col = mix(col, hx(o['oil']), np.clip((g - .3) * 5, 0, .7))
             col = shade(col, np.where(w > .93, .88, 1))
-            return (x, y, L + am * nz(x + off, y, 0, 2.2) + .03 * np.maximum(0, w - .94) / .06), col
+            return (x, y, L + am * nz(x + off, y, 0, 2.2) + (-.09 if o.get('seal') else .03) * np.maximum(0, w - .94) / .06), col
         put(grid(fn, 220, 110, o.get('m', 'soup'), cu=True))
         k = s.v.rad(s.hm.X, s.hm.Y) < rad
         s.hm.H[k] = np.maximum(s.hm.H[k], L)
@@ -172,6 +175,12 @@ class Dish:
         if around:                      # lies next to the main piece, never on it
             base = float(np.quantile(s.hm.H[s.inside(s.hm.X, s.hm.Y, rx, ry, cx, cy) < .9], .12))
         k, pw = o.get('s', 1.), o.get('pw', 2.2)
+        lump, wade = o.get('lump', 0.), o.get('wade')
+        lo = R.random() * 30 if lump else 0.
+        tint = None
+        if 'coat' in o:                 # cooked in this sauce: every piece takes on some of its colour
+            c = hx(o['coat'][0])
+            tint = 1 - (c / max(c)) ** .4
         names = [q for q in kinds]
         area = [math.sqrt(P[q].size[0] * P[q].size[1]) for q in names]
         w = [kinds[q] * min(area) / a for q, a in zip(names, area)]        # small pieces come in larger numbers
@@ -196,6 +205,8 @@ class Dish:
             best = None
             for x, y in s.draw(cx, cy, rx, ry, 9, m):
                 e = float(s.hm.at(x, y)) - float(s.surface(x, y, rx, ry, h, cx, cy, base, pw))
+                if lump:
+                    e -= lump * float(nz(x + lo, y, 0, 2.6))
                 if best is None or e < best[0]:
                     best = (e, x, y)
             if best[0] > -.01 and 'n' not in o:
@@ -203,7 +214,13 @@ class Dish:
             _, x, y = best
             if 'n' not in o and s.hm.rest(x, y, qx * .85, qy * .85, 0., 0.)[0] > float(s.surface(x, y, rx, ry, h, cx, cy, base, pw)) + .7 * qz:
                 continue                # it would stand on a neighbour and make a tower
-            s.drop(q, x, y, None, k * R.uniform(.86, 1.14), o.get('sink'))
+            sink = o.get('sink')
+            if wade and float(s.hm.at(x, y)) < base + .02:
+                sink = R.uniform(*wade)         # lies in the sauce, not on it
+            rot = None
+            if 'dir' in o and qx > 2.5 * qy:    # long pieces lie roughly the same way
+                rot = math.radians(R.gauss(*o['dir']))
+            s.drop(q, x, y, rot, k * R.uniform(.86, 1.14), sink, None if tint is None else (1 - tint * o['coat'][1] * (.3 if q in MEAT else .6 if q[:6] == 'potato' else 1)) * R.uniform(.86, 1.12))
 
     def op_float(s, kinds, o={}):
         """Pieces showing above the surface of a soup or stew, spaced out, most of each under it."""
