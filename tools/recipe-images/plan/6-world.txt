@@ -1,7 +1,7 @@
 klasik-hamburger plate v=board at=burger@-.2/.05/0/1.35 herb=0 put=pickle@1.75/-.9+2.0/-.75+1.85/-.6
 tavuk-burger plate v=board at=burger_ch@0/.05/0/1.35 herb=0
-barbeku-soslu-tavuk-kanat plate i=wing_red:6 s=1.5 v=platter g=white top=sesame:110,greenonion:16
-buffalo-kanat plate i=wing_red:6 s=1.5 v=plate g=teal m2=0 dip=fdf8ec
+barbeku-soslu-tavuk-kanat plate t2=wings k=_bbq top=sesame:110,greenonion:24 g=white
+buffalo-kanat plate t2=wings k=_hot dip=fdf8ec g=teal
 kizarmis-tavuk stack i=friedchicken:1 n=7 v=platter g=white h=.4
 mac-and-cheese pasta k=macaroni c=f3b83a dm=gloss drape=0 v=bowl g=blue m=gratedcheese:60 s=1.3
 chili-con-carne stew c=a83a18 m=bean_red:8,mince:10,tomd:3 v=bowl sw=fdf8ec g=cream
@@ -43,7 +43,7 @@ sunday-roast plate i=roast_beef:1 sd=potato at=popover@.3/-1.2/0/.95 s=1.15 c=7a
 roast-chicken plate at=chicken@-.05/.25/-10/1.1 m=potato_wedge:1 mh=.03 v=dish g=white md=2
 bangers-and-mash plate t2=bangers v=plate g=blue
 toad-in-the-hole bake c=e6ac4a c2=9a5a1c v=dish m=sausage:7 sink=.25 mat=crust amp=.14 g=white
-beef-wellington plate v=platter i=wellington:3 rows=1 ang=0 s=1.7 g=cream herb=0
+beef-wellington plate t2=wellington g=white
 lancashire-hotpot bake c=dca548 c2=a5661f v=guvec m=potato_g:30 sink=.2
 kedgeree pilaf gr=basmati_y mm=fishflake:1 put=egghalf@-.7/-.45/20/1.2+.75/-.35/160/1.2+.1/.8/80/1.2 v=deep g=indigo
 fish-pie bake c=f3dc9c c2=c07c2c ridge=1 mat=crust v=dish g=blue top=gratedcheese:40
@@ -78,7 +78,7 @@ salade-nicoise plate t2=nicoise v=platter g=blue
 salade-de-chevre-chaud heap m=lettuce:7,walnut:3 v=platter put=goat_toast@-.7/.1/10/1+.6/.3/30/1+0/-.6/0/1 g=cream h=.35
 gratin-dauphinois bake c=f3d284 c2=a8641f v=dish mat=dairy m=potato_g:22 sink=.32 g=teal herb=0
 tavuk-tikka-masala stew c=e2702a m=chick_red:9 v=bowl sw=fbf0dc g=indigo
-butter-chicken stew c=e8822e m=chick_red:8 v=deep sw=fdf6e6 g=cream
+butter-chicken stew c=e8822e m=chick:8 v=deep sw=fdf6e6 g=cream coat=1.5
 tavuk-korma stew c=efd59c m=chick:9 v=bowl sw=fdf6e6 g=teal
 tavuk-biryani pilaf gr=basmati_y mm=chick_red:1 v=platter g=indigo m=oniongold:40
 kuzu-biryani pilaf gr=basmati_y mm=lamb:1 v=deep g=teal m=oniongold:40
@@ -89,7 +89,7 @@ dal-tadka soup c=e8ac30 m=tomd:2,lentil_y:8 n=50 sw=b8400f put=chilidry@.3/.2/40
 dal-makhani soup c=6d3418 m=lentil_dk:12,bean_red:4 n=80 sw=fdf6e6 g=cream
 chana-masala stew c=b8641c m=chickpea:14,tomd:1 v=bowl g=blue lemon=1
 rajma stew c=a03a16 m=bean_red:14 v=bowl g=white
-palak-paneer stew c=4f7328 m=paneer:9 v=bowl sw=fdf6e6 g=cream h=.08
+palak-paneer stew c=4f7328 m=paneer:9 v=bowl sw=fdf6e6 g=cream h=.08 coat=.12
 shahi-paneer stew c=eca04c m=paneer:9,cashew:2 v=deep sw=fdf6e6 g=teal h=.1
 paneer-tikka-masala stew c=d95a1e m=paneer_t:9 v=bowl g=sage h=.12
 aloo-gobi heap m=potato_t:7,floret_t:6,tomd:1 v=sahan h=.35
@@ -122,7 +122,7 @@ kuzu-satay plate at=sis_satlb@0/.6/5/1.2+0/.12/3/1.2+0/-.36/5/1.2 v=platter dip=
 beef-rendang stew c=5a2c12 m=beef:10,lime:1,chili_r:1 v=deep g=sand top=coconut:0
 ayam-goreng plate i=drumstick:4 v=platter g=teal s=1.15 put=limewedge@1.6/-.75/15/.8 gap=1.05
 ayam-bakar plate i=thigh_dark:3 v=platter c=5a2410 g=cream s=1.15 put=limewedge@-1.5/-.85/15/.8
-opor-ayam stew c=f2dc9a m=chick:7 v=bowl put=eggwhole@-.5/-.3/20/1.3+.6/-.35/70/1.3 g=blue
+opor-ayam stew c=f2dc9a m=chick:7 v=bowl put=egghalf@-.55/.4/20/1.25+.6/-.35/150/1.25 g=blue
 tavuk-kecap stew c=5f260c m=chickglz:9,chili_r:2,onionbrown:2 v=plate g=white top=greenonion:18
 ikan-bakar plate at=fishgrill@0/.15/6/1.15 v=platter c=8a2c10 put=limewedge@-1.5/-.9/15/.8 g=white
 udang-balado stew c=b8260e m=shrimp:12,chili_r:2 v=deep g=cream s=1.3 top=greenonion:14

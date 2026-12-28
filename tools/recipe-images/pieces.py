@@ -84,7 +84,14 @@ def _bean(c='efdfbb'):
 
 
 P['bean_red'] = Piece(lambda: _bean('7a1f1c'), (.15, .085, .075), 'kırmızı fasulye', False, .8, .12)
-P['bean_brown'] = Piece(lambda: _bean('a5643f'), (.15, .085, .075), 'barbunya', False, .8, .12)
+
+
+def _borlotti():
+    c, d, o = hx('d8ae88'), hx('8a3c28'), R.random() * 9
+    return ax(.3, lambda t: .082 * cap(2.6)(t), lambda t, a: mix(c, d, np.clip((nz(t * 7 + o, np.cos(a) * 2, np.sin(a) * 2, 1.5) - .12) * 3, 0, .8)), 'wet', .9, .035, .03, 22, 14)
+
+
+P['bean_brown'] = Piece(_borlotti, (.15, .085, .075), 'barbunya', False, .8, .12)
 P['bean_eye'] = Piece(lambda: _bean('d9bd86'), (.14, .08, .07), 'börülce', False, .8, .12)
 P['fava'] = Piece(lambda: _bean('86a045'), (.2, .12, .07), 'bakla|edamame', False, .8, .12)
 
@@ -233,6 +240,15 @@ def _tomw():
     return [grid(fn, 18, 8, 'gloss'), grid(face(1), 18, 8, 'gloss'), grid(face(-1), 18, 8, 'gloss')]
 
 
+
+
+@piece('tom_soft', (.17, .13, .06), 'domates', sink=.25)
+def _tomsoft():
+    """Tomato that has cooked down: flat, torn, paler flesh inside a red skin."""
+    a, b, o = hx('c4391a'), hx('e07a40'), R.random() * 9
+    return blob((.17, .13, .06), lambda x, y, z: mix(a, b, nz(x + o, y, z, 2.2) * .9 + .3), 'wet', .34, 1.7, 22, 11, .8, .2)
+
+
 # --- sticks and strips
 def stick(name, c, L, r, needs, m='wet', bend=.05, flat=1., c2=None, e=0.):
     c = hx(c)
@@ -247,6 +263,16 @@ def stick(name, c, L, r, needs, m='wet', bend=.05, flat=1., c2=None, e=0.):
 
 stick('fry', 'eebc4c', .95, .075, 'patates', 'crust', .04, c2='cf8d2a')
 stick('greenbean', '6f8f35', .75, .06, 'fasulye|börülce', bend=.12)
+
+
+@piece('greenbean_c', (.5, .085, .05), 'fasulye|börülce', sink=.2)
+def _greenbean_c():
+    """Cooked green bean: flat pod, seeds showing as soft swellings, pointed ends."""
+    c, d, o, b = hx('6d8a34'), hx('93a24e'), R.random() * 9, R.uniform(-.13, .13)
+    L = R.uniform(.8, 1.05)
+    return ax(L, lambda t: .072 * np.clip(np.minimum(t, 1 - t) * 7, 0, 1) ** .55 * (1 + .1 * np.sin(t * 34 + o)), lambda t, a: mix(c, d, nz(t * 5 + o, a) * .7 + .25 + .25 * (np.abs(np.sin(a)) > .93)), 'wet', .62, b, .06, 34, 12)
+
+
 stick('okra', '6b8436', .42, .085, 'bamya', bend=.05)
 stick('gpep', '5f9a2e', .42, .05, 'biber', 'gloss', .1, .6)
 stick('rpep', 'c9251a', .42, .05, 'biber', 'gloss', .1, .6)

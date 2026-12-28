@@ -2,7 +2,7 @@
 import math
 
 import templates as t
-from templates import SIDES, herbs, mixof, spices, sprig
+from templates import SIDES, herbs, mixof, side_lemon, spices, sprig
 
 S = {}
 
@@ -142,8 +142,8 @@ def tepsi(r, p):
 
 @dish
 def hamsili(r, p):
-    ops = [['grain', 'rice_b', {'k': .8, 'h': .5, 'pw': 3.5}], ['place', 'anchovy_f', ring(16, 1.2, 0, 1.2, 1, turn=0)], ['place', 'anchovy_f', ring(8, .55, 12, .9, 1, turn=0), {'lift': .03}]]
-    return ops + [['scatter', 'pine', 14, {'k': .6}], ['scatter', 'currant', 12, {'k': .6}], ['dill', [[0, 0, 30, 1.], [.1, .05, 130, .9]]]], 'tray', None
+    ops = [['grain', 'rice_b', {'k': .86, 'h': .5, 'pw': 3.5}], ['place', 'hamsi_fr', ring(14, 1.08, 0, 1.15, 1, turn=0)]]
+    return ops + [['scatter', 'pine', 26, {'k': .3}], ['scatter', 'currant', 20, {'k': .3}], ['dill', [[0, 0, 30, 1.], [.1, .05, 130, .9]]]], 'tray', None
 
 
 @dish
@@ -218,9 +218,54 @@ def tepsiborek(r, p):
 
 @dish
 def kumpir(r, p):
-    ops = [['place', 'jacket_open', [[0, .05, 5, 1.]]], pile({'corn': 1}, -.95, .15, .4, .38, .24, sink=.15), pile({'pickled': 1}, -.4, -.1, .34, .36, .24, sink=.15), pile({'olive_b': 1}, .2, .12, .34, .4, .24, sink=.15), pile({'cheeseshred': 1}, .85, .12, .45, .4, .26, sink=.1),
-           ['drizzle', 'fbf3dc', {'n': 3, 'rx': 1.0, 'ry': .32, 'm': 'dairy', 'w': .045}], ['drizzle', 'b8200e', {'n': 2, 'rx': .9, 'ry': .3, 'w': .04}], pile({'arugula': 1}, 1.55, -.85, .4, .3, .12)]
+    ops = [['place', 'jacket_open', [[0, .05, 5, 1.]]], pile({'cheeseshred': 1}, 0, .1, 1.0, .4, .1, sink=.1, s=1.), pile({'corn': 1}, -.78, .1, .4, .42, .3, sink=.08, s=1.25), pile({'pickled': 1}, -.22, .12, .34, .42, .32, sink=.08, s=1.25),
+           pile({'olive_b': 1}, .32, .12, .34, .42, .3, sink=.08, s=1.05), pile({'corn': 1}, .82, .12, .34, .38, .26, sink=.08, s=1.25), ['drizzle', 'fbf3dc', {'n': 2, 'rx': .85, 'ry': .3, 'm': 'dairy', 'w': .05}], ['drizzle', 'b8200e', {'n': 2, 'cy': .06, 'rx': .8, 'ry': .24, 'w': .04}],
+           pile({'arugula': 1}, 1.35, -.72, .45, .3, .12, s=1.)]
+    return zoom(ops, 1.3), 'platter', p.get('g')
+
+
+@dish
+def wings(r, p):
+    """A pile of both cuts of the wing. k: which glaze"""
+    k = p.get('k', '')
+    dr = [[-1.05, .5, 205, 1.22], [-.1, .62, 160, 1.22], [.95, .45, -20, 1.22], [-.75, -.42, 215, 1.25], [.55, -.5, -35, 1.25]]
+    fl = [[-.6, .12, 35, 1.22], [.42, .16, -30, 1.22], [-.1, -.42, 80, 1.2], [1.2, -.12, 60, 1.18], [-1.45, -.05, 100, 1.15]]
+    ops = [['place', 'drumette' + k, dr, {'jit': .06}], ['place', 'wingflat' + k, fl, {'jit': .06}], ['place', 'drumette' + k, [[.02, .12, 190, 1.2]]]] + herbs(r, 26, {'k': .7})
+    for q in filter(None, p.get('top', '').split(',')):
+        n, _, w = q.partition(':')
+        ops.append(['scatter', n, int(w), {'k': .66}])
+    if p.get('lemon') == '1':
+        ops.append(['place', 'lemonwedge', [[-1.75, -.75, 20, .95], [1.8, -.6, -30, .95]]])
+    if 'dip' in p:
+        ops.append(['smallbowl', -1.72, -2.52, p['dip'], {'table': 1, 'k': .3, 'glaze': 'sage', 'm': 'dairy'}])
     return ops, 'platter', p.get('g')
+
+
+@dish
+def asparagusoil(r, p):
+    rows = [[round(R0, 2), round(y, 3), a, 1.12] for R0, y, a in ((-.05, .62, 2), (.08, .4, -2), (-.1, .19, 1), (.05, -.02, -1), (-.04, -.23, 2), (.1, -.44, -2), (-.08, -.64, 1), (0, .5, -3), (.04, .1, 3), (-.02, -.33, -1))]
+    ops = [['pool', 'c9b04a', {'rx': 1.75, 'ry': 1.0, 'h': .03}], ['place', 'spear', rows], pile({'tom_soft': 3, 'onion': 2}, -.25, 0, .5, .85, .1, s=1.05, sink=.12), ['dill', [[.7, .1, 40, .8], [-.95, -.2, 150, .7]]]]
+    return zoom(ops, 1.32) + side_lemon(r), 'platter', p.get('g')
+
+
+@dish
+def islands(r, p):
+    return [['liquid', 'f3d888', {'m': 'dairy', 'level': .84}], ['place', 'bezeq', [[-.55, .42, 25, 1.08], [.6, .38, -35, 1.05], [.02, -.5, 5, 1.1]]], ['drizzle', 'b0601a', {'n': 4, 'rx': 1.15, 'ry': .85, 'w': .035}], ['scatter', 'almondsl', 22, {'k': .62}]], 'bowl', p.get('g')
+
+
+@dish
+def mackerel(r, p):
+    return [['pool', 'd9a94c', {'rx': 1.9, 'ry': 1.05, 'h': .03}], ['place', 'mackerel_st', [[-.02, .5, 3, 1.05], [.04, -.52, 0, 1.05]]]] + herbs(r, 26, {'k': .7}) + side_lemon(r), 'platter', p.get('g')
+
+
+@dish
+def mumbar(r, p):
+    return [['pool', 'd98a34', {'rx': 1.75, 'ry': 1.0, 'h': .03}], ['place', 'mumbar_link', [[-.05, .62, 4, 1.]]], ['place', 'mumbar_sl', [[x, y, a, 1.12] for x, y, a in ((-1.15, -.2, 10), (-.55, -.32, 70), (.08, -.22, 130), (.7, -.32, 30), (1.28, -.15, 90), (-.25, -.85, 20), (.42, -.88, 60))]]] + herbs(r, 20, {'k': .7}), 'platter', p.get('g')
+
+
+@dish
+def wellington(r, p):
+    return [['place', 'well_loaf', [[-.25, .62, 4, 1.08]]], ['place', 'well_sl', [[-.72, -.55, 6, 1.12], [.72, -.6, -8, 1.12]]]], 'platter', p.get('g')
 
 
 @dish

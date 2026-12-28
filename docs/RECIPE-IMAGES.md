@@ -41,14 +41,14 @@ The same spec gives the same arrangement. The graphics card itself may differ by
 
 ## Hosting (live since 27 December 2026)
 
-The pictures are in the public bucket **`catalog-images`**, folder `v1/`, of the app's own Supabase Storage. Checked read-only on 27 December 2026: Storage and its disk store (MinIO) run and answer through `aksama-ne-var-db.mustafalieren.tr`; the server has 23 GB free of 48. It holds one copy, needs no new service, and a new web deploy doesn't touch it. The existing bucket `recipe-images` stays for households' own photos: it is private and its access rules belong to that.
+The pictures are in the public bucket **`catalog-images`**, folder `v2/` (the first set is kept in `v1/`), of the app's own Supabase Storage. Checked read-only on 27 December 2026: Storage and its disk store (MinIO) run and answer through `aksama-ne-var-db.mustafalieren.tr`; the server has 23 GB free of 48. It holds one copy, needs no new service, and a new web deploy doesn't touch it. The existing bucket `recipe-images` stays for households' own photos: it is private and its access rules belong to that.
 
 Against the alternatives: a persistent volume on the web container needs a change in Coolify and its own upload path; inside the Docker image every deploy would store all pictures again.
 
-How it was done, and how to do it again for a new set (`--folder v2`):
+How it was done, and how to do it again for a new set (`--folder v3`):
 
 1. `SUPABASE_URL=… SUPABASE_SERVICE_KEY=… $PY upload.py ~/aksama-gorsel/out --confirm` (creates the bucket, never overwrites or deletes, can be run again).
-2. Base address `https://aksama-ne-var-db.mustafalieren.tr/storage/v1/object/public/catalog-images/v1`: in Coolify as the build variable `NEXT_PUBLIC_RECIPE_IMAGE_BASE`, on the phone in `apps/mobile/eas.json` as `EXPO_PUBLIC_RECIPE_IMAGE_BASE`.
+2. Base address `https://aksama-ne-var-db.mustafalieren.tr/storage/v1/object/public/catalog-images/v2`: in Coolify as the build variable `NEXT_PUBLIC_RECIPE_IMAGE_BASE`, on the phone in `apps/mobile/eas.json` as `EXPO_PUBLIC_RECIPE_IMAGE_BASE`.
 3. Merge the branch, deploy, look at a recipe.
 
 To take the pictures away again: empty the variable and deploy.

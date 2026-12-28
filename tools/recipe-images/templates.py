@@ -207,14 +207,32 @@ def soup(r, p):
     return finish(r, p, ops, p.get('v', 'bowl'), glaze_for(r, p, BOWLS) if p.get('v', 'bowl') != 'guvec' else None)
 
 
+LEAVES = ('wilted', 'kale', 'cabbagepiece', 'redleaf')
+PULSES = ('bean', 'bean_brown', 'bean_red', 'bean_eye', 'chickpea', 'lentil_g', 'pea', 'greenbean', 'okra')
+SMALL = {'beef': 'beef_s', 'lamb': 'beef_s'}
+COOKED = {'tomd': 'tom_soft', 'greenbean': 'greenbean_c', 'fish': 'fish_fl', 'potato': 'potato_c', 'potato_s': 'potato_c', 'carrot': 'carrot_c', 'leek': 'leek_c', 'zucchini': 'zucchini_c', 'mushroom': 'mushroom_c', 'chili_r': 'chili_c'}
+
+
 @template
 def stew(r, p):
     """Pieces in sauce, served in a deep plate, casserole or pan. c: sauce, m: pieces, h: height"""
     v = p.get('v') or r.rng.choice(['deep', 'deep', 'bowl', 'guvec'])
     L = {'deep': .5, 'bowl': .86, 'guvec': .74, 'pan': .27, 'sahan': .24, 'plate': .22, 'dish': .55, 'platter': .22}[v]
     m = mix_for(r, p.get('m', 'auto'))
-    ops = [['liquid' if v not in ('plate', 'platter') else 'pool', p['c'], {'m': 'gloss', **({'level': L} if v not in ('plate', 'platter') else {'k': .8}), **({'c2': p['c2']} if 'c2' in p else {})}]]
-    ops.append(['heap', m, {'h': float(p.get('h', .26)), 'base': L - .04, 'k': float(p.get('k', .84)), 'dens': float(p.get('dens', 2.4)), 'sink': float(p.get('sink', .22)), 's': float(p.get('s', 1.12))}])
+    if any(q in m for q in PULSES):             # meat among beans is cut small, or it hides them
+        m = {SMALL.get(q, q): n * .5 if q in SMALL else n for q, n in m.items()}
+    m = {COOKED.get(q, q): n for q, n in m.items()}
+    wet = v not in ('plate', 'platter')
+    big = sum(n for q, n in m.items() if max(P[q].size[:2]) > .2 and P[q].size[1] > .15 and q not in LEAVES) > .5 * sum(m.values())     # chunks: fewer and deeper, so the sauce shows
+    lo = {'c2': p['c2']} if 'c2' in p else {}
+    rgb = [int(p['c'][i:i + 2], 16) for i in (0, 2, 4)]
+    oil = '%02x%02x%02x' % tuple(int(a + (b - a) * .42) for a, b in zip(rgb, (0xf0, 0xa0, 0x38)))
+    ops = [['liquid', p['c'], {'m': 'gloss', 'level': L, 'amp': .035, 'seal': 1, 'oil': p.get('oil', oil), 'oilf': 3.4, **lo}] if wet else ['pool', p['c'], {'m': 'gloss', 'k': .8, 'h': .035, **lo}]]
+    o = {'h': float(p.get('h', .07 if big and wet else .13 if wet else .3)), 'base': L - (.02 if wet else .04), 'k': float(p.get('k', .95 if wet else .84)), 'dens': float(p.get('dens', 1.7 if big and wet else 3.4 if wet else 2.6)), 'sink': float(p.get('sink', .22)), 's': float(p.get('s', 1.12)),
+         'lump': float(p.get('lump', .05)), 'coat': [p['c'], float(p.get('coat', .5))], 'wade': ([.4, .74] if big else [.5, .8]) if wet else [.2, .45]}
+    if 'dir' in p or 'greenbean_c' in m:
+        o['dir'] = [float(p.get('dir', 12)), 26]
+    ops.append(['heap', m, o])
     if 'sw' in p:
         ops.append(['drizzle', p['sw'], {'n': 3, 'm': 'dairy' if p['sw'] > 'ee' else 'gloss'}])
     if 'drape' in p:
